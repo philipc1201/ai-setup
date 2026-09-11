@@ -1,0 +1,51 @@
+test_api_billing (tests.test_control.GateCases.test_api_billing) ... ok
+test_approval_receipt (tests.test_control.GateCases.test_approval_receipt) ... ok
+test_astra_none (tests.test_control.GateCases.test_astra_none) ... ok
+test_changed_after_approval (tests.test_control.GateCases.test_changed_after_approval) ... ok
+test_duplicate_primary (tests.test_control.GateCases.test_duplicate_primary) ... ok
+test_execution_duplicate (tests.test_control.GateCases.test_execution_duplicate) ... ok
+test_false_approval_not_execution (tests.test_control.GateCases.test_false_approval_not_execution) ... ok
+test_head_changed (tests.test_control.GateCases.test_head_changed) ... ok
+test_incomplete (tests.test_control.GateCases.test_incomplete) ... ok
+test_missing_data_consent (tests.test_control.GateCases.test_missing_data_consent) ... ok
+test_missing_evidence (tests.test_control.GateCases.test_missing_evidence) ... ok
+test_missing_permissions (tests.test_control.GateCases.test_missing_permissions) ... ok
+test_notes_deny_name_not_selection (tests.test_control.GateCases.test_notes_deny_name_not_selection) ... ok
+test_policy_fallback_stop (tests.test_control.GateCases.test_policy_fallback_stop) ... ok
+test_prepare_and_diff_real_git (tests.test_control.GateCases.test_prepare_and_diff_real_git) ... ok
+test_primary_worktree (tests.test_control.GateCases.test_primary_worktree) ... ok
+test_protected_scope (tests.test_control.GateCases.test_protected_scope) ... ok
+test_rate_fallback_only_proposal (tests.test_control.GateCases.test_rate_fallback_only_proposal) ... ok
+test_research_duplicate (tests.test_control.GateCases.test_research_duplicate) ... ok
+test_restricted_data (tests.test_control.GateCases.test_restricted_data) ... ok
+test_reviewer_writer (tests.test_control.GateCases.test_reviewer_writer) ... ok
+test_scope_overlap (tests.test_control.GateCases.test_scope_overlap) ... ok
+test_sequential_motion (tests.test_control.GateCases.test_sequential_motion) ... ok
+test_two_engines_different_surface (tests.test_control.GateCases.test_two_engines_different_surface) ... ok
+test_two_engines_same_surface (tests.test_control.GateCases.test_two_engines_same_surface) ... ok
+test_unapproved_data_surface (tests.test_control.GateCases.test_unapproved_data_surface) ... ok
+test_unknown_model (tests.test_control.GateCases.test_unknown_model) ... ok
+test_unknown_role (tests.test_control.GateCases.test_unknown_role) ... ok
+test_unknown_skill (tests.test_control.GateCases.test_unknown_skill) ... ok
+test_untrusted_execute (tests.test_control.GateCases.test_untrusted_execute) ... ok
+test_valid (tests.test_control.GateCases.test_valid) ... ok
+test_worktree_duplicate (tests.test_control.GateCases.test_worktree_duplicate) ... ok
+test_wrapper_dependency (tests.test_control.GateCases.test_wrapper_dependency) ... ok
+test_wrapper_pair_passes (tests.test_control.GateCases.test_wrapper_pair_passes) ... ok
+test_wrong_provider (tests.test_control.GateCases.test_wrong_provider) ... ok
+test_apply_global_first_and_idempotent (tests.test_control.InstallCases.test_apply_global_first_and_idempotent) ... ok
+test_catalog_index_exposes_dormant_meta (tests.test_control.InstallCases.test_catalog_index_exposes_dormant_meta) ... ok
+test_core_not_activated_without_sources (tests.test_control.InstallCases.test_core_not_activated_without_sources) ... ok
+test_demote_old_active_phase (tests.test_control.InstallCases.test_demote_old_active_phase) ... ok
+test_fetched_name_uses_frontmatter_not_folder (tests.test_control.InstallCases.test_fetched_name_uses_frontmatter_not_folder) ... ok
+test_init_once (tests.test_control.InstallCases.test_init_once) ... ok
+test_preview_no_writes (tests.test_control.InstallCases.test_preview_no_writes) ... ok
+test_rollback_preserves_user_edit (tests.test_control.InstallCases.test_rollback_preserves_user_edit) ... ok
+test_source_commit_mismatch (tests.test_control.InstallCases.test_source_commit_mismatch) ... ok
+test_unmanaged_no_overwrite (tests.test_control.InstallCases.test_unmanaged_no_overwrite) ... ok
+test_user_changes_not_overwritten (tests.test_control.InstallCases.test_user_changes_not_overwritten) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 57.653s
+
+OK

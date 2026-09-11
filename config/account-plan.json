@@ -1,0 +1,175 @@
+{
+  "owner": "Philip",
+  "plans": {
+    "claude": "Max 20x",
+    "openai": "ChatGPT Pro 5x (one account, not five accounts)",
+    "cursor": "Pro+"
+  },
+  "mythos": {
+    "enabled": false,
+    "reason": "user has no access; never prerequisite or fallback"
+  },
+  "billing": {
+    "default_auth": "subscription-login",
+    "api_keys_allowed": false,
+    "automatic_top_up": false,
+    "paid_api_fallback": false,
+    "external_headless_charge_status": "LIVE_VERIFY",
+    "do_not_compare_20x_and_5x_as_shared_units": true
+  },
+  "limits": {
+    "worker_concurrency": 2,
+    "frontier_concurrency": 1,
+    "self_repair_rounds": 2,
+    "default_timeout_seconds": 900
+  },
+  "models": {
+    "claude-sonnet-5": {
+      "provider": "anthropic",
+      "efforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "tier": "daily",
+      "cursor_pool": "other-models",
+      "cursor_id": "claude-sonnet-5"
+    },
+    "claude-opus-5": {
+      "provider": "anthropic",
+      "efforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "tier": "complex",
+      "cursor_pool": "other-models",
+      "cursor_id": "claude-opus-5"
+    },
+    "claude-fable-5-1": {
+      "provider": "anthropic",
+      "efforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "tier": "frontier",
+      "cursor_pool": "other-models"
+    },
+    "gpt-5.6-luna": {
+      "provider": "openai",
+      "efforts": [
+        "low",
+        "medium"
+      ],
+      "tier": "mechanical",
+      "cursor_pool": "other-models"
+    },
+    "gpt-5.6-terra": {
+      "provider": "openai",
+      "efforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "tier": "daily",
+      "cursor_pool": "other-models"
+    },
+    "gpt-5.6-sol": {
+      "provider": "openai",
+      "efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "tier": "complex",
+      "cursor_pool": "other-models",
+      "cursor_id": "gpt-5.6-sol"
+    },
+    "gpt-6-astra": {
+      "provider": "openai",
+      "efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "tier": "frontier"
+    },
+    "grok-4.6": {
+      "provider": "cursor",
+      "efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "tier": "daily-cursor-native",
+      "cursor_pool": "cursor-models",
+      "cursor_id": "grok-4.6"
+    },
+    "composer-2.5": {
+      "provider": "cursor",
+      "efforts": [
+        "default"
+      ],
+      "tier": "daily-cursor-native",
+      "cursor_pool": "cursor-models",
+      "cursor_id": "composer-2.5"
+    },
+    "cursor-auto": {
+      "provider": "cursor",
+      "kind": "auto-selector",
+      "efforts": [
+        "default"
+      ],
+      "tier": "cursor-auto",
+      "note": "Cursor's Auto selector (Philip 2026-09-08): Cursor picks the backend per request and may hide or change it; billed at the routed model's list price inside included usage; not a fixed model id, never a Claude/Codex route; verified as a selector (record-binding --selector auto), never as a backend"
+    }
+  },
+  "route_strategy": {
+    "claude_primary": "claude-opus-5/medium",
+    "architecture": "claude-opus-5/medium",
+    "claude_frontier": "claude-fable-5-1/high",
+    "codex_primary": "gpt-6-astra/high",
+    "review": "gpt-6-astra/high",
+    "openai_frontier": "gpt-6-astra/medium",
+    "cursor_auto": "cursor-auto/default",
+    "claude_preferred": "claude-fable-5-1/medium"
+  },
+  "status": "strategic starting policy; all surface bindings require observed availability evidence (fixed routes: observed model; Cursor: a real Auto selector probe)",
+  "cursor_policy": {
+    "selection": "auto",
+    "selector_model": "cursor-auto",
+    "subagent_model_field": "inherit",
+    "picker_expectation": "the Cursor session picker on Auto; kit subagents inherit it",
+    "fixed_cursor_routes": "refused by the adapter preflight, the bundle gate and fallback proposals (gates.cursor_route_error)",
+    "blocked_models": {
+      "claude-fable-5-1": "the kit never pins Fable on Cursor (Codex R7-01: Cursor routes a Fable guardrail hit to Opus without stopping). Under Auto the platform may itself route to Fable; the kit cannot see or prevent that and records it as accepted by Philip on 2026-09-08 rather than as a verified guard"
+    },
+    "backend_observability": "platform-reported when visible (dashboard label / UI), otherwise unknown; a model self-description is never native evidence",
+    "supersedes": "cursor_routing two-line policy of 3.0.7-3.0.12 (line 1 grok-4.6 / composer-2.5, line 2 gpt-5.6-sol / claude-opus-5, Sonnet excluded, Fable blocked) by Philip decision of 2026-09-08; the fixed Cursor bindings recorded on 2026-09-08 (grok-4.6, gpt-5.6-sol, claude-opus-5) stay in availability history and are not Auto evidence",
+    "note": "Machine-readable Cursor policy shared by install.role_efforts, gates.validate and gates.fallback: every role uses the auto-selector entry; a fixed backend is not a Cursor route. Auto is not unlimited: no on-demand spending, no API key, no automatic top-up. A safety/permission/data-policy refusal stops the action; normal Auto routing variation is not a refusal and not a substitution."
+  },
+  "codex_policy": {
+    "high_level_model": "gpt-6-astra",
+    "high_level_roles": [
+      "control-tower",
+      "architecture-advisor",
+      "design-director",
+      "independent-reviewer",
+      "release-verifier"
+    ],
+    "ordinary_models": [
+      "gpt-5.6-terra",
+      "gpt-5.6-luna"
+    ],
+    "blocked_models": [
+      "gpt-5.6-sol"
+    ],
+    "note": "Philip 2026-09-10: important work, including workers/research synthesis, uses work_class=high and Astra. Missing Astra stops that work; do not relabel it ordinary. Cursor Auto backend remains platform-controlled."
+  },
+  "claude_availability_note": "2026-09-10: Fable minimal read succeeded, subsequent focused review hit the Fable subscription limit. Preferred Fable retained; current primary/reviewer use the preapproved Opus route. No credits/API fallback. Re-observe before selecting Fable again."
+}

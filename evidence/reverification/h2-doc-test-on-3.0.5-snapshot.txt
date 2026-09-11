@@ -1,0 +1,29 @@
+H2 document-consistency check (tests/test_fix_rereview.py::H1CodexApprovalPolicy::test_setup_documents_match_the_generated_policy, extended in 3.0.6)
+run against a COPY of Codex's byte snapshot of 3.0.5
+(snapshot: C:/Users/phili/.codex/visualizations/2026/09/05/01a06fd5-b819-7351-9882-058609e1a0a5/workflow-review-3.0.5/snapshot).
+Procedure (2026-09-06, C:/Users/phili/.ai-dev-workflow/venv/Scripts/python.exe, Python 3.13.14, Windows 11):
+  1. copy the snapshot to a scratch folder; `diff -r` of engine/ against the snapshot: identical.
+     The copy's 02-NATIVE-VERIFY.md still contains `codex --profile pw features list` (grep count 1).
+  2. replace tests/test_fix_rereview.py in the COPY with the 3.0.6 module (only the H2 assertions are new).
+  3. regenerate the COPY's PACKAGE-MANIFEST.json + SHA256SUMS (the checksum guard must not mask the finding).
+  4. python -m unittest tests.test_fix_rereview.H1CodexApprovalPolicy.test_setup_documents_match_the_generated_policy -v
+Expected on 3.0.5: FAIL (02-NATIVE-VERIFY.md does not give `codex --profile pw mcp list`). Result: FAIL (exit 1). Same test on 3.0.6: OK.
+The native fact behind H2 (`--profile only applies to runtime commands and `codex mcp``, codex.exe 0.153.3) is Codex's independent probe
+evidence (workflow-review-3.0.5/evidence/native-checks.json, profile-alternative.json); Claude confirmed the message string read-only inside the binary.
+Raw unittest output follows.
+----------------------------------------------------------------------
+test_setup_documents_match_the_generated_policy (tests.test_fix_rereview.H1CodexApprovalPolicy.test_setup_documents_match_the_generated_policy) ... FAIL
+
+======================================================================
+FAIL: test_setup_documents_match_the_generated_policy (tests.test_fix_rereview.H1CodexApprovalPolicy.test_setup_documents_match_the_generated_policy)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit305-red\tests\test_fix_rereview.py", line 331, in test_setup_documents_match_the_generated_policy
+    native=read_text(ROOT/'02-NATIVE-VERIFY.md');self.assertTrue('codex --profile pw mcp list' in native,'02-NATIVE-VERIFY.md must give the verified profile load check');self.assertFalse('--profile pw features list' in native,'features list does not accept --profile')
+                                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : 02-NATIVE-VERIFY.md must give the verified profile load check
+
+----------------------------------------------------------------------
+Ran 1 test in 0.016s
+
+FAILED (failures=1)

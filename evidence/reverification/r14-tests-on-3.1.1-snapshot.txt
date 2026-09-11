@@ -1,0 +1,149 @@
+Red evidence for kit 3.1.2 (Codex R14-01..R14-03): the 3.1.2 tests/test_fix_r14.py (plus the 3.1.2 tests/test_control.py fixture, tests/test_fix_r13.py and tests/test_fix_binding_lifecycle.py) run against Codex's byte-exact 3.1.1 snapshot (SHA256SUMS SHA-256 0eef14354b27cb20c52bdfdad198e0513c590d4b3da33d4e9a4075f44eea8c98) copied to a scratch folder; only those test files were overlaid and the copy's manifest/SHA256SUMS regenerated so bootstrap-based tests attest them (engine, workflow.py, config, templates, docs stay 3.1.1). Expected: the R14 counter-examples fail or error on 3.1.1 (boolean grants without their own proof, no staged catalog copy / rollback verification, CLI flag cleared by a later probe) and pass on 3.1.2. Run 2026-09-09 UTC, Python 3.13.14, PYTHONUTF8=1.
+
+test_a_fresh_read_probe_does_not_renew_the_legacy_write_grant (tests.test_fix_r14.R1401LegacyMigration.test_a_fresh_read_probe_does_not_renew_the_legacy_write_grant) ... FAIL
+test_a_new_probe_never_renews_an_older_grant (tests.test_fix_r14.R1401PerGrantProof.test_a_new_probe_never_renews_an_older_grant) ... ERROR
+test_boolean_grants_of_3_1_1_are_read_against_the_record_proof (tests.test_fix_r14.R1401PerGrantProof.test_boolean_grants_of_3_1_1_are_read_against_the_record_proof) ... FAIL
+test_each_grant_keeps_its_own_frozen_proof (tests.test_fix_r14.R1401PerGrantProof.test_each_grant_keeps_its_own_frozen_proof) ... ERROR
+test_an_incomplete_restore_is_reported_not_claimed (tests.test_fix_r14.R1402StagedCatalogCopy.test_an_incomplete_restore_is_reported_not_claimed) ... ERROR
+test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean) ... FAIL
+test_partial_copy_during_an_upgrade_keeps_the_old_deployment (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_copy_during_an_upgrade_keeps_the_old_deployment) ... ERROR
+test_a_never_checked_cli_is_still_refused (tests.test_fix_r14.R1403CliProofCarriedForward.test_a_never_checked_cli_is_still_refused) ... FAIL
+test_documented_two_step_recording_keeps_the_cli_check (tests.test_fix_r14.R1403CliProofCarriedForward.test_documented_two_step_recording_keeps_the_cli_check) ... FAIL
+
+======================================================================
+ERROR: test_a_new_probe_never_renews_an_older_grant (tests.test_fix_r14.R1401PerGrantProof.test_a_new_probe_never_renews_an_older_grant)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\tests\test_fix_r14.py", line 54, in test_a_new_probe_never_renews_an_older_grant
+    v=read_json(self.dest);stale=old_iso(8);v['bindings'][self.key]['grants']['read']['at']=stale;write_json(self.dest,v)
+                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+TypeError: 'bool' object does not support item assignment
+
+======================================================================
+ERROR: test_each_grant_keeps_its_own_frozen_proof (tests.test_fix_r14.R1401PerGrantProof.test_each_grant_keeps_its_own_frozen_proof)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\tests\test_fix_r14.py", line 41, in test_each_grant_keeps_its_own_frozen_proof
+    rec=self.rec();self.assertEqual((rec['grants']['read']['evidence_path'],rec['grants']['write']['evidence_path']),(str(self.A.resolve()),str(self.B.resolve())))
+                                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+TypeError: 'bool' object is not subscriptable
+
+======================================================================
+ERROR: test_an_incomplete_restore_is_reported_not_claimed (tests.test_fix_r14.R1402StagedCatalogCopy.test_an_incomplete_restore_is_reported_not_claimed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\tests\test_fix_r14.py", line 124, in test_an_incomplete_restore_is_reported_not_claimed
+    with mock.patch.object(install.shutil,'copytree',side_effect=failing),mock.patch.object(install,'rmtree_force',side_effect=stubborn):
+                                                                          ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1503, in __enter__
+    original, local = self.get_original()
+                      ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1473, in get_original
+    raise AttributeError(
+        "%s does not have the attribute %r" % (target, name)
+    )
+AttributeError: <module 'engine.install' from 'C:\\Users\\phili\\AppData\\Local\\Temp\\claude\\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\\a48105eb-7567-426e-bd4e-54f4565f186d\\scratchpad\\red-3.1.1\\engine\\install.py'> does not have the attribute 'rmtree_force'
+
+======================================================================
+ERROR: test_partial_copy_during_an_upgrade_keeps_the_old_deployment (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_copy_during_an_upgrade_keeps_the_old_deployment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\tests\test_fix_r14.py", line 113, in test_partial_copy_during_an_upgrade_keeps_the_old_deployment
+    install.rmtree_force(state/'catalog/capability-router');before=tree(self.home) # a catalog entry that the next apply must copy again (copied files keep read-only bits on Windows)
+    ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'engine.install' has no attribute 'rmtree_force'
+
+======================================================================
+FAIL: test_a_fresh_read_probe_does_not_renew_the_legacy_write_grant (tests.test_fix_r14.R1401LegacyMigration.test_a_fresh_read_probe_does_not_renew_the_legacy_write_grant)
+----------------------------------------------------------------------
+engine.core.GateError: stale/future model evidence
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\tests\test_fix_r14.py", line 82, in test_a_fresh_read_probe_does_not_renew_the_legacy_write_grant
+    with self.assertRaisesRegex(GateError,'older than 7 days'):self.dispatch() # stale before anything new (the Codex reproduction)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "older than 7 days" does not match "stale/future model evidence"
+
+======================================================================
+FAIL: test_boolean_grants_of_3_1_1_are_read_against_the_record_proof (tests.test_fix_r14.R1401PerGrantProof.test_boolean_grants_of_3_1_1_are_read_against_the_record_proof)
+----------------------------------------------------------------------
+engine.core.GateError: availability evidence hash mismatch
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\tests\test_fix_r14.py", line 66, in test_boolean_grants_of_3_1_1_are_read_against_the_record_proof
+    with self.assertRaisesRegex(GateError,'read capability grant on cursor:cursor-auto evidence changed'):gates.validate(self.reader,True,v)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "read capability grant on cursor:cursor-auto evidence changed" does not match "availability evidence hash mismatch"
+
+======================================================================
+FAIL: test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\engine\install.py", line 334, in bootstrap
+    stage_custom(state,txn)
+    ~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\engine\install.py", line 164, in stage_custom
+    shutil.copytree(d,dst)
+    ~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1240, in _execute_mock_call
+    result = effect(*args, **kwargs)
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\tests\test_fix_r14.py", line 102, in <lambda>
+    return (lambda src,dst,*a,**kw:real(src,dst,*a,copy_function=partial_file,**kw)),attempts
+                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 593, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+                     ignore=ignore, copy_function=copy_function,
+                     ignore_dangling_symlinks=ignore_dangling_symlinks,
+                     dirs_exist_ok=dirs_exist_ok)
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 547, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\phili\\AppData\\Local\\Temp\\claude\\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\\a48105eb-7567-426e-bd4e-54f4565f186d\\scratchpad\\red-3.1.1\\skills\\capability-router\\SKILL.md', 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpfmnqoe0o\\home\\.ai-dev-workflow\\catalog\\capability-router\\SKILL.md', 'SYNTHETIC disk I/O failure after a partial catalog file was written')]
+
+The above exception was the direct cause of the following exception:
+
+engine.core.GateError: bootstrap apply failed (Error: [('C:\\Users\\phili\\AppData\\Local\\Temp\\claude\\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\\a48105eb-7567-426e-bd4e-54f4565f186d\\scratchpad\\red-3.1.1\\skills\\capability-router\\SKILL.md', 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpfmnqoe0o\\home\\.ai-dev-workflow\\catalog\\capability-router\\SKILL.md', 'SYNTHETIC disk I/O failure after a partial catalog file was written')]); every write of this apply was rolled back (92 path(s) restored, 0 created folder(s) and 0 link(s) removed); the previous deployment and its managed state are intact
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\tests\test_fix_r14.py", line 106, in test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean
+    with self.assertRaisesRegex(GateError,'rolled back and verified'):install.bootstrap(self.home,True)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "rolled back and verified" does not match "bootstrap apply failed (Error: [('C:\\Users\\phili\\AppData\\Local\\Temp\\claude\\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\\a48105eb-7567-426e-bd4e-54f4565f186d\\scratchpad\\red-3.1.1\\skills\\capability-router\\SKILL.md', 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpfmnqoe0o\\home\\.ai-dev-workflow\\catalog\\capability-router\\SKILL.md', 'SYNTHETIC disk I/O failure after a partial catalog file was written')]); every write of this apply was rolled back (92 path(s) restored, 0 created folder(s) and 0 link(s) removed); the previous deployment and its managed state are intact"
+
+======================================================================
+FAIL: test_a_never_checked_cli_is_still_refused (tests.test_fix_r14.R1403CliProofCarriedForward.test_a_never_checked_cli_is_still_refused)
+----------------------------------------------------------------------
+engine.core.GateError: read capability not verified on claude:claude-sonnet-5; record-binding --capability read --outcome SUCCESS with evidence before use
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\tests\test_fix_r14.py", line 157, in test_a_never_checked_cli_is_still_refused
+    with self.assertRaisesRegex(GateError,'native CLI flags not verified'):self.dispatch()
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "native CLI flags not verified" does not match "read capability not verified on claude:claude-sonnet-5; record-binding --capability read --outcome SUCCESS with evidence before use"
+
+======================================================================
+FAIL: test_documented_two_step_recording_keeps_the_cli_check (tests.test_fix_r14.R1403CliProofCarriedForward.test_documented_two_step_recording_keeps_the_cli_check)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.1\tests\test_fix_r14.py", line 143, in test_documented_two_step_recording_keeps_the_cli_check
+    rec=read_json(self.dest)['bindings'][self.key];self.assertTrue(rec['cli_help_verified']);self.assertEqual(rec['cli_check']['evidence_path'],str(self.P1.resolve()))
+                                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 9 tests in 14.675s
+
+FAILED (failures=5, errors=4)

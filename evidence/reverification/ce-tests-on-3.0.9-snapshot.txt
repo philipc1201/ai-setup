@@ -1,0 +1,75 @@
+test_bundle_gate_accepts_line_models_on_cursor_and_rejects_unlisted_grok (tests.test_fix_cursor_routing.CursorTwoLines.test_bundle_gate_accepts_line_models_on_cursor_and_rejects_unlisted_grok) ... ok
+test_cursor_adapters_carry_the_cursor_column_and_slug (tests.test_fix_cursor_routing.CursorTwoLines.test_cursor_adapters_carry_the_cursor_column_and_slug) ... FAIL
+test_documents_state_the_two_lines_and_the_step_e_notes (tests.test_fix_cursor_routing.CursorTwoLines.test_documents_state_the_two_lines_and_the_step_e_notes) ... ok
+test_draft_for_a_cursor_project_starts_on_line_one (tests.test_fix_cursor_routing.CursorTwoLines.test_draft_for_a_cursor_project_starts_on_line_one) ... ok
+test_picker_slug_alias_is_used_only_when_recorded (tests.test_fix_cursor_routing.CursorTwoLines.test_picker_slug_alias_is_used_only_when_recorded) ... FAIL
+test_preflight_blocks_a_role_without_a_valid_cursor_model (tests.test_fix_cursor_routing.CursorTwoLines.test_preflight_blocks_a_role_without_a_valid_cursor_model) ... ok
+test_roles_split_between_the_two_cursor_lines (tests.test_fix_cursor_routing.CursorTwoLines.test_roles_split_between_the_two_cursor_lines) ... FAIL
+test_route_strategy_names_the_lines_and_drops_sonnet (tests.test_fix_cursor_routing.CursorTwoLines.test_route_strategy_names_the_lines_and_drops_sonnet) ... ok
+test_role_efforts_policy_and_validation (tests.test_fix_install.BootstrapCases.test_role_efforts_policy_and_validation) ... FAIL
+test_adapters_follow_role_effort_and_stay_identical (tests.test_fix_install.BootstrapCases.test_adapters_follow_role_effort_and_stay_identical) ... ok
+
+======================================================================
+FAIL: test_cursor_adapters_carry_the_cursor_column_and_slug (tests.test_fix_cursor_routing.CursorTwoLines.test_cursor_adapters_carry_the_cursor_column_and_slug)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.9\tests\test_fix_cursor_routing.py", line 49, in test_cursor_adapters_carry_the_cursor_column_and_slug
+    self.assertEqual(frontmatter(self.root/'.cursor/agents/pw-isolated-code-worker.md')['model'],'grok-4.6[effort=high]') # 3.0.10
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'grok-4.6[effort=medium]' != 'grok-4.6[effort=high]'
+- grok-4.6[effort=medium]
+?                 ^^^ ^^
++ grok-4.6[effort=high]
+?                 ^ ^^
+
+
+======================================================================
+FAIL: test_picker_slug_alias_is_used_only_when_recorded (tests.test_fix_cursor_routing.CursorTwoLines.test_picker_slug_alias_is_used_only_when_recorded)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.9\tests\test_fix_cursor_routing.py", line 58, in test_picker_slug_alias_is_used_only_when_recorded
+    self.assertEqual(frontmatter(self.root/'.cursor/agents/pw-researcher.md')['model'],'grok-4.6-medium[effort=high]') # the alias replaces the id only; the effort still comes from roles.json (researcher = high since 3.0.10)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'grok-4.6-medium[effort=medium]' != 'grok-4.6-medium[effort=high]'
+- grok-4.6-medium[effort=medium]
+?                        ^^^ ^^
++ grok-4.6-medium[effort=high]
+?                        ^ ^^
+
+
+======================================================================
+FAIL: test_roles_split_between_the_two_cursor_lines (tests.test_fix_cursor_routing.CursorTwoLines.test_roles_split_between_the_two_cursor_lines)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.9\tests\test_fix_cursor_routing.py", line 29, in test_roles_split_between_the_two_cursor_lines
+    else:self.assertEqual((m['provider'],m['cursor_pool'],r['effort']['cursor']),('cursor','cursor-models','medium' if name in {'release-verifier','skill-curator'} else 'high'),name) # 3.0.10 (Philip): working roles follow Cursor's Grok default high; mechanical roles stay medium
+         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('cursor', 'cursor-models', 'medium') != ('cursor', 'cursor-models', 'high')
+
+First differing element 2:
+'medium'
+'high'
+
+- ('cursor', 'cursor-models', 'medium')
+?                              ^^^ ^^
+
++ ('cursor', 'cursor-models', 'high')
+?                              ^ ^^
+ : researcher
+
+======================================================================
+FAIL: test_role_efforts_policy_and_validation (tests.test_fix_install.BootstrapCases.test_role_efforts_policy_and_validation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.9\tests\test_fix_install.py", line 258, in test_role_efforts_policy_and_validation
+    self.assertEqual(eff[name]['cursor'],'medium' if name in {'release-verifier','skill-curator'} else 'high',name) # 3.0.10: Cursor line 2 roles and the working line 1 roles run high (Cursor's own Grok default); the mechanical verifier/curator stay medium
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'medium' != 'high'
+- medium
++ high
+ : researcher
+
+----------------------------------------------------------------------
+Ran 10 tests in 30.570s
+
+FAILED (failures=4)

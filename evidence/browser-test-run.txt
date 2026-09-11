@@ -1,0 +1,15 @@
+test_approved_claim_must_be_visible (tests.test_browser.BrowserTests.test_approved_claim_must_be_visible) ... ok
+test_duplicate_logo (tests.test_browser.BrowserTests.test_duplicate_logo) ... ok
+test_exact_png (tests.test_browser.BrowserTests.test_exact_png) ... ok
+test_nested_clipped_text (tests.test_browser.BrowserTests.test_nested_clipped_text) ... ok
+test_no_claims_file_no_export (tests.test_browser.BrowserTests.test_no_claims_file_no_export) ... ok
+test_safe_zone (tests.test_browser.BrowserTests.test_safe_zone) ... ok
+test_script_is_rejected_pre_browser (tests.test_browser.BrowserTests.test_script_is_rejected_pre_browser) ... ok
+test_slide_number_disabled (tests.test_browser.BrowserTests.test_slide_number_disabled) ... ok
+test_small_text (tests.test_browser.BrowserTests.test_small_text) ... ok
+test_undeclared_local_image (tests.test_browser.BrowserTests.test_undeclared_local_image) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 17.606s
+
+OK

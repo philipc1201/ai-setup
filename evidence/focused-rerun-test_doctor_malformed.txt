@@ -1,0 +1,29 @@
+# Focused re-run of the one test that raised WinError 5 in evidence/all-test-run.txt (run 2026-09-10)
+# Interpreter: C:/Users/phili/.ai-dev-workflow/venv/Scripts/python.exe  Source: /c/Users/phili/OneDrive/Documents/GitHub/ai-setup2
+
+## attempt 1  2026-09-11T00:41:15Z
+test_doctor_reports_malformed_kit_checksums_without_crash (tests.test_fix_install.BootstrapCases.test_doctor_reports_malformed_kit_checksums_without_crash) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.767s
+
+OK
+exit=0
+
+## attempt 2  2026-09-11T00:41:21Z
+test_doctor_reports_malformed_kit_checksums_without_crash (tests.test_fix_install.BootstrapCases.test_doctor_reports_malformed_kit_checksums_without_crash) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 6.351s
+
+OK
+exit=0
+
+## attempt 3  2026-09-11T00:41:28Z
+test_doctor_reports_malformed_kit_checksums_without_crash (tests.test_fix_install.BootstrapCases.test_doctor_reports_malformed_kit_checksums_without_crash) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 3.998s
+
+OK
+exit=0

@@ -1,0 +1,64 @@
+H1 regression tests (tests/test_fix_rereview.py::H1CodexApprovalPolicy, 3 tests) run against a COPY of Codex's byte snapshot of 3.0.4
+(snapshot: C:/Users/phili/.codex/visualizations/2026/09/05/01a06fd5-b819-7351-9882-058609e1a0a5/workflow-review-3.0.4/snapshot).
+Procedure (2026-09-06, C:/Users/phili/.ai-dev-workflow/venv/Scripts/python.exe, Python 3.13.14, Windows 11):
+  1. copy the snapshot to a scratch folder; `diff -r` of engine/ against the snapshot: identical (only a __pycache__ folder created by the run);
+     01-SETUP.md identical to the snapshot.
+  2. replace tests/test_fix_rereview.py in the COPY with the 3.0.5 module (the 3.0.4 classes are unchanged; only H1CodexApprovalPolicy is new).
+  3. regenerate the COPY's PACKAGE-MANIFEST.json + SHA256SUMS (so 3.0.4's own checksum-mismatch guard does not mask the finding);
+     engine/install.py of the copy still contains approval_policy = "untrusted" (grep count 1).
+  4. python -m unittest tests.test_fix_rereview.H1CodexApprovalPolicy -v
+Expected on 3.0.4: all 3 fail (generated snippet and bootstrap output carry approval_policy = "untrusted"; 01-SETUP.md does not state the loadable value).
+Result on 3.0.4: 3/3 FAIL (exit 1). Result of the same tests on 3.0.5: 3/3 OK.
+The native load refusal itself ("approval_policy = \"untrusted\" is no longer supported; remove this setting", codex.exe 0.153.3) is Codex's
+independent probe evidence (handoff-native-check-2026-09-06-v2.json); Claude confirmed the same message string read-only inside the binary.
+Raw unittest output follows.
+----------------------------------------------------------------------
+test_bootstrap_writes_the_loadable_snippet_and_no_untrusted_codex_file (tests.test_fix_rereview.H1CodexApprovalPolicy.test_bootstrap_writes_the_loadable_snippet_and_no_untrusted_codex_file) ... FAIL
+test_generated_snippet_uses_a_loadable_interactive_policy (tests.test_fix_rereview.H1CodexApprovalPolicy.test_generated_snippet_uses_a_loadable_interactive_policy) ... FAIL
+test_setup_documents_match_the_generated_policy (tests.test_fix_rereview.H1CodexApprovalPolicy.test_setup_documents_match_the_generated_policy) ... FAIL
+
+======================================================================
+FAIL: test_bootstrap_writes_the_loadable_snippet_and_no_untrusted_codex_file (tests.test_fix_rereview.H1CodexApprovalPolicy.test_bootstrap_writes_the_loadable_snippet_and_no_untrusted_codex_file)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit304-red\tests\test_fix_rereview.py", line 321, in test_bootstrap_writes_the_loadable_snippet_and_no_untrusted_codex_file
+    self.assertEqual(tomllib.loads(read_text(snippet))['approval_policy'],'on-request')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'untrusted' != 'on-request'
+- untrusted
++ on-request
+
+
+======================================================================
+FAIL: test_generated_snippet_uses_a_loadable_interactive_policy (tests.test_fix_rereview.H1CodexApprovalPolicy.test_generated_snippet_uses_a_loadable_interactive_policy)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit304-red\tests\test_fix_rereview.py", line 313, in test_generated_snippet_uses_a_loadable_interactive_policy
+    cfg=tomllib.loads(snippet[0].decode('utf-8'));self.assertEqual((cfg['approval_policy'],cfg['sandbox_mode']),('on-request','read-only'));self.assertIn(cfg['approval_policy'],self.LOADABLE)
+                                                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('untrusted', 'read-only') != ('on-request', 'read-only')
+
+First differing element 0:
+'untrusted'
+'on-request'
+
+- ('untrusted', 'read-only')
+?    ^^^^  --
+
++ ('on-request', 'read-only')
+?   ++++++ ^
+
+
+======================================================================
+FAIL: test_setup_documents_match_the_generated_policy (tests.test_fix_rereview.H1CodexApprovalPolicy.test_setup_documents_match_the_generated_policy)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit304-red\tests\test_fix_rereview.py", line 329, in test_setup_documents_match_the_generated_policy
+    text=read_text(ROOT/name);self.assertTrue('approval_policy = "on-request"' in text,name+' must state the generated value');self.assertTrue('no longer supported' in text,name+' must record why untrusted is gone')
+                              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : 01-SETUP.md must state the generated value
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.255s
+
+FAILED (failures=3)

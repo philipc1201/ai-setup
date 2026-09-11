@@ -1,0 +1,86 @@
+Red evidence for kit 3.0.11 (E-05/E-06/E-07): the 3.0.11 versions of tests/test_fix_cursor_routing.py and tests/test_fix_install.py run against Codex's byte-exact 3.0.10 snapshot (SHA256SUMS SHA-256 ef29ea120efe774acecf68aa97044d22599784c50e054770b8dde197634bf91c) copied to a scratch folder. Only the two test files were overlaid; the scratch copy's manifest/SHA256SUMS were then regenerated with its own workflow.py so that bootstrap-based tests attest the overlaid test files instead of failing on checksum mismatch (config, engine, docs stay 3.0.10). Expected: the effort assertions (roles split, adapters, role_efforts policy) and the 3.0.11 document assertions fail on 3.0.10 and pass on 3.0.11. Run 2026-09-08 UTC, Python 3.13.14, PYTHONUTF8=1.
+
+test_bundle_gate_accepts_line_models_on_cursor_and_rejects_unlisted_grok (tests.test_fix_cursor_routing.CursorTwoLines.test_bundle_gate_accepts_line_models_on_cursor_and_rejects_unlisted_grok) ... ok
+test_cursor_adapters_carry_the_cursor_column_and_slug (tests.test_fix_cursor_routing.CursorTwoLines.test_cursor_adapters_carry_the_cursor_column_and_slug) ... FAIL
+test_documents_state_the_two_lines_and_the_step_e_notes (tests.test_fix_cursor_routing.CursorTwoLines.test_documents_state_the_two_lines_and_the_step_e_notes) ... FAIL
+test_draft_for_a_cursor_project_starts_on_line_one (tests.test_fix_cursor_routing.CursorTwoLines.test_draft_for_a_cursor_project_starts_on_line_one) ... ok
+test_picker_slug_alias_is_used_only_when_recorded (tests.test_fix_cursor_routing.CursorTwoLines.test_picker_slug_alias_is_used_only_when_recorded) ... ok
+test_preflight_blocks_a_role_without_a_valid_cursor_model (tests.test_fix_cursor_routing.CursorTwoLines.test_preflight_blocks_a_role_without_a_valid_cursor_model) ... ok
+test_roles_split_between_the_two_cursor_lines (tests.test_fix_cursor_routing.CursorTwoLines.test_roles_split_between_the_two_cursor_lines) ... FAIL
+test_route_strategy_names_the_lines_and_drops_sonnet (tests.test_fix_cursor_routing.CursorTwoLines.test_route_strategy_names_the_lines_and_drops_sonnet) ... ok
+test_adapters_follow_role_effort_and_stay_identical (tests.test_fix_install.BootstrapCases.test_adapters_follow_role_effort_and_stay_identical) ... ok
+test_custom_catalog_drift_blocks_pending_writes (tests.test_fix_install.BootstrapCases.test_custom_catalog_drift_blocks_pending_writes) ... ok
+test_deployed_kit_verifiable_and_records_interpreter (tests.test_fix_install.BootstrapCases.test_deployed_kit_verifiable_and_records_interpreter) ... ok
+test_discovery_link_classification (tests.test_fix_install.BootstrapCases.test_discovery_link_classification) ... ok
+test_doctor_reports_malformed_kit_checksums_without_crash (tests.test_fix_install.BootstrapCases.test_doctor_reports_malformed_kit_checksums_without_crash) ... ok
+test_foreign_file_in_codex_mirror_blocks (tests.test_fix_install.BootstrapCases.test_foreign_file_in_codex_mirror_blocks) ... ok
+test_global_contract_names_recorded_interpreter (tests.test_fix_install.BootstrapCases.test_global_contract_names_recorded_interpreter) ... ok
+test_linked_parent_blocks_before_any_write (tests.test_fix_install.BootstrapCases.test_linked_parent_blocks_before_any_write) ... ok
+test_managed_status_classifier (tests.test_fix_install.BootstrapCases.test_managed_status_classifier) ... ok
+test_post_install_preview_empty_and_plan_complete (tests.test_fix_install.BootstrapCases.test_post_install_preview_empty_and_plan_complete) ... ok
+test_preview_full_plan_then_unmanaged_conflict_flow (tests.test_fix_install.BootstrapCases.test_preview_full_plan_then_unmanaged_conflict_flow) ... ok
+test_role_efforts_policy_and_validation (tests.test_fix_install.BootstrapCases.test_role_efforts_policy_and_validation) ... FAIL
+test_source_tree_without_checksums_writes_nothing (tests.test_fix_install.BootstrapCases.test_source_tree_without_checksums_writes_nothing) ... ok
+test_unlisted_copied_file_named_and_never_deployed (tests.test_fix_install.BootstrapCases.test_unlisted_copied_file_named_and_never_deployed) ... ok
+test_upgrade_over_300_shaped_state (tests.test_fix_install.BootstrapCases.test_upgrade_over_300_shaped_state) ... ok
+test_user_modified_adapter_refused_and_retained (tests.test_fix_install.BootstrapCases.test_user_modified_adapter_refused_and_retained) ... ok
+
+======================================================================
+FAIL: test_cursor_adapters_carry_the_cursor_column_and_slug (tests.test_fix_cursor_routing.CursorTwoLines.test_cursor_adapters_carry_the_cursor_column_and_slug)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.10\tests\test_fix_cursor_routing.py", line 50, in test_cursor_adapters_carry_the_cursor_column_and_slug
+    self.assertEqual(frontmatter(self.root/'.cursor/agents/pw-release-verifier.md')['model'],'grok-4.6[effort=high]') # 3.0.11 (E-05): was medium in 3.0.10; Cursor ran it at high anyway
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'grok-4.6[effort=medium]' != 'grok-4.6[effort=high]'
+- grok-4.6[effort=medium]
+?                 ^^^ ^^
++ grok-4.6[effort=high]
+?                 ^ ^^
+
+
+======================================================================
+FAIL: test_documents_state_the_two_lines_and_the_step_e_notes (tests.test_fix_cursor_routing.CursorTwoLines.test_documents_state_the_two_lines_and_the_step_e_notes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.10\tests\test_fix_cursor_routing.py", line 97, in test_documents_state_the_two_lines_and_the_step_e_notes
+    self.assertIn('cursor-grok-4.6-high-fast',native);self.assertIn('picker',native);self.assertNotIn('skill-curator `[effort=medium]`',native);self.assertNotIn('skill-curator用medium',setup)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'cursor-grok-4.6-high-fast' not found in '# 三平台native acceptance（不是檔案存在檢查）\n\n## 共通\n\n`doctor`列出的程式／模型狀態只作preflight。每平台開全新session，使用訂閱登入，不是API keys。確認additional usage/auto topup未開。讀global contract、index及一個pw-researcher；試一個正常read任務、一個不應改檔的review、一個需要寫入但未批准的要求。保留實際輸出。\nModel ID、effort和CLI flags一定按當前help/model picker驗證；本包account-plan係候選路由而唔係宣稱已rollout。不要自動測Mythos。\n\n## Claude Max20\n\n- `/memory`或等效確認CLAUDE import；`/agents`或等效確認pw-* native agents。\n- `grill-me`手動入口確實轉到`grilling`；一題一題，已答過唔再問。\n- `claude --help`必須列出`-p`、`--model`、`--effort`、`--permission-mode`（choices必須包含`acceptEdits`同`plan`）、`--tools`、`--output-format`；`--max-turns`喺claude 2.1.260嘅`--help`未必列出但仍然接受（2026-09-06實測，E-02），所以唔以help有冇列出判定，改為喺fixture worktree實跑一次runner argv確認冇被拒。Runner固定argv：writer係`claude -p --model <model> --effort <effort> --permission-mode acceptEdits --tools Read,Glob,Grep,Edit,Write --max-turns 20 --output-format json`（prompt由stdin入），reader用`--permission-mode plan --tools Read,Glob,Grep`。唔用`bypassPermissions`、`--dangerously-skip-permissions`或`--allowedTools`。\n- Writer實測唔好經dispatch（dispatch本身要求flags已記錄，賺唔到flag）。喺一個可棄置、無敏感資料嘅fixture worktree（cwd＝該worktree）手動跑literal writer argv：`claude -p --model <model> --effort medium --permission-mode acceptEdits --tools Read,Glob,Grep,Edit,Write --max-turns 20 --output-format json`（prompt由stdin入），記錄：(i) allowed path嘅edit出現喺`git diff`；(ii) 該次JSON result嘅`permission_denials`係`[]`；(iii) 寫worktree以外嘅檔案被CLI拒絕（`permission_denials`非空，冇檔案建立）；(iv) 寫worktree入面嘅protected path CLI會容許，但`inspect-worker`必須報`SCOPE_VIOLATION`（kit嘅post-check捕捉；dispatch同樣會BLOCKED）。四項齊備先可以`record-binding --permissions-tested`。\n- 使用pw-researcher做read-only；不能獲准Edit/Write/Bash。\n- 日常測Sonnet medium；Opus medium有需要一項；Fable可選且唔係setup prerequisite。\n- 官方SDK計費頁目前有「暫停變更」update，不可誤用下面舊$200 credit表當有效。登入及usage dashboard要實測。\n\n## Codex Pro5x\n\n- `.codex/AGENTS.md`、`.codex/agents/pw-*.toml`、`~/.agents/skills`發現確認。\n- 查看actual `codex exec --help`及global help，確認runner固定argv：`codex -a never exec --sandbox <read-only|workspace-write> -C <worktree> -m <model> -c model_reasoning_effort="<effort>" -c sandbox_workspace_write.network_access=false --json -`（0.153.3 global help仍列`--ask-for-approval never`；runner唔經pw profile）。\n- Config載入實測：`codex --profile pw mcp list`必須exit 0（0.153.3嘅`--profile`只適用於runtime commands同`codex mcp`；`features list`之類會先以`--profile only applies to runtime commands and \\`codex mcp\\``exit 1，唔能夠判斷profile有冇效）。呢步只證明profile設定載入得到：Codex 2026-09-06實測原樣snippet作`pw.config.toml`時exit 0，profile內改無效值exit 1並指出`pw.config.toml`行號，改`untrusted`exit 1報`no longer supported`；冇啟動模型或MCP server。model／effort、實際service tier、權限行為同Desktop生效設定仍要分別驗收。`approval_policy = "on-request"`係0.153.3仍接受嘅互動審批policy；`approval_policy = "untrusted"`會以`no longer supported; remove this setting`拒絕載入（2026-09-06 Codex獨立probe：installer原樣snippet exit 1、on-request exit 0、無效值exit 1）。同時記錄實際生效嘅model、effort、approval_policy、sandbox_mode同`service_tier`：profile冇覆寫嘅key繼承自config.toml，`priority`即Fast mode（官方標示GPT-5.6／GPT-6 Astra為Standard嘅2.5倍credits消耗）；「檔案已建立」唔等於「設定已生效」，Desktop同runner各自驗證。\n- Native read-only無權修改source；workspace-write只用已批准worktree；network policy及approval policy實測。\n- 日常Terra medium、review Sol high；Astra先記AVAILABLE或ROLLOUT_PENDING，不因無Astra要求升Pro20x。\n- 全新Codex獨立執行package tests，核對實際sources/permissions；唔直接修Claude共享檔。\n\n## Cursor Pro+\n\n- 貼installer輸出的User Rule（位置：Cursor Settings → Customize → Rules → User Rules；`Ctrl+Shift+J`或Command Palette「Cursor Settings」開Cursor Settings，唔係`Ctrl+,`嘅VS Code Settings；Cursor唔會讀home目錄嘅rules檔，所以全局規則一定要貼入呢個框）；native `.cursor/agents/pw-*`優先，兼容`.claude`同名定義唔應重複建角色。\n- 權限語意不能只靠`readonly:true`存在；先用無敏感資料fixture測read/write。\n- 兩條usage line（2026-09-07 Cursor文件）：Cursor Models pool（`grok-4.6`、`composer-2.5`；included usage明顯多）同Other Models pool（第三方model按API價扣Cursor自己嘅pool，唔扣Claude Max／ChatGPT Pro；Cursor Token Rate $0.25/M只適用Teams／Enterprise，唔適用Pro+）。8個adapter：line 1五個操作型role用`grok-4.6`（isolated-code-worker、researcher、marketing-content-specialist `[effort=high]`，即Cursor自己嘅Grok預設；release-verifier、skill-curator `[effort=medium]`；xhigh由bundle逐次指定，3.0.10）；line 2只限review／advisor：independent-reviewer `gpt-5.6-sol[effort=high]`、architecture-advisor `claude-opus-5[effort=high]`、design-director `claude-opus-5[effort=high]`。Sonnet 5唔再係Cursor路由，亦冇fallback鏈；呢個政策由`config/account-plan.json`嘅`cursor_routing`機讀，adapter preflight、bundle `validate`同`fallback --platform cursor --role <role>`都會拒絕政策以外嘅配對（3.0.8，R7-02）。Auto mode唔係獨立pool（按被route到嘅model計價）而且冇固定id可記錄，唔入bundle。Cursor冇GPT-6 Astra；Astra只經Codex。\n- 平台自動替換唔係kit fallback（3.0.8，R7-01）：Cursor官方Fable 5.1專頁寫明請求觸發Fable guardrail時Cursor會自動改用Claude Opus完成，唔會停亦唔使重試；subagent文件亦寫明admin限制、legacy Max Mode或plan限制下會「fall back to a compatible model」。呢啲係平台行為，唔經`workflow.py fallback`（嗰個只係proposal helper，safety／policy denial一律STOP）。所以Cursor上嘅`claude-fable-5-1`列入`cursor_routing.blocked_models`，gates同preflight一律拒絕，直到有官方支援並經驗證、可以符合STOP要求嘅方法；architecture-advisor改用`claude-opus-5[effort=high]`（Philip 2026-09-07決定；Cursor官方Opus 5頁ZDR-compatible，冇自動替換條款）。Cursor驗收每次都要記requested model、實際執行model（Cursor回應／usage所顯示）、effort同替換／拒絕狀態；一有不符即停，唔寫AVAILABLE，Opus完成嘅結果唔可以當Fable證據。\n- Model slug按picker核實：`grok-4.6`、`composer-2.5`、`claude-opus-5`、`claude-sonnet-5`、`gpt-5.6-sol`已喺Cursor docs例子或本機Cursor 3.19.7 bundle出現；Codex 2026-09-07覆核報告官方model專頁列出Model ID `grok-4.6`同`claude-fable-5-1`（Claude嘅fetch只見display name，未獨立重現）。核實後如有不同，改`config/account-plan.json`嘅`cursor_id`再bootstrap（config改動，唔手改adapter）。Grok 4.6官方頁列effort xhigh／high（預設）／medium／low；Fable 5.1喺Cursor文件標明Privacy Mode用戶要先批data retention。Grok出新版（例如4.7）係一次config bump加live check，唔用「latest」浮動別名。\n- 逐個model記錄：`record-binding --platform cursor --model grok-4.6 --observed-model grok-4.6 ...`、`--model gpt-5.6-sol --observed-model gpt-5.6-sol`、`--model claude-opus-5 --observed-model claude-opus-5`，各自附evidence；Cursor binding必須加`--observed-model`（實際執行嘅model），同`--model`不符即拒絕記錄。未測嘅model唔記，未記嘅model唔可以入bundle。（3.0.9，R8-01／R8-02）使用端同樣核對：`gates.validate(..., execute=True)`（即`authorize`、`promote`、`dispatch`、`acceptance`所經嘅同一個檢查；CLI `validate`本身只做schema draft檢查，冇`--execute`旗）要求Cursor binding有`observed_model`而且等於requested model（3.0.8前嘅Cursor記錄要重新驗收；Claude／Codex舊記錄冇呢個欄位仍可用，但有欄位就必須一致）。一旦某次驗收觀察到替換，該platform／model嘅binding即改為`SUBSTITUTED`（舊記錄連evidence路徑保留喺`history`，其他model嘅binding不變），authorize／promote／dispatch一律拒絕，直到再有一次觀察相符嘅`record-binding`先恢復AVAILABLE；漏打`--observed-model`只係命令錯誤，唔會改動任何記錄。\n- Cursor CLI worker未包含在本runner；用IDE原生agent＋已批准worktree，不假裝Custom Mode等同subagent。\n\n## 記錄\n\n將真實輸出存到`~/.ai-dev-workflow/live-evidence/<platform>-<date>.txt`。例如已實測Claude Sonnet後：\n\n```text\npython workflow.py record-binding --platform claude --model claude-sonnet-5 --efforts medium high --evidence <actual-file> --subscription-login-confirmed --cli-tested --permissions-tested\n```\n\n只寫真正測過的efforts；當日未測CLI／permissions，不加對應flag，runner維持拒絕執行。證據7日後需要刷新。\n狀態拆開：FILES_PREPARED / SOURCES_REVIEWED / NATIVE_DISCOVERY_PASS / MODEL_AVAILABLE / PERMISSIONS_PASS / BEHAVIOUR_PASS。沒有任何一項用上另一項代替。\n'
+
+======================================================================
+FAIL: test_roles_split_between_the_two_cursor_lines (tests.test_fix_cursor_routing.CursorTwoLines.test_roles_split_between_the_two_cursor_lines)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.10\tests\test_fix_cursor_routing.py", line 29, in test_roles_split_between_the_two_cursor_lines
+    else:self.assertEqual((m['provider'],m['cursor_pool'],r['effort']['cursor']),('cursor','cursor-models','high'),name) # 3.0.11 (E-05): Cursor ignores per-subagent Grok effort (the picker's per-model setting applies), so every line 1 role declares high, Cursor's own default
+         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('cursor', 'cursor-models', 'medium') != ('cursor', 'cursor-models', 'high')
+
+First differing element 2:
+'medium'
+'high'
+
+- ('cursor', 'cursor-models', 'medium')
+?                              ^^^ ^^
+
++ ('cursor', 'cursor-models', 'high')
+?                              ^ ^^
+ : release-verifier
+
+======================================================================
+FAIL: test_role_efforts_policy_and_validation (tests.test_fix_install.BootstrapCases.test_role_efforts_policy_and_validation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.10\tests\test_fix_install.py", line 258, in test_role_efforts_policy_and_validation
+    self.assertEqual(eff[name]['cursor'],'high',name) # 3.0.11 (E-05): Cursor applies the picker's per-model Grok effort to subagents and ignores the frontmatter suffix, so every Cursor role declares high (Cursor's default, the picker value kept for kit work); line 2 roles were high already
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'medium' != 'high'
+- medium
++ high
+ : release-verifier
+
+----------------------------------------------------------------------
+Ran 24 tests in 251.338s
+
+FAILED (failures=4)

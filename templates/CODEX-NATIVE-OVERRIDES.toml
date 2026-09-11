@@ -1,0 +1,6 @@
+# Philip 2026-09-10: merge these owned keys into the existing user config; preserve every other key.
+# Ordinary named roles still select Terra explicitly. Unnamed children of important work must not silently default to Terra.
+[agents]
+default_subagent_model = "gpt-6-astra"
+default_subagent_reasoning_effort = "high"
+

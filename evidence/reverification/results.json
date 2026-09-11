@@ -1,0 +1,298 @@
+{
+  "kit": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2",
+  "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe",
+  "all_cases_met": true,
+  "cases": [
+    {
+      "case": "A01-draft-mode-and-cleanliness",
+      "expectations": [
+        [
+          "old untracked destination refused (exit 2, BLOCKED, file absent)",
+          true
+        ],
+        [
+          "ignored destination accepted (exit 0)",
+          true
+        ],
+        [
+          "draft mode follows SETUP-STATE (cross-platform-triad)",
+          true
+        ],
+        [
+          "draft platform follows SETUP-STATE (cursor)",
+          true
+        ],
+        [
+          "primary checkout stays clean",
+          true
+        ]
+      ],
+      "all_met": true,
+      "old_path": {
+        "rc": 2,
+        "stderr": "{\"status\": \"BLOCKED\", \"error\": \"bundle destination must be git-ignored (e.g. <repo>/.ai/local/) or outside the repository; an untracked bundle makes the primary checkout dirty and blocks dispatch\"}"
+      },
+      "new_path": {
+        "rc": 0,
+        "stderr": "",
+        "mode": "cross-platform-triad",
+        "platform": "cursor"
+      }
+    },
+    {
+      "case": "A02-approved-bundle-blocks-worker",
+      "expectations": [
+        [
+          "bundle under ignored .ai/local: approve/authorize/prepare succeed",
+          true
+        ],
+        [
+          "worktree at approved baseline",
+          true
+        ],
+        [
+          "clean gate retained for untracked files (old path still dirties primary)",
+          true
+        ]
+      ],
+      "all_met": true,
+      "prepare_result": "PREPARED"
+    },
+    {
+      "case": "A03-state-and-worker-skill-projection",
+      "expectations": [
+        [
+          "prepare before promotion refused by the promotion guard, leaving no worktree or branch",
+          true
+        ],
+        [
+          "PROMOTED.json records phase/write_owner/base_sha/bundle",
+          true
+        ],
+        [
+          "promote returns dict status PROMOTED",
+          true
+        ],
+        [
+          "worker worktree has the promoted skill in both discovery dirs",
+          true
+        ],
+        [
+          "projected copies hash-match the parent installed_hash",
+          true
+        ],
+        [
+          "projection record written",
+          true
+        ],
+        [
+          "projection_check reports intact",
+          true
+        ],
+        [
+          "tracked CURRENT-STATE untouched and receipt still valid",
+          true
+        ],
+        [
+          "worker worktree clean after projection (inputs are git-ignored)",
+          true
+        ]
+      ],
+      "all_met": true,
+      "pre_promotion_prepare": "promote the approved bundle before dispatch",
+      "promoted_keys": [
+        "active_ids",
+        "base_sha",
+        "bundle",
+        "bundle_digest",
+        "mode",
+        "not_materialised",
+        "phase",
+        "promoted_at",
+        "records",
+        "reload_required",
+        "schema",
+        "supersedes",
+        "write_owner"
+      ]
+    },
+    {
+      "case": "A04-ignored-protected-file-not-detected",
+      "expectations": [
+        [
+          "ignored file under protected .ai/** is a SCOPE_VIOLATION",
+          true
+        ],
+        [
+          "ignored framework build output outside protected roots passes without exception",
+          true
+        ]
+      ],
+      "all_met": true,
+      "first": "SCOPE_VIOLATION",
+      "second": "DIFF_SCOPE_PASS",
+      "ignored_protected": [
+        ".ai/",
+        ".ai/local/"
+      ]
+    },
+    {
+      "case": "A05-source-pin-and-review-coverage",
+      "expectations": [
+        [
+          "review_signals lists helper.cmd and references/constraints.md",
+          true
+        ],
+        [
+          "SKILL.md-only report refused, naming missing files",
+          true
+        ],
+        [
+          "full-manifest report accepted",
+          true
+        ],
+        [
+          "usable() refuses registry pin drift",
+          true
+        ]
+      ],
+      "all_met": true,
+      "review_signals": [
+        "SKILL.md",
+        "helper.cmd",
+        "references/constraints.md"
+      ],
+      "partial_report": "report must name every staged file exactly; missing: helper.cmd, references/constraints.md; unknown: ",
+      "pin_result": "staged source differs from locked registry pin; re-fetch and re-review: brainstorming"
+    },
+    {
+      "case": "A06-tool-profile-promotion-noop",
+      "expectations": [
+        [
+          "profile with a non tool-profile operation is invalid",
+          true
+        ],
+        [
+          "promotion is not silent: profile reported NOT_MATERIALISED",
+          true
+        ],
+        [
+          "PROMOTED.json carries not_materialised",
+          true
+        ],
+        [
+          "no PASS wording in promotion output",
+          true
+        ]
+      ],
+      "all_met": true,
+      "promotion_result": {
+        "status": "PROMOTED",
+        "records": [],
+        "not_materialised": [
+          {
+            "id": "security-scanner-profile",
+            "tier": "project-tool-profile",
+            "status": "NOT_MATERIALISED",
+            "note": "tool profile: a configuration status, not a skill; bind its commands in bundle acceptance and run workflow.py acceptance --execute"
+          }
+        ],
+        "reload_required": true,
+        "supersedes": null
+      }
+    },
+    {
+      "case": "A07-web-quality-forces-all-leaves",
+      "expectations": [
+        [
+          "registry dependencies unchanged (owner decision: hard dependency kept)",
+          true
+        ],
+        [
+          "router alone blocked with ALL missing ids named in one message",
+          true
+        ],
+        [
+          "explicit leaf without router stays valid",
+          true
+        ]
+      ],
+      "all_met": true,
+      "message": "missing approved dependencies for web-quality-audit: performance, core-web-vitals, accessibility, seo, best-practices"
+    },
+    {
+      "case": "A08-preview-partial-install",
+      "expectations": [
+        [
+          "preview lists the unmanaged conflict",
+          true
+        ],
+        [
+          "preview lists the full plan (more than 3 paths)",
+          true
+        ],
+        [
+          "apply refuses before writing anything",
+          true
+        ],
+        [
+          "existing Codex file preserved",
+          true
+        ],
+        [
+          "no half-installed Claude global",
+          true
+        ]
+      ],
+      "all_met": true,
+      "preview_keys": [
+        "conflicts",
+        "home",
+        "no_model_calls",
+        "requires",
+        "status",
+        "unchanged",
+        "unlisted",
+        "will_remove",
+        "will_write"
+      ],
+      "will_write": 94,
+      "conflicts": [
+        {
+          "path": "C:\\Users\\phili\\AppData\\Local\\Temp\\reverify-cxdwfzi3\\case-am0qi98t\\.codex\\AGENTS.md",
+          "status": "unmanaged-exists",
+          "hint": "back up / move the file aside, run bootstrap --apply, then re-merge your content (it becomes user-modified: never overwritten, kept by rollback, listed by doctor)"
+        }
+      ],
+      "files_after": 1
+    },
+    {
+      "case": "A09-installed-verifier-missing",
+      "expectations": [
+        [
+          "deployed kit verifies with its own SHA256SUMS subset",
+          true
+        ],
+        [
+          "bootstrap records interpreter and version",
+          true
+        ],
+        [
+          "doctor reports kit_verification",
+          true
+        ]
+      ],
+      "all_met": true,
+      "verify": "PACKAGE_BYTES_VERIFIED",
+      "kit": {
+        "source_root": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2",
+        "version": "3.1.3",
+        "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe",
+        "python": "3.13.14",
+        "files": 52,
+        "checksums_listed": 52,
+        "unlisted": []
+      }
+    }
+  ]
+}

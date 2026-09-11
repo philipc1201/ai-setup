@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "channel": "instagram",
+  "territory": "HK",
+  "commercial": false,
+  "inventory_complete": true,
+  "review": {
+    "status": "approved",
+    "by": "fixture-author",
+    "evidence": "fixture-approval.txt"
+  },
+  "assets": [
+    {
+      "id": "demo",
+      "source": "slide.html",
+      "source_sha256": "622ba534c63275273e25323e13a00d6fc04422426bba696d3cabf844ffc55684",
+      "output": "demo.png",
+      "width": 1080,
+      "height": 1350,
+      "asset_ids": [],
+      "claim_ids": [],
+      "minimum_text_px": 24,
+      "safe_margin": 50,
+      "logo_max": 0,
+      "slide_numbers": false
+    }
+  ]
+}

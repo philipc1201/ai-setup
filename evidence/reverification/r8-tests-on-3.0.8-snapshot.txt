@@ -1,0 +1,79 @@
+test_claude_and_codex_bindings_keep_compatibility_but_not_contradictions (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_claude_and_codex_bindings_keep_compatibility_but_not_contradictions) ... ERROR
+test_contradicting_observed_model_is_refused (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_contradicting_observed_model_is_refused) ... FAIL
+test_fixture_binding_carries_the_observed_model_and_authorizes (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_fixture_binding_carries_the_observed_model_and_authorizes) ... ERROR
+test_legacy_cursor_binding_without_observed_model_is_refused (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_legacy_cursor_binding_without_observed_model_is_refused) ... ERROR
+test_revoked_binding_is_refused_with_the_reason (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_revoked_binding_is_refused_with_the_reason) ... FAIL
+test_full_sequence_success_substitution_refusal_recovery (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_full_sequence_success_substitution_refusal_recovery) ... ERROR
+test_history_is_capped (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_history_is_capped) ... ERROR
+
+======================================================================
+ERROR: test_claude_and_codex_bindings_keep_compatibility_but_not_contradictions (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_claude_and_codex_bindings_keep_compatibility_but_not_contradictions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.8\tests\test_fix_binding_lifecycle.py", line 38, in test_claude_and_codex_bindings_keep_compatibility_but_not_contradictions
+    legacy=availability(self.root,b['agents']);del legacy['bindings']['claude:claude-sonnet-5']['observed_model']
+                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'observed_model'
+
+======================================================================
+ERROR: test_fixture_binding_carries_the_observed_model_and_authorizes (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_fixture_binding_carries_the_observed_model_and_authorizes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.8\tests\test_fix_binding_lifecycle.py", line 23, in test_fixture_binding_carries_the_observed_model_and_authorizes
+    v=availability(self.root,self.b['agents']);self.assertEqual(v['bindings']['cursor:grok-4.6']['observed_model'],'grok-4.6')
+                                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'observed_model'
+
+======================================================================
+ERROR: test_legacy_cursor_binding_without_observed_model_is_refused (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_legacy_cursor_binding_without_observed_model_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.8\tests\test_fix_binding_lifecycle.py", line 26, in test_legacy_cursor_binding_without_observed_model_is_refused
+    v=availability(self.root,self.b['agents']);del v['bindings']['cursor:grok-4.6']['observed_model'] # a record written before 3.0.8
+                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'observed_model'
+
+======================================================================
+ERROR: test_full_sequence_success_substitution_refusal_recovery (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_full_sequence_success_substitution_refusal_recovery)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.8\tests\test_fix_binding_lifecycle.py", line 62, in test_full_sequence_success_substitution_refusal_recovery
+    v1=read_json(self.dest);self.assertEqual((v1['bindings']['cursor:grok-4.6']['status'],v1['bindings']['cursor:grok-4.6']['history']),('AVAILABLE',[]))
+                                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'history'
+
+======================================================================
+ERROR: test_history_is_capped (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_history_is_capped)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.8\tests\test_fix_binding_lifecycle.py", line 86, in test_history_is_capped
+    rec=read_json(self.dest)['bindings']['cursor:grok-4.6'];self.assertEqual((rec['status'],len(rec['history'])),('AVAILABLE',10))
+                                                                                                ~~~^^^^^^^^^^^
+KeyError: 'history'
+
+======================================================================
+FAIL: test_contradicting_observed_model_is_refused (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_contradicting_observed_model_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.8\tests\test_fix_binding_lifecycle.py", line 31, in test_contradicting_observed_model_is_refused
+    with self.assertRaisesRegex(GateError,'contradicts itself'):gates.validate(self.b,True,v)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_revoked_binding_is_refused_with_the_reason (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_revoked_binding_is_refused_with_the_reason)
+----------------------------------------------------------------------
+engine.core.GateError: model availability unverified
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.8\tests\test_fix_binding_lifecycle.py", line 35, in test_revoked_binding_is_refused_with_the_reason
+    with self.assertRaisesRegex(GateError,'model availability revoked.*claude-opus-5 instead of grok-4.6'):gates.authorize(self.b,self.receipt,v,self.repo)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "model availability revoked.*claude-opus-5 instead of grok-4.6" does not match "model availability unverified"
+
+----------------------------------------------------------------------
+Ran 7 tests in 17.544s
+
+FAILED (failures=2, errors=5)

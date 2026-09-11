@@ -1,0 +1,311 @@
+Red evidence for 3.0.4: the R3-01 regression tests (tests/test_fix_rereview.py class R301DestinationPreflight) executed against an UNMODIFIED copy
+of the 3.0.3 engine (source: Codex review snapshot workflow-review-3.0.3/snapshot, PACKAGE-MANIFEST version 3.0.3).
+Only the new test module was copied in, and the COPY's manifest was regenerated so that 3.0.3's own checksum-mismatch guard does not mask the
+missing path-chain preflight (engine/install.py and engine/core.py are byte-identical to the Codex snapshot; verified with diff).
+Expected: every R3-01 test fails on 3.0.3 (FileExistsError after partial writes, no file-in-path conflict, raw reparse bit); the same tests pass on 3.0.4.
+interpreter: C:/Users/phili/.ai-dev-workflow/venv/Scripts/python.exe
+----
+test_activate_core_refuses_new_mirror_under_linked_parent_before_any_write (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_new_mirror_under_linked_parent_before_any_write) ... FAIL
+test_activate_core_refuses_when_a_file_occupies_a_target_or_parent (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_when_a_file_occupies_a_target_or_parent) ... 
+  test_activate_core_refuses_when_a_file_occupies_a_target_or_parent (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_when_a_file_occupies_a_target_or_parent) (rel='.claude/skills/writing-skills') ... ERROR
+  test_activate_core_refuses_when_a_file_occupies_a_target_or_parent (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_when_a_file_occupies_a_target_or_parent) (rel='.agents/skills/writing-skills') ... ERROR
+  test_activate_core_refuses_when_a_file_occupies_a_target_or_parent (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_when_a_file_occupies_a_target_or_parent) (rel='.claude/skills') ... ERROR
+  test_activate_core_refuses_when_a_file_occupies_a_target_or_parent (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_when_a_file_occupies_a_target_or_parent) (rel='.agents/skills') ... ERROR
+test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing (tests.test_fix_rereview.R301DestinationPreflight.test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing) ... 
+  test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing (tests.test_fix_rereview.R301DestinationPreflight.test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing) (rel='.claude/skills') ... FAIL
+  test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing (tests.test_fix_rereview.R301DestinationPreflight.test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing) (rel='.agents/skills') ... FAIL
+  test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing (tests.test_fix_rereview.R301DestinationPreflight.test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing) (rel='.claude/skills/capability-router') ... FAIL
+  test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing (tests.test_fix_rereview.R301DestinationPreflight.test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing) (rel='.codex') ... FAIL
+test_is_link_only_for_junction_and_symlink_reparse_tags (tests.test_fix_rereview.R301DestinationPreflight.test_is_link_only_for_junction_and_symlink_reparse_tags) ... FAIL
+test_managed_put_reports_file_parent_as_gate_error (tests.test_fix_rereview.R301DestinationPreflight.test_managed_put_reports_file_parent_as_gate_error) ... ERROR
+test_promote_refuses_occupied_project_target_before_any_write (tests.test_fix_rereview.R301DestinationPreflight.test_promote_refuses_occupied_project_target_before_any_write) ... 
+  test_promote_refuses_occupied_project_target_before_any_write (tests.test_fix_rereview.R301DestinationPreflight.test_promote_refuses_occupied_project_target_before_any_write) (rel='.claude/skills/domain-modeling') ... ERROR
+  test_promote_refuses_occupied_project_target_before_any_write (tests.test_fix_rereview.R301DestinationPreflight.test_promote_refuses_occupied_project_target_before_any_write) (rel='.agents/skills') ... ERROR
+test_promote_refuses_occupied_project_target_before_any_write (tests.test_fix_rereview.R301DestinationPreflight.test_promote_refuses_occupied_project_target_before_any_write) ... ERROR
+
+======================================================================
+ERROR: test_activate_core_refuses_when_a_file_occupies_a_target_or_parent (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_when_a_file_occupies_a_target_or_parent) (rel='.claude/skills/writing-skills')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 261, in test_activate_core_refuses_when_a_file_occupies_a_target_or_parent
+    with self.assertRaisesRegex(GateError,'occupied by a file'):install.activate_core(home)
+                                                                ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 295, in activate_core
+    dest=home/'.claude/skills'/rid;result.append(copy_skill(m,state,rid,dest));expose_codex(m,dest,home/'.agents/skills'/rid)
+                                                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 129, in copy_skill
+    m.sync(dest,files)
+    ~~~~~~^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 79, in sync
+    for rel,data in files:self.put(Path(folder)/rel,data)
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 54, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\core.py", line 39, in write_bytes
+    p=Path(path); p.parent.mkdir(parents=True,exist_ok=True)
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpgb1m9fc9\\home\\.claude\\skills\\writing-skills'
+
+======================================================================
+ERROR: test_activate_core_refuses_when_a_file_occupies_a_target_or_parent (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_when_a_file_occupies_a_target_or_parent) (rel='.agents/skills/writing-skills')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 261, in test_activate_core_refuses_when_a_file_occupies_a_target_or_parent
+    with self.assertRaisesRegex(GateError,'occupied by a file'):install.activate_core(home)
+                                                                ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 295, in activate_core
+    dest=home/'.claude/skills'/rid;result.append(copy_skill(m,state,rid,dest));expose_codex(m,dest,home/'.agents/skills'/rid)
+                                                                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 138, in expose_codex
+    m.sync(dest,skill_files(src)) # mirror equals the source: stale owned files go, foreign files refuse, everything validated before any change
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 79, in sync
+    for rel,data in files:self.put(Path(folder)/rel,data)
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 54, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\core.py", line 39, in write_bytes
+    p=Path(path); p.parent.mkdir(parents=True,exist_ok=True)
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpbwl8lem7\\home\\.agents\\skills\\writing-skills'
+
+======================================================================
+ERROR: test_activate_core_refuses_when_a_file_occupies_a_target_or_parent (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_when_a_file_occupies_a_target_or_parent) (rel='.claude/skills')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [WinError 3] The system cannot find the path specified: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmp6824n37r\\home\\.claude\\skills\\brainstorming'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 261, in test_activate_core_refuses_when_a_file_occupies_a_target_or_parent
+    with self.assertRaisesRegex(GateError,'occupied by a file'):install.activate_core(home)
+                                                                ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 295, in activate_core
+    dest=home/'.claude/skills'/rid;result.append(copy_skill(m,state,rid,dest));expose_codex(m,dest,home/'.agents/skills'/rid)
+                                                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 129, in copy_skill
+    m.sync(dest,files)
+    ~~~~~~^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 79, in sync
+    for rel,data in files:self.put(Path(folder)/rel,data)
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 54, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\core.py", line 39, in write_bytes
+    p=Path(path); p.parent.mkdir(parents=True,exist_ok=True)
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 726, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmp6824n37r\\home\\.claude\\skills'
+
+======================================================================
+ERROR: test_activate_core_refuses_when_a_file_occupies_a_target_or_parent (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_when_a_file_occupies_a_target_or_parent) (rel='.agents/skills')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 261, in test_activate_core_refuses_when_a_file_occupies_a_target_or_parent
+    with self.assertRaisesRegex(GateError,'occupied by a file'):install.activate_core(home)
+                                                                ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 295, in activate_core
+    dest=home/'.claude/skills'/rid;result.append(copy_skill(m,state,rid,dest));expose_codex(m,dest,home/'.agents/skills'/rid)
+                                                                               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 140, in expose_codex
+    dest.parent.mkdir(parents=True,exist_ok=True)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmph8vcgdd6\\home\\.agents\\skills'
+
+======================================================================
+ERROR: test_managed_put_reports_file_parent_as_gate_error (tests.test_fix_rereview.R301DestinationPreflight.test_managed_put_reports_file_parent_as_gate_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [WinError 3] The system cannot find the path specified: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpa20diugj\\home\\.claude\\skills\\x'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 277, in test_managed_put_reports_file_parent_as_gate_error
+    with self.assertRaisesRegex(GateError,'parent is a file'):m.put(home/'.claude/skills/x/SKILL.md',b'x')
+                                                              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 54, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\core.py", line 39, in write_bytes
+    p=Path(path); p.parent.mkdir(parents=True,exist_ok=True)
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 726, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpa20diugj\\home\\.claude\\skills'
+
+======================================================================
+ERROR: test_promote_refuses_occupied_project_target_before_any_write (tests.test_fix_rereview.R301DestinationPreflight.test_promote_refuses_occupied_project_target_before_any_write) (rel='.claude/skills/domain-modeling')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 288, in test_promote_refuses_occupied_project_target_before_any_write
+    with self.assertRaisesRegex(GateError,'occupied by a file'):install.promote(home,repo,b,r,v)
+                                                                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 357, in promote
+    dst=repo/'.claude/skills'/rid;result.append(copy_skill(m,state,rid,dst));expose_codex(m,dst,repo/'.agents/skills'/rid)
+                                                ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 129, in copy_skill
+    m.sync(dest,files)
+    ~~~~~~^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 79, in sync
+    for rel,data in files:self.put(Path(folder)/rel,data)
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 54, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\core.py", line 39, in write_bytes
+    p=Path(path); p.parent.mkdir(parents=True,exist_ok=True)
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmp5_e26b7a\\repo\\.claude\\skills\\domain-modeling'
+
+======================================================================
+ERROR: test_promote_refuses_occupied_project_target_before_any_write (tests.test_fix_rereview.R301DestinationPreflight.test_promote_refuses_occupied_project_target_before_any_write) (rel='.agents/skills')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 288, in test_promote_refuses_occupied_project_target_before_any_write
+    with self.assertRaisesRegex(GateError,'occupied by a file'):install.promote(home,repo,b,r,v)
+                                                                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 357, in promote
+    dst=repo/'.claude/skills'/rid;result.append(copy_skill(m,state,rid,dst));expose_codex(m,dst,repo/'.agents/skills'/rid)
+                                                ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 129, in copy_skill
+    m.sync(dest,files)
+    ~~~~~~^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 79, in sync
+    for rel,data in files:self.put(Path(folder)/rel,data)
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 54, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\core.py", line 39, in write_bytes
+    p=Path(path); p.parent.mkdir(parents=True,exist_ok=True)
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmp5_e26b7a\\repo\\.claude\\skills\\domain-modeling'
+
+======================================================================
+ERROR: test_promote_refuses_occupied_project_target_before_any_write (tests.test_fix_rereview.R301DestinationPreflight.test_promote_refuses_occupied_project_target_before_any_write)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 290, in test_promote_refuses_occupied_project_target_before_any_write
+    self.assertEqual(install.promote(home,repo,b,r,v)['status'],'PROMOTED')
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 357, in promote
+    dst=repo/'.claude/skills'/rid;result.append(copy_skill(m,state,rid,dst));expose_codex(m,dst,repo/'.agents/skills'/rid)
+                                                ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 129, in copy_skill
+    m.sync(dest,files)
+    ~~~~~~^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 79, in sync
+    for rel,data in files:self.put(Path(folder)/rel,data)
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\install.py", line 54, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\engine\core.py", line 39, in write_bytes
+    p=Path(path); p.parent.mkdir(parents=True,exist_ok=True)
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmp5_e26b7a\\repo\\.claude\\skills\\domain-modeling'
+
+======================================================================
+FAIL: test_activate_core_refuses_new_mirror_under_linked_parent_before_any_write (tests.test_fix_rereview.R301DestinationPreflight.test_activate_core_refuses_new_mirror_under_linked_parent_before_any_write)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 267, in test_activate_core_refuses_new_mirror_under_linked_parent_before_any_write
+    self.assertEqual(self.written(home),before);self.assertEqual(list(outside.iterdir()),[]);self.assertFalse((home/'.claude/skills').exists());self.assertFalse((state/'managed.json').exists())
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['.ai-dev-workflow/managed.json', '.claude/skills/brainstorming/SKILL.md'] != []
+
+First list contains 2 additional elements.
+First extra element 0:
+'.ai-dev-workflow/managed.json'
+
+- ['.ai-dev-workflow/managed.json', '.claude/skills/brainstorming/SKILL.md']
++ []
+
+======================================================================
+FAIL: test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing (tests.test_fix_rereview.R301DestinationPreflight.test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing) (rel='.claude/skills')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 272, in test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing
+    self.assertTrue(pv['conflicts']);self.assertLessEqual({c['status'] for c in pv['conflicts']},{'file-in-path','mirror-drift'},pv['conflicts'][:2]);self.assertIn('move it aside',pv['conflicts'][0]['hint'])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing (tests.test_fix_rereview.R301DestinationPreflight.test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing) (rel='.agents/skills')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 272, in test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing
+    self.assertTrue(pv['conflicts']);self.assertLessEqual({c['status'] for c in pv['conflicts']},{'file-in-path','mirror-drift'},pv['conflicts'][:2]);self.assertIn('move it aside',pv['conflicts'][0]['hint'])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing (tests.test_fix_rereview.R301DestinationPreflight.test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing) (rel='.claude/skills/capability-router')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 272, in test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing
+    self.assertTrue(pv['conflicts']);self.assertLessEqual({c['status'] for c in pv['conflicts']},{'file-in-path','mirror-drift'},pv['conflicts'][:2]);self.assertIn('move it aside',pv['conflicts'][0]['hint'])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing (tests.test_fix_rereview.R301DestinationPreflight.test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing) (rel='.codex')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 272, in test_bootstrap_preview_reports_file_in_path_and_apply_writes_nothing
+    self.assertTrue(pv['conflicts']);self.assertLessEqual({c['status'] for c in pv['conflicts']},{'file-in-path','mirror-drift'},pv['conflicts'][:2]);self.assertIn('move it aside',pv['conflicts'][0]['hint'])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_is_link_only_for_junction_and_symlink_reparse_tags (tests.test_fix_rereview.R301DestinationPreflight.test_is_link_only_for_junction_and_symlink_reparse_tags)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit303-red\tests\test_fix_rereview.py", line 296, in test_is_link_only_for_junction_and_symlink_reparse_tags
+    with mock.patch.object(core.os,'lstat',fake(0x9000001A)):self.assertFalse(is_link(probe)) # a cloud-file placeholder (OneDrive) is not a link
+                                                             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 6 tests in 7.793s
+
+FAILED (failures=6, errors=8)
+exit=1

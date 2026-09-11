@@ -1,0 +1,199 @@
+Red evidence for kit 3.1.1 (Codex R13-01..R13-04): the 3.1.1 tests/test_fix_r13.py (plus the 3.1.1 tests/test_control.py fixture and tests/test_fix_binding_lifecycle.py) run against Codex's byte-exact 3.1.0 snapshot (SHA256SUMS SHA-256 789df0110e137d08b02782f9a4421ecee562d1fc62d97bdfc11e8b05d7ed8036) copied to a scratch folder; only those test files were overlaid and the copy's manifest/SHA256SUMS regenerated so bootstrap-based tests attest them (engine, workflow.py, config, templates, docs stay 3.1.0). Expected: every R13 counter-example fails or errors on 3.1.0 (no --capability/--outcome, no require_active, no transaction, hard-coded direction) and passes on 3.1.1. Run 2026-09-09 UTC, Python 3.13.14, PYTHONUTF8=1.
+
+test_dispatch_preview_needs_a_write_grant (tests.test_fix_r13.R1301CapabilityGrants.test_dispatch_preview_needs_a_write_grant) ... FAIL
+test_failed_probe_revokes_the_grant_and_keeps_history (tests.test_fix_r13.R1301CapabilityGrants.test_failed_probe_revokes_the_grant_and_keeps_history) ... FAIL
+test_legacy_fixed_records_keep_the_coarse_flag_but_auto_records_do_not (tests.test_fix_r13.R1301CapabilityGrants.test_legacy_fixed_records_keep_the_coarse_flag_but_auto_records_do_not) ... FAIL
+test_selector_record_grants_nothing_until_capabilities_are_probed (tests.test_fix_r13.R1301CapabilityGrants.test_selector_record_grants_nothing_until_capabilities_are_probed) ... FAIL
+test_unpaired_arguments_are_input_errors_that_write_nothing (tests.test_fix_r13.R1301CapabilityGrants.test_unpaired_arguments_are_input_errors_that_write_nothing) ... FAIL
+test_public_cli_consumers_refuse_a_superseded_bundle (tests.test_fix_r13.R1302ActivePromotion.test_public_cli_consumers_refuse_a_superseded_bundle) ... FAIL
+test_switching_the_promotion_waits_for_the_dispatcher_and_retires_the_old_grant (tests.test_fix_r13.R1302ActivePromotion.test_switching_the_promotion_waits_for_the_dispatcher_and_retires_the_old_grant) ... FAIL
+test_interrupted_first_install_leaves_no_files_behind (tests.test_fix_r13.R1303TransactionalApply.test_interrupted_first_install_leaves_no_files_behind) ... ERROR
+test_interrupted_upgrade_restores_the_previous_deployment (tests.test_fix_r13.R1303TransactionalApply.test_interrupted_upgrade_restores_the_previous_deployment) ... ERROR
+test_stale_removal_is_journaled_too (tests.test_fix_r13.R1303TransactionalApply.test_stale_removal_is_journaled_too) ... ERROR
+test_codex_led_triad_bundle_validates_and_authorizes (tests.test_fix_r13.R1304DirectionAwareInstructions.test_codex_led_triad_bundle_validates_and_authorizes) ... ok
+test_project_contract_follows_the_primary_platform (tests.test_fix_r13.R1304DirectionAwareInstructions.test_project_contract_follows_the_primary_platform) ... FAIL
+test_a_fixed_cursor_record_without_observed_model_is_refused_by_the_consumer (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_a_fixed_cursor_record_without_observed_model_is_refused_by_the_consumer) ... ok
+test_claude_bindings_keep_compatibility_but_not_contradictions (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_claude_bindings_keep_compatibility_but_not_contradictions) ... ok
+test_contradicting_observed_model_is_refused (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_contradicting_observed_model_is_refused) ... ok
+test_fixture_binding_carries_the_observed_model_and_authorizes (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_fixture_binding_carries_the_observed_model_and_authorizes) ... ok
+test_legacy_binding_without_observed_model_stays_valid_on_claude_and_codex (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_legacy_binding_without_observed_model_stays_valid_on_claude_and_codex) ... ok
+test_revoked_binding_is_refused_with_the_reason (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_revoked_binding_is_refused_with_the_reason) ... ok
+test_evidence_frozen_at_record_time_and_addendum_does_not_break_it (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_evidence_frozen_at_record_time_and_addendum_does_not_break_it) ... FAIL
+test_full_sequence_success_substitution_refusal_recovery (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_full_sequence_success_substitution_refusal_recovery) ... FAIL
+test_history_is_capped (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_history_is_capped) ... FAIL
+
+======================================================================
+ERROR: test_interrupted_first_install_leaves_no_files_behind (tests.test_fix_r13.R1303TransactionalApply.test_interrupted_first_install_leaves_no_files_behind)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 137, in test_interrupted_first_install_leaves_no_files_behind
+    with self.assertRaisesRegex(GateError,'rolled back'):install.bootstrap(self.home,True)
+                                                         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\engine\install.py", line 291, in bootstrap
+    for p,data in planned_writes(home,state):m.put(p,data)
+                                             ~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\engine\install.py", line 56, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1240, in _execute_mock_call
+    result = effect(*args, **kwargs)
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 119, in fail_second
+    if len(written)==1:raise OSError('SYNTHETIC I/O failure on the second changed payload')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: SYNTHETIC I/O failure on the second changed payload
+
+======================================================================
+ERROR: test_interrupted_upgrade_restores_the_previous_deployment (tests.test_fix_r13.R1303TransactionalApply.test_interrupted_upgrade_restores_the_previous_deployment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 127, in test_interrupted_upgrade_restores_the_previous_deployment
+    with self.assertRaisesRegex(GateError,'every write of this apply was rolled back'):install.bootstrap(self.home,True)
+                                                                                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\engine\install.py", line 291, in bootstrap
+    for p,data in planned_writes(home,state):m.put(p,data)
+                                             ~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\engine\install.py", line 56, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1240, in _execute_mock_call
+    result = effect(*args, **kwargs)
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 119, in fail_second
+    if len(written)==1:raise OSError('SYNTHETIC I/O failure on the second changed payload')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: SYNTHETIC I/O failure on the second changed payload
+
+======================================================================
+ERROR: test_stale_removal_is_journaled_too (tests.test_fix_r13.R1303TransactionalApply.test_stale_removal_is_journaled_too)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 145, in test_stale_removal_is_journaled_too
+    with self.assertRaisesRegex(GateError,'rolled back'):install.bootstrap(self.home,True)
+                                                         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\engine\install.py", line 293, in bootstrap
+    stage_custom(state)
+    ~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1234, in _execute_mock_call
+    raise effect
+OSError: SYNTHETIC failure after the stale removal
+
+======================================================================
+FAIL: test_dispatch_preview_needs_a_write_grant (tests.test_fix_r13.R1301CapabilityGrants.test_dispatch_preview_needs_a_write_grant)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 80, in test_dispatch_preview_needs_a_write_grant
+    with self.assertRaisesRegex(GateError,'write capability not granted'):workers.dispatch(repo,b,r,v,'one')
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_failed_probe_revokes_the_grant_and_keeps_history (tests.test_fix_r13.R1301CapabilityGrants.test_failed_probe_revokes_the_grant_and_keeps_history)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 47, in test_failed_probe_revokes_the_grant_and_keeps_history
+    for cap in ['read','write']:self.assertEqual(self.bind('--capability',cap,'--outcome','SUCCESS').returncode,0)
+                                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 0
+
+======================================================================
+FAIL: test_legacy_fixed_records_keep_the_coarse_flag_but_auto_records_do_not (tests.test_fix_r13.R1301CapabilityGrants.test_legacy_fixed_records_keep_the_coarse_flag_but_auto_records_do_not)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 69, in test_legacy_fixed_records_keep_the_coarse_flag_but_auto_records_do_not
+    with self.assertRaisesRegex(GateError,'read capability not verified'):gates.validate(b,True,legacy)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_selector_record_grants_nothing_until_capabilities_are_probed (tests.test_fix_r13.R1301CapabilityGrants.test_selector_record_grants_nothing_until_capabilities_are_probed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 35, in test_selector_record_grants_nothing_until_capabilities_are_probed
+    with self.assertRaisesRegex(GateError,'read capability not verified'):gates.validate(self.reader,True,v)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_unpaired_arguments_are_input_errors_that_write_nothing (tests.test_fix_r13.R1301CapabilityGrants.test_unpaired_arguments_are_input_errors_that_write_nothing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 62, in test_unpaired_arguments_are_input_errors_that_write_nothing
+    self.assertEqual(self.bind('--capability','write','--outcome','SUCCESS').returncode,0);before=self.dest.read_bytes()
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 0
+
+======================================================================
+FAIL: test_public_cli_consumers_refuse_a_superseded_bundle (tests.test_fix_r13.R1302ActivePromotion.test_public_cli_consumers_refuse_a_superseded_bundle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 108, in test_public_cli_consumers_refuse_a_superseded_bundle
+    r=child(['acceptance',ap,'--receipt',rp,'--availability',vp,'--execute'],self.home);self.assertEqual(r.returncode,2,r.stdout);self.assertIn(b'bundle superseded',r.stderr)
+                                                                                        ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 2 : b'{\r\n  "status": "COMMANDS_PASSED",\r\n  "bundle_digest": "638b108c92741a8fd01e68c5f8ad766ef357a32acbccd3fc3225052b158ae446",\r\n  "checked_head": "d44c0af66e95c1de5775819bacc74fb62fda6ca7",\r\n  "cwd": "C:\\\\Users\\\\phili\\\\AppData\\\\Local\\\\Temp\\\\tmpmy2umkjw\\\\repo",\r\n  "created_at": "2026-09-09T02:50:35.493735+00:00",\r\n  "results": [\r\n    {\r\n      "id": "noop",\r\n      "status": "EXIT_ZERO",\r\n      "exit_code": 0,\r\n      "stdout": "",\r\n      "stderr": ""\r\n    }\r\n  ],\r\n  "scope": null,\r\n  "projection": null,\r\n  "release": "NOT_AUTOMATICALLY_APPROVED"\r\n}\r\n'
+
+======================================================================
+FAIL: test_switching_the_promotion_waits_for_the_dispatcher_and_retires_the_old_grant (tests.test_fix_r13.R1302ActivePromotion.test_switching_the_promotion_waits_for_the_dispatcher_and_retires_the_old_grant)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 94, in test_switching_the_promotion_waits_for_the_dispatcher_and_retires_the_old_grant
+    with self.assertRaisesRegex(GateError,'active dispatcher lock'):install.promote(self.home,self.repo,self.b,self.rb,self.v)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_project_contract_follows_the_primary_platform (tests.test_fix_r13.R1304DirectionAwareInstructions.test_project_contract_follows_the_primary_platform)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_r13.py", line 155, in test_project_contract_follows_the_primary_platform
+    self.assertIn(brain,text,platform);self.assertIn(reviewer,text,platform);self.assertNotIn('{{',text)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Claude plans (brain)' not found in '# Shared project contract\nGlobal policies remain in effect. This file and .ai are durable project instructions, not evidence that the application is complete.\n\nRead .ai/SETUP-STATE.json first (one-time setup record; its phase and write_owner are initial values and are never updated). Then read .ai/local/PROMOTED.json if present (machine-local, per checkout, git-ignored): it is authoritative for the promoted phase, write owner, baseline SHA and bundle; verify digest(bundle) == bundle_digest and that .ai/local/approvals/<bundle_digest>.json exists, and if HEAD != base_sha no worker dispatch is valid until a re-bound bundle is approved. Then read .ai/CURRENT-STATE.json: the progress log; its next step stands but it cannot raise the phase. Without PROMOTED.json only discovery is authorised, not application implementation. A worker worktree never carries .ai/local/PROMOTED.json (it is git-ignored and lives only in the primary checkout): an isolated worker is authorised by the runner prompt it receives (bundle_digest, phase, worker contract with allowed and protected paths), not by finding PROMOTED.json, and a worker started with a bare prompt must refuse implementation. New repository setup is once; a new branch/session does not reinstall global tools. Never overwrite established instructions or unknown edits.\n\nPropose a bundle containing goal, mode, current phase, exact baseline SHA, trust, per-phase/per-surface skill selections, named agents, tools/permissions/model/effort, acceptance commands and stopping conditions. A draft may validate structurally; only an approved bundle plus separately recorded digest-bound consent and observed platform availability may authorize promotion/dispatch.\n\nModes:\n- single-inline: current platform makes a bounded change and verifies it.\n- single-primary-dispatch: one parent owns integration; other CLI agents may read or write a contracted isolated worktree.\n- cross-platform-triad: Claude plans; Cursor integrates production (Cursor session on Auto, kit subagents inherit it); Codex independently reviews a pinned SHA; accepted changes return to writer.\n\nCatalog choices are alternatives, not instructions to load everything. One design-lead per surface in the active phase; review can follow build. Do not silently activate a second full design engine. Inactive-phase selections and notes are not runtime commands. A new phase gets a new approved bundle and promotion removes old managed project skills. Tool profiles and platform capabilities listed under not_materialised in PROMOTED.json are configuration statuses, not skills; bind their commands in the bundle acceptance list and run them through acceptance --execute. Prompt loading remains model-driven; metadata index allows recommendations without preloading bodies.\n\nProduction source has one primary writer. External worker must have dedicated branch, worktree, allowed paths and finite timeout. .ai, AGENTS.md, CLAUDE.md, native configs, workflows and docs/ai are protected from workers. Role/source isolation is enforced as far as native tools allow, plus pre/post inspection; it is NOT a hostile-code container. Never pass production secrets to workers or send confidential client material to another provider without approval.\n\nClaims/rights evidence, voice and requirements live in docs/ai. For automated static exports use validated JSON manifests; every used resource must be inventoried. No unapproved claims, unlicensed assets, fabricated testimonials or market facts. Human source approval, mechanical export checks and human visual/publication approval are distinct. zh-HK mechanical token checks do not prove semantic correctness.\n\nVerification report must identify exact SHA, commands, output/evidence files, failures/not-run checks, known limitations, and human sign-off. No automatic merge/push/deploy. Project commit history is the handoff hub; chats are not the only record.\n' : claude
+
+======================================================================
+FAIL: test_evidence_frozen_at_record_time_and_addendum_does_not_break_it (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_evidence_frozen_at_record_time_and_addendum_does_not_break_it)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_binding_lifecycle.py", line 102, in test_evidence_frozen_at_record_time_and_addendum_does_not_break_it
+    self.assertEqual(self.bind(MODEL,self.good).returncode,0);v=read_json(self.dest)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 0
+
+======================================================================
+FAIL: test_full_sequence_success_substitution_refusal_recovery (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_full_sequence_success_substitution_refusal_recovery)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_binding_lifecycle.py", line 73, in test_full_sequence_success_substitution_refusal_recovery
+    self.assertEqual(self.bind(MODEL,self.good).returncode,0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 0
+
+======================================================================
+FAIL: test_history_is_capped (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_history_is_capped)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.0\tests\test_fix_binding_lifecycle.py", line 98, in test_history_is_capped
+    for _ in range(12):self.assertEqual(self.bind(MODEL,self.good).returncode,0)
+                       ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 0
+
+----------------------------------------------------------------------
+Ran 21 tests in 60.376s
+
+FAILED (failures=11, errors=3)

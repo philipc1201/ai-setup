@@ -1,0 +1,95 @@
+﻿old_id,new_id,action,reason
+ad-creative,ad-creative,keep capability; enforce activation state,補上廣告素材角度、grounding、格式、iteration；與ads分層。
+apple-design,apple-design,keep capability; enforce activation state,保留Emil原作者版本；拒絕第三方AGPL overlay。
+composition-patterns,vercel-composition-patterns,correct identity,取代錯誤alias vercel-composition-patterns；只在React/Next。
+content-strategy,content-strategy,keep capability; enforce activation state,保留，負責跨channel內容組合。
+copy-editing,copy-editing,keep capability; enforce activation state,補上寫完之後獨立編輯pass；唔同copywriting並行改同一稿。
+copywriting,copywriting,keep capability; enforce activation state,保留，專責新copy。
+cro,cro,keep capability; enforce activation state,保留；負責conversion問題，唔主導視覺。
+emil-design-eng,emil-design-eng,keep capability; enforce activation state,廣義motion/craft lens；唔同所有leaf一齊load。
+frontend-design,frontend-design,keep capability; enforce activation state,一般高質網站／介面主導引擎。
+gpt-taste,gpt-taste,keep capability; enforce activation state,完整build engine，唔係style overlay。
+hallmark,hallmark,keep capability; enforce activation state,study/audit可輔助；build/redesign消耗design authority。
+high-end-visual-design,high-end-visual-design,keep capability; enforce activation state,完整design engine，消耗單一authority。
+image,image,keep capability; enforce activation state,補上marketing image／mockup／OG／生成工具選擇；不負責最終layout。
+impeccable,impeccable,keep capability; enforce activation state,new-work/shape消耗authority；audit/polish可作review lane。
+industrial-brutalist-ui,industrial-brutalist-ui,keep capability; enforce activation state,完整design engine，消耗單一authority。
+minimalist-ui,minimalist-ui,keep capability; enforce activation state,完整design engine，消耗單一authority。
+product-marketing,product-marketing,keep capability; enforce activation state,建立產品／ICP／定位／客戶語言共用context；claims/evidence仍係事實真相。
+react-best-practices,vercel-react-best-practices,correct identity,取代錯誤alias vercel-react-best-practices；屬implementation guidance。
+research,research,keep capability; enforce activation state,新增作日常技術／產品查證lead，避免濫用重型deep-research。
+site-architecture,site-architecture,keep capability; enforce activation state,升為core；多頁網站經常需要，且與code architecture清晰分層。
+social,social,keep capability; enforce activation state,補上平台內容、hooks、carousel narrative、repurposing。
+webapp-testing,webapp-testing,keep capability; enforce activation state,原matrix欠缺真正browser execution；呢項係官方、功能邊界清楚、無需自研。
+accessibility,accessibility,keep capability; enforce activation state,補keyboard、a11y tree、axe/Lighthouse及manual checks。
+best-practices,best-practices,keep capability; enforce activation state,補headers、CSP、SRI、compatibility、console等web hygiene。
+core-web-vitals,core-web-vitals,keep capability; enforce activation state,分清field p75、lab trace及單次觀察。
+performance,performance,keep capability; enforce activation state,補performance budget、trace、before/after evidence。
+seo,seo,keep capability; enforce activation state,補technical/rendered release evidence；不與marketing seo-audit混淆。
+web-quality-audit,web-quality-audit,keep capability; enforce activation state,總入口，按實測失敗路由leaf。
+ab-testing,ab-testing,keep capability; enforce activation state,加入optional；只有有traffic、metric、decision rule先用。
+ads,ads,keep capability; enforce activation state,保留；campaign／targeting／budget，唔負責creative production。
+ai-seo,ai-seo,keep capability; enforce activation state,保留但需live verify current facts。
+analytics,analytics,keep capability; enforce activation state,保留。
+animate,animate,keep capability; enforce activation state,補上原mix只有review/opportunity、冇明確motion builder嘅缺口。
+animation-vocabulary,animation-vocabulary,keep capability; enforce activation state,只提供共同詞彙，不主導build。
+brandkit,brandkit,keep capability; enforce activation state,新增作品牌概念板；輸出唔係正式logo／brand truth。
+codebase-design,codebase-design,keep capability; enforce activation state,新增optional；對一般development有淨增益，但唔作全域術語標準。
+customer-research,customer-research,keep capability; enforce activation state,保留，輸入product marketing／copy／CRO。
+deep-research,deep-research,keep capability; enforce activation state,保留但降級；正式市場、政策、文獻或長報告先用。
+domain-modeling,domain-modeling,keep capability; enforce activation state,保留；唔取代PROJECT-BRIEF。
+find-animation-opportunities,find-animation-opportunities,keep capability; enforce activation state,只在問邊度值得加motion時用。
+grill-with-docs,grill-with-docs,keep capability; enforce activation state,保留；只喺需要CONTEXT.md／glossary／ADR時用。
+improve-animations,improve-animations,keep capability; enforce activation state,補上全codebase motion audit，唔同單一review重複。
+pick-ui-library,pick-ui-library,keep capability; enforce activation state,避免手造dropdown/dialog等成熟primitive。
+prototype,prototype,keep capability; enforce activation state,方向未定時用可互動比較代替空談。
+review-animations,review-animations,keep capability; enforce activation state,保留read-only motion reviewer。
+seo-audit,seo-audit,keep capability; enforce activation state,保留；與technical release SEO分開。
+video,video,keep capability; enforce activation state,加入optional；你有video/AI剪片需求，但唔應日常載入。
+social-visual-production,social-visual-production,keep capability; enforce activation state,原matrix真正缺失：由social brief去exact-size PNG/PDF、每張獨立輸出、safe-zone／overflow／claims／rights QA。會用自家HTML/SVG＋Playwright renderer，唔裝Naksha全套。
+zh-hk-copy-craft,zh-hk-copy-craft,keep capability; enforce activation state,重建舊兩個custom skills真正有用部分；嚴格分語言craft同market strategy，保留事實、數字、限定語。
+brainstorming,brainstorming,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+dispatching-parallel-agents,dispatching-parallel-agents,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+executing-plans,executing-plans,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+finishing-a-development-branch,finishing-a-development-branch,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+grill-me,grill-me,keep capability; enforce activation state,兩者唔重複；功能上係入口與引擎，缺一不可。
+grilling,grilling,keep capability; enforce activation state,兩者唔重複；功能上係入口與引擎，缺一不可。
+receiving-code-review,receiving-code-review,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+requesting-code-review,requesting-code-review,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+subagent-driven-development,subagent-driven-development,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+systematic-debugging,systematic-debugging,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+test-driven-development,test-driven-development,keep capability; enforce activation state,保留TDD核心功能，但按Astra官方提示校準：真正behavior change先要求meaningful failing test；細小可逆改動做targeted validation，唔建立mirror tests。
+using-git-worktrees,using-git-worktrees,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+verification-before-completion,verification-before-completion,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+writing-plans,writing-plans,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+writing-skills,writing-skills,keep capability; enforce activation state,保留原v2.3核心工程流程；由capability-router控制適用時機，唔安裝using-superpowers總掣。
+capability-router,capability-router,keep capability; enforce activation state,唯一能力路由器；禁止第二套router。
+cross-platform-handoff,cross-platform-handoff,keep capability; enforce activation state,Claude／Cursor／Codex以GitHub SHA交換權責。
+evidence-ledger,evidence-ledger,keep capability; enforce activation state,統一claims、evidence、asset rights、requirements traceability，避免多份真相。
+external-code-worker,external-code-worker,keep capability; enforce activation state,容許其他agent寫code，但強制worktree、路徑、SHA及驗收。
+project-kickoff,project-kickoff,keep capability; enforce activation state,一次建立project mode、active bundle、quality profiles及治理文件。
+release-gate,release-gate,keep capability; enforce activation state,網站、security、migration等全部係lane，唔再新增平行release controllers。
+threat-modeling,threat-modeling,keep capability; enforce activation state,完整security architecture能力有淨增益，但太重，必須project-local同manual。
+hk-tw-marketing,hk-tw-marketing,keep capability; enforce activation state,舊custom skill已刪除；market層改用product-marketing及證據化marketing skills。
+humanizer-zh,humanizer-zh,keep capability; enforce activation state,舊custom skill已刪除；由範圍更窄、可測試嘅zh-hk-copy-craft取代。
+redesign-existing-projects,redesign-existing-projects,keep capability; enforce activation state,舊審計已判定不安全／重疊，維持archive。
+using-superpowers,using-superpowers,keep capability; enforce activation state,1%機率即強制call造成ceremony，與capability-router衝突。
+openai-docs,openai-docs,keep capability; enforce activation state,Astra rollout證明static model tables會漂移。加入範圍狹窄嘅官方current-docs能力，令OpenAI model、Codex、API及prompt migration每次先查最新官方資料。 Prefer native/system copy if discovered; no duplicate.
+security-review,security-review,keep capability; enforce activation state,原matrix欠缺正式semantic appsec diff review；採用Anthropic官方而唔自寫大prompt。
+api-contract-profile,api-contract-profile,keep capability; enforce activation state,只在API project生成；用oasdiff/Pact/GraphQL Inspector/buf等project-native工具。
+asset-rights-register,asset-rights-register,keep capability; enforce activation state,由evidence-ledger擁有；網站/social/media project生成，未解決或過期權利阻擋release。
+database-migration-profile,database-migration-profile,keep capability; enforce activation state,只在有persistent data時生成；backup、rollback、dry-run、verification。
+observability-release-profile,observability-release-profile,keep capability; enforce activation state,services／production apps先生成；static brochure site唔需要。
+requirements-traceability-register,requirements-traceability-register,keep capability; enforce activation state,連接需求→決策/spec→task→test→release evidence。
+security-scanner-profile,security-scanner-profile,keep capability; enforce activation state,Gitleaks＋stack-appropriate SAST／dependency checks；由project-kickoff產生、release-gate執行。
+visual-regression-profile,visual-regression-profile,keep capability; enforce activation state,用deterministic Playwright snapshots、mask、font readiness、viewport matrix；唔另裝AQE/Diffy OS。
+lconcept-case-study,lconcept-case-study,keep capability; enforce activation state,保留能力但移出通用matrix runtime，避免其他project誤觸。
+lconcept-discovery,lconcept-discovery,keep capability; enforce activation state,保留能力但移出通用matrix runtime，避免其他project誤觸。
+lconcept-release-review,lconcept-release-review,keep capability; enforce activation state,保留能力但移出通用matrix runtime，避免其他project誤觸。
+lconcept-style-lab,lconcept-style-lab,keep capability; enforce activation state,保留能力但移出通用matrix runtime，避免其他project誤觸。
+agentic-qe-fleet,agentic-qe-fleet,keep capability; enforce activation state,引入第二套TDD、QE、agent、memory及model router，對現有control plane重疊過大。
+canvas-design,canvas-design,keep capability; enforce activation state,art-object、manifesto、minimal-text定位；唔係資訊密集social carousel或production website嘅合理預設。
+naksha-full-plugin,naksha-full-plugin,keep capability; enforce activation state,26 roles／63 commands形成第二套design OS；只以其MIT social module作參考，唔整套安裝。
+resolving-merge-conflicts,resolving-merge-conflicts,keep capability; enforce activation state,絕對never-abort規則同安全rollback／escalation policy衝突。
+visual-diff,visual-diff,keep capability; enforce activation state,需Diffy SaaS、API、Docker及大型worker；Playwright原生profile已填補baseline需要。
+web-design-guidelines,web-design-guidelines,keep capability; enforce activation state,同Addy accessibility/best-practices及既有design audit高度重疊；運行時拉live rules令release結果漂移，英文copy rules亦可能撞zh-HK。

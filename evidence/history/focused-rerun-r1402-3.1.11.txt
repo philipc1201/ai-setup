@@ -1,0 +1,49 @@
+# Focused re-run of tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean
+# It failed once in the first full 3.1.11 run (all-test-run-3.1.11-attempt1-FAILED.txt line 302: attempts 0 != 1, i.e. bootstrap rolled back
+# before reaching the catalog copytree). install-side files are byte-identical to deployed 3.1.10; 3.1.11 changed only engine/workers.py.
+# Interpreter: C:/Users/phili/.ai-dev-workflow/venv/Scripts/python.exe
+
+## source tree attempt 1  2026-09-11T02:50:07Z
+test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 15.264s
+
+OK
+exit=0
+
+## source tree attempt 2  2026-09-11T02:50:23Z
+test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 9.367s
+
+OK
+exit=0
+
+## source tree attempt 3  2026-09-11T02:50:33Z
+test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 22.460s
+
+OK
+exit=0
+
+## deployed 3.1.10 kit attempt 1  2026-09-11T02:50:58Z
+test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 17.183s
+
+OK
+exit=0
+
+## deployed 3.1.10 kit attempt 2  2026-09-11T02:51:16Z
+test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 3.653s
+
+OK
+exit=0

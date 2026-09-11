@@ -1,0 +1,98 @@
+test_bundle_gate_accepts_line_models_on_cursor_and_rejects_unlisted_grok (tests.test_fix_cursor_routing.CursorTwoLines.test_bundle_gate_accepts_line_models_on_cursor_and_rejects_unlisted_grok) ... ERROR
+test_cursor_adapters_carry_the_cursor_column_and_slug (tests.test_fix_cursor_routing.CursorTwoLines.test_cursor_adapters_carry_the_cursor_column_and_slug) ... ERROR
+test_documents_state_the_two_lines_and_the_step_e_notes (tests.test_fix_cursor_routing.CursorTwoLines.test_documents_state_the_two_lines_and_the_step_e_notes) ... FAIL
+test_draft_for_a_cursor_project_starts_on_line_one (tests.test_fix_cursor_routing.CursorTwoLines.test_draft_for_a_cursor_project_starts_on_line_one) ... FAIL
+test_picker_slug_alias_is_used_only_when_recorded (tests.test_fix_cursor_routing.CursorTwoLines.test_picker_slug_alias_is_used_only_when_recorded) ... ERROR
+test_preflight_blocks_a_role_without_a_valid_cursor_model (tests.test_fix_cursor_routing.CursorTwoLines.test_preflight_blocks_a_role_without_a_valid_cursor_model) ... ERROR
+test_roles_split_between_the_two_cursor_lines (tests.test_fix_cursor_routing.CursorTwoLines.test_roles_split_between_the_two_cursor_lines) ... ERROR
+test_route_strategy_names_the_lines_and_drops_sonnet (tests.test_fix_cursor_routing.CursorTwoLines.test_route_strategy_names_the_lines_and_drops_sonnet) ... FAIL
+
+======================================================================
+ERROR: test_bundle_gate_accepts_line_models_on_cursor_and_rejects_unlisted_grok (tests.test_fix_cursor_routing.CursorTwoLines.test_bundle_gate_accepts_line_models_on_cursor_and_rejects_unlisted_grok)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.6\tests\test_fix_cursor_routing.py", line 74, in test_bundle_gate_accepts_line_models_on_cursor_and_rejects_unlisted_grok
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.6\engine\gates.py", line 67, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.6\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_cursor_adapters_carry_the_cursor_column_and_slug (tests.test_fix_cursor_routing.CursorTwoLines.test_cursor_adapters_carry_the_cursor_column_and_slug)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.6\tests\test_fix_cursor_routing.py", line 47, in test_cursor_adapters_carry_the_cursor_column_and_slug
+    self.assertEqual((cu['model'],cu['readonly']),(models[r['cursor']].get('cursor_id',r['cursor'])+'[effort='+eff[name]['cursor']+']',True),name)
+                                                          ~^^^^^^^^^^
+KeyError: 'cursor'
+
+======================================================================
+ERROR: test_picker_slug_alias_is_used_only_when_recorded (tests.test_fix_cursor_routing.CursorTwoLines.test_picker_slug_alias_is_used_only_when_recorded)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.6\tests\test_fix_cursor_routing.py", line 54, in test_picker_slug_alias_is_used_only_when_recorded
+    aliased=copy.deepcopy(plan());aliased['models']['grok-4.6']['cursor_id']='grok-4.6-medium';del aliased['models']['gpt-5.6-sol']['cursor_id']
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'grok-4.6'
+
+======================================================================
+ERROR: test_preflight_blocks_a_role_without_a_valid_cursor_model (tests.test_fix_cursor_routing.CursorTwoLines.test_preflight_blocks_a_role_without_a_valid_cursor_model)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.6\tests\test_fix_cursor_routing.py", line 60, in test_preflight_blocks_a_role_without_a_valid_cursor_model
+    missing=copy.deepcopy(roles());del missing['roles']['researcher']['cursor']
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'cursor'
+
+======================================================================
+ERROR: test_roles_split_between_the_two_cursor_lines (tests.test_fix_cursor_routing.CursorTwoLines.test_roles_split_between_the_two_cursor_lines)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.6\tests\test_fix_cursor_routing.py", line 26, in test_roles_split_between_the_two_cursor_lines
+    m=models[r['cursor']];self.assertIn('cursor_pool',m,name) # Cursor must actually offer the model (gpt-6-astra, for one, is not in its picker)
+             ~^^^^^^^^^^
+KeyError: 'cursor'
+
+======================================================================
+FAIL: test_documents_state_the_two_lines_and_the_step_e_notes (tests.test_fix_cursor_routing.CursorTwoLines.test_documents_state_the_two_lines_and_the_step_e_notes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.6\tests\test_fix_cursor_routing.py", line 87, in test_documents_state_the_two_lines_and_the_step_e_notes
+    self.assertIn('grok-4.6',text,name);self.assertNotIn('Cursor adapter用Claude model',text,name)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'grok-4.6' not found in '# 唯一安裝directive（Claude Code）\n\n## 先讀\n`00-開始.md`、`docs/ARCHITECTURE.md`、`docs/ACCOUNT-ROUTING.md`、`docs/SOURCE-COVERAGE.md`、`docs/ACCEPTANCE.md`。\n這次是安裝已編寫的程式，不是叫你從零build八個skills。不得修改registry來迎合測試，不得把NOT_RUN改為PASS。\n\n## A. 環境與本機tests\n\n1. 確認目前OS、shell、Python3.11+、Git；Windows及WSL是不同環境，使用者目錄必須先顯示。不得替使用者刪舊profile。\n2. 使用本包獨立venv；獲授權在setup folder安裝`requirements.txt`。不安裝任何API客戶計費key。\n3. 執行：\n\n```text\npython workflow.py verify-package\npython workflow.py test\npython workflow.py doctor\npython workflow.py bootstrap\n```\n\n`bootstrap`未加`--apply`只preview。如果用`py`或`python3`，後面所有指令保持相同interpreter。\n本包自己嘅文字I/O固定UTF-8，預設Windows Python（cp1252 locale）唔需要任何環境變數；如果kit出現`\'charmap\' codec`錯誤，係安裝包缺陷，請回報，唔好用環境變數繞過。\nBrowser regression需要Playwright Chromium；在已批准本機開發依賴範圍內執行`python -m playwright install chromium`。若瀏覽器位於系統路徑，設定`PW_BROWSER`；跳過browser tests只能報SKIPPED，不可報全部驗收成功。\n\n4. 顯示preview路徑，檢查現有global檔案。`python workflow.py bootstrap`（preview）會列出`will_write`（全新home係88條路徑；3.0.1起多咗五個test檔）、`unchanged`數量、`conflicts`（每條被block嘅路徑一行，附status同hint：`unmanaged-exists`、`user-modified`、`symlink`、`symlink-parent`、`unexpected-link`、`mirror-drift`、`custom-catalog-drift`、`missing-checksum-manifest`、`unattested-skill-file`、`checksum-mismatch`、`unmanaged-extra`、`file-in-path`）、`requires`（本包嘅SHA256SUMS）同`unlisted`（kit範圍內但SHA256SUMS冇attest嘅檔案：只會被點名，永遠唔會部署）同`will_remove`（上一版本遺留、journal記錄且未改過嘅舊skill檔案，apply會移除）。任何`skills/**`檔案未列入SHA256SUMS，或任何將會部署嘅檔案bytes同checksum行不符，整個apply都會拒絕：skills會去到`~/.claude/skills`、`~/.agents/skills`同catalog，唔只kit副本。未知/用戶改動會被程式拒絕，需提出semantic merge diff；唔刪或覆蓋。只要仲有任何conflict，`bootstrap --apply`會拒絕而且乜都唔寫（`bootstrap preflight found N conflict(s); nothing written. First: ...`）。`unmanaged-exists`（例如已存在嘅`~/.codex/AGENTS.md`）：先備份／將檔案移開，跑`bootstrap --apply`，再將你原有內容merge返入去；merge後嘅檔案變成user-modified：永遠唔會被覆蓋、rollback會保留、doctor嘅`managed_drift`會列出，而之後re-apply會被block直至merge好或者還原。手動將kit文字抄入unmanaged檔案唔會令佢變成managed。`~/.agents/skills/<id>` mirror入面嘅外來檔案、staged package catalog同link（symlink／junction）parent folder嘅conflict都會一併報出。\n\n## B. 安裝（governance先於上游流程）\n\n```text\npython workflow.py bootstrap --apply\n```\n\n會建立global contract、八個平台native agent adapters、catalog index、六個global control skills，並把社交及zh-HK兩項放dormant catalog。這不是已通過模型behaviour eval嘅聲稱。\n不會改完整Codex config.toml。`~/.ai-dev-workflow/CODEX-CONFIG-SNIPPET.toml`只有四個override：`model = "gpt-5.6-terra"`、`model_reasoning_effort = "medium"`、`approval_policy = "on-request"`、`sandbox_mode = "read-only"`。本機Codex CLI 0.153.3載入config時會拒絕`approval_policy = "untrusted"`（`no longer supported; remove this setting`），所以snippet唔再輸出untrusted；on-request係佢仍接受嘅互動審批policy，唔係承諾同舊untrusted逐命令行為相同。建議將snippet原樣複製成`~/.codex/pw.config.toml`，用`codex --profile pw`先會疊加（載入實測命令係`codex --profile pw mcp list`，見`02-NATIVE-VERIFY.md`；Codex profile v2：`$CODEX_HOME/<name>.config.toml`疊喺config.toml之上，只放override；config.toml唔可以同時有`[profiles.pw]`或`profile = "pw"`，否則Codex會報錯）。呢個檔案只影響明確用`--profile pw`嘅CLI session：Desktop app新任務同本包dispatch runner（runner自己傳`-a never --sandbox read-only|workspace-write -m <model> -c model_reasoning_effort=...`）都唔會經佢，唔可以將「檔案已建立」寫成「所有入口已切換」。snippet冇寫嘅key（例如`service_tier`）由config.toml繼承，實際生效值要按`02-NATIVE-VERIFY.md`記錄。有問題報明，不編造欄位。\n`bootstrap --apply`之後：`~/.ai-dev-workflow/bootstrap.json`記錄`kit`（source_root、version、interpreter、python、files、checksums_listed、unlisted），部署副本附有`~/.ai-dev-workflow/kit/SHA256SUMS`（本包自己嘅checksum行，只含實際部署嘅檔案）。用`<kit.interpreter> ~/.ai-dev-workflow/kit/workflow.py verify-package`同`python workflow.py doctor`核對部署副本：doctor嘅`kit_verification`必須係`PACKAGE_BYTES_VERIFIED`，並顯示`kit.interpreter`；任何失敗原文報`BLOCKED: ...`，永遠唔會變成pass。之後執行部署嘅workflow.py一律用`kit.interpreter`記錄嘅interpreter（即bootstrap用嘅同一個venv）。來源tree冇SHA256SUMS時bootstrap會拒絕（乜都唔寫）；先喺來源tree跑verify-package。\nNative adapter每個role嘅effort來自`config/roles.json`嘅`effort.{claude,codex,cursor}`，bootstrap preflight會對照`config/account-plan.json`嘅`models[].efforts`驗證（錯值喺任何寫入之前block）。政策：independent-reviewer同architecture-advisor用codex=high（Sol high），其餘全部medium，Cursor adapter用Claude model同Claude effort。呢啲係候選路由，唔係可用性聲稱：實際值仍要按`02-NATIVE-VERIFY.md`原生核實。已bootstrap過嘅home再跑`bootstrap --apply`只會更新仍然未改過嘅managed adapters；手改過嘅pw-*.toml／.md會報user-modified，要手動merge。\n\n## C. 固定上游來源：一次完成catalog，不再設計新matrix\n\n```text\npython workflow.py fetch --group core --network-approved\npython workflow.py fetch --group catalogue --network-approved\n```\n\n只public GitHub、exact commit；讀frontmatter`name`而非folder名。含scripts/resources全folder保存，保留license。程式不執行來源scripts/hooks。\n若單一來源失敗：保留log，逐個`--ids <id>`重試/診斷；不得偷換main。用正確commit需要顯示來源diff、更新lock及本機tests；是來源修正，不是加新能力。\nRegistry pin一改（升級或安全降級），之前staged嘅copy即刻唔再可用：`activate-core`／`promote`會以`registry pin`錯誤block，`index`會將該row顯示為`PIN_DRIFT`而唔係`VERIFIED`。要重新`fetch --ids <id> --network-approved`（未改過嘅舊stage會自動放到一邊並重設為`PENDING`；本機改過嘅stage會以`existing catalog drift`拒絕，要手動移除），再做`review-source`先可以啟用。\n\n每個staged skill（連純prompt）由skill-curator審查SKILL及dependencies/references，特別包括tools、shell、network、寫入、approval及auto-delegation。讀過先記錄：\n\n```text\npython workflow.py review-source <id> --by "curator/actual-model" --evidence "actual review report path"\n```\n\nCurator report使用JSON：`id`、`tree_hash`、`decision: approve`、`reviewer`、`dependencies_reviewed: true`、`read_files`（必須用POSIX路徑逐一列出staged folder內每一個檔案，即完整`review_signals`：SKILL.md、references/*.md、scripts、二進制檔全部計；唯獨installer加入嘅`_UPSTREAM_LICENSES/`可略。漏列、捏造檔名或用`\\`分隔都會被拒絕，錯誤會列出missing及unknown）、`findings`。程式要求report綁定staged hash，不能只傳一句「睇過」。Row入面嘅`external_references`列出來源文字中嘅`../`路徑提示，只係curator做`dependencies_reviewed`時嘅參考，唔係gate。\n\n**唔可以用loop未讀內容就bulk approve。** Recognised LICENSE只係機械辨識，不是法律結論。Internal/no-license/不明授權不promotion。\nCore15全部staged及reviewed後：\n\n```text\npython workflow.py activate-core\npython workflow.py index\npython workflow.py doctor\n```\n\nCatalog所有選中普通upstream應staged；高風險threat-modeling及平台能力有獨立adapter，唔把整套OS/內置skill重複安裝。`openai-docs`優先用Codex內置版本；非Codex情況以官方docs工具或經審核來源手動讀取，不靜默新增MCP。\n\n## D. 重開checkpoint\n\n寫`~/.ai-dev-workflow/SETUP-CHECKPOINT.json`：已完成命令、退出碼、sources數量、missing/blocked IDs、hashes、下一步。輸出RESTART_REQUIRED後停。\n\n## E. 重開後model/agent tests\n\n依`02-NATIVE-VERIFY.md`跑Claude部分；其他平台各自跑，不能以Claude自稱代替。記錄實際可用model IDs、efforts、訂閱登入，未有Mythos亦唔需要。Astra/Fable看不到就AVAILABLE=false，唔偽造。\n`record-binding`只係保存觀察證據，唔係provider entitlement API。只有實際help/model picker/最小模型工作/權限拒絕測試完成後才使用其確認flags。\n\n不得在此安裝階段動客戶repo、push、merge或deploy。不得call模型幾十次只為漂亮的PASS；用docs/ACCEPTANCE.md的最小代表例，昂貴模型最多先一項。\n' : 01-SETUP.md
+
+======================================================================
+FAIL: test_draft_for_a_cursor_project_starts_on_line_one (tests.test_fix_cursor_routing.CursorTwoLines.test_draft_for_a_cursor_project_starts_on_line_one)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.6\tests\test_fix_cursor_routing.py", line 81, in test_draft_for_a_cursor_project_starts_on_line_one
+    d=install.draft_bundle(repo);self.assertEqual((d['agents'][0]['platform'],d['agents'][0]['model'],d['agents'][0]['effort']),('cursor','grok-4.6','medium'))
+                                 ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('cursor', 'claude-sonnet-5', 'medium') != ('cursor', 'grok-4.6', 'medium')
+
+First differing element 1:
+'claude-sonnet-5'
+'grok-4.6'
+
+- ('cursor', 'claude-sonnet-5', 'medium')
++ ('cursor', 'grok-4.6', 'medium')
+
+======================================================================
+FAIL: test_route_strategy_names_the_lines_and_drops_sonnet (tests.test_fix_cursor_routing.CursorTwoLines.test_route_strategy_names_the_lines_and_drops_sonnet)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\7a27ee0c-ba75-4b35-b083-f67ec925023b\scratchpad\red-3.0.6\tests\test_fix_cursor_routing.py", line 34, in test_route_strategy_names_the_lines_and_drops_sonnet
+    rs=plan()['route_strategy'];models=plan()['models'];self.assertNotIn('cursor_ui',rs)
+                                                        ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: 'cursor_ui' unexpectedly found in {'claude_primary': 'claude-sonnet-5/medium', 'architecture': 'claude-opus-5/medium', 'claude_frontier': 'claude-fable-5-1/high', 'codex_primary': 'gpt-5.6-terra/medium', 'review': 'gpt-5.6-sol/high', 'openai_frontier': 'gpt-6-astra/medium', 'cursor_ui': 'claude-sonnet-5/high', 'cursor_bounded_economy': 'composer-2.5/default'}
+
+----------------------------------------------------------------------
+Ran 8 tests in 11.788s
+
+FAILED (failures=3, errors=5)

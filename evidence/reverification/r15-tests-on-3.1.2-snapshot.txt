@@ -1,0 +1,209 @@
+Red evidence for kit 3.1.3 (Codex R15-01..R15-03): the 3.1.3 tests/test_fix_r15.py (plus the 3.1.3 tests/test_fix_r14.py and tests/test_control.py) run against Codex's byte-exact 3.1.2 snapshot (SHA256SUMS SHA-256 8fa99bf60580071be9beb83c28484aff18f35d6a3298fd88420e2f1b2b5e5d0d) copied to a scratch folder; only those test files were overlaid and the copy's manifest/SHA256SUMS regenerated so bootstrap-based tests attest them (engine, workflow.py, config, templates, docs stay 3.1.2). Expected: the R15 counter-examples fail or error on 3.1.2 (a boolean read grant inherits the newest write proof, the fixed staging name is deleted without ownership and previews no conflict, and a verification read error escapes rollback with no journal) and pass on 3.1.3. Run 2026-09-09 UTC, Python 3.13.14, PYTHONUTF8=1.
+
+test_a_grant_without_any_evidence_is_refused (tests.test_fix_r15.R1501BooleanGrantProvenance.test_a_grant_without_any_evidence_is_refused) ... FAIL
+test_an_untraceable_boolean_grants_nothing (tests.test_fix_r15.R1501BooleanGrantProvenance.test_an_untraceable_boolean_grants_nothing) ... FAIL
+test_each_boolean_keeps_the_evidence_of_its_own_probe (tests.test_fix_r15.R1501BooleanGrantProvenance.test_each_boolean_keeps_the_evidence_of_its_own_probe) ... FAIL
+test_migrating_through_the_cli_keeps_the_read_probe_evidence (tests.test_fix_r15.R1501BooleanGrantProvenance.test_migrating_through_the_cli_keeps_the_read_probe_evidence) ... FAIL
+test_the_pre_311_coarse_record_keeps_its_own_evidence_and_date (tests.test_fix_r15.R1501BooleanGrantProvenance.test_the_pre_311_coarse_record_keeps_its_own_evidence_and_date) ... FAIL
+test_a_pre_existing_staging_path_is_reported_and_never_deleted (tests.test_fix_r15.R1502OwnedStagingPath.test_a_pre_existing_staging_path_is_reported_and_never_deleted) ... FAIL
+test_staging_folders_belong_to_this_apply (tests.test_fix_r15.R1502OwnedStagingPath.test_staging_folders_belong_to_this_apply) ... FAIL
+test_unowned_catalog_bytes_survive_both_paths (tests.test_fix_r15.R1502OwnedStagingPath.test_unowned_catalog_bytes_survive_both_paths) ... ok
+test_a_denied_restore_and_a_denied_read_both_reach_the_journal (tests.test_fix_r15.R1503VerificationSafeRollback.test_a_denied_restore_and_a_denied_read_both_reach_the_journal) ... ERROR
+test_a_rollback_that_raises_still_writes_the_journal (tests.test_fix_r15.R1503VerificationSafeRollback.test_a_rollback_that_raises_still_writes_the_journal) ... ERROR
+test_an_unreadable_path_is_reported_unknown_with_a_journal (tests.test_fix_r15.R1503VerificationSafeRollback.test_an_unreadable_path_is_reported_unknown_with_a_journal) ... ERROR
+
+======================================================================
+ERROR: test_a_denied_restore_and_a_denied_read_both_reach_the_journal (tests.test_fix_r15.R1503VerificationSafeRollback.test_a_denied_restore_and_a_denied_read_both_reach_the_journal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 352, in bootstrap
+    for p,data in planned_writes(home,state):m.put(p,data)
+                                             ~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 102, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1240, in _execute_mock_call
+    result = effect(*args, **kwargs)
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 142, in fail_write
+    if written:failed[0]=True;raise PermissionError('SYNTHETIC write access lost after the first payload')
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: SYNTHETIC write access lost after the first payload
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 165, in test_a_denied_restore_and_a_denied_read_both_reach_the_journal
+    with self.assertRaisesRegex(GateError,'rollback INCOMPLETE'):install.bootstrap(self.home,True) # the Codex probe_unverifiable_rollback case
+                                                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 361, in bootstrap
+    problems=txn.rollback();m.txn=None
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 68, in rollback
+    elif not p.is_file() or p.read_bytes()!=original:problems.append({'path':str(p),'error':'bytes differ from the pre-apply state after rollback'})
+                            ~~~~~~~~~~~~^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 145, in deny_read
+    if failed[0] and written and p==written[0]:raise PermissionError('SYNTHETIC target denies the verification read')
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: SYNTHETIC target denies the verification read
+
+======================================================================
+ERROR: test_a_rollback_that_raises_still_writes_the_journal (tests.test_fix_r15.R1503VerificationSafeRollback.test_a_rollback_that_raises_still_writes_the_journal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 352, in bootstrap
+    for p,data in planned_writes(home,state):m.put(p,data)
+                                             ~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 102, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1240, in _execute_mock_call
+    result = effect(*args, **kwargs)
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 142, in fail_write
+    if written:failed[0]=True;raise PermissionError('SYNTHETIC write access lost after the first payload')
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: SYNTHETIC write access lost after the first payload
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 175, in test_a_rollback_that_raises_still_writes_the_journal
+    with self.assertRaisesRegex(GateError,'rollback INCOMPLETE'):install.bootstrap(self.home,True)
+                                                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 361, in bootstrap
+    problems=txn.rollback();m.txn=None
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 173, in explode
+    def explode(self_):raise RuntimeError('SYNTHETIC rollback machinery failure')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: SYNTHETIC rollback machinery failure
+
+======================================================================
+ERROR: test_an_unreadable_path_is_reported_unknown_with_a_journal (tests.test_fix_r15.R1503VerificationSafeRollback.test_an_unreadable_path_is_reported_unknown_with_a_journal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 352, in bootstrap
+    for p,data in planned_writes(home,state):m.put(p,data)
+                                             ~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 102, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1240, in _execute_mock_call
+    result = effect(*args, **kwargs)
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 142, in fail_write
+    if written:failed[0]=True;raise PermissionError('SYNTHETIC write access lost after the first payload')
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: SYNTHETIC write access lost after the first payload
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 153, in test_an_unreadable_path_is_reported_unknown_with_a_journal
+    with self.assertRaisesRegex(GateError,'rollback INCOMPLETE'):install.bootstrap(self.home,True) # 3.1.2 raised PermissionError out of rollback(): no journal at all
+                                                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 361, in bootstrap
+    problems=txn.rollback();m.txn=None
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\engine\install.py", line 68, in rollback
+    elif not p.is_file() or p.read_bytes()!=original:problems.append({'path':str(p),'error':'bytes differ from the pre-apply state after rollback'})
+                            ~~~~~~~~~~~~^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 145, in deny_read
+    if failed[0] and written and p==written[0]:raise PermissionError('SYNTHETIC target denies the verification read')
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: SYNTHETIC target denies the verification read
+
+======================================================================
+FAIL: test_a_grant_without_any_evidence_is_refused (tests.test_fix_r15.R1501BooleanGrantProvenance.test_a_grant_without_any_evidence_is_refused)
+----------------------------------------------------------------------
+engine.core.GateError: read capability grant on cursor:cursor-auto evidence file is missing (None); re-probe that capability with record-binding --capability read --outcome ...
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 86, in test_a_grant_without_any_evidence_is_refused
+    with self.assertRaisesRegex(GateError,'read capability grant on cursor:cursor-auto has no identifiable probe evidence'):gates.validate(self.reader,True,self.v())
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "read capability grant on cursor:cursor-auto has no identifiable probe evidence" does not match "read capability grant on cursor:cursor-auto evidence file is missing (None); re-probe that capability with record-binding --capability read --outcome ..."
+
+======================================================================
+FAIL: test_an_untraceable_boolean_grants_nothing (tests.test_fix_r15.R1501BooleanGrantProvenance.test_an_untraceable_boolean_grants_nothing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 76, in test_an_untraceable_boolean_grants_nothing
+    self.assertIsNone(gates.grant_record(lost,'read'));self.assertIsNotNone(gates.grant_record(lost,'write'))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'granted': True, 'outcome': 'SUCCESS', 'at': '2026-09-09T05:47:22.402693+00:00', 'evidence_path': 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmp1qjag8go\\write.txt', 'evidence_sha256': '48dbaf70aa863ac1c8addafa29ccb792c08fa2c15112bc6c8b85e2f3316f518e', 'source': '3.1.1 boolean grant mapped onto the record proof'} is not None
+
+======================================================================
+FAIL: test_each_boolean_keeps_the_evidence_of_its_own_probe (tests.test_fix_r15.R1501BooleanGrantProvenance.test_each_boolean_keeps_the_evidence_of_its_own_probe)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 54, in test_each_boolean_keeps_the_evidence_of_its_own_probe
+    self.assertEqual(r['evidence_path'],str(self.A.resolve()));self.assertEqual(w['evidence_path'],str(self.D.resolve())) # not both on write.txt
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmp04uubc_w\\write.txt' != 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmp04uubc_w\\read.txt'
+- C:\Users\phili\AppData\Local\Temp\tmp04uubc_w\write.txt
+?                                               - --
++ C:\Users\phili\AppData\Local\Temp\tmp04uubc_w\read.txt
+?                                                 ++
+
+
+======================================================================
+FAIL: test_migrating_through_the_cli_keeps_the_read_probe_evidence (tests.test_fix_r15.R1501BooleanGrantProvenance.test_migrating_through_the_cli_keeps_the_read_probe_evidence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 68, in test_migrating_through_the_cli_keeps_the_read_probe_evidence
+    self.assertEqual(rec['grants']['read']['evidence_path'],str(self.A.resolve())) # 3.1.2 migrated this onto write.txt
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpbnpgw1or\\write.txt' != 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpbnpgw1or\\read.txt'
+- C:\Users\phili\AppData\Local\Temp\tmpbnpgw1or\write.txt
+?                                               - --
++ C:\Users\phili\AppData\Local\Temp\tmpbnpgw1or\read.txt
+?                                                 ++
+
+
+======================================================================
+FAIL: test_the_pre_311_coarse_record_keeps_its_own_evidence_and_date (tests.test_fix_r15.R1501BooleanGrantProvenance.test_the_pre_311_coarse_record_keeps_its_own_evidence_and_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 91, in test_the_pre_311_coarse_record_keeps_its_own_evidence_and_date
+    e=gates.grant_record(rec,cap);self.assertEqual((e['evidence_path'],e['at']),(rec['evidence_path'],rec['verified_at']),cap);self.assertIn('one fixture covered read and write',e['source'])
+                                                                                                                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'one fixture covered read and write' not found in 'legacy tool_permissions_tested mapped onto the record proof'
+
+======================================================================
+FAIL: test_a_pre_existing_staging_path_is_reported_and_never_deleted (tests.test_fix_r15.R1502OwnedStagingPath.test_a_pre_existing_staging_path_is_reported_and_never_deleted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 111, in test_a_pre_existing_staging_path_is_reported_and_never_deleted
+    self.assertTrue(any(c['status']=='stale-staging' and c['path']==str(stale) for c in conflicts),conflicts) # 3.1.2 previewed zero conflicts
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : []
+
+======================================================================
+FAIL: test_staging_folders_belong_to_this_apply (tests.test_fix_r15.R1502OwnedStagingPath.test_staging_folders_belong_to_this_apply)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.1.2\tests\test_fix_r15.py", line 120, in test_staging_folders_belong_to_this_apply
+    self.assertRegex(name,r'\.txn-staging-[0-9a-f]{12}$');self.assertFalse(name.endswith('.txn-staging'))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Regex didn't match: '\\.txn-staging-[0-9a-f]{12}$' not found in 'capability-router.txn-staging'
+
+----------------------------------------------------------------------
+Ran 11 tests in 30.918s
+
+FAILED (failures=7, errors=3)

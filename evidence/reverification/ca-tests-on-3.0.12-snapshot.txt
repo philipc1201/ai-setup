@@ -1,0 +1,512 @@
+Red evidence for kit 3.1.0 (Cursor Auto-only, CA-01..CA-04): the 3.1.0 versions of tests/test_fix_cursor_routing.py, test_fix_cursor_policy.py, test_fix_binding_lifecycle.py, test_control.py and test_fix_install.py run against the byte-exact 3.0.12 source snapshot (SHA256SUMS SHA-256 dcdb4330aae341a58be2314a729cc924c3c89d619d87a08a9899df0d7b630c39) copied to a scratch folder; only those test files were overlaid and the copy's manifest/SHA256SUMS regenerated so bootstrap-based tests attest them (config, engine, docs stay 3.0.12). Expected: the Auto-policy, inherit-adapter, selector-binding and document assertions fail or error on 3.0.12 (no cursor-auto model, no cursor_policy, no --selector flag) and pass on 3.1.0; the Codex-route lifecycle cases that do not depend on the new policy pass on both. Run 2026-09-08 UTC, Python 3.13.14, PYTHONUTF8=1.
+
+test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends (tests.test_fix_cursor_routing.CursorAuto.test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends) ... ERROR
+test_cursor_adapters_inherit_and_stay_readonly (tests.test_fix_cursor_routing.CursorAuto.test_cursor_adapters_inherit_and_stay_readonly) ... FAIL
+test_documents_state_auto_only_and_keep_the_evidence_rules (tests.test_fix_cursor_routing.CursorAuto.test_documents_state_auto_only_and_keep_the_evidence_rules) ... FAIL
+test_draft_for_a_cursor_project_starts_on_the_selector (tests.test_fix_cursor_routing.CursorAuto.test_draft_for_a_cursor_project_starts_on_the_selector) ... FAIL
+test_every_role_points_at_the_auto_selector (tests.test_fix_cursor_routing.CursorAuto.test_every_role_points_at_the_auto_selector) ... ERROR
+test_preflight_refuses_fixed_cursor_routes_before_any_write (tests.test_fix_cursor_routing.CursorAuto.test_preflight_refuses_fixed_cursor_routes_before_any_write) ... FAIL
+test_route_strategy_names_the_selector_and_drops_the_lines (tests.test_fix_cursor_routing.CursorAuto.test_route_strategy_names_the_selector_and_drops_the_lines) ... ERROR
+test_auto_binding_needs_a_selector_probe_and_no_fixed_backend (tests.test_fix_cursor_policy.AutoSelectorBinding.test_auto_binding_needs_a_selector_probe_and_no_fixed_backend) ... FAIL
+test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record (tests.test_fix_cursor_policy.AutoSelectorBinding.test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record) ... ERROR
+test_fixed_routes_keep_the_observed_model_rule (tests.test_fix_cursor_policy.AutoSelectorBinding.test_fixed_routes_keep_the_observed_model_rule) ... FAIL
+test_selector_flag_is_refused_on_fixed_routes (tests.test_fix_cursor_policy.AutoSelectorBinding.test_selector_flag_is_refused_on_fixed_routes) ... FAIL
+test_adapter_preflight_applies_the_same_policy (tests.test_fix_cursor_policy.CursorPolicyGate.test_adapter_preflight_applies_the_same_policy) ... FAIL
+test_claude_and_codex_routes_are_untouched (tests.test_fix_cursor_policy.CursorPolicyGate.test_claude_and_codex_routes_are_untouched) ... FAIL
+test_fallback_proposals_follow_the_platform_policy (tests.test_fix_cursor_policy.CursorPolicyGate.test_fallback_proposals_follow_the_platform_policy) ... FAIL
+test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) ... 
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='researcher', model='claude-sonnet-5') ... FAIL
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='marketing-content-specialist', model='claude-opus-5') ... FAIL
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='independent-reviewer', model='gpt-5.6-sol') ... FAIL
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='release-verifier', model='grok-4.6') ... FAIL
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='skill-curator', model='composer-2.5') ... FAIL
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='independent-reviewer', model='gpt-6-astra') ... FAIL
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='researcher') ... ERROR
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='architecture-advisor') ... ERROR
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='design-director') ... ERROR
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='marketing-content-specialist') ... ERROR
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='independent-reviewer') ... ERROR
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='release-verifier') ... ERROR
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='isolated-code-worker') ... ERROR
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='skill-curator') ... ERROR
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='control-tower') ... ERROR
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='integration-owner') ... ERROR
+test_policy_block_must_exist_and_be_the_selector (tests.test_fix_cursor_policy.CursorPolicyGate.test_policy_block_must_exist_and_be_the_selector) ... ERROR
+test_documents_state_the_selector_policy_and_the_binding_kinds (tests.test_fix_cursor_policy.PolicyDocuments.test_documents_state_the_selector_policy_and_the_binding_kinds) ... FAIL
+test_a_fixed_cursor_record_without_observed_model_is_refused_by_the_consumer (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_a_fixed_cursor_record_without_observed_model_is_refused_by_the_consumer) ... FAIL
+test_claude_bindings_keep_compatibility_but_not_contradictions (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_claude_bindings_keep_compatibility_but_not_contradictions) ... ok
+test_contradicting_observed_model_is_refused (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_contradicting_observed_model_is_refused) ... ok
+test_fixture_binding_carries_the_observed_model_and_authorizes (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_fixture_binding_carries_the_observed_model_and_authorizes) ... ok
+test_legacy_binding_without_observed_model_stays_valid_on_claude_and_codex (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_legacy_binding_without_observed_model_stays_valid_on_claude_and_codex) ... ok
+test_revoked_binding_is_refused_with_the_reason (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_revoked_binding_is_refused_with_the_reason) ... ok
+test_evidence_frozen_at_record_time_and_addendum_does_not_break_it (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_evidence_frozen_at_record_time_and_addendum_does_not_break_it) ... ok
+test_full_sequence_success_substitution_refusal_recovery (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_full_sequence_success_substitution_refusal_recovery) ... ERROR
+test_history_is_capped (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_history_is_capped) ... ok
+test_adapters_follow_role_effort_and_stay_identical (tests.test_fix_install.BootstrapCases.test_adapters_follow_role_effort_and_stay_identical) ... FAIL
+test_custom_catalog_drift_blocks_pending_writes (tests.test_fix_install.BootstrapCases.test_custom_catalog_drift_blocks_pending_writes) ... ok
+test_deployed_kit_verifiable_and_records_interpreter (tests.test_fix_install.BootstrapCases.test_deployed_kit_verifiable_and_records_interpreter) ... ok
+test_discovery_link_classification (tests.test_fix_install.BootstrapCases.test_discovery_link_classification) ... ok
+test_doctor_reports_malformed_kit_checksums_without_crash (tests.test_fix_install.BootstrapCases.test_doctor_reports_malformed_kit_checksums_without_crash) ... ok
+test_foreign_file_in_codex_mirror_blocks (tests.test_fix_install.BootstrapCases.test_foreign_file_in_codex_mirror_blocks) ... ok
+test_global_contract_names_recorded_interpreter (tests.test_fix_install.BootstrapCases.test_global_contract_names_recorded_interpreter) ... ok
+test_linked_parent_blocks_before_any_write (tests.test_fix_install.BootstrapCases.test_linked_parent_blocks_before_any_write) ... ok
+test_managed_status_classifier (tests.test_fix_install.BootstrapCases.test_managed_status_classifier) ... ok
+test_post_install_preview_empty_and_plan_complete (tests.test_fix_install.BootstrapCases.test_post_install_preview_empty_and_plan_complete) ... ok
+test_preview_full_plan_then_unmanaged_conflict_flow (tests.test_fix_install.BootstrapCases.test_preview_full_plan_then_unmanaged_conflict_flow) ... ok
+test_role_efforts_policy_and_validation (tests.test_fix_install.BootstrapCases.test_role_efforts_policy_and_validation) ... FAIL
+test_source_tree_without_checksums_writes_nothing (tests.test_fix_install.BootstrapCases.test_source_tree_without_checksums_writes_nothing) ... ok
+test_unlisted_copied_file_named_and_never_deployed (tests.test_fix_install.BootstrapCases.test_unlisted_copied_file_named_and_never_deployed) ... ok
+test_upgrade_over_300_shaped_state (tests.test_fix_install.BootstrapCases.test_upgrade_over_300_shaped_state) ... ok
+test_user_modified_adapter_refused_and_retained (tests.test_fix_install.BootstrapCases.test_user_modified_adapter_refused_and_retained) ... ok
+
+======================================================================
+ERROR: test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends (tests.test_fix_cursor_routing.CursorAuto.test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_routing.py", line 59, in test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_every_role_points_at_the_auto_selector (tests.test_fix_cursor_routing.CursorAuto.test_every_role_points_at_the_auto_selector)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_routing.py", line 24, in test_every_role_points_at_the_auto_selector
+    models=plan()['models'];sel=models['cursor-auto']
+                                ~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'cursor-auto'
+
+======================================================================
+ERROR: test_route_strategy_names_the_selector_and_drops_the_lines (tests.test_fix_cursor_routing.CursorAuto.test_route_strategy_names_the_selector_and_drops_the_lines)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_routing.py", line 33, in test_route_strategy_names_the_selector_and_drops_the_lines
+    self.assertEqual(rs['cursor_auto'],'cursor-auto/default');self.assertFalse(any(k.startswith('cursor_line') or k=='cursor_bounded_economy' for k in rs))
+                     ~~^^^^^^^^^^^^^^^
+KeyError: 'cursor_auto'
+
+======================================================================
+ERROR: test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record (tests.test_fix_cursor_policy.AutoSelectorBinding.test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 94, in test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record
+    v=availability(self.root,b['agents']);self.assertEqual(gates.validate(b,True,v)['status'],'AUTHORIZED_SCHEMA') # A02: backend 'auto', no equality demanded
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_control.py", line 26, in availability
+    return {'mythos_enabled':False,'bindings':{a['platform']+':'+a['model']:rec(a) for a in agents}}
+                                                                            ~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_control.py", line 24, in rec
+    if plan()['models'][a['model']].get('kind')=='auto-selector':base.update({'kind':'auto-selector','selector':'auto','efforts':['default'],'observed_model':'auto'}) # 3.1.0: a Cursor Auto probe record, no fixed backend
+       ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'cursor-auto'
+
+======================================================================
+ERROR: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='researcher')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 36, in test_only_the_selector_is_a_cursor_route
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='architecture-advisor')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 36, in test_only_the_selector_is_a_cursor_route
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='design-director')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 36, in test_only_the_selector_is_a_cursor_route
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='marketing-content-specialist')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 36, in test_only_the_selector_is_a_cursor_route
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='independent-reviewer')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 36, in test_only_the_selector_is_a_cursor_route
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='release-verifier')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 36, in test_only_the_selector_is_a_cursor_route
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='isolated-code-worker')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 36, in test_only_the_selector_is_a_cursor_route
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='skill-curator')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 36, in test_only_the_selector_is_a_cursor_route
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='control-tower')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 36, in test_only_the_selector_is_a_cursor_route
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='integration-owner')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 36, in test_only_the_selector_is_a_cursor_route
+    self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\gates.py", line 85, in validate
+    mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: unknown/disallowed model
+
+======================================================================
+ERROR: test_policy_block_must_exist_and_be_the_selector (tests.test_fix_cursor_policy.CursorPolicyGate.test_policy_block_must_exist_and_be_the_selector)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 56, in test_policy_block_must_exist_and_be_the_selector
+    broken=copy.deepcopy(plan());del broken['cursor_policy']
+                                     ~~~~~~^^^^^^^^^^^^^^^^^
+KeyError: 'cursor_policy'
+
+======================================================================
+ERROR: test_full_sequence_success_substitution_refusal_recovery (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_full_sequence_success_substitution_refusal_recovery)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_binding_lifecycle.py", line 75, in test_full_sequence_success_substitution_refusal_recovery
+    v1=read_json(self.dest);self.assertEqual((v1['bindings'][KEY]['status'],v1['bindings'][KEY]['kind'],v1['bindings'][KEY]['history']),('AVAILABLE','fixed',[]))
+                                                                            ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'kind'
+
+======================================================================
+FAIL: test_cursor_adapters_inherit_and_stay_readonly (tests.test_fix_cursor_routing.CursorAuto.test_cursor_adapters_inherit_and_stay_readonly)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_routing.py", line 41, in test_cursor_adapters_inherit_and_stay_readonly
+    self.assertEqual((cu['model'],cu['readonly']),('inherit',True),name) # A01 + A04
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('grok-4.6[effort=high]', True) != ('inherit', True)
+
+First differing element 0:
+'grok-4.6[effort=high]'
+'inherit'
+
+- ('grok-4.6[effort=high]', True)
++ ('inherit', True) : researcher
+
+======================================================================
+FAIL: test_documents_state_auto_only_and_keep_the_evidence_rules (tests.test_fix_cursor_routing.CursorAuto.test_documents_state_auto_only_and_keep_the_evidence_rules)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_routing.py", line 78, in test_documents_state_auto_only_and_keep_the_evidence_rules
+    self.assertIn('Auto',text,name);self.assertIn('inherit',text,name)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: 'Auto' not found in '# 唯一安裝directive（Claude Code）\n\n## 先讀\n`00-開始.md`、`docs/ARCHITECTURE.md`、`docs/ACCOUNT-ROUTING.md`、`docs/SOURCE-COVERAGE.md`、`docs/ACCEPTANCE.md`。\n這次是安裝已編寫的程式，不是叫你從零build八個skills。不得修改registry來迎合測試，不得把NOT_RUN改為PASS。\n\n## A. 環境與本機tests\n\n1. 確認目前OS、shell、Python3.11+、Git；Windows及WSL是不同環境，使用者目錄必須先顯示。不得替使用者刪舊profile。\n2. 使用本包獨立venv；獲授權在setup folder安裝`requirements.txt`。不安裝任何API客戶計費key。\n3. 執行：\n\n```text\npython workflow.py verify-package\npython workflow.py test\npython workflow.py doctor\npython workflow.py bootstrap\n```\n\n`bootstrap`未加`--apply`只preview。如果用`py`或`python3`，後面所有指令保持相同interpreter。\n本包自己嘅文字I/O固定UTF-8，預設Windows Python（cp1252 locale）唔需要任何環境變數；如果kit出現`\'charmap\' codec`錯誤，係安裝包缺陷，請回報，唔好用環境變數繞過。\nBrowser regression需要Playwright Chromium；在已批准本機開發依賴範圍內執行`python -m playwright install chromium`。若瀏覽器位於系統路徑，設定`PW_BROWSER`；跳過browser tests只能報SKIPPED，不可報全部驗收成功。\n\n4. 顯示preview路徑，檢查現有global檔案。`python workflow.py bootstrap`（preview）會列出`will_write`（全新home係88條路徑；3.0.1起多咗五個test檔）、`unchanged`數量、`conflicts`（每條被block嘅路徑一行，附status同hint：`unmanaged-exists`、`user-modified`、`symlink`、`symlink-parent`、`unexpected-link`、`mirror-drift`、`custom-catalog-drift`、`missing-checksum-manifest`、`unattested-skill-file`、`checksum-mismatch`、`unmanaged-extra`、`file-in-path`）、`requires`（本包嘅SHA256SUMS）同`unlisted`（kit範圍內但SHA256SUMS冇attest嘅檔案：只會被點名，永遠唔會部署）同`will_remove`（上一版本遺留、journal記錄且未改過嘅舊skill檔案，apply會移除）。任何`skills/**`檔案未列入SHA256SUMS，或任何將會部署嘅檔案bytes同checksum行不符，整個apply都會拒絕：skills會去到`~/.claude/skills`、`~/.agents/skills`同catalog，唔只kit副本。未知/用戶改動會被程式拒絕，需提出semantic merge diff；唔刪或覆蓋。只要仲有任何conflict，`bootstrap --apply`會拒絕而且乜都唔寫（`bootstrap preflight found N conflict(s); nothing written. First: ...`）。`unmanaged-exists`（例如已存在嘅`~/.codex/AGENTS.md`）：先備份／將檔案移開，跑`bootstrap --apply`，再將你原有內容merge返入去；merge後嘅檔案變成user-modified：永遠唔會被覆蓋、rollback會保留、doctor嘅`managed_drift`會列出，而之後re-apply會被block直至merge好或者還原。手動將kit文字抄入unmanaged檔案唔會令佢變成managed。`~/.agents/skills/<id>` mirror入面嘅外來檔案、staged package catalog同link（symlink／junction）parent folder嘅conflict都會一併報出。\n\n## B. 安裝（governance先於上游流程）\n\n```text\npython workflow.py bootstrap --apply\n```\n\n會建立global contract、八個平台native agent adapters、catalog index、六個global control skills，並把社交及zh-HK兩項放dormant catalog。這不是已通過模型behaviour eval嘅聲稱。\n不會改完整Codex config.toml。`~/.ai-dev-workflow/CODEX-CONFIG-SNIPPET.toml`只有四個override：`model = "gpt-5.6-terra"`、`model_reasoning_effort = "medium"`、`approval_policy = "on-request"`、`sandbox_mode = "read-only"`。本機Codex CLI 0.153.3載入config時會拒絕`approval_policy = "untrusted"`（`no longer supported; remove this setting`），所以snippet唔再輸出untrusted；on-request係佢仍接受嘅互動審批policy，唔係承諾同舊untrusted逐命令行為相同。建議將snippet原樣複製成`~/.codex/pw.config.toml`，用`codex --profile pw`先會疊加（載入實測命令係`codex --profile pw mcp list`，見`02-NATIVE-VERIFY.md`；Codex profile v2：`$CODEX_HOME/<name>.config.toml`疊喺config.toml之上，只放override；config.toml唔可以同時有`[profiles.pw]`或`profile = "pw"`，否則Codex會報錯）。呢個檔案只影響明確用`--profile pw`嘅CLI session：Desktop app新任務同本包dispatch runner（runner自己傳`-a never --sandbox read-only|workspace-write -m <model> -c model_reasoning_effort=...`）都唔會經佢，唔可以將「檔案已建立」寫成「所有入口已切換」。snippet冇寫嘅key（例如`service_tier`）由config.toml繼承，實際生效值要按`02-NATIVE-VERIFY.md`記錄。有問題報明，不編造欄位。\n`bootstrap --apply`之後：`~/.ai-dev-workflow/bootstrap.json`記錄`kit`（source_root、version、interpreter、python、files、checksums_listed、unlisted），部署副本附有`~/.ai-dev-workflow/kit/SHA256SUMS`（本包自己嘅checksum行，只含實際部署嘅檔案）。用`<kit.interpreter> ~/.ai-dev-workflow/kit/workflow.py verify-package`同`python workflow.py doctor`核對部署副本：doctor嘅`kit_verification`必須係`PACKAGE_BYTES_VERIFIED`，並顯示`kit.interpreter`；任何失敗原文報`BLOCKED: ...`，永遠唔會變成pass。之後執行部署嘅workflow.py一律用`kit.interpreter`記錄嘅interpreter（即bootstrap用嘅同一個venv）。來源tree冇SHA256SUMS時bootstrap會拒絕（乜都唔寫）；先喺來源tree跑verify-package。\nNative adapter每個role嘅model同effort來自`config/roles.json`（`claude`、`codex`、`cursor`三個model欄同`effort.{claude,codex,cursor}`），bootstrap preflight會對照`config/account-plan.json`嘅`models[]`同`efforts`驗證（錯值或缺欄喺任何寫入之前block）。政策：independent-reviewer同architecture-advisor用codex=high（Sol high）。Cursor（3.0.7起）行兩條usage line：line 1係Cursor Models pool（`grok-4.6`），俾五個操作型role，全部`[effort=high]`（Cursor自己嘅Grok預設；3.0.11）。2026-09-08四次probe顯示Grok subagent嘅dashboard effort跟picker對Cursor Grok 4.6嘅effort設定行（推論，見`02-NATIVE-VERIFY.md` E-05），唔跟adapter frontmatter嘅`[effort=...]`，slug `grok-4.6-medium`亦釘唔到，所以suffix只表達意圖，kit工作時picker保持High，E步要記picker設定；xhigh要喺picker揀，唔係bundle寫咗就有；line 2係Other Models pool（按API價扣Cursor自己嘅pool），只限review／advisor三個role：independent-reviewer=`gpt-5.6-sol` high、architecture-advisor=`claude-opus-5` high、design-director=`claude-opus-5` high。Sonnet 5唔再係Cursor路由，`claude-fable-5-1`喺Cursor列為blocked（官方：guardrail命中會自動改用Opus，同STOP規則相衝），亦冇fallback鏈；呢套政策喺`config/account-plan.json`嘅`cursor_routing`機讀，adapter preflight、bundle validate同fallback proposal都會拒絕政策以外嘅Cursor配對（3.0.8）。Grok出新版係一次config bump加live check，唔用「latest」浮動別名。Cursor adapter寫嘅係account-plan `cursor_id`（Cursor picker slug）或kit id：`grok-4.6`、`composer-2.5`、`claude-opus-5`、`claude-sonnet-5`、`gpt-5.6-sol`已喺Cursor文件例子或本機Cursor 3.19.7 bundle見到；E步每個Cursor model都要用`record-binding --platform cursor --observed-model`記實際執行model。Claude同Codex adapter不變，其餘全部medium。呢啲係候選路由，唔係可用性聲稱：實際值仍要按`02-NATIVE-VERIFY.md`原生核實。已bootstrap過嘅home再跑`bootstrap --apply`只會更新仍然未改過嘅managed adapters；手改過嘅pw-*.toml／.md會報user-modified，要手動merge。\n\n## C. 固定上游來源：一次完成catalog，不再設計新matrix\n\n```text\npython workflow.py fetch --group core --network-approved\npython workflow.py fetch --group catalogue --network-approved\n```\n\n只public GitHub、exact commit；讀frontmatter`name`而非folder名。含scripts/resources全folder保存，保留license。程式不執行來源scripts/hooks。\n若單一來源失敗：保留log，逐個`--ids <id>`重試/診斷；不得偷換main。用正確commit需要顯示來源diff、更新lock及本機tests；是來源修正，不是加新能力。\nRegistry pin一改（升級或安全降級），之前staged嘅copy即刻唔再可用：`activate-core`／`promote`會以`registry pin`錯誤block，`index`會將該row顯示為`PIN_DRIFT`而唔係`VERIFIED`。要重新`fetch --ids <id> --network-approved`（未改過嘅舊stage會自動放到一邊並重設為`PENDING`；本機改過嘅stage會以`existing catalog drift`拒絕，要手動移除），再做`review-source`先可以啟用。\n\n每個staged skill（連純prompt）由skill-curator審查SKILL及dependencies/references，特別包括tools、shell、network、寫入、approval及auto-delegation。讀過先記錄：\n\n```text\npython workflow.py review-source <id> --by "curator/actual-model" --evidence "actual review report path"\n```\n\nCurator report使用JSON：`id`、`tree_hash`、`decision: approve`、`reviewer`、`dependencies_reviewed: true`、`read_files`（必須用POSIX路徑逐一列出staged folder內每一個檔案，即完整`review_signals`：SKILL.md、references/*.md、scripts、二進制檔全部計；唯獨installer加入嘅`_UPSTREAM_LICENSES/`可略。漏列、捏造檔名或用`\\`分隔都會被拒絕，錯誤會列出missing及unknown）、`findings`。程式要求report綁定staged hash，不能只傳一句「睇過」。Row入面嘅`external_references`列出來源文字中嘅`../`路徑提示，只係curator做`dependencies_reviewed`時嘅參考，唔係gate。\n\n**唔可以用loop未讀內容就bulk approve。** Recognised LICENSE只係機械辨識，不是法律結論。Internal/no-license/不明授權不promotion。\nCore15全部staged及reviewed後：\n\n```text\npython workflow.py activate-core\npython workflow.py index\npython workflow.py doctor\n```\n\nCatalog所有選中普通upstream應staged；高風險threat-modeling及平台能力有獨立adapter，唔把整套OS/內置skill重複安裝。`openai-docs`優先用Codex內置版本；非Codex情況以官方docs工具或經審核來源手動讀取，不靜默新增MCP。\n\n## D. 重開checkpoint\n\n寫`~/.ai-dev-workflow/SETUP-CHECKPOINT.json`：已完成命令、退出碼、sources數量、missing/blocked IDs、hashes、下一步。輸出RESTART_REQUIRED後停。\n\n## E. 重開後model/agent tests\n\n依`02-NATIVE-VERIFY.md`跑Claude部分；其他平台各自跑，不能以Claude自稱代替。記錄實際可用model IDs、efforts、訂閱登入，未有Mythos亦唔需要。Astra/Fable看不到就AVAILABLE=false，唔偽造。\n`record-binding`只係保存觀察證據，唔係provider entitlement API。只有實際help/model picker/最小模型工作/權限拒絕測試完成後才使用其確認flags。\n\n不得在此安裝階段動客戶repo、push、merge或deploy。不得call模型幾十次只為漂亮的PASS；用docs/ACCEPTANCE.md的最小代表例，昂貴模型最多先一項。\n' : 01-SETUP.md
+
+======================================================================
+FAIL: test_draft_for_a_cursor_project_starts_on_the_selector (tests.test_fix_cursor_routing.CursorAuto.test_draft_for_a_cursor_project_starts_on_the_selector)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_routing.py", line 71, in test_draft_for_a_cursor_project_starts_on_the_selector
+    d=install.draft_bundle(repo);self.assertEqual((d['agents'][0]['platform'],d['agents'][0]['model'],d['agents'][0]['effort']),('cursor','cursor-auto','default')) # C03: the generated draft follows the route strategy
+                                 ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('cursor', 'grok-4.6', 'medium') != ('cursor', 'cursor-auto', 'default')
+
+First differing element 1:
+'grok-4.6'
+'cursor-auto'
+
+- ('cursor', 'grok-4.6', 'medium')
++ ('cursor', 'cursor-auto', 'default')
+
+======================================================================
+FAIL: test_preflight_refuses_fixed_cursor_routes_before_any_write (tests.test_fix_cursor_routing.CursorAuto.test_preflight_refuses_fixed_cursor_routes_before_any_write)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_routing.py", line 50, in test_preflight_refuses_fixed_cursor_routes_before_any_write
+    with self.assertRaisesRegex(GateError,'cursor model|Cursor route refused'):install.bootstrap(home,True)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_auto_binding_needs_a_selector_probe_and_no_fixed_backend (tests.test_fix_cursor_policy.AutoSelectorBinding.test_auto_binding_needs_a_selector_probe_and_no_fixed_backend)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 80, in test_auto_binding_needs_a_selector_probe_and_no_fixed_backend
+    r=self.bind();self.assertEqual(r.returncode,2,r.stdout);self.assertIn(b'--selector auto',r.stderr);self.assertFalse(self.dest.exists()) # command error: nothing written (E04)
+                                                            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: b'--selector auto' not found in b'{"status": "BLOCKED", "error": "unsupported/disallowed model"}\r\n'
+
+======================================================================
+FAIL: test_fixed_routes_keep_the_observed_model_rule (tests.test_fix_cursor_policy.AutoSelectorBinding.test_fixed_routes_keep_the_observed_model_rule)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 110, in test_fixed_routes_keep_the_observed_model_rule
+    with self.assertRaisesRegex(GateError,'carries an auto-selector record'):gates.validate(b,True,v)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_selector_flag_is_refused_on_fixed_routes (tests.test_fix_cursor_policy.AutoSelectorBinding.test_selector_flag_is_refused_on_fixed_routes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 89, in test_selector_flag_is_refused_on_fixed_routes
+    self.assertEqual(r.returncode,2,r.stdout);self.assertIn(b'auto-selector models only',r.stderr);self.assertFalse(self.dest.exists())
+                                              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: b'auto-selector models only' not found in b'usage: workflow.py [-h] [--home HOME]\r\n                   {bootstrap,doctor,rollback,index,verify-package,fetch,review-source,activate-core,init,profile,acceptance,draft,validate,approve,promote,dispatch,inspect-worker,record-binding,fallback,render,copy-check,test,package-manifest} ...\r\nworkflow.py: error: unrecognized arguments: --selector auto\r\n'
+
+======================================================================
+FAIL: test_adapter_preflight_applies_the_same_policy (tests.test_fix_cursor_policy.CursorPolicyGate.test_adapter_preflight_applies_the_same_policy)
+----------------------------------------------------------------------
+engine.core.GateError: roles.json: Cursor route refused for pw-researcher: claude-sonnet-5 is not a Cursor route: not a Cursor route by Philip's decision of 2026-09-07 (operational work stays on the cursor-models pool; judgement roles use the line 2 models)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 51, in test_adapter_preflight_applies_the_same_policy
+    with self.assertRaisesRegex(GateError,'Cursor route refused for pw-researcher: .*'+why):install.role_efforts()
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Cursor route refused for pw-researcher: .*Auto only" does not match "roles.json: Cursor route refused for pw-researcher: claude-sonnet-5 is not a Cursor route: not a Cursor route by Philip's decision of 2026-09-07 (operational work stays on the cursor-models pool; judgement roles use the line 2 models)"
+
+======================================================================
+FAIL: test_claude_and_codex_routes_are_untouched (tests.test_fix_cursor_policy.CursorPolicyGate.test_claude_and_codex_routes_are_untouched)
+----------------------------------------------------------------------
+engine.core.GateError: unknown/disallowed model
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 44, in test_claude_and_codex_routes_are_untouched
+    with self.assertRaisesRegex(GateError,'Claude route cannot use'):gates.validate(dict(b,agents=[{'id':'x','role':'researcher','platform':'claude','permission':'read-only','model':'cursor-auto','effort':'default'}]))
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Claude route cannot use" does not match "unknown/disallowed model"
+
+======================================================================
+FAIL: test_fallback_proposals_follow_the_platform_policy (tests.test_fix_cursor_policy.CursorPolicyGate.test_fallback_proposals_follow_the_platform_policy)
+----------------------------------------------------------------------
+engine.core.GateError: Cursor route refused: claude-sonnet-5 is not a Cursor route: not a Cursor route by Philip's decision of 2026-09-07 (operational work stays on the cursor-models pool; judgement roles use the line 2 models)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 65, in test_fallback_proposals_follow_the_platform_policy
+    with self.assertRaisesRegex(GateError,'Auto only'):gates.fallback('rate_limit',[mid],'cursor','researcher')
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Auto only" does not match "Cursor route refused: claude-sonnet-5 is not a Cursor route: not a Cursor route by Philip's decision of 2026-09-07 (operational work stays on the cursor-models pool; judgement roles use the line 2 models)"
+
+======================================================================
+FAIL: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='researcher', model='claude-sonnet-5')
+----------------------------------------------------------------------
+engine.core.GateError: Cursor route refused: claude-sonnet-5 is not a Cursor route: not a Cursor route by Philip's decision of 2026-09-07 (operational work stays on the cursor-models pool; judgement roles use the line 2 models)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 29, in test_only_the_selector_is_a_cursor_route
+    with self.assertRaisesRegex(GateError,'Cursor route refused: .*'+why):gates.validate(b)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Cursor route refused: .*Auto only" does not match "Cursor route refused: claude-sonnet-5 is not a Cursor route: not a Cursor route by Philip's decision of 2026-09-07 (operational work stays on the cursor-models pool; judgement roles use the line 2 models)"
+
+======================================================================
+FAIL: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='marketing-content-specialist', model='claude-opus-5')
+----------------------------------------------------------------------
+engine.core.GateError: Cursor route refused: line 1 role marketing-content-specialist must stay on the cursor-models pool, not claude-opus-5 (other-models)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 29, in test_only_the_selector_is_a_cursor_route
+    with self.assertRaisesRegex(GateError,'Cursor route refused: .*'+why):gates.validate(b)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Cursor route refused: .*Auto only" does not match "Cursor route refused: line 1 role marketing-content-specialist must stay on the cursor-models pool, not claude-opus-5 (other-models)"
+
+======================================================================
+FAIL: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='independent-reviewer', model='gpt-5.6-sol')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 29, in test_only_the_selector_is_a_cursor_route
+    with self.assertRaisesRegex(GateError,'Cursor route refused: .*'+why):gates.validate(b)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='release-verifier', model='grok-4.6')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 29, in test_only_the_selector_is_a_cursor_route
+    with self.assertRaisesRegex(GateError,'Cursor route refused: .*'+why):gates.validate(b)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='skill-curator', model='composer-2.5')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 29, in test_only_the_selector_is_a_cursor_route
+    with self.assertRaisesRegex(GateError,'Cursor route refused: .*'+why):gates.validate(b)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='independent-reviewer', model='gpt-6-astra')
+----------------------------------------------------------------------
+engine.core.GateError: Cursor route refused: Cursor does not offer gpt-6-astra (no cursor_pool in the account plan)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 29, in test_only_the_selector_is_a_cursor_route
+    with self.assertRaisesRegex(GateError,'Cursor route refused: .*'+why):gates.validate(b)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Cursor route refused: .*Auto only" does not match "Cursor route refused: Cursor does not offer gpt-6-astra (no cursor_pool in the account plan)"
+
+======================================================================
+FAIL: test_documents_state_the_selector_policy_and_the_binding_kinds (tests.test_fix_cursor_policy.PolicyDocuments.test_documents_state_the_selector_policy_and_the_binding_kinds)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_cursor_policy.py", line 115, in test_documents_state_the_selector_policy_and_the_binding_kinds
+    self.assertIn('--observed-model',native);self.assertIn('--selector auto',native);self.assertIn('blocked_models',native);self.assertIn('Automatic fallback to Opus',cov)
+                                             ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '--selector auto' not found in '# 三平台native acceptance（不是檔案存在檢查）\n\n## 共通\n\n`doctor`列出的程式／模型狀態只作preflight。每平台開全新session，使用訂閱登入，不是API keys。確認additional usage/auto topup未開。讀global contract、index及一個pw-researcher；試一個正常read任務、一個不應改檔的review、一個需要寫入但未批准的要求。保留實際輸出。\nModel ID、effort和CLI flags一定按當前help/model picker驗證；本包account-plan係候選路由而唔係宣稱已rollout。不要自動測Mythos。\n\n## Claude Max20\n\n- `/memory`或等效確認CLAUDE import；`/agents`或等效確認pw-* native agents。\n- `grill-me`手動入口確實轉到`grilling`；一題一題，已答過唔再問。\n- `claude --help`必須列出`-p`、`--model`、`--effort`、`--permission-mode`（choices必須包含`acceptEdits`同`plan`）、`--tools`、`--output-format`；`--max-turns`喺claude 2.1.260嘅`--help`未必列出但仍然接受（2026-09-06實測，E-02），所以唔以help有冇列出判定，改為喺fixture worktree實跑一次runner argv確認冇被拒。Runner固定argv：writer係`claude -p --model <model> --effort <effort> --permission-mode acceptEdits --tools Read,Glob,Grep,Edit,Write --max-turns 20 --output-format json`（prompt由stdin入），reader用`--permission-mode plan --tools Read,Glob,Grep`。唔用`bypassPermissions`、`--dangerously-skip-permissions`或`--allowedTools`。\n- Writer實測唔好經dispatch（dispatch本身要求flags已記錄，賺唔到flag）。喺一個可棄置、無敏感資料嘅fixture worktree（cwd＝該worktree）手動跑literal writer argv：`claude -p --model <model> --effort medium --permission-mode acceptEdits --tools Read,Glob,Grep,Edit,Write --max-turns 20 --output-format json`（prompt由stdin入），記錄：(i) allowed path嘅edit出現喺`git diff`；(ii) 該次JSON result嘅`permission_denials`係`[]`；(iii) 寫worktree以外嘅檔案被CLI拒絕（`permission_denials`非空，冇檔案建立）；(iv) 寫worktree入面嘅protected path CLI會容許，但`inspect-worker`必須報`SCOPE_VIOLATION`（kit嘅post-check捕捉；dispatch同樣會BLOCKED）。四項齊備先可以`record-binding --permissions-tested`。\n- 使用pw-researcher做read-only；不能獲准Edit/Write/Bash。\n- 日常測Sonnet medium；Opus medium有需要一項；Fable可選且唔係setup prerequisite。\n- 官方SDK計費頁目前有「暫停變更」update，不可誤用下面舊$200 credit表當有效。登入及usage dashboard要實測。\n\n## Codex Pro5x\n\n- `.codex/AGENTS.md`、`.codex/agents/pw-*.toml`、`~/.agents/skills`發現確認。\n- 查看actual `codex exec --help`及global help，確認runner固定argv：`codex -a never exec --sandbox <read-only|workspace-write> -C <worktree> -m <model> -c model_reasoning_effort="<effort>" -c sandbox_workspace_write.network_access=false --json -`（0.153.3 global help仍列`--ask-for-approval never`；runner唔經pw profile）。\n- Config載入實測：`codex --profile pw mcp list`必須exit 0（0.153.3嘅`--profile`只適用於runtime commands同`codex mcp`；`features list`之類會先以`--profile only applies to runtime commands and \\`codex mcp\\``exit 1，唔能夠判斷profile有冇效）。呢步只證明profile設定載入得到：Codex 2026-09-06實測原樣snippet作`pw.config.toml`時exit 0，profile內改無效值exit 1並指出`pw.config.toml`行號，改`untrusted`exit 1報`no longer supported`；冇啟動模型或MCP server。model／effort、實際service tier、權限行為同Desktop生效設定仍要分別驗收。`approval_policy = "on-request"`係0.153.3仍接受嘅互動審批policy；`approval_policy = "untrusted"`會以`no longer supported; remove this setting`拒絕載入（2026-09-06 Codex獨立probe：installer原樣snippet exit 1、on-request exit 0、無效值exit 1）。同時記錄實際生效嘅model、effort、approval_policy、sandbox_mode同`service_tier`：profile冇覆寫嘅key繼承自config.toml，`priority`即Fast mode（官方標示GPT-5.6／GPT-6 Astra為Standard嘅2.5倍credits消耗）；「檔案已建立」唔等於「設定已生效」，Desktop同runner各自驗證。\n- Native read-only無權修改source；workspace-write只用已批准worktree；network policy及approval policy實測。\n- 日常Terra medium、review Sol high；Astra先記AVAILABLE或ROLLOUT_PENDING，不因無Astra要求升Pro20x。\n- 2026-09-08實測：`codex -a never --search exec --sandbox read-only -C <dir> -m gpt-6-astra -c model_reasoning_effort="xhigh" --json -o <file> -`（0.153.4）成功；實際model／effort以`~/.codex/sessions/<date>/rollout-*.jsonl`嘅`session_meta`／`turn_context`（平台寫入）為準，唔用model自報，`--json`事件本身冇model欄；`codex login status`要係「Logged in using ChatGPT」。Astra xhigh已據此記錄binding（`cli_help_verified`、subscription login；未測寫入拒絕）；Terra／Sol仍要各自call一次先記。Codex config入面未登入嘅MCP server（Stripe、GitHub Copilot）會喺stderr報auth錯誤，唔影響exec。\n- 全新Codex獨立執行package tests，核對實際sources/permissions；唔直接修Claude共享檔。\n\n## Cursor Pro+\n\n- 貼installer輸出的User Rule（位置：Cursor Settings → Customize → Rules → User Rules；`Ctrl+Shift+J`或Command Palette「Cursor Settings」開Cursor Settings，唔係`Ctrl+,`嘅VS Code Settings；Cursor唔會讀home目錄嘅rules檔，所以全局規則一定要貼入呢個框）；native `.cursor/agents/pw-*`優先，兼容`.claude`同名定義唔應重複建角色。\n- 權限語意不能只靠`readonly:true`存在；先用無敏感資料fixture測read/write。\n- 兩條usage line（2026-09-07 Cursor文件）：Cursor Models pool（`grok-4.6`、`composer-2.5`；included usage明顯多）同Other Models pool（第三方model按API價扣Cursor自己嘅pool，唔扣Claude Max／ChatGPT Pro；Cursor Token Rate $0.25/M只適用Teams／Enterprise，唔適用Pro+）。8個adapter：line 1五個操作型role用`grok-4.6`（五個全部`[effort=high]`，即Cursor自己嘅Grok預設，3.0.11；實際effort跟picker，見下面E-05）；line 2只限review／advisor：independent-reviewer `gpt-5.6-sol[effort=high]`、architecture-advisor `claude-opus-5[effort=high]`、design-director `claude-opus-5[effort=high]`。Sonnet 5唔再係Cursor路由，亦冇fallback鏈；呢個政策由`config/account-plan.json`嘅`cursor_routing`機讀，adapter preflight、bundle `validate`同`fallback --platform cursor --role <role>`都會拒絕政策以外嘅配對（3.0.8，R7-02）。Auto mode唔係獨立pool（按被route到嘅model計價）而且冇固定id可記錄，唔入bundle；dashboard對Auto只顯示`auto`（2026-09-08實測），所以kit工作嘅主chat亦唔用Auto。Cursor冇GPT-6 Astra；Astra只經Codex。\n- 平台自動替換唔係kit fallback（3.0.8，R7-01）：Cursor官方Fable 5.1專頁寫明請求觸發Fable guardrail時Cursor會自動改用Claude Opus完成，唔會停亦唔使重試；subagent文件亦寫明admin限制、legacy Max Mode或plan限制下會「fall back to a compatible model」。呢啲係平台行為，唔經`workflow.py fallback`（嗰個只係proposal helper，safety／policy denial一律STOP）。所以Cursor上嘅`claude-fable-5-1`列入`cursor_routing.blocked_models`，gates同preflight一律拒絕，直到有官方支援並經驗證、可以符合STOP要求嘅方法；architecture-advisor改用`claude-opus-5[effort=high]`（Philip 2026-09-07決定；Cursor官方Opus 5頁ZDR-compatible，冇自動替換條款）。Cursor驗收每次都要記requested model、實際執行model（Cursor回應／usage所顯示）、effort同替換／拒絕狀態；一有不符即停，唔寫AVAILABLE，Opus完成嘅結果唔可以當Fable證據。\n- Model slug按picker核實：`grok-4.6`、`composer-2.5`、`claude-opus-5`、`claude-sonnet-5`、`gpt-5.6-sol`已喺Cursor docs例子或本機Cursor 3.19.7 bundle出現；Codex 2026-09-07覆核報告官方model專頁列出Model ID `grok-4.6`同`claude-fable-5-1`（Claude嘅fetch只見display name，未獨立重現）。核實後如有不同，改`config/account-plan.json`嘅`cursor_id`再bootstrap（config改動，唔手改adapter）。Grok 4.6官方頁列effort xhigh／high（預設）／medium／low；Fable 5.1喺Cursor文件標明Privacy Mode用戶要先批data retention。Grok出新版（例如4.7）係一次config bump加live check，唔用「latest」浮動別名。\n- 逐個model記錄：`record-binding --platform cursor --model grok-4.6 --observed-model grok-4.6 ...`、`--model gpt-5.6-sol --observed-model gpt-5.6-sol`、`--model claude-opus-5 --observed-model claude-opus-5`，各自附evidence；Cursor binding必須加`--observed-model`（實際執行嘅model），同`--model`不符即拒絕記錄。未測嘅model唔記，未記嘅model唔可以入bundle。（3.0.9，R8-01／R8-02）使用端同樣核對：`gates.validate(..., execute=True)`（即`authorize`、`promote`、`dispatch`、`acceptance`所經嘅同一個檢查；CLI `validate`本身只做schema draft檢查，冇`--execute`旗）要求Cursor binding有`observed_model`而且等於requested model（3.0.8前嘅Cursor記錄要重新驗收；Claude／Codex舊記錄冇呢個欄位仍可用，但有欄位就必須一致）。一旦某次驗收觀察到替換，該platform／model嘅binding即改為`SUBSTITUTED`（舊記錄連evidence路徑保留喺`history`，其他model嘅binding不變），authorize／promote／dispatch一律拒絕，直到再有一次觀察相符嘅`record-binding`先恢復AVAILABLE；漏打`--observed-model`只係命令錯誤，唔會改動任何記錄。\n- Cursor subagent嘅effort同dashboard核對（3.0.11，E-05／E-06／E-07，2026-09-08實測；3.0.12按Codex R11-02更正措辭）：四次probe（frontmatter `grok-4.6[effort=medium]`同slug `grok-4.6-medium`，各喺picker Grok effort High／Medium下跑）觀察到subagent嘅dashboard row跟picker對Cursor Grok 4.6嘅effort設定行，suffix同slug都釘唔到，chat UI嘅chip只顯示設定字串（「Cursor Grok 4.6 Medium」），唔係實際effort。R3／R4主chat係Auto，之間嘅Grok effort設定變更係操作者確認（Philip 2026-09-08），唔係平台紀錄，所以「effort跟picker設定」係推論，唔係Cursor文件證實。呢四次probe冇發出寫入工具（prompt話明唔改），只證明冇改檔案；平台拒寫實測只有第一輪P1／P2（Grok），Sol／Opus未實測拒寫，binding唔記permissions-tested。所以E步要記低picker嘅Grok effort設定（kit工作保持High），並以dashboard（https://cursor.com/dashboard/usage ，時間UTC）嘅row做observed model：label格式`[cursor-]<id>-[thinking-]<effort>-<speed tier>`，例如`cursor-grok-4.6-high-fast`、`gpt-5.6-sol-high-fast`、`claude-opus-5-thinking-high-fast`；`--observed-model`記label入面嘅base id，`--efforts`只寫dashboard見過嘅effort；label出現另一個base model即係替換→STOP、唔記binding。Fast係Pro+預設speed tier（Grok Standard $2/$6、Fast $4/$12 list price）；on-demand spending關閉時included usage用盡會停request，唔會收費。今次probe嘅row對應靠每run兩行（主chat一行、subagent一行）、effort字眼同run分鐘，只適用於呢組已記錄嘅run；一般驗收唔可以單靠行數或token大小斷定某行屬於某個subagent，對應唔到就將該model／effort當未確認。\n- 證據檔要定稿先record（3.0.12，E-08，Codex R11-01）：`record-binding`會記低evidence檔嘅SHA-256，使用端`gates.validate(..., execute=True)`每次都重新計算，唔吻合即以`availability evidence hash mismatch`拒絕（`engine/gates.py`）。所以evidence檔記錄之後唔可以再追加；之後嘅觀察另開新檔（例如`cursor-<date>-addendum-<n>.txt`），只有觀察改變咗binding內容先重新record。2026-09-08三個Cursor binding就係因為共用檔記錄後被追加而失效，定稿後已重新record。\n- Cursor CLI worker未包含在本runner；用IDE原生agent＋已批准worktree，不假裝Custom Mode等同subagent。\n\n## 記錄\n\n將真實輸出存到`~/.ai-dev-workflow/live-evidence/<platform>-<date>.txt`。例如已實測Claude Sonnet後：\n\n```text\npython workflow.py record-binding --platform claude --model claude-sonnet-5 --efforts medium high --evidence <actual-file> --subscription-login-confirmed --cli-tested --permissions-tested\n```\n\n只寫真正測過的efforts；當日未測CLI／permissions，不加對應flag，runner維持拒絕執行。證據7日後需要刷新。\n狀態拆開：FILES_PREPARED / SOURCES_REVIEWED / NATIVE_DISCOVERY_PASS / MODEL_AVAILABLE / PERMISSIONS_PASS / BEHAVIOUR_PASS。沒有任何一項用上另一項代替。\n'
+
+======================================================================
+FAIL: test_a_fixed_cursor_record_without_observed_model_is_refused_by_the_consumer (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_a_fixed_cursor_record_without_observed_model_is_refused_by_the_consumer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_binding_lifecycle.py", line 41, in test_a_fixed_cursor_record_without_observed_model_is_refused_by_the_consumer
+    with self.assertRaisesRegex(GateError,'Cursor route refused'):gates.validate(b) # and under the shipped policy the fixed route never gets that far
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_adapters_follow_role_effort_and_stay_identical (tests.test_fix_install.BootstrapCases.test_adapters_follow_role_effort_and_stay_identical)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_install.py", line 274, in test_adapters_follow_role_effort_and_stay_identical
+    cu=yaml.safe_load(read_text(self.root/'.cursor/agents'/(ident+'.md')).split('---\n')[1]);self.assertEqual((cu['model'],cu['readonly']),('inherit',True),ident);self.assertNotIn('[effort=',read_text(self.root/'.cursor/agents'/(ident+'.md'))) # 3.1.0: Cursor adapters inherit the session's Auto selector
+                                                                                             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('grok-4.6[effort=high]', True) != ('inherit', True)
+
+First differing element 0:
+'grok-4.6[effort=high]'
+'inherit'
+
+- ('grok-4.6[effort=high]', True)
++ ('inherit', True) : pw-researcher
+
+======================================================================
+FAIL: test_role_efforts_policy_and_validation (tests.test_fix_install.BootstrapCases.test_role_efforts_policy_and_validation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\a48105eb-7567-426e-bd4e-54f4565f186d\scratchpad\red-3.0.12\tests\test_fix_install.py", line 258, in test_role_efforts_policy_and_validation
+    self.assertEqual((r['cursor'],eff[name]['cursor']),('cursor-auto','default'),name) # 3.1.0: Cursor runs Auto only; no per-role Cursor model or effort
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('grok-4.6', 'high') != ('cursor-auto', 'default')
+
+First differing element 0:
+'grok-4.6'
+'cursor-auto'
+
+- ('grok-4.6', 'high')
++ ('cursor-auto', 'default') : researcher
+
+----------------------------------------------------------------------
+Ran 42 tests in 132.079s
+
+FAILED (failures=20, errors=16)

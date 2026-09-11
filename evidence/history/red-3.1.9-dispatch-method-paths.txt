@@ -1,0 +1,41 @@
+EEEE
+======================================================================
+ERROR: test_path_follows_the_worker_platform_discovery_root (tests.test_fix_dispatch_method_paths.MethodInputs.test_path_follows_the_worker_platform_discovery_root)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_dispatch_method_paths.py", line 24, in test_path_follows_the_worker_platform_discovery_root
+    self.assertEqual([m['path'] for m in workers.method_inputs(b, a, self.home)], [str(self.home / '.claude/skills/capability-router/SKILL.md')])
+                                         ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'engine.workers' has no attribute 'method_inputs'
+
+======================================================================
+ERROR: test_preview_names_each_active_global_skill_by_openable_path (tests.test_fix_dispatch_method_paths.MethodInputs.test_preview_names_each_active_global_skill_by_openable_path)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_dispatch_method_paths.py", line 16, in test_preview_names_each_active_global_skill_by_openable_path
+    with mock.patch.dict(os.environ, SCRUB): p = workers.dispatch(self.repo, b, r, v, 'one', home=self.home)
+                                                 ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dispatch() got an unexpected keyword argument 'home'
+
+======================================================================
+ERROR: test_project_selections_are_not_listed_as_method_inputs (tests.test_fix_dispatch_method_paths.MethodInputs.test_project_selections_are_not_listed_as_method_inputs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_dispatch_method_paths.py", line 30, in test_project_selections_are_not_listed_as_method_inputs
+    ids = [m['id'] for m in workers.method_inputs(b, a, self.home)]
+                            ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'engine.workers' has no attribute 'method_inputs'
+
+======================================================================
+ERROR: test_prompt_carries_the_path_and_keeps_projected_paths_relative (tests.test_fix_dispatch_method_paths.MethodInputs.test_prompt_carries_the_path_and_keeps_projected_paths_relative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_dispatch_method_paths.py", line 37, in test_prompt_carries_the_path_and_keeps_projected_paths_relative
+    prompt = workers.worker_prompt(b, a, projected, workers.method_inputs(b, a, self.home))
+             ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'engine.workers' has no attribute 'worker_prompt'
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.916s
+
+FAILED (errors=4)

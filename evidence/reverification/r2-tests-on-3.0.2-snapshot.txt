@@ -1,0 +1,74 @@
+Red evidence for 3.0.3: the R2-01/R2-02 regression tests (tests/test_fix_rereview.py classes R201PycacheBypass, R202AtomicSync) executed against
+an UNMODIFIED copy of the 3.0.2 engine (source: Codex review snapshot workflow-review-3.0.2/snapshot, PACKAGE-MANIFEST version 3.0.2),
+with only the new test module copied in. Expected: the bypass test and both atomic-sync tests fail on 3.0.2; the same tests pass on 3.0.3.
+interpreter: C:/Users/phili/.ai-dev-workflow/venv/Scripts/python.exe
+----
+test_deployed_skill_set_equals_attested_skill_set (tests.test_fix_rereview.R201PycacheBypass.test_deployed_skill_set_equals_attested_skill_set) ... ok
+test_engine_bytecode_cache_is_never_a_kit_file (tests.test_fix_rereview.R201PycacheBypass.test_engine_bytecode_cache_is_never_a_kit_file) ... ok
+test_pycache_subdirectory_under_a_skill_cannot_bypass_attestation (tests.test_fix_rereview.R201PycacheBypass.test_pycache_subdirectory_under_a_skill_cannot_bypass_attestation) ... FAIL
+test_activate_core_refuses_before_deleting_anything (tests.test_fix_rereview.R202AtomicSync.test_activate_core_refuses_before_deleting_anything) ... FAIL
+test_copy_skill_refuses_before_deleting_anything (tests.test_fix_rereview.R202AtomicSync.test_copy_skill_refuses_before_deleting_anything) ... FAIL
+test_promote_refuses_before_touching_previous_projection (tests.test_fix_rereview.R202AtomicSync.test_promote_refuses_before_touching_previous_projection) ... ok
+
+======================================================================
+FAIL: test_pycache_subdirectory_under_a_skill_cannot_bypass_attestation (tests.test_fix_rereview.R201PycacheBypass.test_pycache_subdirectory_under_a_skill_cannot_bypass_attestation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit302-red\tests\test_fix_rereview.py", line 197, in test_pycache_subdirectory_under_a_skill_cannot_bypass_attestation
+    self.assertEqual(verify_package(self.pkg)['status'],'PACKAGE_BYTES_VERIFIED');self.assertIn('skills/capability-router/__pycache__/unlisted-reference.md',install.kit_files())
+                                                                                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'skills/capability-router/__pycache__/unlisted-reference.md' not found in ['engine/__init__.py', 'engine/catalogue.py', 'engine/core.py', 'engine/gates.py', 'engine/install.py', 'engine/media.py', 'engine/profiles.py', 'engine/workers.py', 'config/account-plan.json', 'config/registry.json', 'config/roles.json', 'templates/CLAUDE-ADDENDUM.md', 'templates/CURSOR-USER-RULE.txt', 'templates/GLOBAL-AGENTS.md', 'templates/PROJECT-AGENTS.md', 'skills/capability-router/SKILL.md', 'skills/cross-platform-handoff/SKILL.md', 'skills/evidence-ledger/SKILL.md', 'skills/external-code-worker/SKILL.md', 'skills/project-kickoff/SKILL.md', 'skills/release-gate/SKILL.md', 'skills/social-visual-production/SKILL.md', 'skills/zh-hk-copy-craft/SKILL.md', 'tests/__init__.py', 'tests/test_additional.py', 'tests/test_browser.py', 'tests/test_control.py', 'tests/test_encoding.py', 'tests/test_fix_catalogue_gates.py', 'tests/test_fix_install.py', 'tests/test_fix_rereview.py', 'tests/test_fix_workers.py', 'tests/test_release_and_workers.py', 'examples/copy/after-invalid.txt', 'examples/copy/after-valid.txt', 'examples/copy/before.txt', 'examples/copy/contract.json', 'examples/media/claims.json', 'examples/media/fixture-approval.txt', 'examples/media/manifest.json', 'examples/media/rendered/demo.png', 'examples/media/rendered/RESULTS.json', 'examples/media/rights.json', 'examples/media/slide.html', 'examples/README.md', 'workflow.py']
+
+======================================================================
+FAIL: test_activate_core_refuses_before_deleting_anything (tests.test_fix_rereview.R202AtomicSync.test_activate_core_refuses_before_deleting_anything)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit302-red\tests\test_fix_rereview.py", line 234, in test_activate_core_refuses_before_deleting_anything
+    self.assertEqual((files_of(claude),files_of(mirror)),before);self.assertEqual((self.state/'managed.json').read_bytes(),journal);self.assertEqual((self.state/'activated-core.json').read_bytes(),activated)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ([('S[76 chars]), ('z-user-notes.md', 'fcbc800db3f1867000b852[210 chars]1')]) != ([('S[76 chars]), ('obsolete.md', '0006923e2d6a5430150805314c[295 chars]1')])
+
+First differing element 0:
+[('SK[75 chars]), ('z-user-notes.md', 'fcbc800db3f1867000b852[40 chars]da')]
+[('SK[75 chars]), ('obsolete.md', '0006923e2d6a5430150805314c[125 chars]da')]
+
+  ([('SKILL.md',
+     'e056ae7c6739b7f0e54a731a9e0594c353ea9c4ad994cfb27711b4f424f85267'),
++   ('obsolete.md',
++    '0006923e2d6a5430150805314c7716d5171e72378e470e431fa45d465c0ab681'),
+    ('z-user-notes.md',
+     'fcbc800db3f1867000b852f1ce0044b8f1584f76ade1ed6e65189824f95c3cda')],
+   [('SKILL.md',
+     'e056ae7c6739b7f0e54a731a9e0594c353ea9c4ad994cfb27711b4f424f85267'),
+    ('obsolete.md',
+     '0006923e2d6a5430150805314c7716d5171e72378e470e431fa45d465c0ab681')])
+
+======================================================================
+FAIL: test_copy_skill_refuses_before_deleting_anything (tests.test_fix_rereview.R202AtomicSync.test_copy_skill_refuses_before_deleting_anything)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\AppData\Local\Temp\claude\C--Users-phili-OneDrive-Documents-GitHub-ai-setup2\9e0dec2b-600a-45c5-b54f-1901096aa018\scratchpad\kit302-red\tests\test_fix_rereview.py", line 223, in test_copy_skill_refuses_before_deleting_anything
+    self.assertEqual((files_of(dest),files_of(mirror)),before);self.assertEqual(m.path.read_bytes(),journal);self.assertEqual(install.Managed(self.root/'repo/.ai/local').data,m.data)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ([('S[76 chars]), ('z-user-notes.md', 'fcbc800db3f1867000b852[210 chars]e')]) != ([('S[76 chars]), ('obsolete.md', '01d09d19c2139a46aebfb57778[295 chars]e')])
+
+First differing element 0:
+[('SK[75 chars]), ('z-user-notes.md', 'fcbc800db3f1867000b852[40 chars]da')]
+[('SK[75 chars]), ('obsolete.md', '01d09d19c2139a46aebfb57778[125 chars]da')]
+
+  ([('SKILL.md',
+     'c51287b5b646a81971603e0286aec1c80600e062f3a202f4b6b58e3aaa7ea623'),
++   ('obsolete.md',
++    '01d09d19c2139a46aebfb577780d123d7396e97201bc7ead210a2ebff8239dee'),
+    ('z-user-notes.md',
+     'fcbc800db3f1867000b852f1ce0044b8f1584f76ade1ed6e65189824f95c3cda')],
+   [('SKILL.md',
+     'c51287b5b646a81971603e0286aec1c80600e062f3a202f4b6b58e3aaa7ea623'),
+    ('obsolete.md',
+     '01d09d19c2139a46aebfb577780d123d7396e97201bc7ead210a2ebff8239dee')])
+
+----------------------------------------------------------------------
+Ran 6 tests in 22.750s
+
+FAILED (failures=3)
+exit=1

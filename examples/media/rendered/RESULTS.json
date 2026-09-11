@@ -1,0 +1,22 @@
+{
+  "status": "EXPORTED_MECHANICAL_CHECKS_PASS",
+  "manifest_hash": "53a3dcf72b5ff511fcf9391fbfea6d89cc854023eae33276c7f95f2a85d279da",
+  "created_at": "2026-09-05T03:41:31.131279+00:00",
+  "assets": [
+    {
+      "id": "demo",
+      "file": "demo.png",
+      "sha256": "ca195ae01e6c56fba0b583e0ef64135e685a3fcbac3044d0ead14fe6bf8ce66d",
+      "width": 1080,
+      "height": 1350,
+      "audit": {
+        "errors": [],
+        "width": 1080,
+        "height": 1350,
+        "text": "PHILIP / WORKFLOW QA\n\nSource.\nScope.\nEvidence.\n\nExact-size output.\nNested-text checks.\nClaims and asset inventory.\n\nFixture only · Not a client advertisement\n\n1080 × 1350 / 4:5"
+      }
+    }
+  ],
+  "human_visual_review": "required before publishing; source approval is not screenshot approval",
+  "rights_claims": "human reviewed inventory, mechanical checks run"
+}
