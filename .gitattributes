@@ -1,2 +1,3 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Byte-exact repository: the kit attests every file by SHA-256 (SHA256SUMS / PACKAGE-MANIFEST.json), so Git must never rewrite line endings.
+# write_package_manifest omits this file from the manifest by design.
+* -text
