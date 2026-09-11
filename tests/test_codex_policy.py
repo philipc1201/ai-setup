@@ -8,7 +8,7 @@ from tests.test_control import bundle
 
 def reader(role, model, work_class=None):
     with mock.patch('tests.test_control.head', return_value='a'*40): b=bundle(Path.cwd())
-    b['agents']=[{'id':'reader','role':role,'platform':'codex','permission':'read-only','model':model,'effort':'medium'}]
+    b['agents']=[{'id':'reader','role':role,'platform':'codex','permission':'read-only','model':model,'effort':'high'}]
     if work_class is not None:b['agents'][0]['work_class']=work_class
     return b
 
@@ -57,7 +57,7 @@ class CodexPolicy(unittest.TestCase):
             b=reader('integration-owner','gpt-6-astra');b['mode']='cross-platform-triad'
             b['agents'][0].update(platform='cursor',model='cursor-auto',effort='default',permission='primary-writer')
             self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT')
-        b=reader('control-tower','gpt-6-astra');b['agents'].append({'id':'second','role':'independent-reviewer','platform':'claude','permission':'read-only','model':'claude-fable-5-1','effort':'medium'})
+        b=reader('control-tower','gpt-6-astra');b['agents'].append({'id':'second','role':'independent-reviewer','platform':'claude','permission':'read-only','model':'claude-fable-5-1','effort':'high'})
         with self.assertRaisesRegex(GateError,'more than one frontier'):gates.validate(b)
     def test_native_child_override_uses_the_policy_model(self):
         import tomllib

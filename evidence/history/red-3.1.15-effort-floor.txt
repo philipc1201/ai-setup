@@ -1,0 +1,50 @@
+FFEFE
+======================================================================
+ERROR: test_floor_function_orders_efforts_and_exempts_the_auto_selector (tests.test_fix_effort_floor.EffortFloor.test_floor_function_orders_efforts_and_exempts_the_auto_selector)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_effort_floor.py", line 22, in test_floor_function_orders_efforts_and_exempts_the_auto_selector
+    self.assertIsNone(gates.effort_floor_error('gpt-6-astra', 'high'))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'engine.gates' has no attribute 'effort_floor_error'
+
+======================================================================
+ERROR: test_static_config_has_no_fixed_route_below_high (tests.test_fix_effort_floor.EffortFloor.test_static_config_has_no_fixed_route_below_high)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_effort_floor.py", line 41, in test_static_config_has_no_fixed_route_below_high
+    models = plan()['models']; order = gates.EFFORT_ORDER
+                                       ^^^^^^^^^^^^^^^^^^
+AttributeError: module 'engine.gates' has no attribute 'EFFORT_ORDER'
+
+======================================================================
+FAIL: test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto (tests.test_fix_effort_floor.EffortFloor.test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_effort_floor.py", line 31, in test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto
+    with self.assertRaisesRegex(GateError, 'below the effort floor'):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_fallback_alternatives_must_also_clear_the_floor (tests.test_fix_effort_floor.EffortFloor.test_fallback_alternatives_must_also_clear_the_floor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_effort_floor.py", line 37, in test_fallback_alternatives_must_also_clear_the_floor
+    with self.assertRaisesRegex(GateError, 'below the effort floor'):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_role_efforts_preflight_refuses_a_medium_role (tests.test_fix_effort_floor.EffortFloor.test_role_efforts_preflight_refuses_a_medium_role)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_effort_floor.py", line 54, in test_role_efforts_preflight_refuses_a_medium_role
+    with mock.patch('engine.install.roles', return_value=bad), self.assertRaisesRegex(GateError, 'below the effort floor'):
+                                                               ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GateError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.054s
+
+FAILED (failures=3, errors=2)

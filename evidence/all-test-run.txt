@@ -119,6 +119,8 @@ test_cursor_facing_templates_repeat_both_rules (tests.test_fix_contract_sync.Con
 test_dispatch_must_name_approved_skills_by_path_and_role (tests.test_fix_contract_sync.ContractCarriesPilotRules.test_dispatch_must_name_approved_skills_by_path_and_role) ... ok
 test_handoff_skill_carries_the_same_rule_and_names_no_fixed_reviewer (tests.test_fix_contract_sync.ContractCarriesPilotRules.test_handoff_skill_carries_the_same_rule_and_names_no_fixed_reviewer)
 Handoffs are written by following this skill, so the rule must live here too (Codex 3.1.7 review, finding 4). ... ok
+test_opening_is_an_approach_conversation_not_a_size_judgement (tests.test_fix_contract_sync.ContractCarriesPilotRules.test_opening_is_an_approach_conversation_not_a_size_judgement)
+3.1.14 (Philip): every project, every new phase and any task with more than one reasonable approach opens with options + ... ok
 test_visual_claims_require_an_actual_rendered_view (tests.test_fix_contract_sync.ContractCarriesPilotRules.test_visual_claims_require_an_actual_rendered_view) ... ok
 test_auto_binding_needs_a_selector_probe_and_no_fixed_backend (tests.test_fix_cursor_policy.AutoSelectorBinding.test_auto_binding_needs_a_selector_probe_and_no_fixed_backend) ... ok
 test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record (tests.test_fix_cursor_policy.AutoSelectorBinding.test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record) ... ok
@@ -143,6 +145,11 @@ test_path_follows_the_worker_platform_discovery_root (tests.test_fix_dispatch_me
 test_preview_names_each_active_global_skill_by_openable_path (tests.test_fix_dispatch_method_paths.MethodInputs.test_preview_names_each_active_global_skill_by_openable_path) ... ok
 test_project_selections_are_not_listed_as_method_inputs (tests.test_fix_dispatch_method_paths.MethodInputs.test_project_selections_are_not_listed_as_method_inputs) ... ok
 test_prompt_carries_the_path_and_keeps_projected_paths_relative (tests.test_fix_dispatch_method_paths.MethodInputs.test_prompt_carries_the_path_and_keeps_projected_paths_relative) ... ok
+test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto (tests.test_fix_effort_floor.EffortFloor.test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto) ... ok
+test_fallback_alternatives_must_also_clear_the_floor (tests.test_fix_effort_floor.EffortFloor.test_fallback_alternatives_must_also_clear_the_floor) ... ok
+test_floor_function_orders_efforts_and_exempts_the_auto_selector (tests.test_fix_effort_floor.EffortFloor.test_floor_function_orders_efforts_and_exempts_the_auto_selector) ... ok
+test_role_efforts_preflight_refuses_a_medium_role (tests.test_fix_effort_floor.EffortFloor.test_role_efforts_preflight_refuses_a_medium_role) ... ok
+test_static_config_has_no_fixed_route_below_high (tests.test_fix_effort_floor.EffortFloor.test_static_config_has_no_fixed_route_below_high) ... ok
 test_adapters_follow_role_effort_and_stay_identical (tests.test_fix_install.BootstrapCases.test_adapters_follow_role_effort_and_stay_identical) ... ok
 test_custom_catalog_drift_blocks_pending_writes (tests.test_fix_install.BootstrapCases.test_custom_catalog_drift_blocks_pending_writes) ... ok
 test_deployed_kit_verifiable_and_records_interpreter (tests.test_fix_install.BootstrapCases.test_deployed_kit_verifiable_and_records_interpreter) ... ok
@@ -299,7 +306,7 @@ test_policy_forbids_no_sandbox (tests.test_release_and_workers.WorkerTools.test_
 test_timeout (tests.test_release_and_workers.WorkerTools.test_timeout) ... ok
 
 ----------------------------------------------------------------------
-Ran 295 tests in 582.501s
+Ran 301 tests in 462.648s
 
 OK (skipped=1)
 EXIT=0

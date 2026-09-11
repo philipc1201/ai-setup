@@ -1,0 +1,318 @@
+# 3.1.15 focused run before the full suite
+# 2026-09-11T07:25:46Z
+test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto (tests.test_fix_effort_floor.EffortFloor.test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto) ... ERROR
+test_fallback_alternatives_must_also_clear_the_floor (tests.test_fix_effort_floor.EffortFloor.test_fallback_alternatives_must_also_clear_the_floor) ... ok
+test_floor_function_orders_efforts_and_exempts_the_auto_selector (tests.test_fix_effort_floor.EffortFloor.test_floor_function_orders_efforts_and_exempts_the_auto_selector) ... ok
+test_role_efforts_preflight_refuses_a_medium_role (tests.test_fix_effort_floor.EffortFloor.test_role_efforts_preflight_refuses_a_medium_role) ... ok
+test_static_config_has_no_fixed_route_below_high (tests.test_fix_effort_floor.EffortFloor.test_static_config_has_no_fixed_route_below_high) ... ok
+test_api_billing (tests.test_control.GateCases.test_api_billing) ... ok
+test_approval_receipt (tests.test_control.GateCases.test_approval_receipt) ... ok
+test_astra_none (tests.test_control.GateCases.test_astra_none) ... ok
+test_changed_after_approval (tests.test_control.GateCases.test_changed_after_approval) ... ok
+test_duplicate_primary (tests.test_control.GateCases.test_duplicate_primary) ... ok
+test_execution_duplicate (tests.test_control.GateCases.test_execution_duplicate) ... ok
+test_false_approval_not_execution (tests.test_control.GateCases.test_false_approval_not_execution) ... ok
+test_head_changed (tests.test_control.GateCases.test_head_changed) ... ok
+test_incomplete (tests.test_control.GateCases.test_incomplete) ... ok
+test_missing_data_consent (tests.test_control.GateCases.test_missing_data_consent) ... ok
+test_missing_evidence (tests.test_control.GateCases.test_missing_evidence) ... ok
+test_missing_permissions (tests.test_control.GateCases.test_missing_permissions) ... ok
+test_notes_deny_name_not_selection (tests.test_control.GateCases.test_notes_deny_name_not_selection) ... ok
+test_policy_fallback_stop (tests.test_control.GateCases.test_policy_fallback_stop) ... ok
+test_prepare_and_diff_real_git (tests.test_control.GateCases.test_prepare_and_diff_real_git) ... ok
+test_primary_worktree (tests.test_control.GateCases.test_primary_worktree) ... ok
+test_protected_scope (tests.test_control.GateCases.test_protected_scope) ... ok
+test_rate_fallback_only_proposal (tests.test_control.GateCases.test_rate_fallback_only_proposal) ... ok
+test_research_duplicate (tests.test_control.GateCases.test_research_duplicate) ... ok
+test_restricted_data (tests.test_control.GateCases.test_restricted_data) ... ok
+test_reviewer_writer (tests.test_control.GateCases.test_reviewer_writer) ... ok
+test_scope_overlap (tests.test_control.GateCases.test_scope_overlap) ... ok
+test_sequential_motion (tests.test_control.GateCases.test_sequential_motion) ... ok
+test_two_engines_different_surface (tests.test_control.GateCases.test_two_engines_different_surface) ... ok
+test_two_engines_same_surface (tests.test_control.GateCases.test_two_engines_same_surface) ... ok
+test_unapproved_data_surface (tests.test_control.GateCases.test_unapproved_data_surface) ... ok
+test_unknown_model (tests.test_control.GateCases.test_unknown_model) ... ok
+test_unknown_role (tests.test_control.GateCases.test_unknown_role) ... ok
+test_unknown_skill (tests.test_control.GateCases.test_unknown_skill) ... ok
+test_untrusted_execute (tests.test_control.GateCases.test_untrusted_execute) ... ok
+test_valid (tests.test_control.GateCases.test_valid) ... ok
+test_worktree_duplicate (tests.test_control.GateCases.test_worktree_duplicate) ... ok
+test_wrapper_dependency (tests.test_control.GateCases.test_wrapper_dependency) ... ok
+test_wrapper_pair_passes (tests.test_control.GateCases.test_wrapper_pair_passes) ... ok
+test_wrong_provider (tests.test_control.GateCases.test_wrong_provider) ... ok
+test_apply_global_first_and_idempotent (tests.test_control.InstallCases.test_apply_global_first_and_idempotent) ... ok
+test_catalog_index_exposes_dormant_meta (tests.test_control.InstallCases.test_catalog_index_exposes_dormant_meta) ... ok
+test_core_not_activated_without_sources (tests.test_control.InstallCases.test_core_not_activated_without_sources) ... ok
+test_demote_old_active_phase (tests.test_control.InstallCases.test_demote_old_active_phase) ... ok
+test_fetched_name_uses_frontmatter_not_folder (tests.test_control.InstallCases.test_fetched_name_uses_frontmatter_not_folder) ... ok
+test_init_once (tests.test_control.InstallCases.test_init_once) ... ok
+test_preview_no_writes (tests.test_control.InstallCases.test_preview_no_writes) ... ok
+test_rollback_preserves_user_edit (tests.test_control.InstallCases.test_rollback_preserves_user_edit) ... ok
+test_source_commit_mismatch (tests.test_control.InstallCases.test_source_commit_mismatch) ... ok
+test_unmanaged_no_overwrite (tests.test_control.InstallCases.test_unmanaged_no_overwrite) ... ok
+test_user_changes_not_overwritten (tests.test_control.InstallCases.test_user_changes_not_overwritten) ... ok
+test_adapter_preflight_rejects_stale_model_override (tests.test_codex_policy.CodexPolicy.test_adapter_preflight_rejects_stale_model_override) ... ok
+test_cross_directions_use_separate_phase_bundles (tests.test_codex_policy.CodexPolicy.test_cross_directions_use_separate_phase_bundles) ... ok
+test_explicit_high_level_work_is_not_relabelled_ordinary (tests.test_codex_policy.CodexPolicy.test_explicit_high_level_work_is_not_relabelled_ordinary) ... ok
+test_judgement_role_cannot_downgrade (tests.test_codex_policy.CodexPolicy.test_judgement_role_cannot_downgrade) ... ok
+test_native_child_override_uses_the_policy_model (tests.test_codex_policy.CodexPolicy.test_native_child_override_uses_the_policy_model) ... ok
+test_permission_denial_never_changes_provider (tests.test_codex_policy.CodexPolicy.test_permission_denial_never_changes_provider) ... ok
+test_primary_and_profile_load_the_same_high_level_model (tests.test_codex_policy.CodexPolicy.test_primary_and_profile_load_the_same_high_level_model) ... ok
+test_sol_is_refused_by_bundle_and_fallback (tests.test_codex_policy.CodexPolicy.test_sol_is_refused_by_bundle_and_fallback) ... ok
+test_unknown_fallback_role_cannot_hide_high_level_work (tests.test_codex_policy.CodexPolicy.test_unknown_fallback_role_cannot_hide_high_level_work) ... ok
+test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends (tests.test_fix_cursor_routing.CursorAuto.test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends) ... FAIL
+test_cursor_adapters_inherit_and_stay_readonly (tests.test_fix_cursor_routing.CursorAuto.test_cursor_adapters_inherit_and_stay_readonly) ... ok
+test_documents_state_auto_only_and_keep_the_evidence_rules (tests.test_fix_cursor_routing.CursorAuto.test_documents_state_auto_only_and_keep_the_evidence_rules) ... ok
+test_draft_for_a_cursor_project_starts_on_the_selector (tests.test_fix_cursor_routing.CursorAuto.test_draft_for_a_cursor_project_starts_on_the_selector) ... ok
+test_every_role_points_at_the_auto_selector (tests.test_fix_cursor_routing.CursorAuto.test_every_role_points_at_the_auto_selector) ... ok
+test_preflight_refuses_fixed_cursor_routes_before_any_write (tests.test_fix_cursor_routing.CursorAuto.test_preflight_refuses_fixed_cursor_routes_before_any_write) ... ok
+test_route_strategy_names_the_selector_and_drops_the_lines (tests.test_fix_cursor_routing.CursorAuto.test_route_strategy_names_the_selector_and_drops_the_lines) ... ok
+test_auto_binding_needs_a_selector_probe_and_no_fixed_backend (tests.test_fix_cursor_policy.AutoSelectorBinding.test_auto_binding_needs_a_selector_probe_and_no_fixed_backend) ... ok
+test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record (tests.test_fix_cursor_policy.AutoSelectorBinding.test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record) ... ok
+test_fixed_routes_keep_the_observed_model_rule (tests.test_fix_cursor_policy.AutoSelectorBinding.test_fixed_routes_keep_the_observed_model_rule) ... ok
+test_selector_flag_is_refused_on_fixed_routes (tests.test_fix_cursor_policy.AutoSelectorBinding.test_selector_flag_is_refused_on_fixed_routes) ... ok
+test_adapter_preflight_applies_the_same_policy (tests.test_fix_cursor_policy.CursorPolicyGate.test_adapter_preflight_applies_the_same_policy) ... ok
+test_claude_and_codex_routes_are_untouched (tests.test_fix_cursor_policy.CursorPolicyGate.test_claude_and_codex_routes_are_untouched) ... ok
+test_fallback_proposals_follow_the_platform_policy (tests.test_fix_cursor_policy.CursorPolicyGate.test_fallback_proposals_follow_the_platform_policy) ... FAIL
+test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) ... 
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='researcher', model='claude-sonnet-5') ... FAIL
+  test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='skill-curator', model='composer-2.5') ... FAIL
+test_policy_block_must_exist_and_be_the_selector (tests.test_fix_cursor_policy.CursorPolicyGate.test_policy_block_must_exist_and_be_the_selector) ... ok
+test_documents_state_the_selector_policy_and_the_binding_kinds (tests.test_fix_cursor_policy.PolicyDocuments.test_documents_state_the_selector_policy_and_the_binding_kinds) ... ok
+test_adapters_follow_role_effort_and_stay_identical (tests.test_fix_install.BootstrapCases.test_adapters_follow_role_effort_and_stay_identical) ... ok
+test_custom_catalog_drift_blocks_pending_writes (tests.test_fix_install.BootstrapCases.test_custom_catalog_drift_blocks_pending_writes) ... ok
+test_deployed_kit_verifiable_and_records_interpreter (tests.test_fix_install.BootstrapCases.test_deployed_kit_verifiable_and_records_interpreter) ... ok
+test_discovery_link_classification (tests.test_fix_install.BootstrapCases.test_discovery_link_classification) ... ok
+test_doctor_reports_malformed_kit_checksums_without_crash (tests.test_fix_install.BootstrapCases.test_doctor_reports_malformed_kit_checksums_without_crash) ... ok
+test_foreign_file_in_codex_mirror_blocks (tests.test_fix_install.BootstrapCases.test_foreign_file_in_codex_mirror_blocks) ... ok
+test_global_contract_names_recorded_interpreter (tests.test_fix_install.BootstrapCases.test_global_contract_names_recorded_interpreter) ... ok
+test_linked_parent_blocks_before_any_write (tests.test_fix_install.BootstrapCases.test_linked_parent_blocks_before_any_write) ... ok
+test_managed_status_classifier (tests.test_fix_install.BootstrapCases.test_managed_status_classifier) ... ok
+test_post_install_preview_empty_and_plan_complete (tests.test_fix_install.BootstrapCases.test_post_install_preview_empty_and_plan_complete) ... ok
+test_preview_full_plan_then_unmanaged_conflict_flow (tests.test_fix_install.BootstrapCases.test_preview_full_plan_then_unmanaged_conflict_flow) ... ok
+test_role_efforts_policy_and_validation (tests.test_fix_install.BootstrapCases.test_role_efforts_policy_and_validation) ... ok
+test_source_tree_without_checksums_writes_nothing (tests.test_fix_install.BootstrapCases.test_source_tree_without_checksums_writes_nothing) ... ok
+test_unlisted_copied_file_named_and_never_deployed (tests.test_fix_install.BootstrapCases.test_unlisted_copied_file_named_and_never_deployed) ... ok
+test_upgrade_over_300_shaped_state (tests.test_fix_install.BootstrapCases.test_upgrade_over_300_shaped_state) ... FAIL
+test_user_modified_adapter_refused_and_retained (tests.test_fix_install.BootstrapCases.test_user_modified_adapter_refused_and_retained) ... ok
+test_cli_draft_mirrors_setup_and_accepts_mode (tests.test_fix_install.DraftCases.test_cli_draft_mirrors_setup_and_accepts_mode) ... ok
+test_cli_draft_non_ascii_ignored_destination_legacy_codec (tests.test_fix_install.DraftCases.test_cli_draft_non_ascii_ignored_destination_legacy_codec) ... ok
+test_cli_draft_refuses_tracked_documented_existing_and_subdirectory (tests.test_fix_install.DraftCases.test_cli_draft_refuses_tracked_documented_existing_and_subdirectory) ... ok
+test_cli_draft_relative_out_from_other_cwd (tests.test_fix_install.DraftCases.test_cli_draft_relative_out_from_other_cwd) ... ok
+test_draft_explicit_override_does_not_write_back (tests.test_fix_install.DraftCases.test_draft_explicit_override_does_not_write_back) ... ok
+test_draft_reads_setup_state (tests.test_fix_install.DraftCases.test_draft_reads_setup_state) ... ok
+test_draft_requires_init_and_repository_root (tests.test_fix_install.DraftCases.test_draft_requires_init_and_repository_root) ... ok
+test_init_state_is_phase_neutral_and_versioned (tests.test_fix_install.DraftCases.test_init_state_is_phase_neutral_and_versioned) ... ok
+test_cli_inspect_worker_exempts_projected_inputs (tests.test_fix_install.InspectWorkerWiring.test_cli_inspect_worker_exempts_projected_inputs) ... ok
+test_cli_passes_projection_paths_to_inspect (tests.test_fix_install.InspectWorkerWiring.test_cli_passes_projection_paths_to_inspect) ... ok
+test_cli_package_manifest_prints_counts (tests.test_fix_install.PackageManifestCases.test_cli_package_manifest_prints_counts) ... ok
+test_generator_matches_shipped_layout (tests.test_fix_install.PackageManifestCases.test_generator_matches_shipped_layout) ... ok
+test_generator_shape_exclusions_and_verification (tests.test_fix_install.PackageManifestCases.test_generator_shape_exclusions_and_verification) ... ok
+test_cli_approve_then_promote (tests.test_fix_install.PromoteCases.test_cli_approve_then_promote) ... ok
+test_head_drift_after_promotion_blocks_and_template_states_rule (tests.test_fix_install.PromoteCases.test_head_drift_after_promotion_blocks_and_template_states_rule) ... ok
+test_legacy_promoted_tolerated_and_repromote_idempotent (tests.test_fix_install.PromoteCases.test_legacy_promoted_tolerated_and_repromote_idempotent) ... ok
+test_promote_records_active_contract_locally (tests.test_fix_install.PromoteCases.test_promote_records_active_contract_locally) ... ok
+test_tool_profile_not_materialised_then_next_phase_demotes (tests.test_fix_install.PromoteCases.test_tool_profile_not_materialised_then_next_phase_demotes) ... ok
+test_write_owner_follows_bundle (tests.test_fix_install.PromoteCases.test_write_owner_follows_bundle) ... ok
+test_dispatch_preview_needs_a_write_grant (tests.test_fix_r13.R1301CapabilityGrants.test_dispatch_preview_needs_a_write_grant) ... ok
+test_failed_probe_revokes_the_grant_and_keeps_history (tests.test_fix_r13.R1301CapabilityGrants.test_failed_probe_revokes_the_grant_and_keeps_history) ... ok
+test_legacy_fixed_records_keep_the_coarse_flag_but_auto_records_do_not (tests.test_fix_r13.R1301CapabilityGrants.test_legacy_fixed_records_keep_the_coarse_flag_but_auto_records_do_not) ... ok
+test_selector_record_grants_nothing_until_capabilities_are_probed (tests.test_fix_r13.R1301CapabilityGrants.test_selector_record_grants_nothing_until_capabilities_are_probed) ... ok
+test_unpaired_arguments_are_input_errors_that_write_nothing (tests.test_fix_r13.R1301CapabilityGrants.test_unpaired_arguments_are_input_errors_that_write_nothing) ... ok
+test_public_cli_consumers_refuse_a_superseded_bundle (tests.test_fix_r13.R1302ActivePromotion.test_public_cli_consumers_refuse_a_superseded_bundle) ... ok
+test_switching_the_promotion_waits_for_the_dispatcher_and_retires_the_old_grant (tests.test_fix_r13.R1302ActivePromotion.test_switching_the_promotion_waits_for_the_dispatcher_and_retires_the_old_grant) ... ok
+test_interrupted_first_install_leaves_no_files_behind (tests.test_fix_r13.R1303TransactionalApply.test_interrupted_first_install_leaves_no_files_behind) ... ok
+test_interrupted_upgrade_restores_the_previous_deployment (tests.test_fix_r13.R1303TransactionalApply.test_interrupted_upgrade_restores_the_previous_deployment) ... ok
+test_stale_removal_is_journaled_too (tests.test_fix_r13.R1303TransactionalApply.test_stale_removal_is_journaled_too) ... ok
+test_codex_led_triad_bundle_validates_and_authorizes (tests.test_fix_r13.R1304DirectionAwareInstructions.test_codex_led_triad_bundle_validates_and_authorizes) ... ok
+test_project_contract_follows_the_primary_platform (tests.test_fix_r13.R1304DirectionAwareInstructions.test_project_contract_follows_the_primary_platform) ... ok
+test_a_fresh_read_probe_does_not_renew_the_legacy_write_grant (tests.test_fix_r14.R1401LegacyMigration.test_a_fresh_read_probe_does_not_renew_the_legacy_write_grant) ... ok
+test_a_new_probe_never_renews_an_older_grant (tests.test_fix_r14.R1401PerGrantProof.test_a_new_probe_never_renews_an_older_grant) ... ok
+test_boolean_grants_of_3_1_1_are_read_against_their_own_traced_probe (tests.test_fix_r14.R1401PerGrantProof.test_boolean_grants_of_3_1_1_are_read_against_their_own_traced_probe) ... ok
+test_each_grant_keeps_its_own_frozen_proof (tests.test_fix_r14.R1401PerGrantProof.test_each_grant_keeps_its_own_frozen_proof) ... ok
+test_an_incomplete_restore_is_reported_not_claimed (tests.test_fix_r14.R1402StagedCatalogCopy.test_an_incomplete_restore_is_reported_not_claimed) ... ok
+test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean) ... ok
+test_partial_copy_during_an_upgrade_keeps_the_old_deployment (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_copy_during_an_upgrade_keeps_the_old_deployment) ... ok
+test_a_never_checked_cli_is_still_refused (tests.test_fix_r14.R1403CliProofCarriedForward.test_a_never_checked_cli_is_still_refused) ... ok
+test_documented_two_step_recording_keeps_the_cli_check (tests.test_fix_r14.R1403CliProofCarriedForward.test_documented_two_step_recording_keeps_the_cli_check) ... ok
+test_a_fixed_cursor_record_without_observed_model_is_refused_by_the_consumer (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_a_fixed_cursor_record_without_observed_model_is_refused_by_the_consumer) ... ok
+test_claude_bindings_keep_compatibility_but_not_contradictions (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_claude_bindings_keep_compatibility_but_not_contradictions) ... ok
+test_contradicting_observed_model_is_refused (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_contradicting_observed_model_is_refused) ... ok
+test_fixture_binding_carries_the_observed_model_and_authorizes (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_fixture_binding_carries_the_observed_model_and_authorizes) ... ok
+test_legacy_binding_without_observed_model_stays_valid_on_claude_and_codex (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_legacy_binding_without_observed_model_stays_valid_on_claude_and_codex) ... ok
+test_revoked_binding_is_refused_with_the_reason (tests.test_fix_binding_lifecycle.R801ObservedModelAtTheConsumer.test_revoked_binding_is_refused_with_the_reason) ... ok
+test_evidence_frozen_at_record_time_and_addendum_does_not_break_it (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_evidence_frozen_at_record_time_and_addendum_does_not_break_it) ... ok
+test_full_sequence_success_substitution_refusal_recovery (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_full_sequence_success_substitution_refusal_recovery) ... ok
+test_history_is_capped (tests.test_fix_binding_lifecycle.R802SubstitutionRevokesTheBinding.test_history_is_capped) ... ok
+test_intact_tampered_then_unrecorded (tests.test_fix_workers.AcceptanceProjection.test_intact_tampered_then_unrecorded) ... ok
+test_no_projection_is_not_blocked (tests.test_fix_workers.AcceptanceProjection.test_no_projection_is_not_blocked) ... ok
+test_ignored_protected_write_blocks (tests.test_fix_workers.DispatchExecute.test_ignored_protected_write_blocks) ... ok
+test_permission_denials_block_and_not_parsed_does_not (tests.test_fix_workers.DispatchExecute.test_permission_denials_block_and_not_parsed_does_not) ... ok
+test_projected_input_tamper_blocks (tests.test_fix_workers.DispatchExecute.test_projected_input_tamper_blocks) ... ok
+test_prompt_and_report (tests.test_fix_workers.DispatchExecute.test_prompt_and_report) ... ok
+test_clean_primary_global_only_preview (tests.test_fix_workers.DispatchPreview.test_clean_primary_global_only_preview) ... ok
+test_dirty_primary_refused_in_preview (tests.test_fix_workers.DispatchPreview.test_dirty_primary_refused_in_preview) ... ok
+test_modified_tracked_file_same_message_for_preview_and_prepare (tests.test_fix_workers.DispatchPreview.test_modified_tracked_file_same_message_for_preview_and_prepare) ... ok
+test_preview_after_promotion_lists_verified_inputs_without_writing (tests.test_fix_workers.DispatchPreview.test_preview_after_promotion_lists_verified_inputs_without_writing) ... ok
+test_project_selection_without_promotion_refused_in_preview (tests.test_fix_workers.DispatchPreview.test_project_selection_without_promotion_refused_in_preview) ... ok
+test_default_signature_and_report_keys (tests.test_fix_workers.IgnoredProtected.test_default_signature_and_report_keys) ... ok
+test_ignored_build_output_and_nested_repo_pass_without_exception (tests.test_fix_workers.IgnoredProtected.test_ignored_build_output_and_nested_repo_pass_without_exception) ... ok
+test_ignored_dir_swallowing_narrow_protected_glob (tests.test_fix_workers.IgnoredProtected.test_ignored_dir_swallowing_narrow_protected_glob) ... ok
+test_junction_flagged_without_traversal (tests.test_fix_workers.IgnoredProtected.test_junction_flagged_without_traversal) ... ok
+test_kit_default_ignored_paths_are_violations (tests.test_fix_workers.IgnoredProtected.test_kit_default_ignored_paths_are_violations) ... ok
+test_nested_repo_inside_protected_ignored_dir (tests.test_fix_workers.IgnoredProtected.test_nested_repo_inside_protected_ignored_dir) ... ok
+test_claude_reader_plan_without_write_tools (tests.test_fix_workers.NativeArgv.test_claude_reader_plan_without_write_tools) ... ok
+test_claude_writer_accept_edits_headless (tests.test_fix_workers.NativeArgv.test_claude_writer_accept_edits_headless) ... ok
+test_codex_branch_unchanged (tests.test_fix_workers.NativeArgv.test_codex_branch_unchanged) ... FAIL
+test_cursor_has_no_adapter (tests.test_fix_workers.NativeArgv.test_cursor_has_no_adapter) ... ok
+test_shapes (tests.test_fix_workers.PermissionDenials.test_shapes) ... ok
+test_global_only_selections_need_no_promotion (tests.test_fix_workers.Projection.test_global_only_selections_need_no_promotion) ... ok
+test_ignore_rules_absent_refused_before_worktree (tests.test_fix_workers.Projection.test_ignore_rules_absent_refused_before_worktree) ... ok
+test_info_exclude_only_ignore_rules (tests.test_fix_workers.Projection.test_info_exclude_only_ignore_rules) ... ok
+test_new_bundle_without_repromote_refused (tests.test_fix_workers.Projection.test_new_bundle_without_repromote_refused) ... ok
+test_parent_copy_tampered_after_promote_refused_before_worktree (tests.test_fix_workers.Projection.test_parent_copy_tampered_after_promote_refused_before_worktree) ... ok
+test_projected_inputs_exempt_from_ignored_protected_only_when_declared (tests.test_fix_workers.Projection.test_projected_inputs_exempt_from_ignored_protected_only_when_declared) ... ok
+test_projection_check_detects_tamper_variants (tests.test_fix_workers.Projection.test_projection_check_detects_tamper_variants) ... ok
+test_promoted_record_shape_tolerance_and_mismatch (tests.test_fix_workers.Projection.test_promoted_record_shape_tolerance_and_mismatch) ... ok
+test_sibling_workers_receive_promoted_skills (tests.test_fix_workers.Projection.test_sibling_workers_receive_promoted_skills) ... ok
+test_chinese_adjacent_number (tests.test_release_and_workers.CopyRegression.test_chinese_adjacent_number) ... ok
+test_correct_place (tests.test_release_and_workers.CopyRegression.test_correct_place) ... ok
+test_missing_required_entity_in_input (tests.test_release_and_workers.CopyRegression.test_missing_required_entity_in_input) ... ok
+test_person_name (tests.test_release_and_workers.CopyRegression.test_person_name) ... ok
+test_qualifier (tests.test_release_and_workers.CopyRegression.test_qualifier) ... ok
+test_semantic_cannot_be_claimed (tests.test_release_and_workers.CopyRegression.test_semantic_cannot_be_claimed) ... ok
+test_duplicate_output (tests.test_release_and_workers.MediaRegression.test_duplicate_output) ... ok
+test_expired (tests.test_release_and_workers.MediaRegression.test_expired) ... ok
+test_hash_changed (tests.test_release_and_workers.MediaRegression.test_hash_changed) ... ok
+test_html_changed (tests.test_release_and_workers.MediaRegression.test_html_changed) ... ok
+test_inventory_not_complete (tests.test_release_and_workers.MediaRegression.test_inventory_not_complete) ... ok
+test_missing_claim (tests.test_release_and_workers.MediaRegression.test_missing_claim) ... ok
+test_missing_evidence (tests.test_release_and_workers.MediaRegression.test_missing_evidence) ... ok
+test_missing_inventory (tests.test_release_and_workers.MediaRegression.test_missing_inventory) ... ok
+test_noncommercial (tests.test_release_and_workers.MediaRegression.test_noncommercial) ... ok
+test_parent_path (tests.test_release_and_workers.MediaRegression.test_parent_path) ... ok
+test_person_release (tests.test_release_and_workers.MediaRegression.test_person_release) ... ok
+test_unapproved_claim (tests.test_release_and_workers.MediaRegression.test_unapproved_claim) ... ok
+test_valid (tests.test_release_and_workers.MediaRegression.test_valid) ... ok
+test_wrong_channel (tests.test_release_and_workers.MediaRegression.test_wrong_channel) ... ok
+test_wrong_territory (tests.test_release_and_workers.MediaRegression.test_wrong_territory) ... ok
+test_claude_no_shell (tests.test_release_and_workers.WorkerTools.test_claude_no_shell) ... ok
+test_policy_forbids_no_sandbox (tests.test_release_and_workers.WorkerTools.test_policy_forbids_no_sandbox) ... ok
+test_timeout (tests.test_release_and_workers.WorkerTools.test_timeout) ... ok
+
+======================================================================
+ERROR: test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto (tests.test_fix_effort_floor.EffortFloor.test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_effort_floor.py", line 34, in test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto
+    self.assertEqual(gates.validate(self.draft(agent('cursor', 'cursor-auto', 'default', permission='primary-writer')))['status'], 'VALID_DRAFT')
+                     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\engine\gates.py", line 185, in validate
+    require(a['permission'] in {'read-only','source-read-scratch-write'},'review/advisor cannot write source')
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\engine\core.py", line 11, in require
+    if not ok: raise GateError(message)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+engine.core.GateError: review/advisor cannot write source
+
+======================================================================
+FAIL: test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends (tests.test_fix_cursor_routing.CursorAuto.test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends)
+----------------------------------------------------------------------
+engine.core.GateError: effort 'medium' on claude-sonnet-5 is below the effort floor (high) Philip set on 2026-09-11 for every fixed-model route; raise it (xhigh/max where the model offers them) or use Cursor Auto
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_cursor_routing.py", line 62, in test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends
+    with self.assertRaisesRegex(GateError,'Cursor route refused: Cursor runs Auto only'):gates.validate(b)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Cursor route refused: Cursor runs Auto only" does not match "effort 'medium' on claude-sonnet-5 is below the effort floor (high) Philip set on 2026-09-11 for every fixed-model route; raise it (xhigh/max where the model offers them) or use Cursor Auto"
+
+======================================================================
+FAIL: test_fallback_proposals_follow_the_platform_policy (tests.test_fix_cursor_policy.CursorPolicyGate.test_fallback_proposals_follow_the_platform_policy)
+----------------------------------------------------------------------
+engine.core.GateError: composer-2.5 offers no effort at or above the effort floor (high); it is below the effort floor for every route
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_cursor_policy.py", line 65, in test_fallback_proposals_follow_the_platform_policy
+    with self.assertRaisesRegex(GateError,'Auto only'):gates.fallback('rate_limit',[mid],'cursor','researcher')
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Auto only" does not match "composer-2.5 offers no effort at or above the effort floor (high); it is below the effort floor for every route"
+
+======================================================================
+FAIL: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='researcher', model='claude-sonnet-5')
+----------------------------------------------------------------------
+engine.core.GateError: effort 'medium' on claude-sonnet-5 is below the effort floor (high) Philip set on 2026-09-11 for every fixed-model route; raise it (xhigh/max where the model offers them) or use Cursor Auto
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_cursor_policy.py", line 29, in test_only_the_selector_is_a_cursor_route
+    with self.assertRaisesRegex(GateError,'Cursor route refused: .*'+why):gates.validate(b)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Cursor route refused: .*Auto only" does not match "effort 'medium' on claude-sonnet-5 is below the effort floor (high) Philip set on 2026-09-11 for every fixed-model route; raise it (xhigh/max where the model offers them) or use Cursor Auto"
+
+======================================================================
+FAIL: test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) (role='skill-curator', model='composer-2.5')
+----------------------------------------------------------------------
+engine.core.GateError: effort 'default' on composer-2.5 is below the effort floor (high) Philip set on 2026-09-11 for every fixed-model route; raise it (xhigh/max where the model offers them) or use Cursor Auto
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_cursor_policy.py", line 29, in test_only_the_selector_is_a_cursor_route
+    with self.assertRaisesRegex(GateError,'Cursor route refused: .*'+why):gates.validate(b)
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Cursor route refused: .*Auto only" does not match "effort 'default' on composer-2.5 is below the effort floor (high) Philip set on 2026-09-11 for every fixed-model route; raise it (xhigh/max where the model offers them) or use Cursor Auto"
+
+======================================================================
+FAIL: test_upgrade_over_300_shaped_state (tests.test_fix_install.BootstrapCases.test_upgrade_over_300_shaped_state)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_install.py", line 246, in test_upgrade_over_300_shaped_state
+    write_json(m.path,m.data);boot=read_json(self.state/'bootstrap.json');del boot['kit'];write_json(self.state/'bootstrap.json',boot);self.assertEqual(len(changed),2)
+                                                                                                                                       ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: 8 != 2
+
+======================================================================
+FAIL: test_codex_branch_unchanged (tests.test_fix_workers.NativeArgv.test_codex_branch_unchanged)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\tests\test_fix_workers.py", line 68, in test_codex_branch_unchanged
+    self.assertEqual(workers.native_argv(w,'codex'),['codex','-a','never','exec','--sandbox','workspace-write','-C',w['worktree'],'-m','gpt-5.6-terra','-c','model_reasoning_effort="medium"','-c','sandbox_workspace_write.network_access=false','--json','-'])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['cod[184 chars]ort="high"', '-c', 'sandbox_workspace_write.ne[30 chars] '-'] != ['cod[184 chars]ort="medium"', '-c', 'sandbox_workspace_write.[32 chars] '-']
+
+First differing element 11:
+'model_reasoning_effort="high"'
+'model_reasoning_effort="medium"'
+
+  ['codex',
+   '-a',
+   'never',
+   'exec',
+   '--sandbox',
+   'workspace-write',
+   '-C',
+   'C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\scratch',
+   '-m',
+   'gpt-5.6-terra',
+   '-c',
+-  'model_reasoning_effort="high"',
+?                           ^ ^^
+
++  'model_reasoning_effort="medium"',
+?                           ^^^ ^^
+
+   '-c',
+   'sandbox_workspace_write.network_access=false',
+   '--json',
+   '-']
+
+----------------------------------------------------------------------
+Ran 197 tests in 449.027s
+
+FAILED (failures=6, errors=1)
+EXIT=1

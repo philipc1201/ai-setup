@@ -11,11 +11,11 @@ def make_repo(root):
 
 def bundle(repo):
     return {'schema':1,'id':'fixture-task','repo':str(repo),'base_sha':head(repo),'mode':'single-primary-dispatch','phase':'implementation','trust':'owned-private','data_policy':{'classification':'public','sensitive_data_reviewed':True,'approved_surfaces':['claude','codex','cursor'],'consent_evidence':'synthetic fixture data only'},'goal':'Change a bounded fixture','selections':[],
-      'agents':[{'id':'main','role':'integration-owner','platform':'claude','permission':'primary-writer','model':'claude-sonnet-5','effort':'medium'}],
+      'agents':[{'id':'main','role':'integration-owner','platform':'claude','permission':'primary-writer','model':'claude-sonnet-5','effort':'high'}],
       'acceptance':[{'id':'t','type':'command','argv':[sys.executable,'-m','unittest']}],'approved':True,'cost':{'api_paid':False,'auto_topup':False},'stop_conditions':['scope changed']}
 
 def worker(root,repo,n='one',scope='src/**'):
-    return {'id':n,'role':'isolated-code-worker','platform':'codex','permission':'isolated-writer','model':'gpt-5.6-terra','effort':'medium','worktree':str(Path(root)/('worker-'+n)),'branch':'pw/'+n,'fork_point_sha':head(repo),'allowed_paths':[scope],'protected_paths':['docs/ai/**']}
+    return {'id':n,'role':'isolated-code-worker','platform':'codex','permission':'isolated-writer','model':'gpt-5.6-terra','effort':'high','worktree':str(Path(root)/('worker-'+n)),'branch':'pw/'+n,'fork_point_sha':head(repo),'allowed_paths':[scope],'protected_paths':['docs/ai/**']}
 
 def availability(root,agents):
     evidence=Path(root)/'native.txt';evidence.write_text('Synthetic native evidence fixture; NOT a real model availability record.',encoding='utf-8')

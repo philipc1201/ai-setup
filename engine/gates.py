@@ -7,6 +7,17 @@ from .core import *
 
 PHASES={'discovery','design','planning','implementation','review','release'}
 MODES={'single-inline','single-primary-dispatch','cross-platform-triad'}
+EFFORT_ORDER=['minimal','low','medium','high','xhigh','max','ultra'] # 3.1.15: platform effort names in ascending order; unknown names never pass the floor
+EFFORT_FLOOR='high' # Philip 2026-09-11: every fixed-model route, dispatched or self, on any platform, runs at high or above; Cursor Auto has no effort control
+def effort_floor_error(mid,effort,models=None):
+    models=models or plan()['models'];m=models.get(mid,{})
+    if m.get('kind')=='auto-selector':return None # Auto: the platform picks; nothing to raise
+    if effort not in EFFORT_ORDER or EFFORT_ORDER.index(effort)<EFFORT_ORDER.index(EFFORT_FLOOR):
+        return f"effort '{effort}' on {mid} is below the effort floor ({EFFORT_FLOOR}) Philip set on 2026-09-11 for every fixed-model route; raise it (xhigh/max where the model offers them) or use Cursor Auto"
+    return None
+def model_can_clear_floor(mid,models=None):
+    models=models or plan()['models'];m=models.get(mid,{})
+    return m.get('kind')=='auto-selector' or any(e in EFFORT_ORDER and EFFORT_ORDER.index(e)>=EFFORT_ORDER.index(EFFORT_FLOOR) for e in m.get('efforts',[]))
 OPS={'method','read','build','design-lead','review','support','tool-profile'}
 PERMS={'read-only','source-read-scratch-write','primary-writer','isolated-writer'}
 DESIGN={'frontend-design','hallmark','impeccable','gpt-taste','high-end-visual-design','minimalist-ui','industrial-brutalist-ui'}
@@ -161,6 +172,7 @@ def validate(bundle,execute=False,availability=None):
         require(a['permission'] in PERMS,'missing/unknown permission')
         mid=a['model'];require(isinstance(mid,str) and 'mythos' not in mid.lower() and mid in plan()['models'],'unknown/disallowed model')
         require(a['effort'] in plan()['models'][mid]['efforts'],'unsupported model effort')
+        if a['platform']!='cursor':reason=effort_floor_error(mid,a['effort']);require(reason is None,str(reason)) # 3.1.15: Claude/Codex fixed routes only; Cursor is Auto-only and its fixed backends are refused by cursor_route_error below
         provider=plan()['models'][mid]['provider']
         require(not(a['platform']=='claude' and provider!='anthropic'),'Claude route cannot use OpenAI/Cursor model')
         require(not(a['platform']=='codex' and provider!='openai'),'Codex route cannot use Claude/Cursor model')
@@ -277,6 +289,9 @@ def fallback(reason,approved_alternatives,platform=None,role=None,work_class=Non
     require(reason in {'rollout_pending','rate_limit','service_unavailable'},'unclassified failure; stop and diagnose')
     require(list_of_strings(approved_alternatives) and approved_alternatives,'no preapproved alternative')
     require(all('mythos' not in x.lower() for x in approved_alternatives),'Mythos forbidden')
+    for mid in approved_alternatives: # 3.1.15: an alternative that cannot run at high or above is not an alternative (Cursor alternatives are judged by the Auto-only policy instead)
+        if platform=='cursor' or plan()['models'].get(mid,{}).get('provider')=='cursor':continue
+        require(model_can_clear_floor(mid),f'{mid} offers no effort at or above the effort floor ({EFFORT_FLOOR}); it is below the effort floor for every route')
     for mid in approved_alternatives:
         if platform in {None,'codex'} and plan()['models'].get(mid,{}).get('provider')=='openai':
             why=codex_route_error(role,mid,work_class if work_class is not None else (None if role else 'high'));require(why is None,'Codex route refused: '+str(why))

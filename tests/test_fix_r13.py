@@ -89,7 +89,7 @@ class R1302ActivePromotion(unittest.TestCase):
         self.t=tempfile.TemporaryDirectory();self.root=Path(self.t.name).resolve();self.home=self.root/'home';self.home.mkdir();self.repo=make_repo(self.root)
         install.init_project(self.repo,self.home,'single-primary-dispatch','claude');git(self.repo,'add','.');git(self.repo,'commit','-m','governance')
         self.a=bundle(self.repo);self.a['agents'].append(worker(self.root,self.repo));self.a['selections']=[];self.a['acceptance']=NOOP
-        self.b=copy.deepcopy(self.a);self.b['id']='codex-led-planning';self.b['phase']='planning';self.b['agents']=[{'id':'new-main','role':'control-tower','platform':'codex','permission':'read-only','model':'gpt-6-astra','effort':'medium'}]
+        self.b=copy.deepcopy(self.a);self.b['id']='codex-led-planning';self.b['phase']='planning';self.b['agents']=[{'id':'new-main','role':'control-tower','platform':'codex','permission':'read-only','model':'gpt-6-astra','effort':'high'}]
         self.v=availability(self.root,self.a['agents']+self.b['agents']) # one record serves both bundles: the promotion switch reuses it, so the incoming model must be in it
         self.ra=gates.approve(self.a,self.repo,self.root/'approvals','Philip',digest(self.a)[:12],'consent-fixture')
         self.rb=gates.approve(self.b,self.repo,self.root/'approvals','Philip',digest(self.b)[:12],'consent-fixture')
@@ -166,9 +166,9 @@ class R1304DirectionAwareInstructions(unittest.TestCase):
         self.assertIn('Claude或Codex',read_text(ROOT/'03-PROJECT.md'));self.assertIn('Claude或Codex',read_text(ROOT/'docs/ACCEPTANCE.md'))
     def test_codex_led_triad_bundle_validates_and_authorizes(self):
         repo=make_repo(self.root);install.init_project(repo,self.home,'cross-platform-triad','codex');git(repo,'add','.');git(repo,'commit','-m','governance')
-        b=bundle(repo);b['mode']='cross-platform-triad';b['agents']=[{'id':'brain','role':'control-tower','platform':'codex','permission':'read-only','model':'gpt-6-astra','effort':'medium'},
+        b=bundle(repo);b['mode']='cross-platform-triad';b['agents']=[{'id':'brain','role':'control-tower','platform':'codex','permission':'read-only','model':'gpt-6-astra','effort':'high'},
             {'id':'writer','role':'integration-owner','platform':'cursor','permission':'primary-writer','model':'cursor-auto','effort':'default'},
-            {'id':'rev','role':'independent-reviewer','platform':'claude','permission':'read-only','model':'claude-opus-5','effort':'medium'}]
+            {'id':'rev','role':'independent-reviewer','platform':'claude','permission':'read-only','model':'claude-opus-5','effort':'high'}]
         self.assertEqual(gates.validate(b)['status'],'VALID_DRAFT');v=availability(self.root,b['agents'])
         r=gates.approve(b,repo,repo/'.ai/local/approvals','Philip',digest(b)[:12],'consent-fixture');self.assertTrue(gates.authorize(b,r,v,repo))
 

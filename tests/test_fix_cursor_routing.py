@@ -33,7 +33,7 @@ class CursorAuto(unittest.TestCase):
         self.assertEqual(rs['cursor_auto'],'cursor-auto/default');self.assertFalse(any(k.startswith('cursor_line') or k=='cursor_bounded_economy' for k in rs))
         for key,value in rs.items():
             mid,eff=value.split('/');self.assertIn(eff,models[mid]['efforts'],key)
-        self.assertEqual(rs['claude_primary'],'claude-opus-5/medium');self.assertEqual(rs['review'],'gpt-6-astra/high') # 3.1.4: Philip moved the dispatched Codex reviewer to Astra high
+        self.assertEqual(rs['claude_primary'],'claude-opus-5/high');self.assertEqual(rs['review'],'gpt-6-astra/high') # 3.1.4: Philip moved the dispatched Codex reviewer to Astra high
     def test_cursor_adapters_inherit_and_stay_readonly(self):
         install.bootstrap(self.root,True)
         for name in roles()['roles']:
@@ -70,7 +70,7 @@ class CursorAuto(unittest.TestCase):
         repo=init_repo(self.root,'cross-platform-triad','cursor')
         d=install.draft_bundle(repo);self.assertEqual((d['agents'][0]['platform'],d['agents'][0]['model'],d['agents'][0]['effort']),('cursor','cursor-auto','default')) # C03: the generated draft follows the route strategy
         self.assertEqual(gates.validate(d)['status'],'VALID_DRAFT')
-        self.assertEqual((install.draft_bundle(repo,platform='claude')['agents'][0]['model'],install.draft_bundle(repo,platform='claude')['agents'][0]['effort']),('claude-opus-5','medium'))
+        self.assertEqual((install.draft_bundle(repo,platform='claude')['agents'][0]['model'],install.draft_bundle(repo,platform='claude')['agents'][0]['effort']),('claude-opus-5','high'))
         self.assertEqual(install.draft_bundle(repo,platform='codex')['agents'][0]['model'],'gpt-6-astra')
     def test_documents_state_auto_only_and_keep_the_evidence_rules(self):
         setup=read_text(ROOT/'01-SETUP.md');native=read_text(ROOT/'02-NATIVE-VERIFY.md');routing=read_text(ROOT/'docs/ACCOUNT-ROUTING.md');rule=read_text(ROOT/'templates/CURSOR-USER-RULE.txt');start=read_text(ROOT/'00-開始.md')

@@ -80,12 +80,12 @@ class CopyRegression(unittest.TestCase):
 
 class WorkerTools(unittest.TestCase):
     def test_policy_forbids_no_sandbox(self):
-        a={'platform':'codex','model':'gpt-5.6-terra','effort':'medium','worktree':'/tmp/scratch','permission':'isolated-writer'}
+        a={'platform':'codex','model':'gpt-5.6-terra','effort':'high','worktree':'/tmp/scratch','permission':'isolated-writer'}
         argv=workers.native_argv(a,'codex')
         self.assertIn('workspace-write',argv);self.assertIn('never',argv)
         self.assertFalse(any('yolo' in x or 'dangerously' in x for x in argv))
     def test_claude_no_shell(self):
-        a={'platform':'claude','model':'claude-sonnet-5','effort':'medium','worktree':'/tmp/scratch','permission':'isolated-writer'}
+        a={'platform':'claude','model':'claude-sonnet-5','effort':'high','worktree':'/tmp/scratch','permission':'isolated-writer'}
         argv=workers.native_argv(a,'claude')
         self.assertNotIn('Bash',','.join(argv));self.assertNotIn('--dangerously-skip-permissions',argv)
     def test_timeout(self):

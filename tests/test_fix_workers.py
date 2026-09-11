@@ -52,7 +52,7 @@ class Fixture(unittest.TestCase):
     def inspect(self,w,projected=()):return workers.inspect(w['worktree'],w['fork_point_sha'],w['allowed_paths'],w['protected_paths'],projected)
 
 class NativeArgv(unittest.TestCase): # O3
-    def agent(self,platform,model,perm):return {'platform':platform,'model':model,'effort':'medium','worktree':str(Path.cwd()/'scratch'),'permission':perm}
+    def agent(self,platform,model,perm):return {'platform':platform,'model':model,'effort':'high','worktree':str(Path.cwd()/'scratch'),'permission':perm}
     def test_claude_writer_accept_edits_headless(self):
         argv=workers.native_argv(self.agent('claude','claude-sonnet-5','isolated-writer'),'claude')
         self.assertEqual(argv[argv.index('--permission-mode')+1],'acceptEdits') # -p cannot answer prompts; ask-each-time silently denies Edit/Write
@@ -65,7 +65,7 @@ class NativeArgv(unittest.TestCase): # O3
         self.assertNotIn('--allowedTools',argv);self.assertNotIn('acceptEdits',argv)
     def test_codex_branch_unchanged(self):
         w=self.agent('codex','gpt-5.6-terra','isolated-writer');r=dict(w,permission='read-only')
-        self.assertEqual(workers.native_argv(w,'codex'),['codex','-a','never','exec','--sandbox','workspace-write','-C',w['worktree'],'-m','gpt-5.6-terra','-c','model_reasoning_effort="medium"','-c','sandbox_workspace_write.network_access=false','--json','-'])
+        self.assertEqual(workers.native_argv(w,'codex'),['codex','-a','never','exec','--sandbox','workspace-write','-C',w['worktree'],'-m','gpt-5.6-terra','-c','model_reasoning_effort="high"','-c','sandbox_workspace_write.network_access=false','--json','-'])
         self.assertEqual(workers.native_argv(r,'codex')[5],'read-only')
     def test_cursor_has_no_adapter(self):
         with self.assertRaises(GateError):workers.native_argv(self.agent('cursor','claude-sonnet-5','isolated-writer'),'agent')

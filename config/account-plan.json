@@ -130,14 +130,14 @@
     }
   },
   "route_strategy": {
-    "claude_primary": "claude-opus-5/medium",
-    "architecture": "claude-opus-5/medium",
+    "claude_primary": "claude-opus-5/high",
+    "architecture": "claude-opus-5/high",
     "claude_frontier": "claude-fable-5-1/high",
     "codex_primary": "gpt-6-astra/high",
     "review": "gpt-6-astra/high",
-    "openai_frontier": "gpt-6-astra/medium",
+    "openai_frontier": "gpt-6-astra/high",
     "cursor_auto": "cursor-auto/default",
-    "claude_preferred": "claude-fable-5-1/medium"
+    "claude_preferred": "claude-fable-5-1/high"
   },
   "status": "strategic starting policy; all surface bindings require observed availability evidence (fixed routes: observed model; Cursor: a real Auto selector probe)",
   "cursor_policy": {
@@ -171,5 +171,20 @@
     ],
     "note": "Philip 2026-09-10: important work, including workers/research synthesis, uses work_class=high and Astra. Missing Astra stops that work; do not relabel it ordinary. Cursor Auto backend remains platform-controlled."
   },
-  "claude_availability_note": "2026-09-10: Fable minimal read succeeded, subsequent focused review hit the Fable subscription limit. Preferred Fable retained; current primary/reviewer use the preapproved Opus route. No credits/API fallback. Re-observe before selecting Fable again."
+  "claude_availability_note": "2026-09-10: Fable minimal read succeeded, subsequent focused review hit the Fable subscription limit. Preferred Fable retained; current primary/reviewer use the preapproved Opus route. No credits/API fallback. Re-observe before selecting Fable again.",
+  "effort_policy": {
+    "floor": "high",
+    "order": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max",
+      "ultra"
+    ],
+    "auto_selector_exempt": true,
+    "decided": "Philip 2026-09-11",
+    "note": "every fixed-model route, dispatched or self, on any platform runs at high or above; harder work may use xhigh/max where the model lists them; Cursor Auto has no effort control"
+  }
 }

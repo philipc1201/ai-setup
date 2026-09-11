@@ -76,13 +76,13 @@ class R1401LegacyMigration(unittest.TestCase):
     def setUp(self):
         self.t=tempfile.TemporaryDirectory();self.root=Path(self.t.name).resolve();self.home=self.root/'home';self.home.mkdir();self.repo=make_repo(self.root)
         install.init_project(self.repo,self.home,'single-primary-dispatch','claude');git(self.repo,'add','.');git(self.repo,'commit','-m','governance')
-        self.b=bundle(self.repo);w=worker(self.root,self.repo);w.update(platform='claude',model='claude-sonnet-5',effort='medium');self.b['agents'].append(w);self.b['selections']=[];self.b['acceptance']=NOOP
+        self.b=bundle(self.repo);w=worker(self.root,self.repo);w.update(platform='claude',model='claude-sonnet-5',effort='high');self.b['agents'].append(w);self.b['selections']=[];self.b['acceptance']=NOOP
         self.r=gates.approve(self.b,self.repo,self.root/'approvals','Philip',digest(self.b)[:12],'consent-fixture')
         self.dest=self.home/'.ai-dev-workflow/availability.json';self.key='claude:claude-sonnet-5'
         self.legacy=proof(self.root/'claude-2026-09-06.txt','SYNTHETIC legacy Claude fixture read/write evidence\n')
-        self.dest.parent.mkdir(parents=True);write_json(self.dest,{'mythos_enabled':False,'bindings':{self.key:{'status':'AVAILABLE','efforts':['medium'],'auth':'subscription-login','verified_at':old_iso(8),'evidence_path':str(self.legacy),'evidence_sha256':sha(self.legacy),'cli_help_verified':True,'tool_permissions_tested':True,'observed_model':'claude-sonnet-5'}}}) # Philip's real record shape, aged
+        self.dest.parent.mkdir(parents=True);write_json(self.dest,{'mythos_enabled':False,'bindings':{self.key:{'status':'AVAILABLE','efforts':['high'],'auth':'subscription-login','verified_at':old_iso(8),'evidence_path':str(self.legacy),'evidence_sha256':sha(self.legacy),'cli_help_verified':True,'tool_permissions_tested':True,'observed_model':'claude-sonnet-5'}}}) # Philip's real record shape, aged
     def tearDown(self):self.t.cleanup()
-    def bind(self,evidence,cap,*extra):return child(['record-binding','--platform','claude','--model','claude-sonnet-5','--efforts','medium','--evidence',evidence,'--subscription-login-confirmed','--capability',cap,'--outcome','SUCCESS',*extra],self.home)
+    def bind(self,evidence,cap,*extra):return child(['record-binding','--platform','claude','--model','claude-sonnet-5','--efforts','high','--evidence',evidence,'--subscription-login-confirmed','--capability',cap,'--outcome','SUCCESS',*extra],self.home)
     def dispatch(self):
         with mock.patch.dict(os.environ,SCRUB):return workers.dispatch(self.repo,self.b,self.r,read_json(self.dest),'one',False)
     def test_a_fresh_read_probe_does_not_renew_the_legacy_write_grant(self):
@@ -93,7 +93,7 @@ class R1401LegacyMigration(unittest.TestCase):
         self.assertEqual((rec['grants']['write']['evidence_path'],rec['grants']['write']['at']),(str(self.legacy),rec['history'][0]['verified_at'])) # migrated onto its REAL file and date
         self.assertIn('legacy',rec['grants']['write']['source'])
         with self.assertRaisesRegex(GateError,'write capability grant on claude:claude-sonnet-5 is older than 7 days'):self.dispatch() # the old write grant stays stale
-        reader=bundle(self.repo);reader['agents']=[{'id':'r','role':'researcher','platform':'claude','permission':'read-only','model':'claude-sonnet-5','effort':'medium'}]
+        reader=bundle(self.repo);reader['agents']=[{'id':'r','role':'researcher','platform':'claude','permission':'read-only','model':'claude-sonnet-5','effort':'high'}]
         self.assertEqual(gates.validate(reader,True,read_json(self.dest))['status'],'AUTHORIZED_SCHEMA') # the fresh read grant serves readers
         W=proof(self.root/'fresh-write.txt','SYNTHETIC fresh write probe\n');self.assertEqual(self.bind(W,'write').returncode,0)
         self.assertEqual(self.dispatch()['status'],'PREVIEW_NO_MODEL_CALL')
@@ -144,7 +144,7 @@ class R1403CliProofCarriedForward(unittest.TestCase):
         self.dest.parent.mkdir(parents=True);write_json(self.dest,availability(self.root,[self.b['agents'][0]])) # the Claude main agent's synthetic record; the Codex worker binding comes from the CLI below
         self.P1=proof(self.root/'read-with-cli.txt','SYNTHETIC read probe + CLI help check\n');self.P2=proof(self.root/'write-only.txt','SYNTHETIC write probe\n')
     def tearDown(self):self.t.cleanup()
-    def bind(self,evidence,cap,*extra):return child(['record-binding','--platform','codex','--model','gpt-5.6-terra','--efforts','medium','--evidence',evidence,'--subscription-login-confirmed','--capability',cap,'--outcome','SUCCESS',*extra],self.home)
+    def bind(self,evidence,cap,*extra):return child(['record-binding','--platform','codex','--model','gpt-5.6-terra','--efforts','high','--evidence',evidence,'--subscription-login-confirmed','--capability',cap,'--outcome','SUCCESS',*extra],self.home)
     def dispatch(self):
         with mock.patch.dict(os.environ,SCRUB):return workers.dispatch(self.repo,self.b,self.r,read_json(self.dest),'one',False)
     def test_documented_two_step_recording_keeps_the_cli_check(self):

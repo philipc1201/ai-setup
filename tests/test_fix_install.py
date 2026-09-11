@@ -243,7 +243,7 @@ class BootstrapCases(unittest.TestCase):
         for p in sorted((self.root/'.codex/agents').glob('*.toml')):
             old=p.read_bytes().replace(b'"high"',b'"medium"')
             if old!=p.read_bytes():write_bytes(p,old);m.data[str(p)]['sha256']=hashlib.sha256(old).hexdigest();changed.append(str(p))
-        write_json(m.path,m.data);boot=read_json(self.state/'bootstrap.json');del boot['kit'];write_json(self.state/'bootstrap.json',boot);self.assertEqual(len(changed),2)
+        write_json(m.path,m.data);boot=read_json(self.state/'bootstrap.json');del boot['kit'];write_json(self.state/'bootstrap.json',boot);self.assertEqual(len(changed),8) # 3.1.15: every Codex role adapter is high (effort floor), so all eight tomls change; before 3.1.15 only reviewer + architecture-advisor were high
         d=install.doctor(self.root);self.assertEqual((d['kit'],d['managed_drift']),('NOT_RECORDED',[]));self.assertTrue(d['kit_verification'].startswith('BLOCKED: checksum manifest missing'),d['kit_verification'])
         pv=install.bootstrap(self.root);self.assertEqual((sorted(pv['will_write']),pv['conflicts']),(sorted([str(sums),*changed]),[]))
         self.assertEqual(install.bootstrap(self.root,True)['status'],'FILES_PREPARED');self.assertTrue(sums.is_file())
@@ -254,9 +254,9 @@ class BootstrapCases(unittest.TestCase):
         for name,r in roles()['roles'].items():
             self.assertEqual((set(eff[name]),r['effort']),({'claude','codex','cursor'},eff[name]))
             for platform,mid in [('claude',r['claude']),('codex',r['codex']),('cursor',r['cursor'])]:self.assertIn(eff[name][platform],models[mid]['efforts'])
-            self.assertEqual(eff[name]['claude'],'medium',name)
+            self.assertEqual(eff[name]['claude'],'high',name) # 3.1.15: effort floor high
             self.assertEqual((r['cursor'],eff[name]['cursor']),('cursor-auto','default'),name) # 3.1.0: Cursor runs Auto only; no per-role Cursor model or effort
-            self.assertEqual(eff[name]['codex'],'high' if name in {'independent-reviewer','architecture-advisor'} else 'medium',name)
+            self.assertEqual(eff[name]['codex'],'high',name) # 3.1.15: every fixed route at the floor or above
         bad=copy.deepcopy(roles());bad['roles']['researcher']['effort']['codex']='xhigh' # gpt-5.6-terra has no xhigh
         with mock.patch.object(install,'roles',lambda:bad):
             with self.assertRaisesRegex(GateError,'account plan'):install.bootstrap(self.root)

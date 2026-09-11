@@ -1,5 +1,24 @@
 # CHANGELOG
 
+## 3.1.15（2026-09-11）— Effort 下限 high：任何 fixed-model route，派出去定自己做都一樣；Cursor Auto 唔郁
+
+來源：Philip 2026-09-11「如果dispatch出去或者自己做嘅model最少都要effort要有high，如果只係medium的話要修改，任何model都好，最低都要行high，更複雜嘅可以上extra/max/ultra都可以；auto就唔洗理」。
+
+| 層 | 改動 |
+|---|---|
+| **Engine gate**（`engine/gates.py`） | 新 `EFFORT_ORDER`／`EFFORT_FLOOR=high`／`effort_floor_error(mid,effort)`。`validate` 對每個 agent 執行（auto-selector 豁免）；`fallback` 拒絕任何冇 ≥high effort 嘅替代 model；`install.role_efforts`（adapter preflight）對 `roles.json` 同一把尺。訊息寫明「below the effort floor (high) Philip set on 2026-09-11」 |
+| **Config** | `roles.json`：Claude 8 個 role medium→high；Codex 6 個 medium→high（reviewer／architecture-advisor 本來已 high）；Cursor 全部 `default` 不變。`account-plan.json`：`claude_primary`／`architecture` opus medium→high、`openai_frontier` astra medium→high、`claude_preferred` fable medium→high；新增 `effort_policy` 機讀欄 |
+| **契約** | 「Choose effort separately by task, not automatically maximal」→ 加下限 high、medium 以下拒絕、xhigh／max 按難度、Cursor Auto 豁免 |
+| **Docs** | `ACCOUNT-ROUTING.md` Terra／Fable／Opus／Sonnet 行改 high；Luna 注明 account-plan 只列 low／medium，未證明有 high 之前不可路由 |
+| **Tests** | 新 `tests/test_fix_effort_floor.py`（5 case，先紅：`evidence/history/red-3.1.15-effort-floor.txt`）；既有 fixture 嘅 agent effort 同 probe 記錄 medium→high；`test_role_efforts_policy_and_validation`、`test_fix_cursor_routing` 期望更新 |
+
+**兩個實際後果，唔係 kit 問題但要知：**
+
+1. `availability.json` 而家只觀察過 `claude:claude-sonnet-5`／`claude:claude-opus-5`／`codex:gpt-5.6-terra` 嘅 **medium**。下限升到 high 之後，呢三條 route 派工會被 gate 以「effort not observed on this surface」擋住，**直到用 high 重新 probe**（本來 09-15～17 都要重 probe）。`codex:gpt-6-astra` 已觀察 high，唔受影響。`cursor:cursor-auto` 豁免。
+2. `gpt-5.6-luna` 在 account-plan 只列 `low`／`medium`，所以喺下限之下變成不可路由；除非有平台證據話 Luna 有 high 先改 account-plan。
+
+Cursor User Rule 冇改（Auto 豁免），**唔使重貼**。
+
 ## 3.1.14（2026-09-11）— 起手位改為「傾做法」，唔再由大腦判斷大細
 
 來源：Philip 2026-09-11「唔好係分大嘢同細野，係要傾出嚟，based on 每一個project你嘅建議同我嘅考量最終決定用咩方案」；補充「中型任務都可以傾」。

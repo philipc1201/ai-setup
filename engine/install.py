@@ -260,6 +260,8 @@ def role_efforts():
         reason=codex_route_error(name,r['codex']);require(reason is None,'roles.json: Codex route refused for pw-'+name+': '+str(reason))
         for platform,mid in [('claude',r['claude']),('codex',r['codex']),('cursor',r['cursor'])]:
             require(eff.get(platform) in models[mid]['efforts'],f'role effort not in account plan: pw-{name}/{platform}')
+            from .gates import effort_floor_error # 3.1.15: the same floor the bundle gate applies
+            reason=effort_floor_error(mid,eff.get(platform),models);require(reason is None,f'roles.json: pw-{name}/{platform} '+str(reason))
         out[name]=eff
     return out
 

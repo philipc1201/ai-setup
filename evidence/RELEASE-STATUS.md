@@ -1,3 +1,15 @@
+# 3.1.15 - effort floor: high or above for every fixed-model route; Cursor Auto exempt
+
+2026-09-11: Philip: any model, dispatched or self, runs at effort high at minimum; medium must be raised; harder work may use xhigh/max; Auto is left alone. Implemented as a gate (`validate`, `fallback`, adapter preflight), raised defaults (`roles.json`, `account-plan.json` route strategy), the contract sentence, and the routing document. Claude authored and applied; nothing pushed.
+
+**Test result of this release, from the actual unittest output, never by hand.** Python 3.13.14 on Windows 11 (10.0.26200), `evidence/all-test-run.txt`: 301 tests, 300 passed, 0 failures/errors, 1 skipped, 462.648s, exit 0. 10 browser cases really ran against Playwright Chromium 1200. The new gate cases were red on the unchanged engine (`evidence/history/red-3.1.15-effort-floor.txt`). The focused pre-run (`evidence/focused-run-3.1.15.txt`) failed first - the Cursor exemption had not been applied and four expectations were stale - and is kept as-is; the fixes are in this version and this full run is the release evidence.
+
+**Consequences, recorded rather than smoothed over.** Three routes were only ever probed at medium (`claude:claude-sonnet-5`, `claude:claude-opus-5`, `codex:gpt-5.6-terra`); the gate now refuses dispatching them until they are re-probed at high, which needs Philip to approve small real model calls. `gpt-5.6-luna` lists no effort at or above high in the account plan and is not routable until platform evidence says otherwise. `codex:gpt-6-astra` (high observed) and `cursor:cursor-auto` (exempt) are unaffected. The Cursor User Rule did not change.
+
+**Not run for 3.1.15**: Python 3.11, a fresh A01-A09 sweep, Linux/macOS, Cursor native UI, any live model call, the three high-effort probes. Exact environment and limits: `TEST-RESULTS.json`.
+
+## Preserved status of 3.1.14
+
 # 3.1.14 - the opening move is an approach conversation, not a size judgement
 
 2026-09-11: Philip: the brain must not split work into big and small on its own; every project opens with a conversation - the brain's recommendation, his considerations, a joint decision - and medium tasks get the same. Applied to the shared contract, the repo contract template, the capability-router and project-kickoff control skills, and the Cursor User Rule (line 2; Philip re-pastes). Claude authored and applied; nothing pushed.

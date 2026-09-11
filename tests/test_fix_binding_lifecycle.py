@@ -14,7 +14,7 @@ from tests.test_fix_install import child,out_json
 
 MODEL='gpt-5.6-terra';KEY='codex:'+MODEL
 def fixed_bundle(repo):
-    b=bundle(repo);b['agents']=[{'id':'research','role':'researcher','platform':'codex','permission':'read-only','model':MODEL,'effort':'medium'}];return b
+    b=bundle(repo);b['agents']=[{'id':'research','role':'researcher','platform':'codex','permission':'read-only','model':MODEL,'effort':'high'}];return b
 
 class R801ObservedModelAtTheConsumer(unittest.TestCase):
     def setUp(self):
@@ -31,7 +31,7 @@ class R801ObservedModelAtTheConsumer(unittest.TestCase):
         # The 3.0.8 rule survives for any fixed Cursor record even though the Auto-only policy no longer offers such routes (the route gate refuses them first);
         # the consumer branch is exercised with the route gate stubbed out, so a future fixed Cursor route would still need an observed model.
         from unittest import mock
-        b=bundle(self.repo);b['agents']=[{'id':'r','role':'researcher','platform':'cursor','permission':'read-only','model':'grok-4.6','effort':'medium'}]
+        b=bundle(self.repo);b['agents']=[{'id':'r','role':'researcher','platform':'cursor','permission':'read-only','model':'grok-4.6','effort':'high'}]
         with mock.patch.object(gates,'cursor_route_error',lambda *a,**k:None):
             v=availability(self.root,b['agents']);self.assertEqual(gates.validate(b,True,v)['status'],'AUTHORIZED_SCHEMA')
             v=availability(self.root,b['agents']);del v['bindings']['cursor:grok-4.6']['observed_model']
@@ -65,13 +65,13 @@ class R802SubstitutionRevokesTheBinding(unittest.TestCase):
         self.bad=self.root/'live-substituted.txt';self.bad.write_text('SYNTHETIC: requested '+MODEL+', observed gpt-5.6-sol; no model was called',encoding='utf-8')
         self.dest=self.home/'.ai-dev-workflow/availability.json'
     def tearDown(self):self.t.cleanup()
-    def bind(self,observed,evidence):return child(['record-binding','--platform','codex','--model',MODEL,'--efforts','medium','--evidence',evidence,'--subscription-login-confirmed','--observed-model',observed,'--capability','read','--outcome','SUCCESS'],self.home) # 3.1.1: the read-only researcher needs a read grant
+    def bind(self,observed,evidence):return child(['record-binding','--platform','codex','--model',MODEL,'--efforts','high','--evidence',evidence,'--subscription-login-confirmed','--observed-model',observed,'--capability','read','--outcome','SUCCESS'],self.home) # 3.1.1: the read-only researcher needs a read grant
     def promote(self):return child(['promote',self.bp,'--receipt',self.rp,'--availability',self.dest],self.home)
     def test_full_sequence_success_substitution_refusal_recovery(self):
         self.assertTrue(self.rp.is_file())
         # 1. a matching live check makes the binding AVAILABLE; an unrelated Claude binding sits beside it
         self.assertEqual(self.bind(MODEL,self.good).returncode,0)
-        self.assertEqual(child(['record-binding','--platform','claude','--model','claude-sonnet-5','--efforts','medium','--evidence',self.good,'--subscription-login-confirmed','--capability','read','--outcome','SUCCESS'],self.home).returncode,0)
+        self.assertEqual(child(['record-binding','--platform','claude','--model','claude-sonnet-5','--efforts','high','--evidence',self.good,'--subscription-login-confirmed','--capability','read','--outcome','SUCCESS'],self.home).returncode,0)
         v1=read_json(self.dest);self.assertEqual((v1['bindings'][KEY]['status'],v1['bindings'][KEY]['kind'],v1['bindings'][KEY]['history']),('AVAILABLE','fixed',[]))
         self.assertTrue(gates.authorize(self.b,self.receipt,v1,self.repo))
         # 2. a later live check observes a substitution: the CLI refuses AND revokes the record, keeps the old record and its evidence in history, leaves the other binding alone
@@ -86,7 +86,7 @@ class R802SubstitutionRevokesTheBinding(unittest.TestCase):
         p=self.promote();self.assertEqual(p.returncode,2,p.stdout);self.assertIn(b'revoked',p.stderr);self.assertFalse((self.repo/'.ai/local/PROMOTED.json').exists())
         # 4. an invalid argument is a command error, not a substitution: nothing is written or revoked (E04)
         before=self.dest.read_bytes()
-        r=child(['record-binding','--platform','codex','--model',MODEL,'--efforts','medium','--evidence',self.good,'--subscription-login-confirmed','--selector','auto'],self.home)
+        r=child(['record-binding','--platform','codex','--model',MODEL,'--efforts','high','--evidence',self.good,'--subscription-login-confirmed','--selector','auto'],self.home)
         self.assertEqual(r.returncode,2,r.stdout);self.assertIn(b'auto-selector models only',r.stderr);self.assertEqual(self.dest.read_bytes(),before)
         # 5. only a matching live check restores AVAILABLE; the revocation stays in history and promote works again
         self.assertEqual(self.bind(MODEL,self.good).returncode,0)
