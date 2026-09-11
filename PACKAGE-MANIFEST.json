@@ -1,5 +1,5 @@
 {
-  "version": "3.1.15",
+  "version": "3.1.16",
   "files": [
     {
       "path": ".gitignore",
@@ -38,8 +38,8 @@
     },
     {
       "path": "config/account-plan.json",
-      "bytes": 6718,
-      "sha256": "467e45822a3d8edeeb8b27e10a7d4d1596bc831714c2139eae4455f3eada378c"
+      "bytes": 7050,
+      "sha256": "4507fa1478ecd8d941225f951e99f9c2ea6c5214fe20e2a1a6c62ac2461ca2d5"
     },
     {
       "path": "config/registry.json",
@@ -58,8 +58,8 @@
     },
     {
       "path": "docs/ACCOUNT-ROUTING.md",
-      "bytes": 3678,
-      "sha256": "761b226511f2733f55eaf1d206fbfec251b4522beee4b7d323a3e1856b567d91"
+      "bytes": 3683,
+      "sha256": "570a410a757c6891d939a5de47502a614aa245a94859452157e2b49bce367eac"
     },
     {
       "path": "docs/ARCHITECTURE.md",
@@ -68,8 +68,8 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "bytes": 84149,
-      "sha256": "ed514a7c05d42b3748c3cf91647bcf4314fc3312f94646a5d856818e5516fe2a"
+      "bytes": 85210,
+      "sha256": "6b25a274aec0e33698ac0156d8b32349962a5244b59793a664ce347669330f7a"
     },
     {
       "path": "docs/RECONCILIATION.csv",
@@ -213,8 +213,8 @@
     },
     {
       "path": "evidence/RELEASE-STATUS.md",
-      "bytes": 33077,
-      "sha256": "7d032a9d3aec7a1979c20f621cafd01b8319235b5c5acf1267a17e9d91595d58"
+      "bytes": 34071,
+      "sha256": "7bd1377a651244e797a0ddc98d7cfc0be629bacf0c09aeb9adffd2325c3c840a"
     },
     {
       "path": "evidence/REQUESTED-SOURCES.json",
@@ -223,8 +223,8 @@
     },
     {
       "path": "evidence/TEST-RESULTS.json",
-      "bytes": 34148,
-      "sha256": "ed9db41f853b5522909679b95634bc65417dc15740263fcf68d44a76196214f6"
+      "bytes": 36446,
+      "sha256": "e8bb9375d98551454dc61bbac4588e8daa8250e858403f386f3a8fd1bddcb5c6"
     },
     {
       "path": "evidence/all-test-run-py311.txt",
@@ -265,6 +265,11 @@
       "path": "evidence/focused-run-3.1.15.txt",
       "bytes": 34924,
       "sha256": "e46febf445cd2c92f2729e6a47d7967b084a0c690587d6b348cb324976c1c746"
+    },
+    {
+      "path": "evidence/focused-run-3.1.16.txt",
+      "bytes": 11590,
+      "sha256": "257e7b961f6add4baf88b9c2c1826b28299fb75b93d12f23639a6b5e680869db"
     },
     {
       "path": "evidence/history/all-test-run-3.1.10.txt",
@@ -523,8 +528,8 @@
     },
     {
       "path": "templates/GLOBAL-AGENTS.md",
-      "bytes": 6781,
-      "sha256": "168e203ba9c3c362141db7e32f335afc36f38baffec64ba6cdfd5e81ccf3fc7f"
+      "bytes": 6956,
+      "sha256": "4144663f06d3e5ab4ac35efee73e2513c5438127f8ccae24f9fb6fb30f00f3c6"
     },
     {
       "path": "templates/PROJECT-AGENTS.md",
@@ -593,8 +598,8 @@
     },
     {
       "path": "tests/test_fix_effort_floor.py",
-      "bytes": 3853,
-      "sha256": "25b4de7450196c314586c12aeeb045ce648c971c6c7ec96073a73cf46d2f4964"
+      "bytes": 4404,
+      "sha256": "5bdf122d35483da4488ff75a2815b5aa7b0da0c2db75a406a107918b2c331cb0"
     },
     {
       "path": "tests/test_fix_install.py",

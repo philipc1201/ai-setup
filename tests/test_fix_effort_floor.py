@@ -5,7 +5,8 @@ import copy, unittest
 from pathlib import Path
 from unittest import mock
 from engine import gates, install
-from engine.core import GateError, plan, roles
+from engine.core import GateError, plan, roles, read_text
+from engine.install import ROOT
 from tests.test_control import bundle
 
 
@@ -34,8 +35,10 @@ class EffortFloor(unittest.TestCase):
         self.assertEqual(gates.validate(self.draft(agent('cursor', 'cursor-auto', 'default', role='integration-owner', permission='primary-writer')))['status'], 'VALID_DRAFT')
 
     def test_fallback_alternatives_must_also_clear_the_floor(self):
-        with self.assertRaisesRegex(GateError, 'below the effort floor'):
-            gates.fallback('rate_limit', ['gpt-5.6-luna'], 'codex', 'researcher')  # Luna offers no effort at or above high in the account plan
+        capped = copy.deepcopy(plan()); capped['models']['gpt-5.6-luna']['efforts'] = ['low', 'medium']  # a model that cannot clear the floor (Luna lists high since 3.1.16, so cap it here)
+        with mock.patch('engine.gates.plan', return_value=capped), self.assertRaisesRegex(GateError, 'below the effort floor'):
+            gates.fallback('rate_limit', ['gpt-5.6-luna'], 'codex', 'researcher')
+        self.assertFalse(gates.model_can_clear_floor('gpt-5.6-luna', capped['models'])); self.assertTrue(gates.model_can_clear_floor('gpt-5.6-luna'))
         self.assertEqual(gates.fallback('rate_limit', ['cursor-auto'], 'cursor', 'researcher')['status'], 'FALLBACK_PROPOSAL')  # Cursor: Auto-only policy, no floor
 
     def test_static_config_has_no_fixed_route_below_high(self):
@@ -49,6 +52,7 @@ class EffortFloor(unittest.TestCase):
             if models[mid].get('kind') == 'auto-selector': self.assertEqual(eff, 'default', key)
             else: self.assertGreaterEqual(order.index(eff), order.index('high'), key)
         self.assertEqual(install.role_efforts()['researcher']['claude'], 'high')  # adapter preflight reads the same config
+        self.assertIn('picking a lower effort in a platform picker', read_text(ROOT / 'templates/GLOBAL-AGENTS.md'))  # 3.1.16: the only override is Philip's own picker choice
 
     def test_role_efforts_preflight_refuses_a_medium_role(self):
         bad = copy.deepcopy(roles()); bad['roles']['researcher']['effort']['claude'] = 'medium'

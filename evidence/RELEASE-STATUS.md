@@ -1,3 +1,13 @@
+# 3.1.16 - effort floor clarifications: picker override only; Luna lists high
+
+2026-09-11: Philip clarified 3.1.15: the only way below high is his own explicit pick in a platform picker for his own session; every bundle, adapter, dispatch and fallback stays at high or above. He also states Luna offers high; the account plan now lists it, marked as his statement - Luna has no binding and stays undispatchable until probed. Claude authored and applied; nothing pushed.
+
+**Verification, by the release cadence.** Config/text-only change: `evidence/focused-run-3.1.16.txt`, 72 tests, 72 passed, 0 skipped, OK. Full-suite evidence remains 3.1.15 (`evidence/history/all-test-run-3.1.15.txt`, 301 / OK / 1 skip). No engine change.
+
+**High-effort probes.** Philip approved the three probes (Sonnet, Opus, Terra at high). They are recorded under `~/.ai-dev-workflow/live-evidence/high-probe-20260911/` and in `availability.json`, not in this package result.
+
+## Preserved status of 3.1.15
+
 # 3.1.15 - effort floor: high or above for every fixed-model route; Cursor Auto exempt
 
 2026-09-11: Philip: any model, dispatched or self, runs at effort high at minimum; medium must be raised; harder work may use xhigh/max; Auto is left alone. Implemented as a gate (`validate`, `fallback`, adapter preflight), raised defaults (`roles.json`, `account-plan.json` route strategy), the contract sentence, and the routing document. Claude authored and applied; nothing pushed.

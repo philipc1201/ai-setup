@@ -60,10 +60,12 @@
       "provider": "openai",
       "efforts": [
         "low",
-        "medium"
+        "medium",
+        "high"
       ],
       "tier": "mechanical",
-      "cursor_pool": "other-models"
+      "cursor_pool": "other-models",
+      "effort_note": "high added 2026-09-11 on Philip's statement (\"Luna 一定有 high\"); no codex:gpt-5.6-luna binding exists yet, so it stays undispatchable until probed"
     },
     "gpt-5.6-terra": {
       "provider": "openai",
@@ -185,6 +187,7 @@
     ],
     "auto_selector_exempt": true,
     "decided": "Philip 2026-09-11",
-    "note": "every fixed-model route, dispatched or self, on any platform runs at high or above; harder work may use xhigh/max where the model lists them; Cursor Auto has no effort control"
+    "note": "every fixed-model route, dispatched or self, on any platform runs at high or above; harder work may use xhigh/max where the model lists them; Cursor Auto has no effort control",
+    "override": "Philip's own explicit lower pick in a platform picker for his own session only; the kit never writes below the floor"
   }
 }

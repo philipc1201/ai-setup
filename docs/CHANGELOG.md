@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 3.1.16（2026-09-11）— Effort 下限嘅唯一例外：Philip 自己喺 picker 揀；Luna 列 high
+
+來源：Philip 2026-09-11 對 3.1.15 嘅補充——「除咗我自己主動喺 picker 度揀 medium 以下先會 override，否則任何情況下都會推到去 high」；「Luna 一定有 high」。
+
+- 契約：加明文例外——唯一 override 係 Philip 本人為自己 session 喺平台 picker 揀低 effort；bundle／adapter／dispatch／fallback 永遠唔會低過 high。Kit 本身唔會觀察到 picker，所以呢句係規則陳述，唔係 gate 改動。
+- `account-plan.json`：`gpt-5.6-luna` efforts 加 `high`，並記 `effort_note` 係 Philip 陳述；仍然冇 `codex:gpt-5.6-luna` binding，probe 前照樣派唔出。`effort_policy.override` 同樣記低。
+- `tests/test_fix_effort_floor.py`：fallback 個「冇 high 嘅 model」例子改用 mock 住嘅 plan（Luna 而家有 high）；加一句守住契約例外 token。
+
+純 config ＋ template ＋ docs ＋ test；冇 engine。按 cadence：只跑受影響模組。
+
 ## 3.1.15（2026-09-11）— Effort 下限 high：任何 fixed-model route，派出去定自己做都一樣；Cursor Auto 唔郁
 
 來源：Philip 2026-09-11「如果dispatch出去或者自己做嘅model最少都要effort要有high，如果只係medium的話要修改，任何model都好，最低都要行high，更複雜嘅可以上extra/max/ultra都可以；auto就唔洗理」。

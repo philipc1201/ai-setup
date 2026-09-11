@@ -7,7 +7,7 @@ Cursor 的 `cursor_policy` 仍由同一 account-plan 供 adapter／bundle／fall
 | 工作 | 起點 |
 |---|---|
 | Codex 高階規劃、架構、研究綜合、重要實作／修復、独立 review | GPT-6 Astra；不可用即保存 checkpoint、停止該高階工作，不自動降級 |
-| 普通且有明確範圍的 Codex 工作 | 已驗證的 Terra **high**（3.1.15 起 effort 下限 high；Luna 在 account-plan 只列 low／medium，未證明有 high 之前不可路由）；不含 Sol |
+| 普通且有明確範圍的 Codex 工作 | 已驗證的 Terra **high**（3.1.15 起 effort 下限 high；Luna 按 Philip 2026-09-11 陳述列 high，但未有 binding，probe 前仍不可派）；不含 Sol |
 | Claude 主控、另一方向的獨立 review | 偏好 Fable 5.1 high；2026-09-10 正式覆核遇 Fable 訂閱額度上限，目前使用原有已允許 Opus **high**，普通工作 Sonnet **high**（3.1.15 起 effort 下限 high；xhigh／max 按任務難度） |
 | Cursor 實作 | 主 session Auto；八個 native adapter inherit、readonly，沒有逐角色 backend／effort |
 | Hash、parse、diff、格式及已定義測試 | 本機工具，無需另開模型 |

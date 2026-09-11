@@ -1,0 +1,84 @@
+# 3.1.16 focused run (config + template + docs + test; no engine). Last full suite: 3.1.15.
+# 2026-09-11T07:52:17Z
+test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto (tests.test_fix_effort_floor.EffortFloor.test_bundle_gate_refuses_medium_on_claude_and_codex_but_not_cursor_auto) ... ok
+test_fallback_alternatives_must_also_clear_the_floor (tests.test_fix_effort_floor.EffortFloor.test_fallback_alternatives_must_also_clear_the_floor) ... ok
+test_floor_function_orders_efforts_and_exempts_the_auto_selector (tests.test_fix_effort_floor.EffortFloor.test_floor_function_orders_efforts_and_exempts_the_auto_selector) ... ok
+test_role_efforts_preflight_refuses_a_medium_role (tests.test_fix_effort_floor.EffortFloor.test_role_efforts_preflight_refuses_a_medium_role) ... ok
+test_static_config_has_no_fixed_route_below_high (tests.test_fix_effort_floor.EffortFloor.test_static_config_has_no_fixed_route_below_high) ... ok
+test_both_rules_reach_codex_and_the_shared_global_from_the_same_bytes (tests.test_fix_contract_sync.ContractCarriesPilotRules.test_both_rules_reach_codex_and_the_shared_global_from_the_same_bytes)
+The rules are worthless if only Claude's copy carries them; assert the PLANNED bytes for both targets match. ... ok
+test_cursor_facing_templates_repeat_both_rules (tests.test_fix_contract_sync.ContractCarriesPilotRules.test_cursor_facing_templates_repeat_both_rules)
+3.1.10 (Philip, B1): Cursor reads only the repo AGENTS.md and its pasted User Rules, never the home contract, so both ... ok
+test_dispatch_must_name_approved_skills_by_path_and_role (tests.test_fix_contract_sync.ContractCarriesPilotRules.test_dispatch_must_name_approved_skills_by_path_and_role) ... ok
+test_handoff_skill_carries_the_same_rule_and_names_no_fixed_reviewer (tests.test_fix_contract_sync.ContractCarriesPilotRules.test_handoff_skill_carries_the_same_rule_and_names_no_fixed_reviewer)
+Handoffs are written by following this skill, so the rule must live here too (Codex 3.1.7 review, finding 4). ... ok
+test_opening_is_an_approach_conversation_not_a_size_judgement (tests.test_fix_contract_sync.ContractCarriesPilotRules.test_opening_is_an_approach_conversation_not_a_size_judgement)
+3.1.14 (Philip): every project, every new phase and any task with more than one reasonable approach opens with options + ... ok
+test_visual_claims_require_an_actual_rendered_view (tests.test_fix_contract_sync.ContractCarriesPilotRules.test_visual_claims_require_an_actual_rendered_view) ... ok
+test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends (tests.test_fix_cursor_routing.CursorAuto.test_bundle_gate_accepts_the_selector_and_refuses_fixed_backends) ... ok
+test_cursor_adapters_inherit_and_stay_readonly (tests.test_fix_cursor_routing.CursorAuto.test_cursor_adapters_inherit_and_stay_readonly) ... ok
+test_documents_state_auto_only_and_keep_the_evidence_rules (tests.test_fix_cursor_routing.CursorAuto.test_documents_state_auto_only_and_keep_the_evidence_rules) ... ok
+test_draft_for_a_cursor_project_starts_on_the_selector (tests.test_fix_cursor_routing.CursorAuto.test_draft_for_a_cursor_project_starts_on_the_selector) ... ok
+test_every_role_points_at_the_auto_selector (tests.test_fix_cursor_routing.CursorAuto.test_every_role_points_at_the_auto_selector) ... ok
+test_preflight_refuses_fixed_cursor_routes_before_any_write (tests.test_fix_cursor_routing.CursorAuto.test_preflight_refuses_fixed_cursor_routes_before_any_write) ... ok
+test_route_strategy_names_the_selector_and_drops_the_lines (tests.test_fix_cursor_routing.CursorAuto.test_route_strategy_names_the_selector_and_drops_the_lines) ... ok
+test_auto_binding_needs_a_selector_probe_and_no_fixed_backend (tests.test_fix_cursor_policy.AutoSelectorBinding.test_auto_binding_needs_a_selector_probe_and_no_fixed_backend) ... ok
+test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record (tests.test_fix_cursor_policy.AutoSelectorBinding.test_consumer_accepts_a_selector_probe_and_refuses_a_renamed_fixed_record) ... ok
+test_fixed_routes_keep_the_observed_model_rule (tests.test_fix_cursor_policy.AutoSelectorBinding.test_fixed_routes_keep_the_observed_model_rule) ... ok
+test_selector_flag_is_refused_on_fixed_routes (tests.test_fix_cursor_policy.AutoSelectorBinding.test_selector_flag_is_refused_on_fixed_routes) ... ok
+test_adapter_preflight_applies_the_same_policy (tests.test_fix_cursor_policy.CursorPolicyGate.test_adapter_preflight_applies_the_same_policy) ... ok
+test_claude_and_codex_routes_are_untouched (tests.test_fix_cursor_policy.CursorPolicyGate.test_claude_and_codex_routes_are_untouched) ... ok
+test_fallback_proposals_follow_the_platform_policy (tests.test_fix_cursor_policy.CursorPolicyGate.test_fallback_proposals_follow_the_platform_policy) ... ok
+test_only_the_selector_is_a_cursor_route (tests.test_fix_cursor_policy.CursorPolicyGate.test_only_the_selector_is_a_cursor_route) ... ok
+test_policy_block_must_exist_and_be_the_selector (tests.test_fix_cursor_policy.CursorPolicyGate.test_policy_block_must_exist_and_be_the_selector) ... ok
+test_documents_state_the_selector_policy_and_the_binding_kinds (tests.test_fix_cursor_policy.PolicyDocuments.test_documents_state_the_selector_policy_and_the_binding_kinds) ... ok
+test_adapters_follow_role_effort_and_stay_identical (tests.test_fix_install.BootstrapCases.test_adapters_follow_role_effort_and_stay_identical) ... ok
+test_custom_catalog_drift_blocks_pending_writes (tests.test_fix_install.BootstrapCases.test_custom_catalog_drift_blocks_pending_writes) ... ok
+test_deployed_kit_verifiable_and_records_interpreter (tests.test_fix_install.BootstrapCases.test_deployed_kit_verifiable_and_records_interpreter) ... ok
+test_discovery_link_classification (tests.test_fix_install.BootstrapCases.test_discovery_link_classification) ... ok
+test_doctor_reports_malformed_kit_checksums_without_crash (tests.test_fix_install.BootstrapCases.test_doctor_reports_malformed_kit_checksums_without_crash) ... ok
+test_foreign_file_in_codex_mirror_blocks (tests.test_fix_install.BootstrapCases.test_foreign_file_in_codex_mirror_blocks) ... ok
+test_global_contract_names_recorded_interpreter (tests.test_fix_install.BootstrapCases.test_global_contract_names_recorded_interpreter) ... ok
+test_linked_parent_blocks_before_any_write (tests.test_fix_install.BootstrapCases.test_linked_parent_blocks_before_any_write) ... ok
+test_managed_status_classifier (tests.test_fix_install.BootstrapCases.test_managed_status_classifier) ... ok
+test_post_install_preview_empty_and_plan_complete (tests.test_fix_install.BootstrapCases.test_post_install_preview_empty_and_plan_complete) ... ok
+test_preview_full_plan_then_unmanaged_conflict_flow (tests.test_fix_install.BootstrapCases.test_preview_full_plan_then_unmanaged_conflict_flow) ... ok
+test_role_efforts_policy_and_validation (tests.test_fix_install.BootstrapCases.test_role_efforts_policy_and_validation) ... ok
+test_source_tree_without_checksums_writes_nothing (tests.test_fix_install.BootstrapCases.test_source_tree_without_checksums_writes_nothing) ... ok
+test_unlisted_copied_file_named_and_never_deployed (tests.test_fix_install.BootstrapCases.test_unlisted_copied_file_named_and_never_deployed) ... ok
+test_upgrade_over_300_shaped_state (tests.test_fix_install.BootstrapCases.test_upgrade_over_300_shaped_state) ... ok
+test_user_modified_adapter_refused_and_retained (tests.test_fix_install.BootstrapCases.test_user_modified_adapter_refused_and_retained) ... ok
+test_cli_draft_mirrors_setup_and_accepts_mode (tests.test_fix_install.DraftCases.test_cli_draft_mirrors_setup_and_accepts_mode) ... ok
+test_cli_draft_non_ascii_ignored_destination_legacy_codec (tests.test_fix_install.DraftCases.test_cli_draft_non_ascii_ignored_destination_legacy_codec) ... ok
+test_cli_draft_refuses_tracked_documented_existing_and_subdirectory (tests.test_fix_install.DraftCases.test_cli_draft_refuses_tracked_documented_existing_and_subdirectory) ... ok
+test_cli_draft_relative_out_from_other_cwd (tests.test_fix_install.DraftCases.test_cli_draft_relative_out_from_other_cwd) ... ok
+test_draft_explicit_override_does_not_write_back (tests.test_fix_install.DraftCases.test_draft_explicit_override_does_not_write_back) ... ok
+test_draft_reads_setup_state (tests.test_fix_install.DraftCases.test_draft_reads_setup_state) ... ok
+test_draft_requires_init_and_repository_root (tests.test_fix_install.DraftCases.test_draft_requires_init_and_repository_root) ... ok
+test_init_state_is_phase_neutral_and_versioned (tests.test_fix_install.DraftCases.test_init_state_is_phase_neutral_and_versioned) ... ok
+test_cli_inspect_worker_exempts_projected_inputs (tests.test_fix_install.InspectWorkerWiring.test_cli_inspect_worker_exempts_projected_inputs) ... ok
+test_cli_passes_projection_paths_to_inspect (tests.test_fix_install.InspectWorkerWiring.test_cli_passes_projection_paths_to_inspect) ... ok
+test_cli_package_manifest_prints_counts (tests.test_fix_install.PackageManifestCases.test_cli_package_manifest_prints_counts) ... ok
+test_generator_matches_shipped_layout (tests.test_fix_install.PackageManifestCases.test_generator_matches_shipped_layout) ... ok
+test_generator_shape_exclusions_and_verification (tests.test_fix_install.PackageManifestCases.test_generator_shape_exclusions_and_verification) ... ok
+test_cli_approve_then_promote (tests.test_fix_install.PromoteCases.test_cli_approve_then_promote) ... ok
+test_head_drift_after_promotion_blocks_and_template_states_rule (tests.test_fix_install.PromoteCases.test_head_drift_after_promotion_blocks_and_template_states_rule) ... ok
+test_legacy_promoted_tolerated_and_repromote_idempotent (tests.test_fix_install.PromoteCases.test_legacy_promoted_tolerated_and_repromote_idempotent) ... ok
+test_promote_records_active_contract_locally (tests.test_fix_install.PromoteCases.test_promote_records_active_contract_locally) ... ok
+test_tool_profile_not_materialised_then_next_phase_demotes (tests.test_fix_install.PromoteCases.test_tool_profile_not_materialised_then_next_phase_demotes) ... ok
+test_write_owner_follows_bundle (tests.test_fix_install.PromoteCases.test_write_owner_follows_bundle) ... ok
+test_adapter_preflight_rejects_stale_model_override (tests.test_codex_policy.CodexPolicy.test_adapter_preflight_rejects_stale_model_override) ... ok
+test_cross_directions_use_separate_phase_bundles (tests.test_codex_policy.CodexPolicy.test_cross_directions_use_separate_phase_bundles) ... ok
+test_explicit_high_level_work_is_not_relabelled_ordinary (tests.test_codex_policy.CodexPolicy.test_explicit_high_level_work_is_not_relabelled_ordinary) ... ok
+test_judgement_role_cannot_downgrade (tests.test_codex_policy.CodexPolicy.test_judgement_role_cannot_downgrade) ... ok
+test_native_child_override_uses_the_policy_model (tests.test_codex_policy.CodexPolicy.test_native_child_override_uses_the_policy_model) ... ok
+test_permission_denial_never_changes_provider (tests.test_codex_policy.CodexPolicy.test_permission_denial_never_changes_provider) ... ok
+test_primary_and_profile_load_the_same_high_level_model (tests.test_codex_policy.CodexPolicy.test_primary_and_profile_load_the_same_high_level_model) ... ok
+test_sol_is_refused_by_bundle_and_fallback (tests.test_codex_policy.CodexPolicy.test_sol_is_refused_by_bundle_and_fallback) ... ok
+test_unknown_fallback_role_cannot_hide_high_level_work (tests.test_codex_policy.CodexPolicy.test_unknown_fallback_role_cannot_hide_high_level_work) ... ok
+
+----------------------------------------------------------------------
+Ran 72 tests in 148.921s
+
+OK
+EXIT=0
