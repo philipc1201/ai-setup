@@ -59,5 +59,20 @@ class ContractCarriesPilotRules(unittest.TestCase):
             self.assertIn(token, rule, 'CURSOR-USER-RULE.txt lost: ' + token)
 
 
+    def test_opening_is_an_approach_conversation_not_a_size_judgement(self):
+        """3.1.14 (Philip): every project, every new phase and any task with more than one reasonable approach opens with options +
+        one recommendation + Philip's considerations + a joint decision; no silent big/small triage anywhere the brain or Cursor reads."""
+        for rel, tokens in [('templates/GLOBAL-AGENTS.md', ['approach conversation', 'one recommendation', "Philip's considerations", 'decided together', 'more than one reasonable approach']),
+                            ('templates/PROJECT-AGENTS.md', ['approach conversation', 'one recommendation', 'joint decision', 'judgement of task size']),
+                            ('skills/capability-router/SKILL.md', ['one recommendation', 'never chosen silently']),
+                            ('skills/project-kickoff/SKILL.md', ['approach conversation', 'joint']),
+                            ('templates/CURSOR-USER-RULE.txt', ['傾定做法', '一個推薦', '共同決定'])]:
+            text = read_text(ROOT / rel)
+            for token in tokens:
+                self.assertIn(token, text, rel + ' lost: ' + token)
+        self.assertNotIn('substantial or ambiguous', read_text(ROOT / 'templates/GLOBAL-AGENTS.md'))
+        self.assertNotIn('小任務可single-primary', read_text(ROOT / 'templates/CURSOR-USER-RULE.txt'))
+
+
 if __name__ == '__main__':
     unittest.main()

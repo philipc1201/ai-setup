@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## 3.1.14（2026-09-11）— 起手位改為「傾做法」，唔再由大腦判斷大細
+
+來源：Philip 2026-09-11「唔好係分大嘢同細野，係要傾出嚟，based on 每一個project你嘅建議同我嘅考量最終決定用咩方案」；補充「中型任務都可以傾」。
+
+**新起手位**：每個 project 開頭、每個新 phase bundle、以及同一 phase 入面任何有多過一種合理做法嘅任務，大腦先覆述目標，列出可行做法（mode、writer、reviewer、skills、訂閱成本同輪數、會留低咩未驗證）＋一個推薦同理由，問 Philip 嘅考量，一齊決定；bundle 就係將呢個決定寫死。已傾定嘅做法入面，例行步驟照舊唔逐項問。
+
+| 檔案 | 改動 |
+|---|---|
+| `templates/GLOBAL-AGENTS.md` `## Scope and precedence` | 刪「Propose one concrete phase bundle only when the work is substantial or ambiguous」，換成 approach-conversation 規則；「Do not ask permission for each read, test or skill」保留 |
+| `skills/capability-router/SKILL.md` | 「Select 一個 mode」→「列出各 mode 嘅含意 ＋ 一個推薦；mode 由 user 喺開頭傾定，never chosen silently by task size」 |
+| `skills/project-kickoff/SKILL.md` | 「問目標，然後 propose discovery」→ 中間加 approach conversation |
+| `templates/PROJECT-AGENTS.md` | bundle 嘅 mode 同角色嚟自開頭傾定，唔係大腦嘅大細判斷 |
+| `templates/CURSOR-USER-RULE.txt` 第 2 行 | 「大型網站行cross…小任務可single-primary」→ 傾定做法寫入 bundle；**Philip 要再貼一次** |
+| `tests/test_fix_contract_sync.py` | 第 7 case：五份檔各守 token，並斷言舊字眼「substantial or ambiguous」「小任務可single-primary」已消失 |
+
+**純 templates ＋ 兩個 control skill ＋ test ＋ 文件，冇 engine**。按 Philip 2026-09-11 定嘅 release cadence：只跑受影響模組（`evidence/focused-run-3.1.14.txt`），全套 suite 證據維持 3.1.13。
+
 ## 3.1.13（2026-09-11）— Codex 對 3.1.12 覆核嘅兩個非阻塞尾項
 
 來源：`CODEX-VERDICT-3.1.12.md`（gpt-6-astra high，read-only；session `01a08ea2-d563-7162-a0e6-1eafc66159e4`，釘住 commit `c5c3172`）。無 blocker；CONCERN 2／3／6 RESOLVED；EOL 處理（`.gitattributes` `* -text` ＋ renormalize）親驗一致；governance commit 內容同 manifest 一致，有界掃描無 secrets／bytecode。兩個尾項：

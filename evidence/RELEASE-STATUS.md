@@ -1,3 +1,13 @@
+# 3.1.14 - the opening move is an approach conversation, not a size judgement
+
+2026-09-11: Philip: the brain must not split work into big and small on its own; every project opens with a conversation - the brain's recommendation, his considerations, a joint decision - and medium tasks get the same. Applied to the shared contract, the repo contract template, the capability-router and project-kickoff control skills, and the Cursor User Rule (line 2; Philip re-pastes). Claude authored and applied; nothing pushed.
+
+**Verification, by the release cadence Philip set today.** Text-only change, so only the affected modules were run: `evidence/focused-run-3.1.14.txt`, 70 tests, 70 passed, 0 skipped, OK. The full suite was NOT re-run for this version; the last full-suite evidence is 3.1.13 (`evidence/history/all-test-run-3.1.13.txt`, 295 / OK / 1 skip). No engine, config or example change: those areas are byte-identical to the deployed 3.1.13 kit.
+
+**Human step, NOT_DONE until confirmed.** User Rule line 2 changed; Philip pastes this version.
+
+## Preserved status of 3.1.13
+
 # 3.1.13 - two non-blocking tails from the Codex review of 3.1.12
 
 2026-09-11: Codex reviewed 3.1.12 pinned to commit `c5c3172` (`CODEX-VERDICT-3.1.12.md` in the ledger folder): no blocker; CONCERNs 2, 3 and 6 resolved; the `.gitattributes` `* -text` + renormalize handling and the governance commit verified consistent with the manifest; two non-blocking tails, both addressed here. Claude authored and applied; nothing pushed.

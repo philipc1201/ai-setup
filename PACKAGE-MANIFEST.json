@@ -1,5 +1,5 @@
 {
-  "version": "3.1.13",
+  "version": "3.1.14",
   "files": [
     {
       "path": ".gitignore",
@@ -68,8 +68,8 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "bytes": 79667,
-      "sha256": "cb67230a119453f9435c5950fc385de376163ea39fdbe2ee225541f7a658aaeb"
+      "bytes": 81660,
+      "sha256": "ca739007ba2f3da4763ec270256b610d4babdb760aeafd93f488572ef80b9c88"
     },
     {
       "path": "docs/RECONCILIATION.csv",
@@ -213,8 +213,8 @@
     },
     {
       "path": "evidence/RELEASE-STATUS.md",
-      "bytes": 30093,
-      "sha256": "2d2a3548f61e9c656e4dab74d50d1b8a67fe126c2f852b7e70a0b04c17d92c17"
+      "bytes": 31184,
+      "sha256": "ecff10d797978f73f10617aa47d1825ac2d1c41fc16c7d5299d2af5cbe44ed53"
     },
     {
       "path": "evidence/REQUESTED-SOURCES.json",
@@ -223,8 +223,8 @@
     },
     {
       "path": "evidence/TEST-RESULTS.json",
-      "bytes": 28531,
-      "sha256": "c74dcb9b7ad417a11a7ec69b36d2f736d655b44801fdaf1958bffb0e61683477"
+      "bytes": 30512,
+      "sha256": "20bf2bf6c4011c70fbb7c95a37279a281b6b087353342ddd7d5bebced0d74810"
     },
     {
       "path": "evidence/all-test-run-py311.txt",
@@ -255,6 +255,11 @@
       "path": "evidence/focused-rerun-test_doctor_malformed.txt",
       "bytes": 1160,
       "sha256": "6df78cce54483c326e4edc487ebcc4b53ad19a8d7993f2d74bcc196d732b60b7"
+    },
+    {
+      "path": "evidence/focused-run-3.1.14.txt",
+      "bytes": 11467,
+      "sha256": "a100d316f894c98674fd2899b2e406d285cc37e86beaa1220312e7d8c09410bb"
     },
     {
       "path": "evidence/history/all-test-run-3.1.10.txt",
@@ -453,8 +458,8 @@
     },
     {
       "path": "skills/capability-router/SKILL.md",
-      "bytes": 800,
-      "sha256": "c295e4a9bfda15cdcb0cf06550ced5176cecdca24c3fe3d2b9bfd83b51587cec"
+      "bytes": 1042,
+      "sha256": "c1be3290fdf856156a0aaae7d58b5a827c6848183f59efc7c90e303f3ccb0723"
     },
     {
       "path": "skills/cross-platform-handoff/SKILL.md",
@@ -473,8 +478,8 @@
     },
     {
       "path": "skills/project-kickoff/SKILL.md",
-      "bytes": 802,
-      "sha256": "476ba147ddd527613225db20ab770c5442ef300e80d68c4b5ba88e98dfd5f9d3"
+      "bytes": 951,
+      "sha256": "cb330679fc8f9fdbe7c6198c961e3ac89aadb1fb65cec920bf7918654ed1eed2"
     },
     {
       "path": "skills/release-gate/SKILL.md",
@@ -503,18 +508,18 @@
     },
     {
       "path": "templates/CURSOR-USER-RULE.txt",
-      "bytes": 1912,
-      "sha256": "a117ef55ac36292aa163c3e9438cce92cf922a9c39c9987a126d880826477726"
+      "bytes": 2101,
+      "sha256": "794b84f5d2649b50d9b0cecf279d0bc4f8c550e10732cff54e4e9b4042619d3f"
     },
     {
       "path": "templates/GLOBAL-AGENTS.md",
-      "bytes": 6056,
-      "sha256": "0ceaf129f518f1fc428f7503ee1b5fa5a0fed35aefdeb843cda7ccdb3d14d749"
+      "bytes": 6550,
+      "sha256": "8d57dcbcacf4e01f12d3545f4131c7a90114d60c459a78abf0f7741405245a5f"
     },
     {
       "path": "templates/PROJECT-AGENTS.md",
-      "bytes": 5510,
-      "sha256": "ca90a42b88656f77b2cd8ed4776dd566f65d9628706371a83e3bf7d13fa8e225"
+      "bytes": 5830,
+      "sha256": "4513d6c34e37d62f065b67d81266544fc72fb7a976a9fed22eefe5c4d4d5f42c"
     },
     {
       "path": "tests/__init__.py",
@@ -558,8 +563,8 @@
     },
     {
       "path": "tests/test_fix_contract_sync.py",
-      "bytes": 4134,
-      "sha256": "579c49262c0dcf826a4752fcfacf7ea9ecc28ec3776e7d95b1baf926efc0ff4d"
+      "bytes": 5513,
+      "sha256": "c5f6537de7b3be692614419226f05e7299dbce6f850dc8ffbf15c0cfdf8f4969"
     },
     {
       "path": "tests/test_fix_cursor_policy.py",
