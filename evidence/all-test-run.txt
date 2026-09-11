@@ -299,7 +299,7 @@ test_policy_forbids_no_sandbox (tests.test_release_and_workers.WorkerTools.test_
 test_timeout (tests.test_release_and_workers.WorkerTools.test_timeout) ... ok
 
 ----------------------------------------------------------------------
-Ran 295 tests in 607.048s
+Ran 295 tests in 582.501s
 
 OK (skipped=1)
 EXIT=0

@@ -1,5 +1,5 @@
 {
-  "version": "3.1.12",
+  "version": "3.1.13",
   "files": [
     {
       "path": ".gitignore",
@@ -68,8 +68,8 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "bytes": 78235,
-      "sha256": "1bd690c7d68698ba3e5b0150793581d521a8dec29903bfa7d1701ba76bb48888"
+      "bytes": 79667,
+      "sha256": "cb67230a119453f9435c5950fc385de376163ea39fdbe2ee225541f7a658aaeb"
     },
     {
       "path": "docs/RECONCILIATION.csv",
@@ -213,8 +213,8 @@
     },
     {
       "path": "evidence/RELEASE-STATUS.md",
-      "bytes": 27856,
-      "sha256": "0ed3c5b43acae37c3b197eb010216be803fcf1610fa4dae24c71164f7b6103ee"
+      "bytes": 30093,
+      "sha256": "2d2a3548f61e9c656e4dab74d50d1b8a67fe126c2f852b7e70a0b04c17d92c17"
     },
     {
       "path": "evidence/REQUESTED-SOURCES.json",
@@ -223,8 +223,8 @@
     },
     {
       "path": "evidence/TEST-RESULTS.json",
-      "bytes": 24887,
-      "sha256": "6d4e43a529353d67c7ca94e403278282ab68a029a2610ae7f1ba6aa4205230b6"
+      "bytes": 28531,
+      "sha256": "c74dcb9b7ad417a11a7ec69b36d2f736d655b44801fdaf1958bffb0e61683477"
     },
     {
       "path": "evidence/all-test-run-py311.txt",
@@ -234,7 +234,7 @@
     {
       "path": "evidence/all-test-run.txt",
       "bytes": 40572,
-      "sha256": "288149fce1c8b1cef1d83878f221844296af33463d0c6382ed2c0aa62db22c40"
+      "sha256": "3bc1f1d992187120cb2083bdefe3a4f94c302c726d7abd43c58fd76bd2088b3c"
     },
     {
       "path": "evidence/browser-test-run.txt",
@@ -270,6 +270,11 @@
       "path": "evidence/history/all-test-run-3.1.11.txt",
       "bytes": 40572,
       "sha256": "ce539ac0ad59fbef52d8cd9623b0ab60170b37655ccd46c5fc885aa45efd717d"
+    },
+    {
+      "path": "evidence/history/all-test-run-3.1.12.txt",
+      "bytes": 40572,
+      "sha256": "288149fce1c8b1cef1d83878f221844296af33463d0c6382ed2c0aa62db22c40"
     },
     {
       "path": "evidence/history/all-test-run-3.1.8.txt",
@@ -583,8 +588,8 @@
     },
     {
       "path": "tests/test_fix_r14.py",
-      "bytes": 18767,
-      "sha256": "d549cb5701fab7b1436c77ac2e92f6606ea2a071959832d0f3c77188ca6ff2d9"
+      "bytes": 18907,
+      "sha256": "9af44f4f4a98a5cec0100e80e333c5c39076f5c0abe2a38415ea277f4c8db7b1"
     },
     {
       "path": "tests/test_fix_r15.py",

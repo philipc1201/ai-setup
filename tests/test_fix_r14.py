@@ -122,7 +122,8 @@ class R1402StagedCatalogCopy(unittest.TestCase):
         failing,attempts=self.partial_copytree()
         with mock.patch.object(install.shutil,'copytree',side_effect=failing):
             with self.assertRaisesRegex(GateError,'rolled back and verified') as cm:install.bootstrap(self.home,True)
-        self.assertEqual(tree(self.home),before);self.assertEqual(verify_package(state/'kit')['status'],'PACKAGE_BYTES_VERIFIED')
+        self.assertEqual(tree(self.home),before,'the upgrade did not roll back to the old deployment; installer said: '+str(cm.exception)) # 3.1.13: diagnosable like the case above
+        self.assertEqual(verify_package(state/'kit')['status'],'PACKAGE_BYTES_VERIFIED')
         self.assertEqual(install.bootstrap(self.home,True)['status'],'FILES_PREPARED');self.assertTrue((state/'catalog/capability-router/SKILL.md').is_file())
     def test_an_incomplete_restore_is_reported_not_claimed(self):
         failing,attempts=self.partial_copytree();real_rmtree=install.shutil.rmtree

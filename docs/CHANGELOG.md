@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 3.1.13（2026-09-11）— Codex 對 3.1.12 覆核嘅兩個非阻塞尾項
+
+來源：`CODEX-VERDICT-3.1.12.md`（gpt-6-astra high，read-only；session `01a08ea2-d563-7162-a0e6-1eafc66159e4`，釘住 commit `c5c3172`）。無 blocker；CONCERN 2／3／6 RESOLVED；EOL 處理（`.gitattributes` `* -text` ＋ renormalize）親驗一致；governance commit 內容同 manifest 一致，有界掃描無 secrets／bytecode。兩個尾項：
+
+- `tests/test_fix_r14.py` 第二個 case 捕捉咗 `GateError` 但冇用——而家 `tree(self.home)==before` 斷言訊息帶 `str(cm.exception)`。冇加 `attempts` 斷言：原作者冇寫，我唔想為診斷而引入一個未經證實嘅期望。
+- Evidence 3.1.11 段「It is not a 3.1.11 effect」太肯定——改為「唔能歸因於 3.1.11 改過嘅檔……但檔案不變唔證明成因，成因仍未辨認」。`TEST-RESULTS.json` 對應欄位同樣收窄。
+
+另記低 Codex 提供嘅 Cursor native 核實方法（下次派工用）：先喺 Cursor Customize → Rules 逐字核對第 4 行，再開新 Auto Agent chat 做指定頁面 QA，保存真實 tool trace 同 viewport 截圖，核對 nav click、sticky 實際位置、capture 有否完成；「設定存在」同「該次行為合規」分開記錄，唔靠模型話「已遵守」。
+
+純 test ＋ evidence ＋ 文件改動；engine／config／templates／skills／examples 同 3.1.12 逐 byte 相同。
+
 ## 3.1.12（2026-09-11）— 回應 Codex 對 3.1.11 嘅覆核（無 blocker，四個 CONCERN）
 
 來源：`CODEX-VERDICT-3.1.11.md`（gpt-6-astra high，read-only；session `01a08e86-7ba5-7c62-bbcd-31e479082413`）。CONCERN 2 核心行為 RESOLVED（Codex 親自核實 gate 喺 `which`／lock／`prepare()` 之前）；四個 CONCERN 全部接受：
