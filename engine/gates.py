@@ -224,6 +224,12 @@ def validate(bundle,execute=False,availability=None):
         require(data.get('classification') in {'public','internal','client-confidential'},'data classification unresolved/restricted; review before model use')
         require(data.get('sensitive_data_reviewed') is True and bool(data.get('consent_evidence')),'data-sharing review/consent required')
         require(all(a['platform'] in data.get('approved_surfaces',[]) for a in bundle['agents']),'data sharing not approved for a selected platform')
+        # 3.2.0 (Philip 2026-09-11, Higgsfield): a hosted generation capability sends footage and prompts off the machine; client-confidential input needs his recorded say-so for this project.
+        hosted=[rid for rid in sorted(active_ids) if reg[rid].get('hosted_generation') is True]
+        if hosted and data.get('classification')=='client-confidential':
+            consent=data.get('hosted_generation_consent') if isinstance(data.get('hosted_generation_consent'),dict) else {}
+            missing=[rid for rid in hosted if not nonempty(consent.get(rid))]
+            require(not missing,"client-confidential input may not reach a hosted generation service without Philip's say-so for this project: record data_policy.hosted_generation_consent for "+', '.join(missing))
         require(availability is not None,'live platform evidence required')
         require(availability.get('mythos_enabled') is False,'Mythos must be explicitly disabled')
         for a in bundle['agents']:

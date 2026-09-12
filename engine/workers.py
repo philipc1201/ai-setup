@@ -98,7 +98,7 @@ def projected_paths(repo,worker_id):
 
 def projection_preflight(repo,bundle):
     # Runs before any worktree/branch exists, so a missing, stale or drifted promotion leaves no half-prepared worker behind.
-    ids=[rid for rid in validate(bundle)['active_ids'] if registry()[rid]['tier'] in PROJECT_TIERS]
+    reg=registry();ids=[rid for rid in validate(bundle)['active_ids'] if reg[rid]['tier'] in PROJECT_TIERS and not project_resident(reg[rid])] # 3.2.0: same set promote projects
     if not ids:return []
     p=Path(repo)/'.ai/local/PROMOTED.json';promoted=read_json(p) if p.is_file() else {} # legacy 3.0.0 shape (bundle_digest/records) suffices
     records=promoted.get('records') or []
@@ -166,6 +166,10 @@ def method_inputs(bundle,a,home=None):
     for s in bundle['selections']:
         if s['phase']==bundle['phase'] and reg[s['id']]['tier'] in GLOBAL_TIERS:
             p=home/root/s['id']/'SKILL.md';out.append({'id':s['id'],'operation':s['operation'],'path':str(p),'installed':p.is_file()})
+        elif s['phase']==bundle['phase'] and project_resident(reg[s['id']]):
+            # 3.2.0: the skill is tracked in the repository itself; the worktree forks from base_sha, so the path is the worker's own copy. Presence is read from base_sha, never from HEAD or the working tree.
+            rel=str(reg[s['id']]['path_hint']).strip('/')+'/SKILL.md';present=git(bundle['repo'],'cat-file','-e',bundle['base_sha']+':'+rel,check=False).returncode==0
+            out.append({'id':s['id'],'operation':s['operation'],'path':str(Path(a['worktree'])/rel),'installed':present,'source':'project-resident'})
     return out
 
 def worker_prompt(bundle,a,projected,methods):
@@ -173,7 +177,7 @@ def worker_prompt(bundle,a,projected,methods):
     active=[s for s in bundle['selections'] if s['phase']==bundle['phase']]
     return ('Follow the approved contract only. No recursive delegation, network, commits, push, merge, deployment, secrets access, or governance changes. '
             'Entries under projected_inputs are approved read-only method inputs for this phase: read them, never modify them. '
-            'Entries under method_inputs are the global skills this phase selected: open each at its path and apply it in the role named by operation. '
+            'Entries under method_inputs are the global skills and project-resident skills this phase selected: open each at its path and apply it in the role named by operation. '
             'Return a diff and findings. Parent will run acceptance commands.\n'
             +json.dumps({'goal':bundle['goal'],'phase':bundle['phase'],'bundle_digest':digest(bundle),'active_selections':active,'worker':a,'projected_inputs':projected,'method_inputs':methods,'acceptance':bundle['acceptance']},ensure_ascii=False))
 
@@ -207,6 +211,8 @@ def dispatch(repo,bundle,receipt,availability,worker_id,execute=False,timeout=90
     require(clean(repo),'primary checkout must be clean before dispatch');verified=projection_preflight(repo,bundle)
     methods=method_inputs(bundle,a,home)
     if not execute:return {'status':'PREVIEW_NO_MODEL_CALL','worker':a,'argv':native_argv(a,a['platform']),'projected_inputs':verified,'method_inputs':methods,'requires_run_flag':True}
+    absent=[m['path'] for m in methods if m.get('source')=='project-resident' and not m['installed']]
+    require(not absent,'project-resident skill absent at base_sha '+bundle['base_sha']+', so the worker could not open it: '+', '.join(absent)) # 3.2.0
     missing=[m['id'] for m in methods if not m['installed']]
     require(not missing,'active global skill not installed for the '+a['platform']+' worker, so "open each at its path" could not be honoured: '+', '.join(m['path'] for m in methods if not m['installed'])) # 3.1.11: refused before any worktree exists; 3.1.12: full paths in the message
     executable=shutil.which(a['platform']);require(executable,'CLI not installed')

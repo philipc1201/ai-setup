@@ -449,6 +449,7 @@ def draft_bundle(repo,platform=None,mode=None):
 NOT_MATERIALISED={'project-tool-profile':'tool profile: a configuration status, not a skill; bind its commands in bundle acceptance and run workflow.py acceptance --execute',
  'platform-capability':'platform capability: enabled natively on the platform, not materialised by promote',
  'global-method':'global skill: installed by activate-core, not projected per project','global-control':'global skill: installed by bootstrap, not projected per project'}
+def resident_note(r):return 'project-resident skill: lives at '+str(r.get('path_hint')).strip('/')+'/SKILL.md in the repository at the bundle base_sha; nothing staged or projected, the worker opens it at that path (3.2.0)'
 
 def promote(home,repo,bundle,receipt,availability):
     from .gates import authorize,validate
@@ -456,9 +457,9 @@ def promote(home,repo,bundle,receipt,availability):
     # 3.1.1 (R13-02): promotion switches the active execution grant of this checkout; it waits for a running dispatcher and names unfinished worktrees of the bundle it supersedes.
     require(not (repo/'.ai/local/DISPATCH.lock').exists(),'active dispatcher lock present (.ai/local/DISPATCH.lock): wait for the running worker to finish or cancel it before promoting another bundle')
     ids=validate(bundle)['active_ids'];state=Path(home).resolve()/'.ai-dev-workflow';reg=registry()
-    requested=[rid for rid in ids if reg[rid]['tier'] in PROJECT_TIERS]
-    # Never silent: every active id that is not a project skill is recorded with its tier instead of being dropped.
-    dropped=[{'id':rid,'tier':reg[rid]['tier'],'status':'NOT_MATERIALISED','note':NOT_MATERIALISED.get(reg[rid]['tier'],'not a project skill; promote materialises nothing for it')} for rid in ids if rid not in requested]
+    requested=[rid for rid in ids if reg[rid]['tier'] in PROJECT_TIERS and not project_resident(reg[rid])] # 3.2.0: a project-resident skill is already in the repository
+    # Never silent: every active id that is not a projected project skill is recorded with its tier instead of being dropped.
+    dropped=[{'id':rid,'tier':reg[rid]['tier'],'status':'NOT_MATERIALISED','note':resident_note(reg[rid]) if project_resident(reg[rid]) else NOT_MATERIALISED.get(reg[rid]['tier'],'not a project skill; promote materialises nothing for it')} for rid in ids if rid not in requested]
     for rid in requested:catalogue.usable(state,rid)
     m=Managed(repo/'.ai/local');result=[]
     previous=read_json(repo/'.ai/local/PROMOTED.json') if (repo/'.ai/local/PROMOTED.json').exists() else {}

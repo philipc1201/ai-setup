@@ -25,6 +25,7 @@ evidence/TEST-RESULTS.json由實際unittest輸出生成；Git/temp-home/checksum
 - single-primary：parent綁SHA→prepare worker→native execution→scope audit→acceptance→parent review，不自merge。
 - cross-platform（Claude或Codex做brain，另一個review）：brain approved spec→Cursor Auto指定SHA實作→另一平台新session review→writer remediation→release evidence。中途新session也能接續；promotion切換後舊bundle要re-promote先可以再執行。
 - social：source/claims/rights precheck→offline render→nested text/safe-zone gate→逐張PNG/manifest→human thumbnail review。
+- video（3.2.0，短片 9:16）：project 嘅 end-to-end command（例如 Ignite `.venv/Scripts/python.exe -m reelscut all …`，exit 0 只代表 `report.pass`）＋ project test suite 綁做 `command` acceptance（`video-render-profile`）→ per-cut frames 連 safe-zone mask contact sheet 由 verifier 真正打開睇→ subtitle text check→ ffprobe／ebur128 spec→ hook-gate 記錄→ Philip 睇 mp4 落 verdict 連 sha256（`human-review`，永遠唔會由 command 變綠）。方法：`skills/release-gate/references/video-acceptance.md`。Hosted 生成（`higgsfield`）每條 clip 要入 `asset-rights-register`；client-confidential 素材冇 Philip 記錄在案嘅 say-so，bundle execute gate 直接拒絕。
 
 ## Ready判定
 

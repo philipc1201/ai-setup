@@ -102,7 +102,9 @@ class R1502OwnedStagingPath(unittest.TestCase):
     def recording_copytree(self):
         real=install.shutil.copytree;seen=[]
         def rec(src,dst,*a,**kw):
-            seen.append(Path(dst).name);return real(src,dst,*a,**kw)
+            # Only the installer's own calls are staging folders: shutil recurses through the same (patched) name for sub-folders such as release-gate/references (3.2.0).
+            if Path(dst).parent==self.home/'.ai-dev-workflow/catalog':seen.append(Path(dst).name)
+            return real(src,dst,*a,**kw)
         return rec,seen
     def test_a_pre_existing_staging_path_is_reported_and_never_deleted(self):
         stale=self.home/'.ai-dev-workflow/catalog/capability-router.txn-staging';stale.mkdir(parents=True)

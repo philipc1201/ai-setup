@@ -55,12 +55,17 @@ def inspect_source(checkout,rec):
     texts='\n'.join(p.read_text(encoding='utf-8',errors='replace') for p in licenses)
     accepted=any(x in texts for x in ['MIT License','Apache License','Redistribution and use in source and binary forms'])
     require(accepted and 'license: internal' not in texts.lower(),'license requires manual review; no automatic copy')
+    for rel in rec.get('notice_files') or []:
+        # 3.2.0: a notice the LICENSE walk cannot see (e.g. student-kit licenses/PIPELINE-USE-PERMISSION.txt) must travel with the staged copy; it is checked after the licence texts so it can never stand in for one.
+        p=checkout/rel;require(p.is_file() and not p.is_symlink() and p.resolve().is_relative_to(checkout),'notice file named by the registry is missing in the upstream checkout: '+rel)
+        licenses.append(p)
     # Never run installation scripts or hooks in staging. Every staged file (not only scripts) needs curator review.
     _=tree_hash(folder)
     return folder,licenses,file_manifest(folder)
 
 def stage_from_checkout(state,rec,checkout):
     require(rec['selected'] and rec['tier'] not in {'excluded','platform-capability','project-tool-profile','project-preset','high-risk-manual'},'not ordinary installable skill')
+    require(not project_resident(rec),'project-resident skill: lives in its own repository at '+str(rec.get('path_hint'))+'; nothing to stage (3.2.0)')
     folder,licenses,signals=inspect_source(checkout,rec)
     state=Path(state);dest=state/'catalog'/rec['id'];aside=dest.with_name('.'+dest.name+'.superseded')
     if dest.exists():
@@ -80,7 +85,7 @@ def stage_from_checkout(state,rec,checkout):
     finally:
         if tmp.exists():shutil.rmtree(tmp)
     inventory=read_json(state/'catalog-state.json') if (state/'catalog-state.json').exists() else {}
-    row={'id':rec['id'],'name':skill_name(dest),'repo':rec['repo'],'commit':rec['commit'],'resolved_path':folder.relative_to(Path(checkout).resolve()).as_posix(),'tree_hash':h,'identity':'VERIFIED','license':'RECOGNIZED_UPSTREAM_FILE','scripts_review':'PENDING','review_signals':signals,'external_references':external_references(folder),'staged_at':now()}
+    row={'id':rec['id'],'name':skill_name(dest),'repo':rec['repo'],'commit':rec['commit'],'resolved_path':folder.relative_to(Path(checkout).resolve()).as_posix(),'tree_hash':h,'identity':'VERIFIED','license':'RECOGNIZED_UPSTREAM_FILE','notice_files':list(rec.get('notice_files') or []),'scripts_review':'PENDING','review_signals':signals,'external_references':external_references(folder),'staged_at':now()}
     inventory[rec['id']]=row;write_json(state/'catalog-state.json',inventory);index(state)
     if aside.exists():
         try:shutil.rmtree(aside) # only after the fresh row is recorded, so a failure here leaves a consistent stage

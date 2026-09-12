@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## 3.2.0（2026-09-12）— Ignite Marketing 影片條目：registry 13 條、project-resident skill、notice 跟住走、hosted-generation gate、release-gate 影片驗收
+
+來源：Philip 2026-09-11 對 ignite-marketing 設計階段嘅決定（該 repo `docs/ai/DESIGN.md` §6、`docs/ai/SKILL-CURATION-2026-09-11.md`）；2026-09-12 approach conversation 揀咗做法 A、版本 3.2.0、要 gate、唔開 review round。
+
+| 層 | 改動 |
+|---|---|
+| **Registry**（`config/registry.json` 94→107；`docs/SKILL-MATRIX.csv`／`RECONCILIATION.csv` 同步） | `reels-cut`（project-custom，新 `source_status: PROJECT_SOURCE`，住喺 ignite repo `reels-cut/`）；`cut-silences`／`cut-mistakes`／`short-form-edit`（project-catalog，student-kit `b1afdb1d`，`path_hint` `.agents/skills/<id>`，新欄 `notice_files` 指 `licenses/PIPELINE-USE-PERMISSION.txt` ＋ `THIRD_PARTY_NOTICES.md`；notes 記 CJK wrapper、SKILL.md 54–58 行不具約束力）；`hyperframes-core`／`hyperframes-cli`／`talking-head-recut`（project-catalog，官方 `ea7e1dbd`，CLI 0.8.34，`HYPERFRAMES_NO_TELEMETRY=1`；cli 依賴 core、recut 依賴 cli）；`embedded-captions`／`media-use`／`hyperframes-video-beats`／`edit-video` 四條 reference-only（`tier: excluded`、`selected: false`，provenance 留低）；`video-render-profile`（project-tool-profile，notes 寫死 `-m reelscut all …` 同 `-m pytest -v` argv）；`higgsfield`（platform-capability，新欄 `hosted_generation: true`，硬依賴 `asset-rights-register`） |
+| **Engine：project-resident skill**（`core.project_resident()`、`install.promote`、`workers.projection_preflight`／`method_inputs`／`dispatch`、`catalogue.stage_from_checkout`） | `PROJECT_SOURCE` 記錄唔 fetch、唔 stage、唔 project：promote 落 `not_materialised` 並寫明「lives at `<path_hint>/SKILL.md` in the repository at the bundle base_sha」；`method_inputs` 出 `<worktree>/<path_hint>/SKILL.md`（`source: project-resident`），`installed` 由 `git cat-file -e <base_sha>:<path>` 讀，唔睇 HEAD；`dispatch --execute` 喺 base_sha 冇該檔就拒絕；stage 明文拒絕 |
+| **Engine：notice_files**（`catalogue.inspect_source`） | registry 可列 LICENSE walk 睇唔到嘅 notice 檔，staging 時一併 copy 入 `_UPSTREAM_LICENSES/`；缺檔拒絕 stage；喺 licence 文字判定之後先加入，notice 冒充唔到 licence；row 記 `notice_files` |
+| **Engine：hosted-generation gate**（`gates.validate` execute 分支） | active phase 揀咗 `hosted_generation: true` 記錄而 `data_policy.classification` 係 `client-confidential`，要 `data_policy.hosted_generation_consent.<id>` 有 Philip 嘅陳述，否則拒絕；internal／public 唔受影響；draft validate 照過，執行先擋 |
+| **release-gate** | 新 `skills/release-gate/references/video-acceptance.md`（五項：per-cut frames＋safe-zone mask contact sheet 要真正睇過、subtitle text check、ffprobe／ebur128 spec、hook-gate 記錄、Philip verdict 連 mp4 sha256；點樣綁入 bundle；方法證明唔到嘅嘢）；SKILL.md 加一句指向。deploy 時會撞 `custom-catalog-drift`，按 3.1.14 方法處理 |
+| **Docs** | `docs/ACCEPTANCE.md` 加 video 段；`docs/CHANGELOG.md`；`evidence/RELEASE-STATUS.md`、`TEST-RESULTS.json` |
+| **Tests** | 新 `tests/test_fix_video_registry.py`（11 case，先紅：`evidence/history/red-3.2.0-video-registry.txt`，2 fail ＋ 9 error）；`test_additional` registry 數目 94→107 |
+
+**未驗證、照實記：**六條上游記錄維持 `NOT_FETCHED`（冇網絡批准），`license_verified` false；frontmatter 名同路徑係由 ignite session scratchpad 內兩個 clone（HEAD 同 pin 一致）讀出，唔係 kit `fetch` 結果。`-m reelscut` 解析與否取決於 worker Task 1 嘅 pyproject。Higgsfield CLI 1.1.20 已登入係 ignite session 2026-09-11 嘅 operator observation。Hyperframes 0.8.34 Windows render 未試。
+
 ## 3.1.16（2026-09-11）— Effort 下限嘅唯一例外：Philip 自己喺 picker 揀；Luna 列 high
 
 來源：Philip 2026-09-11 對 3.1.15 嘅補充——「除咗我自己主動喺 picker 度揀 medium 以下先會 override，否則任何情況下都會推到去 high」；「Luna 一定有 high」。

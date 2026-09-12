@@ -95,6 +95,10 @@ def scopes_overlap(a,b):
 
 PROTECTED=['AGENTS.md','CLAUDE.md','.ai/**','.claude/**','.codex/**','.cursor/**','.agents/**','.git/**','.github/workflows/**','docs/ai/**']
 PROJECT_TIERS={'project-catalog','project-custom'}
+def project_resident(rec):
+    # 3.2.0: a project-custom skill whose source lives in its own repository (source_status PROJECT_SOURCE; path_hint = its folder there).
+    # Never fetched, staged or projected: the bundle's base_sha is its pin and the worker opens it at that path inside the worktree.
+    return rec.get('tier') in PROJECT_TIERS and rec.get('source_status')=='PROJECT_SOURCE'
 def allowed_change(path,allowed,protected=(),ignorecase=False):
     # On a case-insensitive checkout (git core.ignorecase) '.CLAUDE/x' is '.claude/x': fold both sides so case cannot dodge a pattern.
     f=(lambda s:s.casefold()) if ignorecase else (lambda s:s)

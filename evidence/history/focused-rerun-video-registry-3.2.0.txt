@@ -1,0 +1,13 @@
+# 3.2.0 isolated reruns of tests.test_fix_video_registry after two WinError 5 (os.replace managed.json in a temp home) errors in evidence/focused-run-3.2.0.txt
+# run 1 2026-09-12T00:53:32Z
+Ran 11 tests in 29.273s
+
+OK
+# run 2 2026-09-12T00:54:02Z
+Ran 11 tests in 31.136s
+
+OK
+# run 3 2026-09-12T00:54:34Z
+Ran 11 tests in 32.016s
+
+OK

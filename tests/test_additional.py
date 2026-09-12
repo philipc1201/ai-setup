@@ -8,7 +8,7 @@ from engine import gates
 
 class Additional(unittest.TestCase):
     def test_registry_names_and_no_mythos(self):
-        r=registry();self.assertEqual(len(r),94)
+        r=registry();self.assertEqual(len(r),107) # 3.2.0: +13 video records (see tests/test_fix_video_registry.py)
         self.assertEqual(r['vercel-react-best-practices']['upstream_name'],'vercel-react-best-practices')
         self.assertEqual(r['vercel-composition-patterns']['upstream_name'],'vercel-composition-patterns')
         self.assertNotIn('react-best-practices',r);self.assertFalse(plan()['mythos']['enabled'])

@@ -1,0 +1,130 @@
+# 3.2.0 focused rerun after the test-only fix of tests/test_fix_r15.py recording_copytree (attempt-1 full run: evidence/history/all-test-run-3.2.0-attempt1-FAILED.txt, 312 tests, 1 FAIL R1502 explained in RELEASE-STATUS, 1 skip)
+# 2026-09-12T00:47:40Z
+test_a_grant_without_any_evidence_is_refused (tests.test_fix_r15.R1501BooleanGrantProvenance.test_a_grant_without_any_evidence_is_refused) ... ok
+test_an_untraceable_boolean_grants_nothing (tests.test_fix_r15.R1501BooleanGrantProvenance.test_an_untraceable_boolean_grants_nothing) ... ok
+test_each_boolean_keeps_the_evidence_of_its_own_probe (tests.test_fix_r15.R1501BooleanGrantProvenance.test_each_boolean_keeps_the_evidence_of_its_own_probe) ... ok
+test_migrating_through_the_cli_keeps_the_read_probe_evidence (tests.test_fix_r15.R1501BooleanGrantProvenance.test_migrating_through_the_cli_keeps_the_read_probe_evidence) ... ok
+test_the_pre_311_coarse_record_keeps_its_own_evidence_and_date (tests.test_fix_r15.R1501BooleanGrantProvenance.test_the_pre_311_coarse_record_keeps_its_own_evidence_and_date) ... ok
+test_a_pre_existing_staging_path_is_reported_and_never_deleted (tests.test_fix_r15.R1502OwnedStagingPath.test_a_pre_existing_staging_path_is_reported_and_never_deleted) ... ok
+test_staging_folders_belong_to_this_apply (tests.test_fix_r15.R1502OwnedStagingPath.test_staging_folders_belong_to_this_apply) ... ok
+test_unowned_catalog_bytes_survive_both_paths (tests.test_fix_r15.R1502OwnedStagingPath.test_unowned_catalog_bytes_survive_both_paths) ... ok
+test_a_denied_restore_and_a_denied_read_both_reach_the_journal (tests.test_fix_r15.R1503VerificationSafeRollback.test_a_denied_restore_and_a_denied_read_both_reach_the_journal) ... ok
+test_a_rollback_that_raises_still_writes_the_journal (tests.test_fix_r15.R1503VerificationSafeRollback.test_a_rollback_that_raises_still_writes_the_journal) ... ok
+test_an_unreadable_path_is_reported_unknown_with_a_journal (tests.test_fix_r15.R1503VerificationSafeRollback.test_an_unreadable_path_is_reported_unknown_with_a_journal) ... ok
+test_a_fresh_read_probe_does_not_renew_the_legacy_write_grant (tests.test_fix_r14.R1401LegacyMigration.test_a_fresh_read_probe_does_not_renew_the_legacy_write_grant) ... ok
+test_a_new_probe_never_renews_an_older_grant (tests.test_fix_r14.R1401PerGrantProof.test_a_new_probe_never_renews_an_older_grant) ... ok
+test_boolean_grants_of_3_1_1_are_read_against_their_own_traced_probe (tests.test_fix_r14.R1401PerGrantProof.test_boolean_grants_of_3_1_1_are_read_against_their_own_traced_probe) ... ok
+test_each_grant_keeps_its_own_frozen_proof (tests.test_fix_r14.R1401PerGrantProof.test_each_grant_keeps_its_own_frozen_proof) ... ok
+test_an_incomplete_restore_is_reported_not_claimed (tests.test_fix_r14.R1402StagedCatalogCopy.test_an_incomplete_restore_is_reported_not_claimed) ... ok
+test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean) ... ok
+test_partial_copy_during_an_upgrade_keeps_the_old_deployment (tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_copy_during_an_upgrade_keeps_the_old_deployment) ... ok
+test_a_never_checked_cli_is_still_refused (tests.test_fix_r14.R1403CliProofCarriedForward.test_a_never_checked_cli_is_still_refused) ... ok
+test_documented_two_step_recording_keeps_the_cli_check (tests.test_fix_r14.R1403CliProofCarriedForward.test_documented_two_step_recording_keeps_the_cli_check) ... ok
+test_adapters_follow_role_effort_and_stay_identical (tests.test_fix_install.BootstrapCases.test_adapters_follow_role_effort_and_stay_identical) ... ok
+test_custom_catalog_drift_blocks_pending_writes (tests.test_fix_install.BootstrapCases.test_custom_catalog_drift_blocks_pending_writes) ... ok
+test_deployed_kit_verifiable_and_records_interpreter (tests.test_fix_install.BootstrapCases.test_deployed_kit_verifiable_and_records_interpreter) ... ok
+test_discovery_link_classification (tests.test_fix_install.BootstrapCases.test_discovery_link_classification) ... ok
+test_doctor_reports_malformed_kit_checksums_without_crash (tests.test_fix_install.BootstrapCases.test_doctor_reports_malformed_kit_checksums_without_crash) ... ok
+test_foreign_file_in_codex_mirror_blocks (tests.test_fix_install.BootstrapCases.test_foreign_file_in_codex_mirror_blocks) ... ok
+test_global_contract_names_recorded_interpreter (tests.test_fix_install.BootstrapCases.test_global_contract_names_recorded_interpreter) ... ok
+test_linked_parent_blocks_before_any_write (tests.test_fix_install.BootstrapCases.test_linked_parent_blocks_before_any_write) ... ok
+test_managed_status_classifier (tests.test_fix_install.BootstrapCases.test_managed_status_classifier) ... ok
+test_post_install_preview_empty_and_plan_complete (tests.test_fix_install.BootstrapCases.test_post_install_preview_empty_and_plan_complete) ... ok
+test_preview_full_plan_then_unmanaged_conflict_flow (tests.test_fix_install.BootstrapCases.test_preview_full_plan_then_unmanaged_conflict_flow) ... ok
+test_role_efforts_policy_and_validation (tests.test_fix_install.BootstrapCases.test_role_efforts_policy_and_validation) ... ok
+test_source_tree_without_checksums_writes_nothing (tests.test_fix_install.BootstrapCases.test_source_tree_without_checksums_writes_nothing) ... ok
+test_unlisted_copied_file_named_and_never_deployed (tests.test_fix_install.BootstrapCases.test_unlisted_copied_file_named_and_never_deployed) ... ok
+test_upgrade_over_300_shaped_state (tests.test_fix_install.BootstrapCases.test_upgrade_over_300_shaped_state) ... ok
+test_user_modified_adapter_refused_and_retained (tests.test_fix_install.BootstrapCases.test_user_modified_adapter_refused_and_retained) ... ok
+test_cli_draft_mirrors_setup_and_accepts_mode (tests.test_fix_install.DraftCases.test_cli_draft_mirrors_setup_and_accepts_mode) ... ok
+test_cli_draft_non_ascii_ignored_destination_legacy_codec (tests.test_fix_install.DraftCases.test_cli_draft_non_ascii_ignored_destination_legacy_codec) ... ok
+test_cli_draft_refuses_tracked_documented_existing_and_subdirectory (tests.test_fix_install.DraftCases.test_cli_draft_refuses_tracked_documented_existing_and_subdirectory) ... ok
+test_cli_draft_relative_out_from_other_cwd (tests.test_fix_install.DraftCases.test_cli_draft_relative_out_from_other_cwd) ... ok
+test_draft_explicit_override_does_not_write_back (tests.test_fix_install.DraftCases.test_draft_explicit_override_does_not_write_back) ... ok
+test_draft_reads_setup_state (tests.test_fix_install.DraftCases.test_draft_reads_setup_state) ... ok
+test_draft_requires_init_and_repository_root (tests.test_fix_install.DraftCases.test_draft_requires_init_and_repository_root) ... ok
+test_init_state_is_phase_neutral_and_versioned (tests.test_fix_install.DraftCases.test_init_state_is_phase_neutral_and_versioned) ... ok
+test_cli_inspect_worker_exempts_projected_inputs (tests.test_fix_install.InspectWorkerWiring.test_cli_inspect_worker_exempts_projected_inputs) ... ok
+test_cli_passes_projection_paths_to_inspect (tests.test_fix_install.InspectWorkerWiring.test_cli_passes_projection_paths_to_inspect) ... ok
+test_cli_package_manifest_prints_counts (tests.test_fix_install.PackageManifestCases.test_cli_package_manifest_prints_counts) ... ok
+test_generator_matches_shipped_layout (tests.test_fix_install.PackageManifestCases.test_generator_matches_shipped_layout) ... ok
+test_generator_shape_exclusions_and_verification (tests.test_fix_install.PackageManifestCases.test_generator_shape_exclusions_and_verification) ... ok
+test_cli_approve_then_promote (tests.test_fix_install.PromoteCases.test_cli_approve_then_promote) ... ok
+test_head_drift_after_promotion_blocks_and_template_states_rule (tests.test_fix_install.PromoteCases.test_head_drift_after_promotion_blocks_and_template_states_rule) ... ok
+test_legacy_promoted_tolerated_and_repromote_idempotent (tests.test_fix_install.PromoteCases.test_legacy_promoted_tolerated_and_repromote_idempotent) ... ok
+test_promote_records_active_contract_locally (tests.test_fix_install.PromoteCases.test_promote_records_active_contract_locally) ... ok
+test_tool_profile_not_materialised_then_next_phase_demotes (tests.test_fix_install.PromoteCases.test_tool_profile_not_materialised_then_next_phase_demotes) ... ok
+test_write_owner_follows_bundle (tests.test_fix_install.PromoteCases.test_write_owner_follows_bundle) ... ok
+test_client_confidential_needs_recorded_say_so (tests.test_fix_video_registry.HostedGenerationGate.test_client_confidential_needs_recorded_say_so) ... ok
+test_internal_and_public_input_pass_without_consent_and_non_hosted_bundles_unaffected (tests.test_fix_video_registry.HostedGenerationGate.test_internal_and_public_input_pass_without_consent_and_non_hosted_bundles_unaffected) ... ok
+test_missing_notice_file_refuses_staging (tests.test_fix_video_registry.NoticeFiles.test_missing_notice_file_refuses_staging) ... ok
+test_notice_files_travel_into_the_staged_copy (tests.test_fix_video_registry.NoticeFiles.test_notice_files_travel_into_the_staged_copy) ... ok
+test_records_without_notice_files_stage_as_before (tests.test_fix_video_registry.NoticeFiles.test_records_without_notice_files_stage_as_before) ... ok
+test_method_inputs_name_the_resident_path_inside_the_worktree (tests.test_fix_video_registry.ProjectResident.test_method_inputs_name_the_resident_path_inside_the_worktree) ... ERROR
+test_promote_leaves_resident_skill_in_place_and_says_so (tests.test_fix_video_registry.ProjectResident.test_promote_leaves_resident_skill_in_place_and_says_so) ... ERROR
+test_resident_path_absent_at_base_sha_is_reported_not_invented (tests.test_fix_video_registry.ProjectResident.test_resident_path_absent_at_base_sha_is_reported_not_invented) ... ok
+test_resident_record_is_never_staged_or_fetched (tests.test_fix_video_registry.ProjectResident.test_resident_record_is_never_staged_or_fetched) ... ok
+test_record_count_and_video_records (tests.test_fix_video_registry.Registry.test_record_count_and_video_records) ... ok
+test_reference_only_and_hosted_dependency_in_validate (tests.test_fix_video_registry.Registry.test_reference_only_and_hosted_dependency_in_validate) ... ok
+
+======================================================================
+ERROR: test_method_inputs_name_the_resident_path_inside_the_worktree (tests.test_fix_video_registry.ProjectResident.test_method_inputs_name_the_resident_path_inside_the_worktree)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 375, in bootstrap
+    for p,data in planned_writes(home,state):m.put(p,data)
+                                             ~~~~~^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 112, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+                                                                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\core.py", line 39, in write_json
+    def write_json(path,obj): write_bytes(path,(json.dumps(obj,ensure_ascii=False,indent=2)+'\n').encode())
+                              ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\core.py", line 46, in write_bytes
+    os.replace(tmp,p)
+    ~~~~~~~~~~^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpx0zg3zey\\.ai-dev-workflow\\.managed.json-9dkhyvyx' -> 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpx0zg3zey\\.ai-dev-workflow\\managed.json'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_video_registry.py", line 80, in setUp
+    self.t=tempfile.TemporaryDirectory();self.root=Path(self.t.name).resolve();install.bootstrap(self.root,True)
+                                                                               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 398, in bootstrap
+    raise GateError(f"bootstrap apply failed ({type(e).__name__}: {e}); every write of this apply was rolled back and verified ({st.get('restored',0)} file(s) restored, {st.get('removed_files',0)} new file(s), {st.get('removed_dirs',0)} folder(s) and {st.get('removed_links',0)} link(s) removed); the previous deployment and its managed state are intact") from e
+engine.core.GateError: bootstrap apply failed (PermissionError: [WinError 5] Access is denied: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpx0zg3zey\\.ai-dev-workflow\\.managed.json-9dkhyvyx' -> 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpx0zg3zey\\.ai-dev-workflow\\managed.json'); every write of this apply was rolled back and verified (0 file(s) restored, 29 new file(s), 0 folder(s) and 0 link(s) removed); the previous deployment and its managed state are intact
+
+======================================================================
+ERROR: test_promote_leaves_resident_skill_in_place_and_says_so (tests.test_fix_video_registry.ProjectResident.test_promote_leaves_resident_skill_in_place_and_says_so)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 375, in bootstrap
+    for p,data in planned_writes(home,state):m.put(p,data)
+                                             ~~~~~^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 112, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+                                                                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\core.py", line 39, in write_json
+    def write_json(path,obj): write_bytes(path,(json.dumps(obj,ensure_ascii=False,indent=2)+'\n').encode())
+                              ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\core.py", line 46, in write_bytes
+    os.replace(tmp,p)
+    ~~~~~~~~~~^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpbwmpt_7i\\.ai-dev-workflow\\.managed.json-poe9w68s' -> 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpbwmpt_7i\\.ai-dev-workflow\\managed.json'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_video_registry.py", line 80, in setUp
+    self.t=tempfile.TemporaryDirectory();self.root=Path(self.t.name).resolve();install.bootstrap(self.root,True)
+                                                                               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 398, in bootstrap
+    raise GateError(f"bootstrap apply failed ({type(e).__name__}: {e}); every write of this apply was rolled back and verified ({st.get('restored',0)} file(s) restored, {st.get('removed_files',0)} new file(s), {st.get('removed_dirs',0)} folder(s) and {st.get('removed_links',0)} link(s) removed); the previous deployment and its managed state are intact") from e
+engine.core.GateError: bootstrap apply failed (PermissionError: [WinError 5] Access is denied: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpbwmpt_7i\\.ai-dev-workflow\\.managed.json-poe9w68s' -> 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpbwmpt_7i\\.ai-dev-workflow\\managed.json'); every write of this apply was rolled back and verified (0 file(s) restored, 26 new file(s), 0 folder(s) and 0 link(s) removed); the previous deployment and its managed state are intact
+
+----------------------------------------------------------------------
+Ran 66 tests in 331.082s
+
+FAILED (errors=2)
+EXIT=1
