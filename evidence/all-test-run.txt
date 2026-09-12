@@ -191,6 +191,14 @@ test_legacy_promoted_tolerated_and_repromote_idempotent (test_fix_install.Promot
 test_promote_records_active_contract_locally (test_fix_install.PromoteCases.test_promote_records_active_contract_locally) ... ok
 test_tool_profile_not_materialised_then_next_phase_demotes (test_fix_install.PromoteCases.test_tool_profile_not_materialised_then_next_phase_demotes) ... ok
 test_write_owner_follows_bundle (test_fix_install.PromoteCases.test_write_owner_follows_bundle) ... ok
+test_fetch_and_checkout_get_a_long_timeout (test_fix_managed_journal.FetchTimeouts.test_fetch_and_checkout_get_a_long_timeout) ... ok
+test_run_timeout_is_a_named_gate_error (test_fix_managed_journal.FetchTimeouts.test_run_timeout_is_a_named_gate_error) ... ok
+test_registry_notes_carry_the_curator_caveats (test_fix_managed_journal.HyperframesNotes.test_registry_notes_carry_the_curator_caveats) ... ok
+test_new_file_is_removed_when_the_journal_cannot_be_written (test_fix_managed_journal.JournalUndo.test_new_file_is_removed_when_the_journal_cannot_be_written) ... ok
+test_updated_file_is_restored_when_the_journal_cannot_be_written (test_fix_managed_journal.JournalUndo.test_updated_file_is_restored_when_the_journal_cannot_be_written) ... ok
+test_a_journal_failure_mid_promote_leaves_disk_and_journal_consistent_and_the_retry_needs_no_cleanup (test_fix_managed_journal.PromoteUnderSyncLock.test_a_journal_failure_mid_promote_leaves_disk_and_journal_consistent_and_the_retry_needs_no_cleanup) ... ok
+test_write_bytes_gives_up_with_a_named_error_and_leaves_no_temp_file (test_fix_managed_journal.ReplaceRetry.test_write_bytes_gives_up_with_a_named_error_and_leaves_no_temp_file) ... ok
+test_write_bytes_retries_a_transient_permission_error (test_fix_managed_journal.ReplaceRetry.test_write_bytes_retries_a_transient_permission_error) ... ok
 test_dispatch_preview_needs_a_write_grant (test_fix_r13.R1301CapabilityGrants.test_dispatch_preview_needs_a_write_grant) ... ok
 test_failed_probe_revokes_the_grant_and_keeps_history (test_fix_r13.R1301CapabilityGrants.test_failed_probe_revokes_the_grant_and_keeps_history) ... ok
 test_legacy_fixed_records_keep_the_coarse_flag_but_auto_records_do_not (test_fix_r13.R1301CapabilityGrants.test_legacy_fixed_records_keep_the_coarse_flag_but_auto_records_do_not) ... ok
@@ -330,7 +338,7 @@ test_policy_forbids_no_sandbox (test_release_and_workers.WorkerTools.test_policy
 test_timeout (test_release_and_workers.WorkerTools.test_timeout) ... ok
 
 ----------------------------------------------------------------------
-Ran 325 tests in 2099.215s
+Ran 333 tests in 1881.474s
 
 OK (skipped=1)
 INCOMPLETE: skipped tests are NOT acceptance evidence.

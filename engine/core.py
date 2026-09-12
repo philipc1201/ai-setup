@@ -1,6 +1,6 @@
 """Shared primitives. No network, platform login, or user-home changes on import."""
 from __future__ import annotations
-import contextlib, hashlib, json, os, re, stat, subprocess, tempfile
+import contextlib, hashlib, json, os, re, stat, subprocess, tempfile, time
 from pathlib import Path, PurePosixPath
 from datetime import datetime, timezone
 
@@ -37,13 +37,19 @@ def is_link(p):
     return getattr(st,'st_reparse_tag',0) in {getattr(stat,'IO_REPARSE_TAG_MOUNT_POINT',0xA0000003),getattr(stat,'IO_REPARSE_TAG_SYMLINK',0xA000000C)}
 
 def write_json(path,obj): write_bytes(path,(json.dumps(obj,ensure_ascii=False,indent=2)+'\n').encode())
+REPLACE_RETRIES=10;REPLACE_BACKOFF=0.1 # 3.2.3: a cloud-sync client (OneDrive) briefly holds a just-written file on Windows (WinError 5/32)
 def write_bytes(path,data):
     p=Path(path); p.parent.mkdir(parents=True,exist_ok=True)
     require(not p.is_symlink(), f'refuse write through symlink: {p}')
     fd,tmp=tempfile.mkstemp(prefix='.'+p.name+'-',dir=p.parent)
     try:
         with os.fdopen(fd,'wb') as f:f.write(data); f.flush(); os.fsync(f.fileno())
-        os.replace(tmp,p)
+        for attempt in range(REPLACE_RETRIES):
+            try:os.replace(tmp,p);break
+            except PermissionError as e:
+                # 3.2.3 (ignite 2026-09-12): retry the atomic replace, then refuse by name instead of surfacing a raw WinError 5 mid-promote.
+                if attempt==REPLACE_RETRIES-1:raise GateError(f'could not replace {p} after {REPLACE_RETRIES} attempts ({e}); a sync client (OneDrive) or another process is holding it - pause sync for this folder and retry') from e
+                time.sleep(REPLACE_BACKOFF)
     finally:
         if os.path.exists(tmp):os.unlink(tmp)
 
@@ -120,10 +126,11 @@ def run(argv,cwd=None,timeout=60,check=True,input=None):
     argv=resolve_argv0(argv,cwd)
     try:p=subprocess.run(argv,cwd=cwd,text=True,encoding='utf-8',errors='surrogateescape',input=input,capture_output=True,timeout=timeout)
     except FileNotFoundError as e:raise GateError(f'executable not found: {argv[0]} (cwd {Path(cwd).resolve() if cwd else Path.cwd()}): {e}') # 3.2.2: never a bare WinError 2
+    except subprocess.TimeoutExpired as e:raise GateError(f'command timed out after {timeout} s: {argv[0]} {" ".join(argv[1:6])} (cwd {Path(cwd).resolve() if cwd else Path.cwd()}); the child was killed') from e # 3.2.3: never a raw traceback
     if check: require(p.returncode==0, f'command failed {argv[0]}: {p.stderr[-3000:] or p.stdout[-3000:]}')
     return p
 
-def git(repo,*args,check=True):return run(['git','-c','core.hooksPath='+str(ROOT/'engine/no-hooks'),'-c','protocol.file.allow=never','-C',str(repo),*args],check=check)
+def git(repo,*args,check=True,timeout=60):return run(['git','-c','core.hooksPath='+str(ROOT/'engine/no-hooks'),'-c','protocol.file.allow=never','-C',str(repo),*args],check=check,timeout=timeout) # 3.2.3: fetch/checkout pass a long timeout
 def head(repo):return git(repo,'rev-parse','HEAD').stdout.strip()
 def git_root(repo):return Path(git(repo,'rev-parse','--show-toplevel').stdout.strip()).resolve()
 def clean(repo):return not git(repo,'status','--porcelain','--untracked-files=all').stdout.strip()

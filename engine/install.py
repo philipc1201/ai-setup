@@ -114,7 +114,18 @@ class Managed:
             require(sha(p)==self.data[key]['sha256'],'user modified managed file; no overwrite: '+key)
             if self.data[key]['sha256']==new:return
         if self.txn:self.txn.guard(p)
-        write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+        previous=p.read_bytes() if p.exists() else None
+        write_bytes(p,data);entry={'sha256':new,'installed_at':now()};journal=dict(self.data);journal[key]=entry
+        try:write_json(self.path,journal)
+        except Exception as e:
+            # 3.2.3 (ignite 2026-09-12): the journal write failed (OneDrive held managed.json mid-promote). Disk and journal must never disagree,
+            # so this put is undone before raising; the in-memory data and the on-disk journal stay as they were. Per-file journaling is kept (3.1.1 R13-03).
+            try:
+                if previous is None:p.unlink(missing_ok=True)
+                else:write_bytes(p,previous)
+            except Exception as undo:raise GateError(f'managed journal could not be written ({e}) and undoing {key} failed too ({undo}); repair by hand before re-running') from e
+            raise GateError(f'managed journal could not be written ({e}); the write of {key} was undone, nothing is left unjournaled - a sync client (OneDrive) may be holding {self.path}: pause sync for this folder and retry') from e
+        self.data[key]=entry
     def record_link(self,dest,src):
         self.links[str(Path(dest).absolute())]=str(Path(src).absolute());write_json(self.links_path,self.links)
     def plan_path(self,folder):

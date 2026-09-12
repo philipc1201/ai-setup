@@ -2191,7 +2191,7 @@
       "purpose": "HTML-timeline-media-contract-for-hyperframes-render",
       "trigger": "routed-by-reels-cut-or-explicit",
       "route_group": "video-pipeline",
-      "notes": "ADOPT-WITH-WRAPPER (curation 2026-09-11). Video referenced as <video src data-start data-duration data-track-index muted playsinline> with a separate <audio> element (references/variables-and-media.md:71-102); never nest a video inside a timed wrapper. Official hyperframes CLI 0.8.34 sends telemetry by default: every use runs with HYPERFRAMES_NO_TELEMETRY=1 (DO_NOT_TRACK=1 also honoured). init / skills update contact GitHub: only under supervision, never inside a worker task. 0.7.109 -> 0.8.34 delta unverified (no CHANGELOG in the clone); irrelevant while no student-kit HTML template is reused.",
+      "notes": "ADOPT-WITH-WRAPPER (curation 2026-09-11). Video referenced as <video src data-start data-duration data-track-index muted playsinline> with a separate <audio> element (references/variables-and-media.md:71-102); never nest a video inside a timed wrapper. Official hyperframes CLI 0.8.34 sends telemetry by default: every use runs with HYPERFRAMES_NO_TELEMETRY=1 (DO_NOT_TRACK=1 also honoured). init / skills update contact GitHub: only under supervision, never inside a worker task. 0.7.109 -> 0.8.34 delta unverified (no CHANGELOG in the clone); irrelevant while no student-kit HTML template is reused. Curated 2026-09-12 against the STAGED copy (live-evidence/hyperframes-curation-20260912): documentation + one inert local script (scripts/lib/frame-packets-core.mjs, no network/env/telemetry). production-loop.md frames `npx hyperframes add <block>` as automatic once a plan is approved and chains render -> publish: treat add, render and publish as three separate per-run approvals. Example HTML loads GSAP from cdn.jsdelivr.net and Tailwind from its CDN: mirror locally if the render must be offline. Delegates prefs/TTS/recipe steps to the sibling media-use skill (reference-only here).",
       "repo": "https://github.com/heygen-com/hyperframes",
       "commit": "ea7e1dbd0bd2afb77370b946461c4ea16afdb387",
       "path_hint": "skills/hyperframes-core",
@@ -2201,7 +2201,7 @@
       "reviewed_scripts": false,
       "promote_allowed": false,
       "license_verified": false,
-      "identity_evidence": "curated 2026-09-11 (ignite-marketing docs/ai/SKILL-CURATION-2026-09-11.md): frontmatter name and folder read at the pinned commit; Apache-2.0 root LICENSE; packages/cli version 0.8.34"
+      "identity_evidence": "curated 2026-09-11 (ignite-marketing docs/ai/SKILL-CURATION-2026-09-11.md): frontmatter name and folder read at the pinned commit; Apache-2.0 root LICENSE; packages/cli version 0.8.34 Re-curated 2026-09-12 against the kit-staged tree (three read-only pw-skill-curator reports bound to the staged tree_hash, review-source REVIEWED; live-evidence/hyperframes-curation-20260912)."
     },
     {
       "id": "hyperframes-cli",
@@ -2213,7 +2213,7 @@
       "purpose": "hyperframes-render-command-contract-0.8.34",
       "trigger": "routed-by-reels-cut-or-explicit",
       "route_group": "video-pipeline",
-      "notes": "ADOPT-WITH-WRAPPER (curation 2026-09-11). npx hyperframes render --resolution portrait --fps 30 --quality high --output out.mp4; --fps accepts 24/30/60 only (references/preview-render.md:124), so the 29.97 fps DJI source is conformed to 30 fps first. Official hyperframes CLI 0.8.34 sends telemetry by default: every use runs with HYPERFRAMES_NO_TELEMETRY=1 (DO_NOT_TRACK=1 also honoured). init / skills update contact GitHub: only under supervision, never inside a worker task. Depends on hyperframes-core for the HTML contract.",
+      "notes": "ADOPT-WITH-WRAPPER (curation 2026-09-11). npx hyperframes render --resolution portrait --fps 30 --quality high --output out.mp4; --fps accepts 24/30/60 only (references/preview-render.md:124), so the 29.97 fps DJI source is conformed to 30 fps first. Official hyperframes CLI 0.8.34 sends telemetry by default: every use runs with HYPERFRAMES_NO_TELEMETRY=1 (DO_NOT_TRACK=1 also honoured). init / skills update contact GitHub: only under supervision, never inside a worker task. Depends on hyperframes-core for the HTML contract. Curated 2026-09-12 against the STAGED copy (11 docs, no scripts): `init` checks AI skills against GitHub by default -> set HYPERFRAMES_SKIP_SKILLS=1 as well as HYPERFRAMES_NO_TELEMETRY=1 (telemetry fingerprints sandbox_runtime and agent_runtime=claude_code/codex; upgrade-info-misc.md:62-65); `feedback` is sent unless telemetry is disabled (SKILL.md:126); `feedback --file-issue`, `publish`, `play` (shareable link = upload), `cloud render` (non-dry-run), `auth login`, `lambda *`, `cloudrun *`, `skills update`, `browser ensure`, `--on-device` need Philip's per-run say-so (cost, upload or credentials); never export HEYGEN_API_KEY / HYPERFRAMES_API_KEY / FIGMA_TOKEN for it. Approval covers the docs only; the npm package 0.8.34 source was not reviewed.",
       "repo": "https://github.com/heygen-com/hyperframes",
       "commit": "ea7e1dbd0bd2afb77370b946461c4ea16afdb387",
       "path_hint": "skills/hyperframes-cli",
@@ -2225,7 +2225,7 @@
       "reviewed_scripts": false,
       "promote_allowed": false,
       "license_verified": false,
-      "identity_evidence": "curated 2026-09-11 (ignite-marketing docs/ai/SKILL-CURATION-2026-09-11.md): frontmatter name and folder read at the pinned commit; Apache-2.0 root LICENSE; packages/cli version 0.8.34"
+      "identity_evidence": "curated 2026-09-11 (ignite-marketing docs/ai/SKILL-CURATION-2026-09-11.md): frontmatter name and folder read at the pinned commit; Apache-2.0 root LICENSE; packages/cli version 0.8.34 Re-curated 2026-09-12 against the kit-staged tree (three read-only pw-skill-curator reports bound to the staged tree_hash, review-source REVIEWED; live-evidence/hyperframes-curation-20260912)."
     },
     {
       "id": "talking-head-recut",
@@ -2237,7 +2237,7 @@
       "purpose": "overlay-only-9x16-recut-with-Traditional-Chinese-font",
       "trigger": "routed-by-reels-cut-or-explicit",
       "route_group": "video-pipeline",
-      "notes": "ADOPT-AS-IS for overlays (curation 2026-09-11): footage plays untouched, 9:16 first-class, bundles LXGW WenKai TC (SKILL.md:503) - the only Traditional-Chinese-capable font in either repo. Default transcription --model small.en (SKILL.md:100) is wrong for Cantonese: always pass the project transcript, never let it transcribe. NOTICE.md discloses MIT origin (notedit/vtake-skills). Needs hyperframes-cli + ffmpeg. Official hyperframes CLI 0.8.34 sends telemetry by default: every use runs with HYPERFRAMES_NO_TELEMETRY=1 (DO_NOT_TRACK=1 also honoured). init / skills update contact GitHub: only under supervision, never inside a worker task.",
+      "notes": "ADOPT-AS-IS for overlays (curation 2026-09-11): footage plays untouched, 9:16 first-class, bundles LXGW WenKai TC (SKILL.md:503) - the only Traditional-Chinese-capable font in either repo. Default transcription --model small.en (SKILL.md:100) is wrong for Cantonese: always pass the project transcript, never let it transcribe. NOTICE.md discloses MIT origin (notedit/vtake-skills). Needs hyperframes-cli + ffmpeg. Official hyperframes CLI 0.8.34 sends telemetry by default: every use runs with HYPERFRAMES_NO_TELEMETRY=1 (DO_NOT_TRACK=1 also honoured). init / skills update contact GitHub: only under supervision, never inside a worker task. Curated 2026-09-12 against the STAGED copy (28 files): SKILL.md:100 transcribes with the English-only Whisper `small.en` - never let it transcribe, pass the project transcript; SKILL.md:6 asks to run `npx hyperframes skills update` (network, needs say-so); SKILL.md:1215 `npx hyperframes play` = shareable link = upload of the rendered video (needs say-so). Rights gap: assets/vendor/gsap.min.js 3.15.0 is under GreenSock's Standard License and the four bundled fonts (Caveat, Inter, LXGW WenKai TC, Virgil) carry no licence text - NOTICE.md only holds the vtake-cut MIT notice; log them in the asset-rights-register before shipping overlays. `assets/fonts/LXGWWenKaiTC-400-latin.woff2` has the same `-latin` subset suffix as the Latin-only fonts, so its Traditional-Chinese glyph coverage is UNVERIFIED (check with fontTools or a rendered Chinese test card before use).",
       "repo": "https://github.com/heygen-com/hyperframes",
       "commit": "ea7e1dbd0bd2afb77370b946461c4ea16afdb387",
       "path_hint": "skills/talking-head-recut",
@@ -2249,7 +2249,7 @@
       "reviewed_scripts": false,
       "promote_allowed": false,
       "license_verified": false,
-      "identity_evidence": "curated 2026-09-11 (ignite-marketing docs/ai/SKILL-CURATION-2026-09-11.md): frontmatter name and folder read at the pinned commit; Apache-2.0 root LICENSE; packages/cli version 0.8.34"
+      "identity_evidence": "curated 2026-09-11 (ignite-marketing docs/ai/SKILL-CURATION-2026-09-11.md): frontmatter name and folder read at the pinned commit; Apache-2.0 root LICENSE; packages/cli version 0.8.34 Re-curated 2026-09-12 against the kit-staged tree (three read-only pw-skill-curator reports bound to the staged tree_hash, review-source REVIEWED; live-evidence/hyperframes-curation-20260912)."
     },
     {
       "id": "embedded-captions",

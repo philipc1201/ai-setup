@@ -92,6 +92,7 @@ def stage_from_checkout(state,rec,checkout):
         except OSError as e:raise GateError(f'cannot replace superseded stage; remove manually: {aside} ({e})')
     return row
 
+FETCH_TIMEOUT=3600 # 3.2.3: heygen-com/hyperframes at ea7e1dbd is a 447 MB shallow fetch; the 60 s default killed the checkout and left a stale index.lock
 def fetch(state,ids,network_approved=False):
     require(network_approved,'explicit public GitHub read approval required')
     state=Path(state);reg=registry();out=[]
@@ -105,12 +106,12 @@ def fetch(state,ids,network_approved=False):
             git(cache.parent,'init',str(cache));git(cache,'remote','add','origin',r['repo']+'.git')
         if git(cache,'cat-file','-e',r['commit']+'^{commit}',check=False).returncode!=0:
             try:
-                git(cache,'fetch','--depth','1','origin',r['commit'])
+                git(cache,'fetch','--depth','1','origin',r['commit'],timeout=FETCH_TIMEOUT)
             except Exception:
                 # Retain failed clone as evidence; never silently substitute HEAD.
                 raise
         if not (cache/'.git/HEAD').is_file() or git(cache,'rev-parse','HEAD',check=False).stdout.strip()!=r['commit']:
-            git(cache,'checkout','--detach',r['commit'])
+            git(cache,'checkout','--detach',r['commit'],timeout=FETCH_TIMEOUT)
         out.append(stage_from_checkout(state,r,cache))
     return out
 

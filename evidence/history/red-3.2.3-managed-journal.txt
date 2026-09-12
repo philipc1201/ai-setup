@@ -1,0 +1,125 @@
+# 3.2.3 red run: tests/test_fix_managed_journal.py against the unchanged 3.2.2 engine/registry
+# 2026-09-12T07:01:09Z
+test_fetch_and_checkout_get_a_long_timeout (tests.test_fix_managed_journal.FetchTimeouts.test_fetch_and_checkout_get_a_long_timeout) ... FAIL
+test_run_timeout_is_a_named_gate_error (tests.test_fix_managed_journal.FetchTimeouts.test_run_timeout_is_a_named_gate_error) ... ERROR
+test_registry_notes_carry_the_curator_caveats (tests.test_fix_managed_journal.HyperframesNotes.test_registry_notes_carry_the_curator_caveats) ... FAIL
+test_new_file_is_removed_when_the_journal_cannot_be_written (tests.test_fix_managed_journal.JournalUndo.test_new_file_is_removed_when_the_journal_cannot_be_written) ... FAIL
+test_updated_file_is_restored_when_the_journal_cannot_be_written (tests.test_fix_managed_journal.JournalUndo.test_updated_file_is_restored_when_the_journal_cannot_be_written) ... ERROR
+test_a_journal_failure_mid_promote_leaves_disk_and_journal_consistent_and_the_retry_needs_no_cleanup (tests.test_fix_managed_journal.PromoteUnderSyncLock.test_a_journal_failure_mid_promote_leaves_disk_and_journal_consistent_and_the_retry_needs_no_cleanup) ... ERROR
+test_write_bytes_gives_up_with_a_named_error_and_leaves_no_temp_file (tests.test_fix_managed_journal.ReplaceRetry.test_write_bytes_gives_up_with_a_named_error_and_leaves_no_temp_file) ... ERROR
+test_write_bytes_retries_a_transient_permission_error (tests.test_fix_managed_journal.ReplaceRetry.test_write_bytes_retries_a_transient_permission_error) ... ERROR
+
+======================================================================
+ERROR: test_run_timeout_is_a_named_gate_error (tests.test_fix_managed_journal.FetchTimeouts.test_run_timeout_is_a_named_gate_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_managed_journal.py", line 94, in test_run_timeout_is_a_named_gate_error
+    with self.assertRaises(GateError) as cm:run([sys.executable,'-c','import time;time.sleep(5)'],timeout=0.5)
+                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\core.py", line 121, in run
+    try:p=subprocess.run(argv,cwd=cwd,text=True,encoding='utf-8',errors='surrogateescape',input=input,capture_output=True,timeout=timeout)
+          ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1665, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe', '-c', 'import time;time.sleep(5)']' timed out after 0.5 seconds
+
+======================================================================
+ERROR: test_updated_file_is_restored_when_the_journal_cannot_be_written (tests.test_fix_managed_journal.JournalUndo.test_updated_file_is_restored_when_the_journal_cannot_be_written)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_managed_journal.py", line 53, in test_updated_file_is_restored_when_the_journal_cannot_be_written
+    with self.assertRaises(GateError):self.m.put(self.p,b'new')
+                                      ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 117, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+                                                                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\unittest\mock.py", line 1234, in _execute_mock_call
+    raise effect
+PermissionError: [Errno 13] Access is denied
+
+======================================================================
+ERROR: test_a_journal_failure_mid_promote_leaves_disk_and_journal_consistent_and_the_retry_needs_no_cleanup (tests.test_fix_managed_journal.PromoteUnderSyncLock.test_a_journal_failure_mid_promote_leaves_disk_and_journal_consistent_and_the_retry_needs_no_cleanup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_managed_journal.py", line 72, in test_a_journal_failure_mid_promote_leaves_disk_and_journal_consistent_and_the_retry_needs_no_cleanup
+    with self.assertRaises(GateError) as cm:install.promote(self.root,self.repo,self.b,self.r,self.v)
+                                            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 493, in promote
+    dst=repo/'.claude/skills'/rid;result.append(copy_skill(m,state,rid,dst));expose_codex(m,dst,repo/'.agents/skills'/rid)
+                                                ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 211, in copy_skill
+    m.sync(dest,files)
+    ~~~~~~^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 151, in sync
+    for rel,data in files:self.put(Path(folder)/rel,data)
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 117, in put
+    write_bytes(p,data);self.data[key]={'sha256':new,'installed_at':now()};write_json(self.path,self.data)
+                                                                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_managed_journal.py", line 69, in flaky
+    if n['managed']==2:raise denied() # the sync client grabs the journal on the second projected file
+                       ^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Access is denied
+
+======================================================================
+ERROR: test_write_bytes_gives_up_with_a_named_error_and_leaves_no_temp_file (tests.test_fix_managed_journal.ReplaceRetry.test_write_bytes_gives_up_with_a_named_error_and_leaves_no_temp_file)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_managed_journal.py", line 36, in test_write_bytes_gives_up_with_a_named_error_and_leaves_no_temp_file
+    with mock.patch.object(core.os,'replace',lambda s,d:(_ for _ in ()).throw(denied())),mock.patch.object(core.time,'sleep',lambda s:None):
+                                                                                                           ^^^^^^^^^
+AttributeError: module 'engine.core' has no attribute 'time'
+
+======================================================================
+ERROR: test_write_bytes_retries_a_transient_permission_error (tests.test_fix_managed_journal.ReplaceRetry.test_write_bytes_retries_a_transient_permission_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_managed_journal.py", line 32, in test_write_bytes_retries_a_transient_permission_error
+    with mock.patch.object(core.os,'replace',flaky),mock.patch.object(core.time,'sleep',lambda s:None):write_bytes(self.target,b'{"a":1}')
+                                                                      ^^^^^^^^^
+AttributeError: module 'engine.core' has no attribute 'time'
+
+======================================================================
+FAIL: test_fetch_and_checkout_get_a_long_timeout (tests.test_fix_managed_journal.FetchTimeouts.test_fetch_and_checkout_get_a_long_timeout)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_managed_journal.py", line 91, in test_fetch_and_checkout_get_a_long_timeout
+    by={op:t for op,t in calls};self.assertGreaterEqual(by['fetch'],600);self.assertGreaterEqual(by['checkout'],600);self.assertEqual(by['cat-file'],60)
+                                ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: 60 not greater than or equal to 600
+
+======================================================================
+FAIL: test_registry_notes_carry_the_curator_caveats (tests.test_fix_managed_journal.HyperframesNotes.test_registry_notes_carry_the_curator_caveats)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_managed_journal.py", line 100, in test_registry_notes_carry_the_curator_caveats
+    for token in ['Standard License','NOTICE.md','-latin','small.en','play']:self.assertIn(token,r['talking-head-recut']['notes'],token)
+                                                                             ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Standard License' not found in 'ADOPT-AS-IS for overlays (curation 2026-09-11): footage plays untouched, 9:16 first-class, bundles LXGW WenKai TC (SKILL.md:503) - the only Traditional-Chinese-capable font in either repo. Default transcription --model small.en (SKILL.md:100) is wrong for Cantonese: always pass the project transcript, never let it transcribe. NOTICE.md discloses MIT origin (notedit/vtake-skills). Needs hyperframes-cli + ffmpeg. Official hyperframes CLI 0.8.34 sends telemetry by default: every use runs with HYPERFRAMES_NO_TELEMETRY=1 (DO_NOT_TRACK=1 also honoured). init / skills update contact GitHub: only under supervision, never inside a worker task.' : Standard License
+
+======================================================================
+FAIL: test_new_file_is_removed_when_the_journal_cannot_be_written (tests.test_fix_managed_journal.JournalUndo.test_new_file_is_removed_when_the_journal_cannot_be_written)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_managed_journal.py", line 49, in test_new_file_is_removed_when_the_journal_cannot_be_written
+    self.assertIn('undone',str(cm.exception));self.assertFalse(self.p.exists());self.assertNotIn(str(self.p.absolute()),self.m.data);self.assertFalse((self.state/'managed.json').exists())
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'undone' not found in 'journal locked by a sync client'
+
+----------------------------------------------------------------------
+Ran 8 tests in 29.177s
+
+FAILED (failures=3, errors=5)
+EXIT=1

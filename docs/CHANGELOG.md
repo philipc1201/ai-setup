@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## 3.2.3（2026-09-12）— OneDrive 鎖住 managed.json：replace 重試 ＋ journal 寫唔到就還原；大 repo fetch 唔再撞 60 秒；hyperframes 三條記錄補 curator 條件
+
+來源：ignite session phase 2 promote 連續三次 `[WinError 5] Access is denied: .managed.json-<rand> -> managed.json`（OneDrive 抓住啱寫嘅檔），留低已 project 但未入 journal 嘅檔，下次 promote 話「unmanaged file exists」；加上今朝 kit `fetch` 447 MB 上游撞 `run()` 60 秒上限。Philip「批」。
+
+| 問題 | 改動 |
+|---|---|
+| **`os.replace` 間歇 `WinError 5`** | `core.write_bytes`：`PermissionError` 重試 10 × 100 ms，再唔得就 GateError 寫明路徑同「sync client 可能鎖住，暫停 sync 再試」，temp 檔一定清走 |
+| **Journal 寫唔到 → 磁碟同 journal 唔一致** | `install.Managed.put`：journal 寫入失敗即還原今次寫嘅檔（新檔 unlink，更新檔還原舊 bytes），in-memory data 同磁碟 journal 維持原狀，訊息寫明「undone」。**保留逐檔 journal**（3.1.1 R13-03 crash-consistency），冇改做成批 |
+| **大 repo fetch／checkout 60 秒 timeout** | `core.git()` 加 `timeout` 參數；`catalogue.FETCH_TIMEOUT=3600` 用於 `fetch --depth 1` 同 `checkout --detach` |
+| **`TimeoutExpired` 冇包裝** | `core.run()` 包成 GateError（命令、秒數、cwd），CLI 印 BLOCKED 唔印 raw traceback |
+| **Registry** | `hyperframes-core`／`hyperframes-cli`／`talking-head-recut` notes ＋ identity_evidence 加 2026-09-12 對 staged copy 嘅 curator 條件（`small.en`、`-latin` 字型覆蓋未證實、GSAP Standard License ＋ 字型冇 licence 文字、`HYPERFRAMES_SKIP_SKILLS=1`、`play`＝上傳、`add`／`publish` 逐次批）；SKILL-MATRIX 同步。`source_status` 照舊由 catalog-state 講 |
+
+Tests：新 `tests/test_fix_managed_journal.py`（8 case，先紅：`evidence/history/red-3.2.3-managed-journal.txt`，3 fail ＋ 5 error）。Promote 個 end-to-end case 用 mock 令第二次 journal 寫入 `PermissionError`，斷言磁碟上每個 projected 檔都有 journal、再 promote 唔使人手清理。Engine 改動 → 一次全套 suite。
+
 ## 3.2.2（2026-09-12）— 相對 interpreter 路徑喺 Windows 死於 `WinError 2`；drift 訊息教你點補救
 
 來源：ignite session phase 1 acceptance 第二批發現（2026-09-12）；Philip「繼續」即刻做。
