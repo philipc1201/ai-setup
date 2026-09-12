@@ -42,7 +42,7 @@ class Registry(unittest.TestCase):
         x=r['higgsfield'];self.assertEqual((x['tier'],x['kind'],x['selected'],x['dependencies'],x['hosted_generation'],x['source_status']),('platform-capability','platform-capability',True,['asset-rights-register'],True,'NOT_APPLICABLE'))
         for token in ['@higgsfield/cli 1.1.20','LEAVE THE MACHINE','prompt','licence','client-confidential','hosted_generation_consent']:self.assertIn(token,x['notes']+x['path_hint'])
         x=r['video-render-profile'];self.assertEqual((x['tier'],x['kind'],x['selected'],x['source_status']),('project-tool-profile','project-generated-profile',True,'NOT_APPLICABLE'))
-        self.assertIn('.venv/Scripts/python.exe -m reelscut all --plan reels/<slug>/edit-plan.json',x['notes']);self.assertIn('-m pytest -v',x['notes'])
+        self.assertIn('/Scripts/python.exe -m reelscut all --plan reels/<slug>/edit-plan.json',x['notes']);self.assertIn('-m pytest -v',x['notes']) # 3.2.2: the interpreter is now shown as an absolute-path placeholder
         self.assertTrue(all('mythos' not in (v if isinstance(v,str) else '').lower() for x in r.values() for v in x.values()))
     def test_reference_only_and_hosted_dependency_in_validate(self):
         with tempfile.TemporaryDirectory() as d:

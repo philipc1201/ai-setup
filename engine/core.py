@@ -104,9 +104,22 @@ def allowed_change(path,allowed,protected=(),ignorecase=False):
     f=(lambda s:s.casefold()) if ignorecase else (lambda s:s)
     return not any(match_path(f(path),f(x)) for x in [*PROTECTED,*protected]) and any(match_path(f(path),f(x)) for x in allowed)
 
+def resolve_argv0(argv,cwd=None):
+    # 3.2.2 (ignite 2026-09-12): Windows CreateProcess resolves a RELATIVE executable against the PARENT process cwd, not subprocess's cwd=,
+    # and rejects forward slashes in it, so `.venv/Scripts/python.exe` bound as an acceptance command died with a bare WinError 2. A relative
+    # argv[0] that carries a path separator is resolved against cwd here and must exist; bare names (git, python) keep their PATH lookup.
+    require(isinstance(argv,list) and argv and all(isinstance(x,str) for x in argv),'argv list required')
+    exe=argv[0]
+    if ('/' in exe or '\\' in exe) and not Path(exe).is_absolute():
+        base=Path(cwd) if cwd else Path.cwd();target=(base/exe).resolve()
+        require(target.is_file(),f'executable not found: {exe} (relative to cwd {base.resolve()} -> {target}); bind an absolute interpreter path')
+        return [str(target),*argv[1:]]
+    return argv
+
 def run(argv,cwd=None,timeout=60,check=True,input=None):
-    require(isinstance(argv,list) and all(isinstance(x,str) for x in argv),'argv list required')
-    p=subprocess.run(argv,cwd=cwd,text=True,encoding='utf-8',errors='surrogateescape',input=input,capture_output=True,timeout=timeout)
+    argv=resolve_argv0(argv,cwd)
+    try:p=subprocess.run(argv,cwd=cwd,text=True,encoding='utf-8',errors='surrogateescape',input=input,capture_output=True,timeout=timeout)
+    except FileNotFoundError as e:raise GateError(f'executable not found: {argv[0]} (cwd {Path(cwd).resolve() if cwd else Path.cwd()}): {e}') # 3.2.2: never a bare WinError 2
     if check: require(p.returncode==0, f'command failed {argv[0]}: {p.stderr[-3000:] or p.stdout[-3000:]}')
     return p
 

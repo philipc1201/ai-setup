@@ -1,3 +1,15 @@
+# 3.2.2 - relative interpreter paths die on Windows; the HEAD-drift message says how to recover
+
+2026-09-12: second batch of findings from the ignite-marketing phase-1 acceptance on Windows (the ignite session's message reached this session only on its second send). Philip: proceed now. Claude Fable 5.1 authored in worktree branch `claude/angry-northcutt-fa4c33`.
+
+**What changed.** `engine/core.py`: new `resolve_argv0()` - a relative `argv[0]` carrying a path separator is resolved against the command cwd and must exist (message names argv[0], cwd and the resolved path); bare names keep their PATH lookup; `run()` uses it and turns `FileNotFoundError` into a named GateError. `engine/workers.py`: `process()` does the same. `engine/gates.py`: `approved HEAD has drifted` now prints HEAD and the approved base_sha and says to re-bind base_sha and every worker fork_point_sha to HEAD, validate and re-approve. `config/registry.json` + `docs/SKILL-MATRIX.csv`: the `video-render-profile` notes require an absolute interpreter path (the 3.2.0 wording `.venv/Scripts/python.exe` was exactly what failed); `skills/release-gate/references/video-acceptance.md` and `docs/ACCEPTANCE.md` say the same. Root cause per the ignite session's four-way reproduction (parent cwd repo/elsewhere x slash/backslash; only repo-cwd + backslashes ran): Windows CreateProcess resolves a relative executable against the PARENT process cwd, not subprocess's `cwd=`, and rejects forward slashes in it.
+
+**Test result of this release, from the actual unittest output, never by hand.** Red first: `evidence/history/red-3.2.2-relative-argv.txt` (7 cases: 2 failures + 5 errors on the unchanged 3.2.1 engine and registry). Green: `evidence/history/green-3.2.2-relative-argv.txt`. Full suite, Python 3.13.14 on Windows 11 (10.0.26200), `PW_BROWSER` set, `evidence/all-test-run.txt` (copy `evidence/history/all-test-run-3.2.2.txt`): 325 tests, 324 passed, 0 failures, 0 errors, 1 skipped, 2099.215 s; 10 browser cases really ran. The single skip is `test_symlink_escape_rejected` (no symlink privilege), a skip, never a pass; `workflow.py test` returns EXIT=3 on any skip by design.
+
+**Not verified, stated plainly.** The kit test reproduces the failure with the real test interpreter reached through a relative forward-slash path from a different parent cwd, not with the ignite venv itself. Not run for 3.2.2: Python 3.11, a fresh A01-A09 sweep, Linux/macOS, Cursor native UI, any live model call, a native worker run, `workflow.py acceptance --execute` on a real project, a Codex review round (Philip's choice).
+
+## Preserved status of 3.2.1
+
 # 3.2.1 - three fixes from the first real 3.2.0 dispatch (Windows + OneDrive): atomic-or-refused demotion, named billing variables, early timeout cap, OneDrive warning
 
 2026-09-12: the ignite-marketing session promoted and dispatched `ignite-p1-impl` on 3.2.0 and reported three kit-level problems; Philip approved all three for one version, chose NOT to auto-scrub the billing variables, and asked for it now. Claude Fable 5.1 authored in worktree branch `claude/angry-northcutt-fa4c33`.

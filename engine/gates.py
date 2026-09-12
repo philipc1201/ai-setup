@@ -286,7 +286,7 @@ def authorize(bundle,receipt,availability,repo,require_active=False):
     require(receipt.get('bundle_digest')==digest(bundle),'bundle changed after approval')
     require(receipt.get('base_sha')==bundle['base_sha'] and receipt.get('repo')==str(Path(repo).resolve()),'approval context mismatch')
     require(nonempty(receipt.get('approved_by')) and nonempty(receipt.get('consent_evidence')),'receipt missing human consent')
-    require(head(repo)==bundle['base_sha'],'approved HEAD has drifted')
+    current=head(repo);require(current==bundle['base_sha'],'approved HEAD has drifted: HEAD is '+current+' but the approved base_sha is '+bundle['base_sha']+' (e.g. after merging a worker branch); re-bind base_sha and every worker fork_point_sha to HEAD, validate, and re-approve the bundle') # 3.2.2: say how to recover
     return True
 
 def fallback(reason,approved_alternatives,platform=None,role=None,work_class=None):

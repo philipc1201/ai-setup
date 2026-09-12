@@ -16,11 +16,13 @@ promoted bundle binds the commands, `workflow.py acceptance --execute` runs them
 
 ## Binding it in a bundle
 
-- Checks 1–3 are one `command` acceptance entry: the project's end-to-end command (for Ignite: `.venv/Scripts/python.exe -m reelscut all
-  --plan reels/<slug>/edit-plan.json --transcript reels/<clip>/transcript.json --subtitles reels/<slug>/subtitles.json --work work/<slug>
-  --report reels/<slug>/acceptance/report.json`, exit 0 only when `report.pass` is true), plus the project's test suite
-  (`.venv/Scripts/python.exe -m pytest -v`). These are the `video-render-profile` tool-profile commands; the registry record carries the
-  same argv.
+- Checks 1–3 are one `command` acceptance entry: the project's end-to-end command (for Ignite: `<absolute venv>/Scripts/python.exe -m
+  reelscut all --plan reels/<slug>/edit-plan.json --transcript reels/<clip>/transcript.json --subtitles reels/<slug>/subtitles.json
+  --work work/<slug> --report reels/<slug>/acceptance/report.json`, exit 0 only when `report.pass` is true), plus the project's test suite
+  (`<absolute venv>/Scripts/python.exe -m pytest -v`). These are the `video-render-profile` tool-profile commands; the registry record
+  carries the same argv. Bind `argv[0]` as an **absolute** interpreter path: Windows resolves a relative executable against the parent
+  process cwd, not the command cwd (seen 2026-09-12 as a bare `WinError 2`; the kit resolves a relative one against cwd since 3.2.2, but
+  the bound command should not depend on it).
 - Checks 4 and 5 are `human-review` entries with the criterion text above; `workflow.py acceptance` reports them as
   HUMAN_REVIEW_REQUIRED and can never turn them green.
 - Re-run only the affected checks after a remediation, but a new `final.mp4` (new sha256) re-opens all five.

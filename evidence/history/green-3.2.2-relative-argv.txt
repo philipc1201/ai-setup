@@ -1,0 +1,26 @@
+# 3.2.2 green run (attempt 2, after the make_repo parent-dir fixture fix; attempt 1 kept as green-3.2.2-relative-argv-attempt1-fixture-error.txt): new module + the two modules whose assertions or code paths changed
+# 2026-09-12T05:34:21Z
+test_head_drift_message_says_how_to_recover (tests.test_fix_relative_argv.DriftHint.test_head_drift_message_says_how_to_recover) ... ok
+test_video_render_profile_recommends_an_absolute_interpreter (tests.test_fix_relative_argv.ProfileNotes.test_video_render_profile_recommends_an_absolute_interpreter) ... ok
+test_acceptance_command_bound_with_a_relative_interpreter_runs (tests.test_fix_relative_argv.RelativeExecutable.test_acceptance_command_bound_with_a_relative_interpreter_runs) ... ok
+test_bare_names_and_absolute_paths_are_left_alone (tests.test_fix_relative_argv.RelativeExecutable.test_bare_names_and_absolute_paths_are_left_alone) ... ok
+test_core_run_names_a_missing_relative_executable_and_the_cwd (tests.test_fix_relative_argv.RelativeExecutable.test_core_run_names_a_missing_relative_executable_and_the_cwd) ... ok
+test_core_run_resolves_a_relative_argv0_against_cwd_not_the_parent_cwd (tests.test_fix_relative_argv.RelativeExecutable.test_core_run_resolves_a_relative_argv0_against_cwd_not_the_parent_cwd) ... ok
+test_workers_process_resolves_a_relative_argv0_against_cwd (tests.test_fix_relative_argv.RelativeExecutable.test_workers_process_resolves_a_relative_argv0_against_cwd) ... ok
+test_client_confidential_needs_recorded_say_so (tests.test_fix_video_registry.HostedGenerationGate.test_client_confidential_needs_recorded_say_so) ... ok
+test_internal_and_public_input_pass_without_consent_and_non_hosted_bundles_unaffected (tests.test_fix_video_registry.HostedGenerationGate.test_internal_and_public_input_pass_without_consent_and_non_hosted_bundles_unaffected) ... ok
+test_missing_notice_file_refuses_staging (tests.test_fix_video_registry.NoticeFiles.test_missing_notice_file_refuses_staging) ... ok
+test_notice_files_travel_into_the_staged_copy (tests.test_fix_video_registry.NoticeFiles.test_notice_files_travel_into_the_staged_copy) ... ok
+test_records_without_notice_files_stage_as_before (tests.test_fix_video_registry.NoticeFiles.test_records_without_notice_files_stage_as_before) ... ok
+test_method_inputs_name_the_resident_path_inside_the_worktree (tests.test_fix_video_registry.ProjectResident.test_method_inputs_name_the_resident_path_inside_the_worktree) ... ok
+test_promote_leaves_resident_skill_in_place_and_says_so (tests.test_fix_video_registry.ProjectResident.test_promote_leaves_resident_skill_in_place_and_says_so) ... ok
+test_resident_path_absent_at_base_sha_is_reported_not_invented (tests.test_fix_video_registry.ProjectResident.test_resident_path_absent_at_base_sha_is_reported_not_invented) ... ok
+test_resident_record_is_never_staged_or_fetched (tests.test_fix_video_registry.ProjectResident.test_resident_record_is_never_staged_or_fetched) ... ok
+test_record_count_and_video_records (tests.test_fix_video_registry.Registry.test_record_count_and_video_records) ... ok
+test_reference_only_and_hosted_dependency_in_validate (tests.test_fix_video_registry.Registry.test_reference_only_and_hosted_dependency_in_validate) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 56.921s
+
+OK
+EXIT=0

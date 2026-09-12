@@ -1,5 +1,5 @@
 {
-  "version": "3.2.1",
+  "version": "3.2.2",
   "files": [
     {
       "path": ".gitignore",
@@ -43,8 +43,8 @@
     },
     {
       "path": "config/registry.json",
-      "bytes": 104075,
-      "sha256": "279b104544f7e0778f85bd4ef12806230a2bc3ced5dea8d5ca60ac8bbd411ec5"
+      "bytes": 104481,
+      "sha256": "7b6c9f2ad775aa71a0aaef089ea0a831cc645a9fe0a206875c71da0f25339dc2"
     },
     {
       "path": "config/roles.json",
@@ -53,8 +53,8 @@
     },
     {
       "path": "docs/ACCEPTANCE.md",
-      "bytes": 3299,
-      "sha256": "429f4f1ddc6a45668f6177d2efc7400efb47a508e12f326d61da44c20b38a0c7"
+      "bytes": 3481,
+      "sha256": "4196c7e813f6e7e01eec3211472d4dac3a524c208c502cd4f79c6febcd7fa2e0"
     },
     {
       "path": "docs/ACCOUNT-ROUTING.md",
@@ -68,8 +68,8 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "bytes": 91264,
-      "sha256": "2d0a4bfc68508a48bcba6d754bc6c2295e94ce90bde024feba25ecc6d0827430"
+      "bytes": 93141,
+      "sha256": "635eaa38cb9d5a33c63bfe090306c85447e458c798c82a10dbea328631d197af"
     },
     {
       "path": "docs/RECONCILIATION.csv",
@@ -78,8 +78,8 @@
     },
     {
       "path": "docs/SKILL-MATRIX.csv",
-      "bytes": 54909,
-      "sha256": "0fa5fcb5c766b0c02e61b5447b6b5820fb72381d69e491150eff88e3b25309f6"
+      "bytes": 55315,
+      "sha256": "19b62643c1c42b74107f18aff36f64d20399ff266e7174978fd42c33efe26fad"
     },
     {
       "path": "docs/SOURCE-COVERAGE.md",
@@ -98,13 +98,13 @@
     },
     {
       "path": "engine/core.py",
-      "bytes": 8666,
-      "sha256": "4a5c2125f07d3fd6f89c91bee5bde22aa442b4efa7ce0e8808b4e40c4435f8a3"
+      "bytes": 9703,
+      "sha256": "e0e33b4418f3ad58f57485ade788c890e2079dd7eea6916b1a4d9de6b328f6d8"
     },
     {
       "path": "engine/gates.py",
-      "bytes": 30406,
-      "sha256": "5d5ce5d64672a093b6a7500f62f30296f6d041262307bfe8779c7d159755e42c"
+      "bytes": 30655,
+      "sha256": "a46b43ffdfbdcbf390df8a15704fdf3b94c5da499e4595bec8353203fdfd6943"
     },
     {
       "path": "engine/install.py",
@@ -123,8 +123,8 @@
     },
     {
       "path": "engine/workers.py",
-      "bytes": 23295,
-      "sha256": "a76c66b7f975c18576f3855bd16e86882a46315ca7753111e25e983204aa4720"
+      "bytes": 23543,
+      "sha256": "1e3960cb811772679c0de90b331dce840c4a77afea08bc43121ab0c84c2bf35a"
     },
     {
       "path": "evidence/CLAUDE-FIX-REPORT-2026-09-05-r2.md",
@@ -213,8 +213,8 @@
     },
     {
       "path": "evidence/RELEASE-STATUS.md",
-      "bytes": 42603,
-      "sha256": "9d239b4cb929074480a5f9dd6d565aaadf92580cda8362d8de5465d2ca4199c4"
+      "bytes": 45028,
+      "sha256": "0e78607fcd8c0a966aacabbbf1711924345a3954093271f0efc8097e2eba8b75"
     },
     {
       "path": "evidence/REQUESTED-SOURCES.json",
@@ -223,8 +223,8 @@
     },
     {
       "path": "evidence/TEST-RESULTS.json",
-      "bytes": 43540,
-      "sha256": "9b6a7b6276fbc77352f8dc52873369c43ef15eaf35bc919a68a89367b6fa528b"
+      "bytes": 46691,
+      "sha256": "50fcbc6e634b6dca2f4235ebf9103c05a4cacd85604928a12797d9a8a9d1b527"
     },
     {
       "path": "evidence/all-test-run-py311.txt",
@@ -233,8 +233,8 @@
     },
     {
       "path": "evidence/all-test-run.txt",
-      "bytes": 42578,
-      "sha256": "35d0f73f4c7114e52923a50e9053cf8fa617204058c27551f376852aeccb7464"
+      "bytes": 43747,
+      "sha256": "b1abc7f29d926aaa43dd6b22c8042baa6c24aeae7405853c8f94cdab83f9e39c"
     },
     {
       "path": "evidence/browser-test-run.txt",
@@ -322,6 +322,11 @@
       "sha256": "35d0f73f4c7114e52923a50e9053cf8fa617204058c27551f376852aeccb7464"
     },
     {
+      "path": "evidence/history/all-test-run-3.2.2.txt",
+      "bytes": 43747,
+      "sha256": "b1abc7f29d926aaa43dd6b22c8042baa6c24aeae7405853c8f94cdab83f9e39c"
+    },
+    {
       "path": "evidence/history/focused-rerun-r1402-3.1.11.txt",
       "bytes": 2180,
       "sha256": "a121aa1eb8bdf2431c1c11e1bb9ae153aaaca0c8c00976699fefacbd838caaa8"
@@ -335,6 +340,16 @@
       "path": "evidence/history/green-3.2.1-first-dispatch.txt",
       "bytes": 1152,
       "sha256": "ef310aab2b0577431d8130e16e2fca1e6f66becf903f9c566cb89b143804cdbd"
+    },
+    {
+      "path": "evidence/history/green-3.2.2-relative-argv-attempt1-fixture-error.txt",
+      "bytes": 5636,
+      "sha256": "66fdf9811f8d85757dd28cc076254f26a25541c9c05bdf5d419e88fd60e9db93"
+    },
+    {
+      "path": "evidence/history/green-3.2.2-relative-argv.txt",
+      "bytes": 3339,
+      "sha256": "420a422b617f070a4bf75223bcb912ff71880ab2b44c5d0e7054b5a423ff984c"
     },
     {
       "path": "evidence/history/red-3.1.10-cursor-templates.txt",
@@ -365,6 +380,11 @@
       "path": "evidence/history/red-3.2.1-first-dispatch.txt",
       "bytes": 7850,
       "sha256": "575b93e21aff8b3a682a38055200d5bf1251c4f6ffec323793121bd94f5a8dcf"
+    },
+    {
+      "path": "evidence/history/red-3.2.2-relative-argv.txt",
+      "bytes": 12909,
+      "sha256": "752bfe2596181ded01c99b6e2e959459f50dad8de157035d4549fb880a122d18"
     },
     {
       "path": "evidence/reverification/ca-tests-on-3.0.12-snapshot.txt",
@@ -543,8 +563,8 @@
     },
     {
       "path": "skills/release-gate/references/video-acceptance.md",
-      "bytes": 3999,
-      "sha256": "213bbe8c1fc38dab849ad3672c9cc083c68dc5f5944d67d50bae948fab2f6134"
+      "bytes": 4312,
+      "sha256": "68970de554e8c29f0894d6b8a9e6bc4ed16b0a7029b1219c8b80cea41cd505d8"
     },
     {
       "path": "skills/social-visual-production/SKILL.md",
@@ -672,14 +692,19 @@
       "sha256": "0046b53a4783e620a4f67b8fbfeb27f900ee3392239af7c243ca5e755dc8cda1"
     },
     {
+      "path": "tests/test_fix_relative_argv.py",
+      "bytes": 4915,
+      "sha256": "8e133a34016631416e29e78f70e2566408d6b616e635d08b932f49b970981076"
+    },
+    {
       "path": "tests/test_fix_rereview.py",
       "bytes": 35388,
       "sha256": "93e1a1d80aa3af2a91594309cabd545d0463c22b9bf401a6711433f24deb06b4"
     },
     {
       "path": "tests/test_fix_video_registry.py",
-      "bytes": 13275,
-      "sha256": "b305ba4f7b1a2ba70b81ed429ab2496fe5dd1cdf18a26620051bb8fad49835b7"
+      "bytes": 13340,
+      "sha256": "a0d8cb4de1ea60ca4890e358d9edf5aefd6c623da97cd2c9469eff6915f6e631"
     },
     {
       "path": "tests/test_fix_workers.py",

@@ -1,0 +1,153 @@
+# 3.2.2 red run: tests/test_fix_relative_argv.py against the unchanged 3.2.1 engine/registry
+# 2026-09-12T05:30:53Z
+test_head_drift_message_says_how_to_recover (tests.test_fix_relative_argv.DriftHint.test_head_drift_message_says_how_to_recover) ... FAIL
+test_video_render_profile_recommends_an_absolute_interpreter (tests.test_fix_relative_argv.ProfileNotes.test_video_render_profile_recommends_an_absolute_interpreter) ... FAIL
+test_acceptance_command_bound_with_a_relative_interpreter_runs (tests.test_fix_relative_argv.RelativeExecutable.test_acceptance_command_bound_with_a_relative_interpreter_runs) ... ERROR
+test_bare_names_and_absolute_paths_are_left_alone (tests.test_fix_relative_argv.RelativeExecutable.test_bare_names_and_absolute_paths_are_left_alone) ... ERROR
+test_core_run_names_a_missing_relative_executable_and_the_cwd (tests.test_fix_relative_argv.RelativeExecutable.test_core_run_names_a_missing_relative_executable_and_the_cwd) ... ERROR
+test_core_run_resolves_a_relative_argv0_against_cwd_not_the_parent_cwd (tests.test_fix_relative_argv.RelativeExecutable.test_core_run_resolves_a_relative_argv0_against_cwd_not_the_parent_cwd) ... ERROR
+test_workers_process_resolves_a_relative_argv0_against_cwd (tests.test_fix_relative_argv.RelativeExecutable.test_workers_process_resolves_a_relative_argv0_against_cwd) ... ERROR
+
+======================================================================
+ERROR: test_acceptance_command_bound_with_a_relative_interpreter_runs (tests.test_fix_relative_argv.RelativeExecutable.test_acceptance_command_bound_with_a_relative_interpreter_runs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_relative_argv.py", line 40, in test_acceptance_command_bound_with_a_relative_interpreter_runs
+    repo=make_repo(self.cwd.parent/'acc');b=bundle(repo)
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_control.py", line 8, in make_repo
+    repo=Path(root)/'repo';repo.mkdir();git(repo,'init');git(repo,'config','user.email','fixture@example.invalid');git(repo,'config','user.name','Fixture')
+                           ~~~~~~~~~~^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [WinError 3] The system cannot find the path specified: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmp8vw3dh35\\acc\\repo'
+
+======================================================================
+ERROR: test_bare_names_and_absolute_paths_are_left_alone (tests.test_fix_relative_argv.RelativeExecutable.test_bare_names_and_absolute_paths_are_left_alone)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_relative_argv.py", line 38, in test_bare_names_and_absolute_paths_are_left_alone
+    self.assertEqual(resolve_argv0(['git','status'],self.cwd),['git','status'])
+                     ^^^^^^^^^^^^^
+NameError: name 'resolve_argv0' is not defined
+
+======================================================================
+ERROR: test_core_run_names_a_missing_relative_executable_and_the_cwd (tests.test_fix_relative_argv.RelativeExecutable.test_core_run_names_a_missing_relative_executable_and_the_cwd)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_relative_argv.py", line 28, in test_core_run_names_a_missing_relative_executable_and_the_cwd
+    with self.assertRaises(GateError) as cm:run(['.venv/Scripts/python.exe','-c','1'],cwd=self.cwd)
+                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\core.py", line 109, in run
+    p=subprocess.run(argv,cwd=cwd,text=True,encoding='utf-8',errors='surrogateescape',input=input,capture_output=True,timeout=timeout)
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 554, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1039, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1554, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+======================================================================
+ERROR: test_core_run_resolves_a_relative_argv0_against_cwd_not_the_parent_cwd (tests.test_fix_relative_argv.RelativeExecutable.test_core_run_resolves_a_relative_argv0_against_cwd_not_the_parent_cwd)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_relative_argv.py", line 25, in test_core_run_resolves_a_relative_argv0_against_cwd_not_the_parent_cwd
+    p=run([relative_interpreter(self.cwd),'-c','import os;print(os.getcwd())'],cwd=self.cwd)
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\core.py", line 109, in run
+    p=subprocess.run(argv,cwd=cwd,text=True,encoding='utf-8',errors='surrogateescape',input=input,capture_output=True,timeout=timeout)
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 554, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1039, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1554, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+======================================================================
+ERROR: test_workers_process_resolves_a_relative_argv0_against_cwd (tests.test_fix_relative_argv.RelativeExecutable.test_workers_process_resolves_a_relative_argv0_against_cwd)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_relative_argv.py", line 31, in test_workers_process_resolves_a_relative_argv0_against_cwd
+    r=workers.process([relative_interpreter(self.cwd),'-c','import os;print(os.getcwd())'],self.cwd,'',30)
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\workers.py", line 34, in process
+    p=subprocess.Popen(argv,cwd=cwd,stdin=stdin,stdout=stdout,stderr=stderr,env=env,**kwargs)
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1039, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1554, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+======================================================================
+FAIL: test_head_drift_message_says_how_to_recover (tests.test_fix_relative_argv.DriftHint.test_head_drift_message_says_how_to_recover)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_relative_argv.py", line 52, in test_head_drift_message_says_how_to_recover
+    msg=str(cm.exception);self.assertIn('approved HEAD has drifted',msg);self.assertIn('re-bind base_sha',msg);self.assertIn('re-approve',msg);self.assertIn(head(repo)[:12],msg);self.assertIn(b['base_sha'][:12],msg)
+                                                                         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 're-bind base_sha' not found in 'approved HEAD has drifted'
+
+======================================================================
+FAIL: test_video_render_profile_recommends_an_absolute_interpreter (tests.test_fix_relative_argv.ProfileNotes.test_video_render_profile_recommends_an_absolute_interpreter)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_relative_argv.py", line 56, in test_video_render_profile_recommends_an_absolute_interpreter
+    notes=registry()['video-render-profile']['notes'];self.assertIn('absolute',notes);self.assertIn('-m reelscut all --plan reels/<slug>/edit-plan.json',notes)
+                                                      ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: 'absolute' not found in 'Ignite Marketing (Philip 2026-09-11). Binds the reel render + acceptance commands into bundle acceptance (type command, run through workflow.py acceptance --execute, cwd = repository): (1) .venv/Scripts/python.exe -m reelscut all --plan reels/<slug>/edit-plan.json --transcript reels/<clip>/transcript.json --subtitles reels/<slug>/subtitles.json --work work/<slug> --report reels/<slug>/acceptance/report.json  (exit 0 only if report.pass; runs edl -> ass -> render -> frames -> check); (2) .venv/Scripts/python.exe -m pytest -v  (the reelscut test suite). Exact argv per ignite docs/ai/PLAN-phase1-walking-skeleton.md Task 8 and reels-cut/SKILL.md; whether -m reelscut resolves depends on the worker pyproject (Task 1). Mechanical checks feed the release-gate video acceptance method (skills/release-gate/references/video-acceptance.md); Philip watching the mp4 stays a human-review acceptance.'
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.395s
+
+FAILED (failures=2, errors=5)
+EXIT=1

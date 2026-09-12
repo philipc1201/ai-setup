@@ -25,13 +25,14 @@ def check_timeout(timeout):
     require(type(timeout) in {int,float} and 0<timeout<=TIMEOUT_CAP,f'timeout must be a number of seconds between 1 and {TIMEOUT_CAP} (got {timeout!r}); nothing was created')
 
 def process(argv,cwd,prompt,timeout,env=None,cancel_path=None):
-    check_timeout(timeout)
+    check_timeout(timeout);argv=resolve_argv0(argv,cwd) # 3.2.2: a relative argv[0] is resolved against the command cwd, never the parent's
     kwargs={'start_new_session':True} if os.name!='nt' else {'creationflags':subprocess.CREATE_NEW_PROCESS_GROUP}
     # Files avoid pipe deadlock when a worker generates more than OS pipe capacity.
     import tempfile
     with tempfile.TemporaryFile() as stdout,tempfile.TemporaryFile() as stderr,tempfile.TemporaryFile() as stdin:
         stdin.write(prompt.encode());stdin.seek(0)
-        p=subprocess.Popen(argv,cwd=cwd,stdin=stdin,stdout=stdout,stderr=stderr,env=env,**kwargs)
+        try:p=subprocess.Popen(argv,cwd=cwd,stdin=stdin,stdout=stdout,stderr=stderr,env=env,**kwargs)
+        except FileNotFoundError as e:raise GateError(f'executable not found: {argv[0]} (cwd {Path(cwd).resolve()}): {e}') # 3.2.2
         start=time.monotonic();status=None
         while p.poll() is None:
             if cancel_path and Path(cancel_path).exists():status='CANCELLED';break

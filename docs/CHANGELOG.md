@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 3.2.2（2026-09-12）— 相對 interpreter 路徑喺 Windows 死於 `WinError 2`；drift 訊息教你點補救
+
+來源：ignite session phase 1 acceptance 第二批發現（2026-09-12）；Philip「繼續」即刻做。
+
+| 問題 | 改動 |
+|---|---|
+| **`acceptance --execute` 只報 `[WinError 2] The system cannot find the file specified`**：bundle 綁咗 `argv[0] = .venv/Scripts/python.exe`（3.2.0 `video-render-profile` notes 都係咁寫）；ignite 四路重現（父 cwd repo／其他 × 斜線／反斜線，只有 repo-cwd＋反斜線跑得）證明 Windows CreateProcess 將相對 executable 對住**父 process** cwd 解析，唔理 `subprocess` 嘅 `cwd=`，而且唔接受相對路徑入面嘅正斜線 | 新 `core.resolve_argv0()`：`argv[0]` 有路徑分隔符而且係相對，就對住命令 cwd resolve，唔存在即 `GateError` 印出 `argv[0]`、cwd 同 resolve 結果；bare name（`git`、`python`）照用 PATH。`core.run()` 同 `workers.process()` 都用；`FileNotFoundError` 一律變成有名有姓嘅 GateError。`video-render-profile` notes（registry ＋ SKILL-MATRIX）、release-gate `references/video-acceptance.md`、`docs/ACCEPTANCE.md` 改為要求絕對 interpreter 路徑，kit 嘅 resolve 只係後備 |
+| **Merge worker branch 後 acceptance 話 `approved HEAD has drifted`**，冇講點做 | `gates.authorize` 訊息印出 HEAD 同 approved base_sha，並講明「re-bind base_sha 同每個 worker fork_point_sha 去 HEAD → validate → re-approve」 |
+
+Tests：新 `tests/test_fix_relative_argv.py`（7 case，先紅：`evidence/history/red-3.2.2-relative-argv.txt`，2 fail ＋ 5 error；`test_fix_video_registry` 一句斷言跟 notes 改字）。Engine 改動 → red/green ＋ 一次全套 suite。Deploy 會再撞 `catalog/release-gate` custom-catalog-drift（reference 改咗字），照 3.1.14 方法。
+
 ## 3.2.1（2026-09-12）— 首次真實派工（ignite-marketing，Windows ＋ OneDrive）嘅三個修正
 
 來源：ignite session 用 3.2.0 promote／dispatch `ignite-p1-impl` 時報返嚟嘅三個問題；Philip 2026-09-12 批「三個都入、唔自動 scrub、即刻做」。
