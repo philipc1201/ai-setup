@@ -1,0 +1,14 @@
+# 3.2.1 green run of the new module after the test-fixture fix (mkdir parent)
+# 2026-09-12T02:52:39Z
+test_demotion_verifies_removal_and_names_what_is_left (tests.test_fix_first_dispatch.Demotion.test_demotion_verifies_removal_and_names_what_is_left) ... ok
+test_read_only_files_do_not_stop_the_demotion (tests.test_fix_first_dispatch.Demotion.test_read_only_files_do_not_stop_the_demotion) ... ok
+test_acceptance_timeout_cap_is_checked_before_any_command (tests.test_fix_first_dispatch.DispatchGates.test_acceptance_timeout_cap_is_checked_before_any_command) ... ok
+test_billing_gate_names_the_variable_never_its_value (tests.test_fix_first_dispatch.DispatchGates.test_billing_gate_names_the_variable_never_its_value) ... ok
+test_timeout_cap_is_checked_before_any_worktree_lock_or_log (tests.test_fix_first_dispatch.DispatchGates.test_timeout_cap_is_checked_before_any_worktree_lock_or_log) ... ok
+test_doctor_and_init_warn_under_onedrive (tests.test_fix_first_dispatch.OneDriveWarning.test_doctor_and_init_warn_under_onedrive) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 39.657s
+
+OK
+EXIT=0

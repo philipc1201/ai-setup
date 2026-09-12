@@ -1,5 +1,5 @@
 {
-  "version": "3.2.0",
+  "version": "3.2.1",
   "files": [
     {
       "path": ".gitignore",
@@ -23,8 +23,8 @@
     },
     {
       "path": "03-PROJECT.md",
-      "bytes": 6947,
-      "sha256": "bf94a9d3dda62fbf1cb262bc7ac0dedff76f345e00185c474fb9a0c49bc81573"
+      "bytes": 7731,
+      "sha256": "99a4a636179914fef16fa886bd5db6e4c5f4b1f7a6aac9847d9da9e3bad880b5"
     },
     {
       "path": "LICENSE",
@@ -68,8 +68,8 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "bytes": 89169,
-      "sha256": "7e2bd5e3a265d3fb9b0edfa82c429ed28171573ee3199f160761ee045da79fe2"
+      "bytes": 91264,
+      "sha256": "2d0a4bfc68508a48bcba6d754bc6c2295e94ce90bde024feba25ecc6d0827430"
     },
     {
       "path": "docs/RECONCILIATION.csv",
@@ -108,8 +108,8 @@
     },
     {
       "path": "engine/install.py",
-      "bytes": 42596,
-      "sha256": "1a164574c08b768a6cc504a21ee834a560c479ab673da6333dc38091faafc843"
+      "bytes": 43921,
+      "sha256": "23dfaa6878c415100b2dde59efdd66238c53a997aa87c2d82721173b4fd90112"
     },
     {
       "path": "engine/media.py",
@@ -123,8 +123,8 @@
     },
     {
       "path": "engine/workers.py",
-      "bytes": 22261,
-      "sha256": "74b4d3890f710f8f1ccfdd69d9f254973d9ff99483e3e88592cca7545e648152"
+      "bytes": 23295,
+      "sha256": "a76c66b7f975c18576f3855bd16e86882a46315ca7753111e25e983204aa4720"
     },
     {
       "path": "evidence/CLAUDE-FIX-REPORT-2026-09-05-r2.md",
@@ -213,8 +213,8 @@
     },
     {
       "path": "evidence/RELEASE-STATUS.md",
-      "bytes": 39731,
-      "sha256": "a2900973a3229ed1c478763774583538dcadb2b6a3d3c22971361da22d5e8ee2"
+      "bytes": 42603,
+      "sha256": "9d239b4cb929074480a5f9dd6d565aaadf92580cda8362d8de5465d2ca4199c4"
     },
     {
       "path": "evidence/REQUESTED-SOURCES.json",
@@ -223,8 +223,8 @@
     },
     {
       "path": "evidence/TEST-RESULTS.json",
-      "bytes": 40471,
-      "sha256": "08b7e872925eb28820e6802890911f32fe403b1ff59691ffd5eb9236c1e5964b"
+      "bytes": 43540,
+      "sha256": "9b6a7b6276fbc77352f8dc52873369c43ef15eaf35bc919a68a89367b6fa528b"
     },
     {
       "path": "evidence/all-test-run-py311.txt",
@@ -233,8 +233,8 @@
     },
     {
       "path": "evidence/all-test-run.txt",
-      "bytes": 42442,
-      "sha256": "99ef25536709de3ca49e1547d07c9334e51bce0305832bd39d9dcddf561b8c5f"
+      "bytes": 42578,
+      "sha256": "35d0f73f4c7114e52923a50e9053cf8fa617204058c27551f376852aeccb7464"
     },
     {
       "path": "evidence/browser-test-run.txt",
@@ -317,6 +317,11 @@
       "sha256": "99ef25536709de3ca49e1547d07c9334e51bce0305832bd39d9dcddf561b8c5f"
     },
     {
+      "path": "evidence/history/all-test-run-3.2.1.txt",
+      "bytes": 42578,
+      "sha256": "35d0f73f4c7114e52923a50e9053cf8fa617204058c27551f376852aeccb7464"
+    },
+    {
       "path": "evidence/history/focused-rerun-r1402-3.1.11.txt",
       "bytes": 2180,
       "sha256": "a121aa1eb8bdf2431c1c11e1bb9ae153aaaca0c8c00976699fefacbd838caaa8"
@@ -325,6 +330,11 @@
       "path": "evidence/history/focused-rerun-video-registry-3.2.0.txt",
       "bytes": 340,
       "sha256": "1d9628f093eb5e5eaf8397a2fc5cb088b284d8f6c8bac2afbb546d7bc0679dc1"
+    },
+    {
+      "path": "evidence/history/green-3.2.1-first-dispatch.txt",
+      "bytes": 1152,
+      "sha256": "ef310aab2b0577431d8130e16e2fca1e6f66becf903f9c566cb89b143804cdbd"
     },
     {
       "path": "evidence/history/red-3.1.10-cursor-templates.txt",
@@ -350,6 +360,11 @@
       "path": "evidence/history/red-3.2.0-video-registry.txt",
       "bytes": 14303,
       "sha256": "c99ee1398b37c109de293018e9423bf64ecb4873f93433f33f853598a0feb29b"
+    },
+    {
+      "path": "evidence/history/red-3.2.1-first-dispatch.txt",
+      "bytes": 7850,
+      "sha256": "575b93e21aff8b3a682a38055200d5bf1251c4f6ffec323793121bd94f5a8dcf"
     },
     {
       "path": "evidence/reverification/ca-tests-on-3.0.12-snapshot.txt",
@@ -632,6 +647,11 @@
       "sha256": "5bdf122d35483da4488ff75a2815b5aa7b0da0c2db75a406a107918b2c331cb0"
     },
     {
+      "path": "tests/test_fix_first_dispatch.py",
+      "bytes": 6981,
+      "sha256": "be49489e0c7d7754d365955f71a80a24577f61aa5f25c426758d049e604e13d8"
+    },
+    {
       "path": "tests/test_fix_install.py",
       "bytes": 40681,
       "sha256": "798e63dba2659b10ee4e4a2ed91a863c2ff6e65f76a3eb4aca68613332ff4649"
@@ -673,8 +693,8 @@
     },
     {
       "path": "workflow.py",
-      "bytes": 16623,
-      "sha256": "cb75ba6fe16d4cdef5d592eec7e10b8d532abe39bf2f67a2bbff635cc2a73f78"
+      "bytes": 16739,
+      "sha256": "6e190432669f47a37a3233fb38856534eb1e61c6f2ccf8adc94ea0fcdb8aca3d"
     }
   ],
   "operator_start": "00-開始.md",

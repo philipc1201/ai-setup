@@ -150,6 +150,12 @@ test_fallback_alternatives_must_also_clear_the_floor (test_fix_effort_floor.Effo
 test_floor_function_orders_efforts_and_exempts_the_auto_selector (test_fix_effort_floor.EffortFloor.test_floor_function_orders_efforts_and_exempts_the_auto_selector) ... ok
 test_role_efforts_preflight_refuses_a_medium_role (test_fix_effort_floor.EffortFloor.test_role_efforts_preflight_refuses_a_medium_role) ... ok
 test_static_config_has_no_fixed_route_below_high (test_fix_effort_floor.EffortFloor.test_static_config_has_no_fixed_route_below_high) ... ok
+test_demotion_verifies_removal_and_names_what_is_left (test_fix_first_dispatch.Demotion.test_demotion_verifies_removal_and_names_what_is_left) ... ok
+test_read_only_files_do_not_stop_the_demotion (test_fix_first_dispatch.Demotion.test_read_only_files_do_not_stop_the_demotion) ... ok
+test_acceptance_timeout_cap_is_checked_before_any_command (test_fix_first_dispatch.DispatchGates.test_acceptance_timeout_cap_is_checked_before_any_command) ... ok
+test_billing_gate_names_the_variable_never_its_value (test_fix_first_dispatch.DispatchGates.test_billing_gate_names_the_variable_never_its_value) ... ok
+test_timeout_cap_is_checked_before_any_worktree_lock_or_log (test_fix_first_dispatch.DispatchGates.test_timeout_cap_is_checked_before_any_worktree_lock_or_log) ... ok
+test_doctor_and_init_warn_under_onedrive (test_fix_first_dispatch.OneDriveWarning.test_doctor_and_init_warn_under_onedrive) ... ok
 test_adapters_follow_role_effort_and_stay_identical (test_fix_install.BootstrapCases.test_adapters_follow_role_effort_and_stay_identical) ... ok
 test_custom_catalog_drift_blocks_pending_writes (test_fix_install.BootstrapCases.test_custom_catalog_drift_blocks_pending_writes) ... ok
 test_deployed_kit_verifiable_and_records_interpreter (test_fix_install.BootstrapCases.test_deployed_kit_verifiable_and_records_interpreter) ... ok
@@ -212,7 +218,7 @@ test_each_boolean_keeps_the_evidence_of_its_own_probe (test_fix_r15.R1501Boolean
 test_migrating_through_the_cli_keeps_the_read_probe_evidence (test_fix_r15.R1501BooleanGrantProvenance.test_migrating_through_the_cli_keeps_the_read_probe_evidence) ... ok
 test_the_pre_311_coarse_record_keeps_its_own_evidence_and_date (test_fix_r15.R1501BooleanGrantProvenance.test_the_pre_311_coarse_record_keeps_its_own_evidence_and_date) ... ok
 test_a_pre_existing_staging_path_is_reported_and_never_deleted (test_fix_r15.R1502OwnedStagingPath.test_a_pre_existing_staging_path_is_reported_and_never_deleted) ... ok
-test_staging_folders_belong_to_this_apply (test_fix_r15.R1502OwnedStagingPath.test_staging_folders_belong_to_this_apply) ... FAIL
+test_staging_folders_belong_to_this_apply (test_fix_r15.R1502OwnedStagingPath.test_staging_folders_belong_to_this_apply) ... ok
 test_unowned_catalog_bytes_survive_both_paths (test_fix_r15.R1502OwnedStagingPath.test_unowned_catalog_bytes_survive_both_paths) ... ok
 test_a_denied_restore_and_a_denied_read_both_reach_the_journal (test_fix_r15.R1503VerificationSafeRollback.test_a_denied_restore_and_a_denied_read_both_reach_the_journal) ... ok
 test_a_rollback_that_raises_still_writes_the_journal (test_fix_r15.R1503VerificationSafeRollback.test_a_rollback_that_raises_still_writes_the_journal) ... ok
@@ -316,18 +322,9 @@ test_claude_no_shell (test_release_and_workers.WorkerTools.test_claude_no_shell)
 test_policy_forbids_no_sandbox (test_release_and_workers.WorkerTools.test_policy_forbids_no_sandbox) ... ok
 test_timeout (test_release_and_workers.WorkerTools.test_timeout) ... ok
 
-======================================================================
-FAIL: test_staging_folders_belong_to_this_apply (test_fix_r15.R1502OwnedStagingPath.test_staging_folders_belong_to_this_apply)
 ----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_r15.py", line 120, in test_staging_folders_belong_to_this_apply
-    self.assertRegex(name,r'\.txn-staging-[0-9a-f]{12}$');self.assertFalse(name.endswith('.txn-staging'))
-    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: Regex didn't match: '\\.txn-staging-[0-9a-f]{12}$' not found in 'references'
+Ran 318 tests in 1398.608s
 
-----------------------------------------------------------------------
-Ran 312 tests in 1009.855s
-
-FAILED (failures=1, skipped=1)
+OK (skipped=1)
 INCOMPLETE: skipped tests are NOT acceptance evidence.
 EXIT=3

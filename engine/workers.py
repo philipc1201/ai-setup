@@ -19,8 +19,13 @@ def native_argv(agent,executable):
         return [executable,'-p','--model',agent['model'],'--effort',agent['effort'],'--permission-mode','acceptEdits' if writer else 'plan','--tools',tools,'--max-turns','20','--output-format','json']
     raise GateError('Cursor dispatch is IDE-native; no invented Cursor CLI execution adapter')
 
+TIMEOUT_CAP=3600
+def check_timeout(timeout):
+    # 3.2.1: one bound, checked at the dispatch/acceptance entry before any lock, worktree, branch or log directory exists (process() keeps it as a last line of defence).
+    require(type(timeout) in {int,float} and 0<timeout<=TIMEOUT_CAP,f'timeout must be a number of seconds between 1 and {TIMEOUT_CAP} (got {timeout!r}); nothing was created')
+
 def process(argv,cwd,prompt,timeout,env=None,cancel_path=None):
-    require(type(timeout) in {int,float} and 0<timeout<=3600,'timeout must be bounded')
+    check_timeout(timeout)
     kwargs={'start_new_session':True} if os.name!='nt' else {'creationflags':subprocess.CREATE_NEW_PROCESS_GROUP}
     # Files avoid pipe deadlock when a worker generates more than OS pipe capacity.
     import tempfile
@@ -202,7 +207,10 @@ def dispatch(repo,bundle,receipt,availability,worker_id,execute=False,timeout=90
     a=next((a for a in bundle['agents'] if a['id']==worker_id),None)
     require(a and a['permission']=='isolated-writer','isolated worker required')
     require(a['platform'] in {'claude','codex'},'Cursor runs in IDE with independently prepared contract')
-    require(not any(os.environ.get(x) for x in BILLING_KEYS),'API/provider environment detected; confirm subscription-only auth in a clean shell')
+    check_timeout(timeout) # 3.2.1: the cap used to be checked in process(), after prepare() had created the worktree and branch
+    present=[x for x in BILLING_KEYS if os.environ.get(x)]
+    # 3.2.1: name the variables (never their values). The Claude Code desktop app injects ANTHROPIC_BASE_URL into its own session shell; the gate still refuses - a human decides, the kit does not scrub silently.
+    require(not present,'API/provider environment detected: '+', '.join(present)+' (values not shown); confirm subscription-only auth in a clean shell. If the only variable is ANTHROPIC_BASE_URL inside the Claude Code desktop harness shell, run the dispatch with `env -u ANTHROPIC_BASE_URL` (documented in 03-PROJECT.md); never export an API key to get past this')
     require(not os.environ.get('CODEX_HOME') or Path(os.environ['CODEX_HOME']).resolve()==Path.home()/'.codex','nondefault CODEX_HOME needs explicit separate deployment')
     binding=availability['bindings'][a['platform']+':'+a['model']]
     bkey=a['platform']+':'+a['model'];err=cli_error(binding,bkey);require(err is None,'native CLI flags and restrictions must have actual live evidence: '+str(err)) # 3.1.2 (R14-03): the CLI proof is dated and carried forward, never silently dropped
@@ -245,6 +253,7 @@ def acceptance(repo,bundle,receipt,availability,target=None,execute=False,timeou
         require(git(cwd,'merge-base',bundle['base_sha'],'HEAD').stdout.strip()==bundle['base_sha'],'worker history not based on approved SHA')
     specs=bundle['acceptance']
     if not execute:return {'status':'PREVIEW','cwd':str(cwd),'commands':specs}
+    check_timeout(timeout) # 3.2.1: before any command runs or any report is written
     results=[]
     for spec in specs:
         if spec['type']=='human-review':results.append({'id':spec['id'],'status':'HUMAN_REVIEW_REQUIRED','criterion':spec['criterion']});continue

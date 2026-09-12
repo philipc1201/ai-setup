@@ -1,5 +1,18 @@
 # CHANGELOG
 
+## 3.2.1（2026-09-12）— 首次真實派工（ignite-marketing，Windows ＋ OneDrive）嘅三個修正
+
+來源：ignite session 用 3.2.0 promote／dispatch `ignite-p1-impl` 時報返嚟嘅三個問題；Philip 2026-09-12 批「三個都入、唔自動 scrub、即刻做」。
+
+| 問題 | 改動 |
+|---|---|
+| **Promote 撤舊 projection 唔 atomic**：`install.promote` 用裸 `shutil.rmtree` 刪 `.claude/skills/<id>`／`.agents/skills/<id>`，遇到 read-only 檔（copytree 保留 mode bits，Windows R 屬性）`WinError 5` 中途停，留低半刪 tree，下次 preflight hash 過唔到 | 改用本來已有嘅 `rmtree_force`（`onerror` 清 R 再刪）；刪完逐個路徑核對，仲喺度就 `GateError` 列出路徑，並且喺 managed state 重寫之前拒絕，舊 promotion record 繼續描述磁碟實況 |
+| **Billing gate 誤觸 `ANTHROPIC_BASE_URL`**：Claude Code desktop 會注入落自己個 session shell；舊訊息只話「API/provider environment detected」 | `workers.dispatch` 訊息列出觸發嘅變數名（永遠唔印值），指明 desktop harness 情況同 `env -u ANTHROPIC_BASE_URL` 做法；**唔自動 scrub**（Philip 決定：gate 要人眼確認）。`03-PROJECT.md` 加說明 |
+| **Timeout 上限檢查太遲**：3600 上限喺 `process()` 先驗，`prepare()` 已經開咗 worktree ＋ branch | 新 `workers.check_timeout()`／`TIMEOUT_CAP`，`dispatch` 同 `acceptance --execute` 入口先驗，任何 lock、worktree、branch、log 目錄建立之前拒絕；`process()` 保留做最後防線；CLI `--timeout` help 寫明上限 |
+| **OneDrive 無聲刪檔**（`.agents/skills` 少咗 `openai.yaml`、`0-LICENSE`）：kit 阻止唔到 | `install.sync_folder_warning()`：`doctor`（home）同 `init`（repo）路徑含 OneDrive 就回報 `onedrive_warning`；純提醒 |
+
+Tests：新 `tests/test_fix_first_dispatch.py`（6 case，先紅：`evidence/history/red-3.2.1-first-dispatch.txt`，4 fail ＋ 2 error；read-only case 真係喺 `install.py:476` 重現 `WinError 5`）。Engine 改動 → red/green ＋ 一次全套 suite。
+
 ## 3.2.0（2026-09-12）— Ignite Marketing 影片條目：registry 13 條、project-resident skill、notice 跟住走、hosted-generation gate、release-gate 影片驗收
 
 來源：Philip 2026-09-11 對 ignite-marketing 設計階段嘅決定（該 repo `docs/ai/DESIGN.md` §6、`docs/ai/SKILL-CURATION-2026-09-11.md`）；2026-09-12 approach conversation 揀咗做法 A、版本 3.2.0、要 gate、唔開 review round。

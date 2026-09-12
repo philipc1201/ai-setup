@@ -36,6 +36,11 @@ def rmtree_force(path):
         os.chmod(p,stat.S_IWRITE);func(p)
     shutil.rmtree(path,onerror=onerror)
 
+def sync_folder_warning(path):
+    # 3.2.1: on the first real dispatch (2026-09-12) OneDrive locked projection directories and silently removed two files from the Codex mirror. The kit cannot prevent that; it says so.
+    if 'onedrive' in str(Path(path).resolve()).lower():return 'path is under OneDrive ('+str(Path(path).resolve())+'): cloud sync can lock or silently remove kit-managed files (seen 2026-09-12 on .agents/skills); pause sync for this folder or keep the repository and the kit home outside OneDrive'
+    return None
+
 class Txn:
     """Apply-time journal (3.1.1, Codex R13-03): every path bootstrap --apply is about to write or delete is captured once with its pre-apply
     bytes (None when it did not exist); a failure anywhere in the apply restores every captured path in reverse order and removes folders and
@@ -436,7 +441,10 @@ def init_project(repo,home,mode,platform):
     ignore='\n# Philip workflow machine-local outputs\n.ai/local/\n.agents/skills/\n.claude/skills/\n.codex/config.toml\n'
     # User-owned bytes are appended verbatim (their codec and line endings are not ours to decode or rewrite).
     p=repo/'.gitignore';original=p.read_bytes() if p.exists() else b'';write_bytes(p,original+ignore.encode())
-    return {'status':'PROJECT_SCAFFOLD_CREATED','commit':'NOT_CREATED; review and commit locally','application_code':'NOT_TOUCHED'}
+    out={'status':'PROJECT_SCAFFOLD_CREATED','commit':'NOT_CREATED; review and commit locally','application_code':'NOT_TOUCHED'}
+    w=sync_folder_warning(repo)
+    if w:out['onedrive_warning']=w # 3.2.1
+    return out
 
 def draft_bundle(repo,platform=None,mode=None):
     """Discovery draft bound to the project's recorded mode/primary platform; explicit arguments override and never write back."""
@@ -473,8 +481,11 @@ def promote(home,repo,bundle,receipt,availability):
         if r['id'] in requested:continue
         p=repo/'.claude/skills'/r['id'];link=repo/'.agents/skills'/r['id']
         if link.is_symlink():link.unlink();m.links.pop(str(link.absolute()),None)
-        elif link.exists():shutil.rmtree(link)
-        shutil.rmtree(p)
+        elif link.exists():rmtree_force(link) # 3.2.1: a read-only file (Windows R attribute, copytree keeps mode bits) stopped a bare rmtree half-way on the first real dispatch
+        rmtree_force(p)
+        # 3.2.1: a deletion that silently leaves bytes behind (cloud-sync lock, R attribute) is not a demotion; refuse before the managed state is rewritten, so the old promotion record still describes the disk.
+        left=[str(x) for x in (p,link) if x.is_symlink() or x.exists()]
+        require(not left,'demotion of the previous projection left paths still present (read-only attribute or a sync client holding them?): '+', '.join(left)+'; clear them by hand, then re-promote')
         for k in list(m.data):
             if Path(k).is_relative_to(p) or Path(k).is_relative_to(link):del m.data[k]
     write_json(m.path,m.data);write_json(m.links_path,m.links)
@@ -495,6 +506,8 @@ def doctor(home):
     found={name:shutil.which(name) for name in ['git','claude','codex','agent','node']}
     env_keys=[k for k in ['ANTHROPIC_API_KEY','OPENAI_API_KEY','CLAUDE_CODE_USE_BEDROCK','CLAUDE_CODE_USE_VERTEX','CODEX_HOME'] if os.environ.get(k)]
     report={'os':platform.platform(),'python':platform.python_version(),'home':str(home),'binaries':found,'environment_keys_present':env_keys,'secret_values':'NEVER_RECORDED','models':'LIVE_VERIFY_REQUIRED','native_discovery':'NOT_RUN','account_plan':plan()['plans'],'mythos':'DISABLED','state_exists':state.exists()}
+    w=sync_folder_warning(home)
+    if w:report['onedrive_warning']=w # 3.2.1
     if state.exists():
         owned=Managed(state).data;report['managed_drift']=[k for k,v in owned.items() if not Path(k).is_file() or sha(k)!=v['sha256']]
         boot=state/'bootstrap.json';report['kit']=read_json(boot).get('kit','NOT_RECORDED') if boot.is_file() else 'NOT_RECORDED'

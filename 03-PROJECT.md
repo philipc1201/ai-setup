@@ -42,7 +42,7 @@ promote會印出`{"status":"PROMOTED","records":[...],"not_materialised":[...],"
 
 大型公司網站（cross mode，兩個方向）：brain（Claude或Codex，按project嘅primary platform同已批准bundle）收斂brief/content/claims/architecture/design；已批准spec綁SHA交Cursor（Auto）實作；另一個平台新session只讀review；accepted fixes交writer。新phase重新綁SHA和批准scope，不要求每條tool再問。
 
-Single-primary：同一parent整合，外部worker可由CLI dispatch。Runner預設preview；`--execute`才真正啟動，拒絕API-key環境、未測native權限、unknown model、untrusted repo或有secret檔案。
+Single-primary：同一parent整合，外部worker可由CLI dispatch。Runner預設preview；`--execute`才真正啟動，拒絕API-key環境、未測native權限、unknown model、untrusted repo或有secret檔案。拒絕訊息會列出觸發嘅環境變數名（永遠唔印值）。Claude Code desktop app會喺自己個session shell注入`ANTHROPIC_BASE_URL`（唔係你喺user／machine env設嘅）：呢個情況下用`env -u ANTHROPIC_BASE_URL <kit.interpreter> workflow.py dispatch …`派工，唔好為咗過gate而export任何API key（3.2.1，首次真實派工發現）。`--timeout`上限3600秒，dispatch同acceptance入口先檢查，超出會喺任何worktree、branch、lock或log目錄建立之前拒絕。`doctor`／`init`見到home或repo喺OneDrive之下會回報`onedrive_warning`：cloud sync曾經鎖住projection目錄並無聲刪走`.agents/skills`入面嘅檔案，kit阻止唔到，只可以提醒你暫停該folder嘅sync或者將repo／kit home放喺OneDrive以外。
 
 ```text
 python workflow.py dispatch <bundle> --worker <id> --receipt <receipt> --availability <availability>

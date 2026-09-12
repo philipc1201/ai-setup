@@ -1,51 +1,31 @@
 {
-  "version": "3.2.0",
+  "version": "3.2.1",
   "date": "2026-09-12",
-  "scope": "Ignite Marketing video entries (Philip 2026-09-11): 13 registry records (reels-cut PROJECT_SOURCE project-resident; 3 student-kit + 3 hyperframes project-catalog; 4 reference-only excluded; video-render-profile; higgsfield hosted_generation with asset-rights-register dependency); additive engine (project_resident handling in promote/projection_preflight/method_inputs/dispatch/stage, notice_files staging, hosted-generation consent gate); release-gate references/video-acceptance.md; tests",
+  "scope": "three fixes from the first real 3.2.0 dispatch (ignite-marketing, Windows + OneDrive): promote demotion uses rmtree_force and verifies removal (refuses with leftover paths before rewriting managed state); dispatch billing gate names the variables present (never values) and documents the desktop-harness ANTHROPIC_BASE_URL / env -u case (no auto-scrub, Philip); timeout cap 3600 checked at dispatch/acceptance entry before any lock/worktree/branch/log; doctor/init onedrive_warning",
   "engine_change": {
     "files": [
-      "engine/core.py",
-      "engine/catalogue.py",
       "engine/install.py",
       "engine/workers.py",
-      "engine/gates.py"
+      "workflow.py"
     ],
-    "red_first": "evidence/history/red-3.2.0-video-registry.txt (11 cases: 2 failures + 9 errors on the unchanged 3.1.16 engine/registry)"
+    "red_first": "evidence/history/red-3.2.1-first-dispatch.txt (6 cases: 4 failures + 2 errors on the unchanged 3.2.0 engine; WinError 5 reproduced at install.py:476)",
+    "green": "evidence/history/green-3.2.1-first-dispatch.txt (6/6 after one test-fixture fix: missing parent dir in the OneDrive case)"
   },
   "full_run": {
-    "log": "evidence/history/all-test-run-3.2.0-attempt1-FAILED.txt (copy: evidence/all-test-run.txt)",
+    "log": "evidence/all-test-run.txt (copy: evidence/history/all-test-run-3.2.1.txt)",
     "python": "3.13.14",
     "os": "Windows-10-10.0.26200-SP0 (Windows 11)",
     "browser": "PW_BROWSER=ms-playwright/chromium-1200; 10 browser cases ran",
-    "tests": 312,
-    "passed": 310,
-    "failures": 1,
+    "tests": 318,
+    "passed": 317,
+    "failures": 0,
     "errors": 0,
     "skipped": 1,
-    "seconds": 1009.855,
-    "exit": 3,
-    "failure": "test_fix_r15.R1502OwnedStagingPath.test_staging_folders_belong_to_this_apply: the copytree recorder counted shutil's own recursive call for the first packaged sub-folder (release-gate/references); test-fixture assumption, fixed test-only (record only destinations whose parent is the catalog dir)",
+    "seconds": 1398.608,
     "skip": "test_symlink_escape_rejected (no symlink privilege) - a skip, never a pass"
   },
-  "focused_run": {
-    "log": "evidence/focused-run-3.2.0.txt",
-    "modules": [
-      "test_fix_r15",
-      "test_fix_r14",
-      "test_fix_install",
-      "test_fix_video_registry"
-    ],
-    "tests": 66,
-    "passed": 64,
-    "failures": 0,
-    "errors": 2,
-    "seconds": 331.082,
-    "errors_explained": "2 x WinError 5 on os.replace(managed.json) in a temp home during test_fix_video_registry.ProjectResident.setUp bootstrap (transient, same as 3.1.7); module green 3/3 in isolation: evidence/history/focused-rerun-video-registry-3.2.0.txt (11 tests each)"
-  },
-  "release_cadence": "engine change -> red/green + ONE full suite (attempt 1, kept with its explained failure); the subsequent test-only fix verified by module + neighbours per Philip 2026-09-11; no second full suite",
-  "deploy": "NOT_APPLIED; NOT_COMMITTED; bootstrap preview against the real home: 15 will_write, 88 unchanged, 1 expected conflict custom-catalog-drift on catalog/release-gate",
+  "release_cadence": "engine change -> red/green + ONE full suite before the commit",
   "not_run": [
-    "second full suite",
     "Python 3.11",
     "fresh A01-A09 sweep",
     "Linux/macOS",
@@ -53,177 +33,189 @@
     "any live model call",
     "native worker run",
     "workflow.py acceptance --execute",
-    "upstream fetch of the six new project-catalog records (NOT_FETCHED)",
-    "Codex review round (Philip: none)"
+    "Codex review round (Philip: none)",
+    "reproduction of a read-only DIRECTORY (test uses a read-only file)",
+    "reproduction of OneDrive silent file removal (warned, not prevented)"
   ],
   "previous_release_evidence": {
-    "version": "3.1.16",
-    "date": "2026-09-11",
-    "scope": "Philip's clarifications to the effort floor: the only override is his own explicit picker choice for his own session (contract sentence); Luna lists high on his statement (account-plan, not probed); test adjusted; no engine change",
-    "release_cadence": "text/config-only -> focused run of affected modules; the last full suite is 3.1.15 (evidence/history/all-test-run-3.1.15.txt, 301 / OK / 1 skip)",
-    "focused_run": {
-      "log": "evidence/focused-run-3.1.16.txt",
-      "modules": [
-        "test_fix_effort_floor",
-        "test_fix_contract_sync",
-        "test_fix_cursor_routing",
-        "test_fix_cursor_policy",
-        "test_fix_install",
-        "test_codex_policy"
+    "version": "3.2.0",
+    "date": "2026-09-12",
+    "scope": "Ignite Marketing video entries (Philip 2026-09-11): 13 registry records (reels-cut PROJECT_SOURCE project-resident; 3 student-kit + 3 hyperframes project-catalog; 4 reference-only excluded; video-render-profile; higgsfield hosted_generation with asset-rights-register dependency); additive engine (project_resident handling in promote/projection_preflight/method_inputs/dispatch/stage, notice_files staging, hosted-generation consent gate); release-gate references/video-acceptance.md; tests",
+    "engine_change": {
+      "files": [
+        "engine/core.py",
+        "engine/catalogue.py",
+        "engine/install.py",
+        "engine/workers.py",
+        "engine/gates.py"
       ],
-      "tests": 72,
-      "passed": 72,
-      "skipped": 0,
-      "failures_or_errors": 0,
-      "result": "OK"
+      "red_first": "evidence/history/red-3.2.0-video-registry.txt (11 cases: 2 failures + 9 errors on the unchanged 3.1.16 engine/registry)"
     },
-    "luna": "efforts now ['low','medium','high'] on Philip's statement 2026-09-11; no codex:gpt-5.6-luna binding exists, so it remains undispatchable until probed",
-    "high_effort_probes": "Philip approved three high-effort probes (sonnet, opus, terra) on 2026-09-11; run and recorded separately under live-evidence/high-probe-20260911/ (see availability.json history), not part of this package test result",
+    "full_run": {
+      "log": "evidence/history/all-test-run-3.2.0-attempt1-FAILED.txt (copy: evidence/all-test-run.txt)",
+      "python": "3.13.14",
+      "os": "Windows-10-10.0.26200-SP0 (Windows 11)",
+      "browser": "PW_BROWSER=ms-playwright/chromium-1200; 10 browser cases ran",
+      "tests": 312,
+      "passed": 310,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 1,
+      "seconds": 1009.855,
+      "exit": 3,
+      "failure": "test_fix_r15.R1502OwnedStagingPath.test_staging_folders_belong_to_this_apply: the copytree recorder counted shutil's own recursive call for the first packaged sub-folder (release-gate/references); test-fixture assumption, fixed test-only (record only destinations whose parent is the catalog dir)",
+      "skip": "test_symlink_escape_rejected (no symlink privilege) - a skip, never a pass"
+    },
+    "focused_run": {
+      "log": "evidence/focused-run-3.2.0.txt",
+      "modules": [
+        "test_fix_r15",
+        "test_fix_r14",
+        "test_fix_install",
+        "test_fix_video_registry"
+      ],
+      "tests": 66,
+      "passed": 64,
+      "failures": 0,
+      "errors": 2,
+      "seconds": 331.082,
+      "errors_explained": "2 x WinError 5 on os.replace(managed.json) in a temp home during test_fix_video_registry.ProjectResident.setUp bootstrap (transient, same as 3.1.7); module green 3/3 in isolation: evidence/history/focused-rerun-video-registry-3.2.0.txt (11 tests each)"
+    },
+    "release_cadence": "engine change -> red/green + ONE full suite (attempt 1, kept with its explained failure); the subsequent test-only fix verified by module + neighbours per Philip 2026-09-11; no second full suite",
+    "deploy": "NOT_APPLIED; NOT_COMMITTED; bootstrap preview against the real home: 15 will_write, 88 unchanged, 1 expected conflict custom-catalog-drift on catalog/release-gate",
     "not_run": [
-      "full suite for this version (cadence rule)",
+      "second full suite",
       "Python 3.11",
-      "Cursor native UI"
+      "fresh A01-A09 sweep",
+      "Linux/macOS",
+      "Cursor native UI",
+      "any live model call",
+      "native worker run",
+      "workflow.py acceptance --execute",
+      "upstream fetch of the six new project-catalog records (NOT_FETCHED)",
+      "Codex review round (Philip: none)"
     ],
     "previous_release_evidence": {
-      "version": "3.1.15",
+      "version": "3.1.16",
       "date": "2026-09-11",
-      "scope": "Philip's effort floor: every fixed-model route (dispatched or self, any platform) runs at high or above; medium and below refused; xhigh/max where offered; Cursor Auto exempt. Engine gate + config + contract + docs + tests",
-      "engine_change": {
-        "files": [
-          "engine/gates.py",
-          "engine/install.py"
+      "scope": "Philip's clarifications to the effort floor: the only override is his own explicit picker choice for his own session (contract sentence); Luna lists high on his statement (account-plan, not probed); test adjusted; no engine change",
+      "release_cadence": "text/config-only -> focused run of affected modules; the last full suite is 3.1.15 (evidence/history/all-test-run-3.1.15.txt, 301 / OK / 1 skip)",
+      "focused_run": {
+        "log": "evidence/focused-run-3.1.16.txt",
+        "modules": [
+          "test_fix_effort_floor",
+          "test_fix_contract_sync",
+          "test_fix_cursor_routing",
+          "test_fix_cursor_policy",
+          "test_fix_install",
+          "test_codex_policy"
         ],
-        "what": "EFFORT_ORDER / EFFORT_FLOOR / effort_floor_error() / model_can_clear_floor(); validate() applies the floor to Claude and Codex agents; fallback() refuses non-Cursor alternatives that cannot clear it; install.role_efforts() applies it to roles.json",
-        "red_first": "evidence/history/red-3.1.15-effort-floor.txt (3 failures + 2 errors on the unchanged engine)",
-        "cursor": "exempt: Auto-only policy judges Cursor routes; no effort control"
-      },
-      "config_change": {
-        "roles.json": "all 8 roles claude+codex -> high (14 values raised); cursor default unchanged",
-        "account-plan.json": "claude_primary, architecture, openai_frontier, claude_preferred -> /high; new effort_policy block"
-      },
-      "full_run": {
-        "log": "evidence/history/all-test-run-3.1.15.txt (preserved before any later run)",
-        "tests": 301,
-        "passed": 300,
+        "tests": 72,
+        "passed": 72,
+        "skipped": 0,
         "failures_or_errors": 0,
-        "skipped": 1,
-        "seconds": 462.648,
-        "exit": 0,
-        "note": "301 = the 295 of 3.1.13/3.1.14 plus 5 cases in tests/test_fix_effort_floor.py. 10 browser cases really executed against Playwright Chromium 1200. Focused pre-run of 11 modules: evidence/focused-run-3.1.15.txt (first attempt had 7 failures from the Cursor exemption not being applied and stale expectations; fixed, then 88/88 on the five affected modules, then this full run)."
+        "result": "OK"
       },
-      "skipped_tests": [
-        {
-          "test": "test_symlink_escape_rejected",
-          "reason": "symlinks unavailable on this host; reported as a skip, never as a pass"
-        }
-      ],
-      "consequences_recorded": [
-        "claude:claude-sonnet-5, claude:claude-opus-5 and codex:gpt-5.6-terra were only ever observed at medium; under the floor they are gate-refused for dispatch (\"effort not observed on this surface\") until re-probed at high - Philip to approve the small real calls",
-        "gpt-5.6-luna lists only low/medium in the account plan and is therefore not routable under the floor until platform evidence shows high",
-        "Cursor User Rule unchanged; no re-paste"
-      ],
+      "luna": "efforts now ['low','medium','high'] on Philip's statement 2026-09-11; no codex:gpt-5.6-luna binding exists, so it remains undispatchable until probed",
+      "high_effort_probes": "Philip approved three high-effort probes (sonnet, opus, terra) on 2026-09-11; run and recorded separately under live-evidence/high-probe-20260911/ (see availability.json history), not part of this package test result",
       "not_run": [
+        "full suite for this version (cadence rule)",
         "Python 3.11",
-        "fresh A01-A09 sweep (3.1.3 evidence)",
-        "Linux/macOS",
-        "Cursor native UI",
-        "any live model call",
-        "the three high-effort probes"
+        "Cursor native UI"
       ],
-      "native_status": "This suite proves package bytes and gate/installer code only; it is not a claim that any model runs at high on this account until probed.",
       "previous_release_evidence": {
-        "version": "3.1.14",
+        "version": "3.1.15",
         "date": "2026-09-11",
-        "scope": "Philip's new opening move: approach conversation (options, one recommendation, his considerations, joint decision) at project start, at each new phase and for any task with more than one reasonable approach; templates, two control skills, one test case; no engine",
-        "release_cadence": "per Philip 2026-09-11: text-only change -> focused run of the affected modules only; the last full suite is 3.1.13 (evidence/history/all-test-run-3.1.13.txt, 295 / OK / 1 skip)",
-        "focused_run": {
-          "log": "evidence/focused-run-3.1.14.txt",
-          "modules": [
-            "test_fix_contract_sync",
-            "test_fix_r13",
-            "test_fix_cursor_routing",
-            "test_fix_cursor_policy",
-            "test_fix_install"
+        "scope": "Philip's effort floor: every fixed-model route (dispatched or self, any platform) runs at high or above; medium and below refused; xhigh/max where offered; Cursor Auto exempt. Engine gate + config + contract + docs + tests",
+        "engine_change": {
+          "files": [
+            "engine/gates.py",
+            "engine/install.py"
           ],
-          "tests": 70,
-          "passed": 70,
-          "skipped": 0,
-          "failures_or_errors": 0,
-          "result": "OK"
+          "what": "EFFORT_ORDER / EFFORT_FLOOR / effort_floor_error() / model_can_clear_floor(); validate() applies the floor to Claude and Codex agents; fallback() refuses non-Cursor alternatives that cannot clear it; install.role_efforts() applies it to roles.json",
+          "red_first": "evidence/history/red-3.1.15-effort-floor.txt (3 failures + 2 errors on the unchanged engine)",
+          "cursor": "exempt: Auto-only policy judges Cursor routes; no effort control"
         },
-        "native_step_required": "templates/CURSOR-USER-RULE.txt line 2 changed: Philip pastes THIS version into Cursor User Rules; NOT_DONE until he confirms",
-        "not_run": [
-          "full suite for this version (cadence rule)",
-          "Python 3.11",
-          "Cursor native UI",
-          "any live model call"
+        "config_change": {
+          "roles.json": "all 8 roles claude+codex -> high (14 values raised); cursor default unchanged",
+          "account-plan.json": "claude_primary, architecture, openai_frontier, claude_preferred -> /high; new effort_policy block"
+        },
+        "full_run": {
+          "log": "evidence/history/all-test-run-3.1.15.txt (preserved before any later run)",
+          "tests": 301,
+          "passed": 300,
+          "failures_or_errors": 0,
+          "skipped": 1,
+          "seconds": 462.648,
+          "exit": 0,
+          "note": "301 = the 295 of 3.1.13/3.1.14 plus 5 cases in tests/test_fix_effort_floor.py. 10 browser cases really executed against Playwright Chromium 1200. Focused pre-run of 11 modules: evidence/focused-run-3.1.15.txt (first attempt had 7 failures from the Cursor exemption not being applied and stale expectations; fixed, then 88/88 on the five affected modules, then this full run)."
+        },
+        "skipped_tests": [
+          {
+            "test": "test_symlink_escape_rejected",
+            "reason": "symlinks unavailable on this host; reported as a skip, never as a pass"
+          }
         ],
+        "consequences_recorded": [
+          "claude:claude-sonnet-5, claude:claude-opus-5 and codex:gpt-5.6-terra were only ever observed at medium; under the floor they are gate-refused for dispatch (\"effort not observed on this surface\") until re-probed at high - Philip to approve the small real calls",
+          "gpt-5.6-luna lists only low/medium in the account plan and is therefore not routable under the floor until platform evidence shows high",
+          "Cursor User Rule unchanged; no re-paste"
+        ],
+        "not_run": [
+          "Python 3.11",
+          "fresh A01-A09 sweep (3.1.3 evidence)",
+          "Linux/macOS",
+          "Cursor native UI",
+          "any live model call",
+          "the three high-effort probes"
+        ],
+        "native_status": "This suite proves package bytes and gate/installer code only; it is not a claim that any model runs at high on this account until probed.",
         "previous_release_evidence": {
-          "version": "3.1.13",
+          "version": "3.1.14",
           "date": "2026-09-11",
-          "scope": "two non-blocking tails of the Codex review of 3.1.12: the second r14 staged-catalog case now uses its captured GateError in a diagnostic, and the 3.1.11 causation wording is narrowed; no engine, config, template or skill change",
-          "runner": "python -m unittest discover -s tests -t . -v  (same discovery as workflow.py test, without its exit-3 remap)",
-          "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe",
-          "python": "3.13.14",
-          "os": "Windows-11-10.0.26200-SP0",
-          "PW_BROWSER": "C:/Users/phili/AppData/Local/ms-playwright/chromium-1200/chrome-win64/chrome.exe",
-          "full_run": {
-            "log": "evidence/all-test-run.txt (moved to evidence/history/all-test-run-3.1.13.txt before the next release run)",
-            "tests": 295,
-            "passed": 294,
-            "failures": 0,
-            "errors": 0,
-            "skipped": 1,
-            "seconds": 582.501,
-            "exit": 0,
-            "note": "295 tests, same count as 3.1.11/3.1.12. 10 browser cases really executed against Playwright Chromium 1200."
+          "scope": "Philip's new opening move: approach conversation (options, one recommendation, his considerations, joint decision) at project start, at each new phase and for any task with more than one reasonable approach; templates, two control skills, one test case; no engine",
+          "release_cadence": "per Philip 2026-09-11: text-only change -> focused run of the affected modules only; the last full suite is 3.1.13 (evidence/history/all-test-run-3.1.13.txt, 295 / OK / 1 skip)",
+          "focused_run": {
+            "log": "evidence/focused-run-3.1.14.txt",
+            "modules": [
+              "test_fix_contract_sync",
+              "test_fix_r13",
+              "test_fix_cursor_routing",
+              "test_fix_cursor_policy",
+              "test_fix_install"
+            ],
+            "tests": 70,
+            "passed": 70,
+            "skipped": 0,
+            "failures_or_errors": 0,
+            "result": "OK"
           },
-          "skipped_tests": [
-            {
-              "test": "test_symlink_escape_rejected",
-              "reason": "symlinks unavailable on this host; reported as a skip, never as a pass"
-            }
-          ],
-          "changes": [
-            "tests/test_fix_r14.py: test_partial_copy_during_an_upgrade_keeps_the_old_deployment feeds str(cm.exception) into its rollback assertion; no new expectation added",
-            "evidence/RELEASE-STATUS.md 3.1.11 section and this file: causation wording narrowed (unchanged files are not proof of cause)"
-          ],
-          "independent_review_of_previous_release": {
-            "reviewer": "Codex gpt-6-astra high read-only, session 01a08ea2-d563-7162-a0e6-1eafc66159e4, pinned to commit c5c3172 (MODEL-EVIDENCE.txt)",
-            "verdict_on_3_1_12": "no blocker; CONCERN 2/3/6 RESOLVED; EOL handling and governance commit verified consistent; two non-blocking tails",
-            "disposition": "both fixed here"
-          },
-          "cursor_native_check_for_next_dispatch": "per Codex: verify line 4 verbatim in Cursor Customize > Rules, then run a fresh Auto Agent chat QA on a named page keeping the real tool trace and viewport screenshots; record \"setting present\" and \"this run complied\" separately; never accept the model saying it complied",
-          "git": "source tree committed locally: e0d7f46 (kit), c5c3172 (.gitattributes * -text + renormalize); 3.1.13 will be a further local commit; nothing pushed",
+          "native_step_required": "templates/CURSOR-USER-RULE.txt line 2 changed: Philip pastes THIS version into Cursor User Rules; NOT_DONE until he confirms",
           "not_run": [
+            "full suite for this version (cadence rule)",
             "Python 3.11",
-            "fresh A01-A09 sweep (3.1.3 evidence)",
-            "Linux/macOS",
             "Cursor native UI",
-            "any live model call",
-            "a native worker run",
-            "workflow.py acceptance --execute"
+            "any live model call"
           ],
-          "native_status": "This suite proves package bytes, installer/control/prompt-building code and text tokens only.",
           "previous_release_evidence": {
-            "version": "3.1.12",
+            "version": "3.1.13",
             "date": "2026-09-11",
-            "scope": "remediation of the Codex review of 3.1.11 (no blocker, 4 CONCERNs): hermetic dispatch tests, stronger gate test, diagnostic messages in the gate and in the r14 staged-catalog test, User Rule checks phrased as checks, evidence wording correction, root .gitignore",
+            "scope": "two non-blocking tails of the Codex review of 3.1.12: the second r14 staged-catalog case now uses its captured GateError in a diagnostic, and the 3.1.11 causation wording is narrowed; no engine, config, template or skill change",
             "runner": "python -m unittest discover -s tests -t . -v  (same discovery as workflow.py test, without its exit-3 remap)",
             "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe",
             "python": "3.13.14",
             "os": "Windows-11-10.0.26200-SP0",
             "PW_BROWSER": "C:/Users/phili/AppData/Local/ms-playwright/chromium-1200/chrome-win64/chrome.exe",
             "full_run": {
-              "log": "evidence/history/all-test-run-3.1.12.txt (preserved before the 3.1.13 run)",
+              "log": "evidence/all-test-run.txt (moved to evidence/history/all-test-run-3.1.13.txt before the next release run)",
               "tests": 295,
               "passed": 294,
               "failures": 0,
               "errors": 0,
               "skipped": 1,
-              "seconds": 607.048,
+              "seconds": 582.501,
               "exit": 0,
-              "note": "295 tests, same count as 3.1.11 (no new case; existing cases strengthened). 10 browser cases really executed against Playwright Chromium 1200."
+              "note": "295 tests, same count as 3.1.11/3.1.12. 10 browser cases really executed against Playwright Chromium 1200."
             },
             "skipped_tests": [
               {
@@ -231,21 +223,17 @@
                 "reason": "symlinks unavailable on this host; reported as a skip, never as a pass"
               }
             ],
-            "engine_change": {
-              "file": "engine/workers.py",
-              "kind": "refusal message text only (platform + full missing paths); no behaviour change, so no red step exists for this version"
-            },
-            "test_changes": [
-              "tests/test_fix_workers.py: DispatchExecute.run_dispatch passes home=self.home and seeds placeholder SKILL.md files for active global selections (no dependence on the developer home)",
-              "tests/test_fix_dispatch_method_paths.py: the gate test also mocks prepare() to fail if reached and asserts no worker-runs dir and no DISPATCH.lock; asserts the message carries the full path and the platform",
-              "tests/test_fix_r14.py: R1402 keeps the GateError and prints str(cm.exception) if the attempt count is wrong"
+            "changes": [
+              "tests/test_fix_r14.py: test_partial_copy_during_an_upgrade_keeps_the_old_deployment feeds str(cm.exception) into its rollback assertion; no new expectation added",
+              "evidence/RELEASE-STATUS.md 3.1.11 section and this file: causation wording narrowed (unchanged files are not proof of cause)"
             ],
             "independent_review_of_previous_release": {
-              "reviewer": "Codex gpt-6-astra high read-only, session 01a08e86-7ba5-7c62-bbcd-31e479082413 (MODEL-EVIDENCE.txt)",
-              "verdict_on_3_1_11": "no blocker; CONCERN 2 core RESOLVED; 4 CONCERNs",
-              "disposition": "all four fixed here"
+              "reviewer": "Codex gpt-6-astra high read-only, session 01a08ea2-d563-7162-a0e6-1eafc66159e4, pinned to commit c5c3172 (MODEL-EVIDENCE.txt)",
+              "verdict_on_3_1_12": "no blocker; CONCERN 2/3/6 RESOLVED; EOL handling and governance commit verified consistent; two non-blocking tails",
+              "disposition": "both fixed here"
             },
-            "native_step_required": "DONE per operator statement: Philip confirmed on 2026-09-11 that he pasted the 3.1.12 User Rule (installed file sha256 a117ef55ac36292a, 1912 bytes, 4 lines) into Cursor Settings > Customize > Rules > User Rules. This is an operator statement recorded at 2026-09-11T03:58:46.019854+00:00; Claude cannot read Cursor settings, so it is not a machine check, and whether a Cursor session actually applies the rule is a separate native observation to record on the next Cursor dispatch.",
+            "cursor_native_check_for_next_dispatch": "per Codex: verify line 4 verbatim in Cursor Customize > Rules, then run a fresh Auto Agent chat QA on a named page keeping the real tool trace and viewport screenshots; record \"setting present\" and \"this run complied\" separately; never accept the model saying it complied",
+            "git": "source tree committed locally: e0d7f46 (kit), c5c3172 (.gitattributes * -text + renormalize); 3.1.13 will be a further local commit; nothing pushed",
             "not_run": [
               "Python 3.11",
               "fresh A01-A09 sweep (3.1.3 evidence)",
@@ -257,24 +245,24 @@
             ],
             "native_status": "This suite proves package bytes, installer/control/prompt-building code and text tokens only.",
             "previous_release_evidence": {
-              "version": "3.1.11",
+              "version": "3.1.12",
               "date": "2026-09-11",
-              "scope": "remediation of the Codex combined review of 3.1.9+3.1.10 (no blocker): execute-time gate for a missing active global skill, resolved home, wording completeness in the Cursor-facing templates, two document nits",
+              "scope": "remediation of the Codex review of 3.1.11 (no blocker, 4 CONCERNs): hermetic dispatch tests, stronger gate test, diagnostic messages in the gate and in the r14 staged-catalog test, User Rule checks phrased as checks, evidence wording correction, root .gitignore",
               "runner": "python -m unittest discover -s tests -t . -v  (same discovery as workflow.py test, without its exit-3 remap)",
               "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe",
               "python": "3.13.14",
               "os": "Windows-11-10.0.26200-SP0",
               "PW_BROWSER": "C:/Users/phili/AppData/Local/ms-playwright/chromium-1200/chrome-win64/chrome.exe",
               "full_run": {
-                "log": "evidence/history/all-test-run-3.1.11.txt (preserved before the 3.1.12 run)",
+                "log": "evidence/history/all-test-run-3.1.12.txt (preserved before the 3.1.13 run)",
                 "tests": 295,
                 "passed": 294,
                 "failures": 0,
                 "errors": 0,
                 "skipped": 1,
-                "seconds": 532.743,
+                "seconds": 607.048,
                 "exit": 0,
-                "note": "295 = the 294 of 3.1.10 plus 1 case in tests/test_fix_dispatch_method_paths.py. 10 browser cases really executed against Playwright Chromium 1200."
+                "note": "295 tests, same count as 3.1.11 (no new case; existing cases strengthened). 10 browser cases really executed against Playwright Chromium 1200."
               },
               "skipped_tests": [
                 {
@@ -282,58 +270,50 @@
                   "reason": "symlinks unavailable on this host; reported as a skip, never as a pass"
                 }
               ],
-              "attempt_1_recorded_not_hidden": {
-                "log": "evidence/history/all-test-run-3.1.11-attempt1-FAILED.txt",
-                "result": "295 tests, 293 ok, 1 skip, 1 FAIL, exit 1 (563.002s)",
-                "failed_test": "tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean",
-                "symptom": "attempts 0 != 1: install.bootstrap rolled back (message matched) before the patched copy recorded an attempt - either before the catalog copytree, or inside the partial write itself, because attempts.append comes after that write (Codex showed both fit attempts=0; the 3.1.11 wording \"before the copytree ran\" was too strong - corrected 2026-09-11). The test did not surface the underlying exception; from 3.1.12 it does.",
-                "cause": "INFERRED transient environmental failure of the same family as the 3.1.7 WinError 5 on os.replace; the locking process was not identified",
-                "why_not_3_1_11": "Not attributable to any file 3.1.11 changed: tests/test_fix_r14.py, engine/install.py, engine/core.py and engine/catalogue.py are byte-identical to the deployed 3.1.10 kit and 3.1.11 changed only engine/workers.py, which this path never imports. Unchanged files do not prove the cause; it remains unidentified (field narrowed 2026-09-11 after the Codex review of 3.1.12; the earlier wording asserted \"not a 3.1.11 effect\").",
-                "isolated_reruns": "evidence/history/focused-rerun-r1402-3.1.11.txt (UTC-stamped: 3 on the source tree, 2 on the deployed 3.1.10 kit, all OK)",
-                "then": "the full suite was run a second time and that run is the one recorded under full_run; both attempts are kept"
-              },
               "engine_change": {
                 "file": "engine/workers.py",
-                "kind": "additive gate on the --execute path only",
-                "what": "dispatch(execute=True) refuses, before shutil.which / the dispatcher lock / prepare(), when any active global skill is not installed under the worker platform discovery root; preview still only reports; method_inputs resolves a relative home",
-                "red_first": "evidence/history/red-3.1.11-execute-gate.txt (the new case failed on the 3.1.10 engine) and passes after",
-                "hermeticity": "the new gate test uses a scratch home; the pre-existing DispatchExecute tests keep using Path.home(), which on this machine has all 21 global skills installed by bootstrap"
+                "kind": "refusal message text only (platform + full missing paths); no behaviour change, so no red step exists for this version"
               },
-              "independent_review_of_previous_releases": {
-                "reviewer": "Codex gpt-6-astra high read-only, session 01a08e4a-93d0-7bd0-8fd9-310be6b4fd0c (MODEL-EVIDENCE.txt)",
-                "verdict_on_3_1_9_and_3_1_10": "no blocker; 3 CONCERN; B2 RESOLVED by its own reconstruction",
-                "disposition": "all three CONCERNs fixed here"
+              "test_changes": [
+                "tests/test_fix_workers.py: DispatchExecute.run_dispatch passes home=self.home and seeds placeholder SKILL.md files for active global selections (no dependence on the developer home)",
+                "tests/test_fix_dispatch_method_paths.py: the gate test also mocks prepare() to fail if reached and asserts no worker-runs dir and no DISPATCH.lock; asserts the message carries the full path and the platform",
+                "tests/test_fix_r14.py: R1402 keeps the GateError and prints str(cm.exception) if the attempt count is wrong"
+              ],
+              "independent_review_of_previous_release": {
+                "reviewer": "Codex gpt-6-astra high read-only, session 01a08e86-7ba5-7c62-bbcd-31e479082413 (MODEL-EVIDENCE.txt)",
+                "verdict_on_3_1_11": "no blocker; CONCERN 2 core RESOLVED; 4 CONCERNs",
+                "disposition": "all four fixed here"
               },
-              "native_step_required": "templates/CURSOR-USER-RULE.txt changed again in this version: Philip pastes THIS version (4 lines) into Cursor Settings > Customize > Rules > User Rules; until he confirms, Cursor sessions do not carry the two rules. NOT_DONE.",
+              "native_step_required": "DONE per operator statement: Philip confirmed on 2026-09-11 that he pasted the 3.1.12 User Rule (installed file sha256 a117ef55ac36292a, 1912 bytes, 4 lines) into Cursor Settings > Customize > Rules > User Rules. This is an operator statement recorded at 2026-09-11T03:58:46.019854+00:00; Claude cannot read Cursor settings, so it is not a machine check, and whether a Cursor session actually applies the rule is a separate native observation to record on the next Cursor dispatch.",
               "not_run": [
-                "Python 3.11 (pure-Python change)",
+                "Python 3.11",
                 "fresh A01-A09 sweep (3.1.3 evidence)",
                 "Linux/macOS",
                 "Cursor native UI",
                 "any live model call",
-                "a native worker run with a global-skill selection",
+                "a native worker run",
                 "workflow.py acceptance --execute"
               ],
               "native_status": "This suite proves package bytes, installer/control/prompt-building code and text tokens only.",
               "previous_release_evidence": {
-                "version": "3.1.10",
+                "version": "3.1.11",
                 "date": "2026-09-11",
-                "scope": "Philip's B1 decision: both rules repeated in the Cursor-facing templates (repo AGENTS.md template and the pasted User Rule); documents and one test case; no engine or config change",
+                "scope": "remediation of the Codex combined review of 3.1.9+3.1.10 (no blocker): execute-time gate for a missing active global skill, resolved home, wording completeness in the Cursor-facing templates, two document nits",
                 "runner": "python -m unittest discover -s tests -t . -v  (same discovery as workflow.py test, without its exit-3 remap)",
                 "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe",
                 "python": "3.13.14",
                 "os": "Windows-11-10.0.26200-SP0",
                 "PW_BROWSER": "C:/Users/phili/AppData/Local/ms-playwright/chromium-1200/chrome-win64/chrome.exe",
                 "full_run": {
-                  "log": "evidence/history/all-test-run-3.1.10.txt (preserved before the 3.1.11 run)",
-                  "tests": 294,
-                  "passed": 293,
+                  "log": "evidence/history/all-test-run-3.1.11.txt (preserved before the 3.1.12 run)",
+                  "tests": 295,
+                  "passed": 294,
                   "failures": 0,
                   "errors": 0,
                   "skipped": 1,
-                  "seconds": 542.859,
+                  "seconds": 532.743,
                   "exit": 0,
-                  "note": "294 = the 293 of 3.1.9 plus 1 case in tests/test_fix_contract_sync.py. 10 browser cases really executed against Playwright Chromium 1200."
+                  "note": "295 = the 294 of 3.1.10 plus 1 case in tests/test_fix_dispatch_method_paths.py. 10 browser cases really executed against Playwright Chromium 1200."
                 },
                 "skipped_tests": [
                   {
@@ -341,38 +321,58 @@
                     "reason": "symlinks unavailable on this host; reported as a skip, never as a pass"
                   }
                 ],
-                "red_first": "the new case failed on the unchanged templates before the edit (evidence/history/red-3.1.10-cursor-templates.txt) and passes after",
-                "native_step_required": "templates/CURSOR-USER-RULE.txt changed: the installed copy at ~/.ai-dev-workflow/CURSOR-USER-RULE.txt is updated by apply, but Cursor only reads what is pasted into Settings > Rules > User Rules. Until Philip re-pastes, running Cursor sessions do NOT carry the two rules. Recorded as NOT_DONE until he confirms.",
-                "existing_projects": "init_project writes AGENTS.md once; u03-pilot-20260910 and the U04 worktree keep their older AGENTS.md until their brain merges the change - the kit never overwrites project governance",
-                "unchanged_since_3_1_9": "engine/, config/, skills/, examples/ byte-identical to the deployed 3.1.9 kit",
+                "attempt_1_recorded_not_hidden": {
+                  "log": "evidence/history/all-test-run-3.1.11-attempt1-FAILED.txt",
+                  "result": "295 tests, 293 ok, 1 skip, 1 FAIL, exit 1 (563.002s)",
+                  "failed_test": "tests.test_fix_r14.R1402StagedCatalogCopy.test_partial_catalog_copy_is_rolled_back_and_the_retry_is_clean",
+                  "symptom": "attempts 0 != 1: install.bootstrap rolled back (message matched) before the patched copy recorded an attempt - either before the catalog copytree, or inside the partial write itself, because attempts.append comes after that write (Codex showed both fit attempts=0; the 3.1.11 wording \"before the copytree ran\" was too strong - corrected 2026-09-11). The test did not surface the underlying exception; from 3.1.12 it does.",
+                  "cause": "INFERRED transient environmental failure of the same family as the 3.1.7 WinError 5 on os.replace; the locking process was not identified",
+                  "why_not_3_1_11": "Not attributable to any file 3.1.11 changed: tests/test_fix_r14.py, engine/install.py, engine/core.py and engine/catalogue.py are byte-identical to the deployed 3.1.10 kit and 3.1.11 changed only engine/workers.py, which this path never imports. Unchanged files do not prove the cause; it remains unidentified (field narrowed 2026-09-11 after the Codex review of 3.1.12; the earlier wording asserted \"not a 3.1.11 effect\").",
+                  "isolated_reruns": "evidence/history/focused-rerun-r1402-3.1.11.txt (UTC-stamped: 3 on the source tree, 2 on the deployed 3.1.10 kit, all OK)",
+                  "then": "the full suite was run a second time and that run is the one recorded under full_run; both attempts are kept"
+                },
+                "engine_change": {
+                  "file": "engine/workers.py",
+                  "kind": "additive gate on the --execute path only",
+                  "what": "dispatch(execute=True) refuses, before shutil.which / the dispatcher lock / prepare(), when any active global skill is not installed under the worker platform discovery root; preview still only reports; method_inputs resolves a relative home",
+                  "red_first": "evidence/history/red-3.1.11-execute-gate.txt (the new case failed on the 3.1.10 engine) and passes after",
+                  "hermeticity": "the new gate test uses a scratch home; the pre-existing DispatchExecute tests keep using Path.home(), which on this machine has all 21 global skills installed by bootstrap"
+                },
+                "independent_review_of_previous_releases": {
+                  "reviewer": "Codex gpt-6-astra high read-only, session 01a08e4a-93d0-7bd0-8fd9-310be6b4fd0c (MODEL-EVIDENCE.txt)",
+                  "verdict_on_3_1_9_and_3_1_10": "no blocker; 3 CONCERN; B2 RESOLVED by its own reconstruction",
+                  "disposition": "all three CONCERNs fixed here"
+                },
+                "native_step_required": "templates/CURSOR-USER-RULE.txt changed again in this version: Philip pastes THIS version (4 lines) into Cursor Settings > Customize > Rules > User Rules; until he confirms, Cursor sessions do not carry the two rules. NOT_DONE.",
                 "not_run": [
-                  "Python 3.11 (no engine change)",
+                  "Python 3.11 (pure-Python change)",
                   "fresh A01-A09 sweep (3.1.3 evidence)",
                   "Linux/macOS",
-                  "Cursor native UI (the re-paste is a human step)",
+                  "Cursor native UI",
                   "any live model call",
+                  "a native worker run with a global-skill selection",
                   "workflow.py acceptance --execute"
                 ],
-                "native_status": "This suite proves package bytes and text tokens only. It does not prove Cursor has read either file.",
+                "native_status": "This suite proves package bytes, installer/control/prompt-building code and text tokens only.",
                 "previous_release_evidence": {
-                  "version": "3.1.9",
+                  "version": "3.1.10",
                   "date": "2026-09-11",
-                  "scope": "remediation of the Codex re-review of 3.1.8: one additive engine change (runner prompt names active global skills by an openable path) plus a new test module and document nits; no config change",
+                  "scope": "Philip's B1 decision: both rules repeated in the Cursor-facing templates (repo AGENTS.md template and the pasted User Rule); documents and one test case; no engine or config change",
                   "runner": "python -m unittest discover -s tests -t . -v  (same discovery as workflow.py test, without its exit-3 remap)",
                   "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe",
                   "python": "3.13.14",
                   "os": "Windows-11-10.0.26200-SP0",
                   "PW_BROWSER": "C:/Users/phili/AppData/Local/ms-playwright/chromium-1200/chrome-win64/chrome.exe",
                   "full_run": {
-                    "log": "evidence/history/all-test-run-3.1.9.txt (preserved before the 3.1.10 run)",
-                    "tests": 293,
-                    "passed": 292,
+                    "log": "evidence/history/all-test-run-3.1.10.txt (preserved before the 3.1.11 run)",
+                    "tests": 294,
+                    "passed": 293,
                     "failures": 0,
                     "errors": 0,
                     "skipped": 1,
-                    "seconds": 454.819,
+                    "seconds": 542.859,
                     "exit": 0,
-                    "note": "293 = the 289 of 3.1.8 plus the 4 cases of tests/test_fix_dispatch_method_paths.py. 10 browser cases really executed against Playwright Chromium 1200."
+                    "note": "294 = the 293 of 3.1.9 plus 1 case in tests/test_fix_contract_sync.py. 10 browser cases really executed against Playwright Chromium 1200."
                   },
                   "skipped_tests": [
                     {
@@ -380,47 +380,38 @@
                       "reason": "symlinks unavailable on this host; reported as a skip, never as a pass"
                     }
                   ],
-                  "engine_change": {
-                    "file": "engine/workers.py",
-                    "kind": "additive",
-                    "what": "method_inputs() and worker_prompt(); dispatch(home=None) preview/prompt/report carry method_inputs (id, operation, absolute SKILL.md path under the worker platform discovery root, installed flag); projected_inputs paths remain worktree-relative for inspect()/projection_check()",
-                    "no_new_refusal": "installed is reported, never required",
-                    "red_first": "tests/test_fix_dispatch_method_paths.py failed 4/4 before the change (AttributeError: method_inputs / unexpected keyword home) and passes after"
-                  },
-                  "independent_review_of_previous_release": {
-                    "reviewer": "Codex gpt-6-astra, effort high, read-only (live-evidence/codex-review-3.1.7-2026-09-11/MODEL-EVIDENCE.txt, session 01a08df7-d53d-7643-a207-2a4be68e77b2)",
-                    "verdict_on_3_1_8": "B2 PARTIALLY (blocker: global skills had no path in the runner prompt); B1 PARTIALLY (Philip decision); B3/NB4/NB5/NB6/NOTES RESOLVED",
-                    "disposition": "B2 fixed here by the engine change Codex named; B1 still not done (scope decision for Philip)"
-                  },
+                  "red_first": "the new case failed on the unchanged templates before the edit (evidence/history/red-3.1.10-cursor-templates.txt) and passes after",
+                  "native_step_required": "templates/CURSOR-USER-RULE.txt changed: the installed copy at ~/.ai-dev-workflow/CURSOR-USER-RULE.txt is updated by apply, but Cursor only reads what is pasted into Settings > Rules > User Rules. Until Philip re-pastes, running Cursor sessions do NOT carry the two rules. Recorded as NOT_DONE until he confirms.",
+                  "existing_projects": "init_project writes AGENTS.md once; u03-pilot-20260910 and the U04 worktree keep their older AGENTS.md until their brain merges the change - the kit never overwrites project governance",
+                  "unchanged_since_3_1_9": "engine/, config/, skills/, examples/ byte-identical to the deployed 3.1.9 kit",
                   "not_run": [
-                    "Python 3.11 (this engine change is pure-Python string/dict building; the 3.11 log stays 3.1.3 evidence - re-run 3.11 if a reviewer asks)",
+                    "Python 3.11 (no engine change)",
                     "fresh A01-A09 sweep (3.1.3 evidence)",
                     "Linux/macOS",
-                    "Cursor native UI",
+                    "Cursor native UI (the re-paste is a human step)",
                     "any live model call",
-                    "native dispatch of a worker with a global-skill selection (the prompt content is verified by unit test, not by a real worker run)",
-                    "workflow.py acceptance --execute (no promoted bundle in the kit source tree)"
+                    "workflow.py acceptance --execute"
                   ],
-                  "native_status": "This suite proves package bytes and installer/control/media/prompt-building code only. It is not a claim that a real worker opened the named skill, nor that any account, model or permission works.",
+                  "native_status": "This suite proves package bytes and text tokens only. It does not prove Cursor has read either file.",
                   "previous_release_evidence": {
-                    "version": "3.1.8",
+                    "version": "3.1.9",
                     "date": "2026-09-11",
-                    "scope": "remediation of the Codex independent review of 3.1.7: shared-contract wording, one control skill, one test module, documents and evidence; no engine or config change",
+                    "scope": "remediation of the Codex re-review of 3.1.8: one additive engine change (runner prompt names active global skills by an openable path) plus a new test module and document nits; no config change",
                     "runner": "python -m unittest discover -s tests -t . -v  (same discovery as workflow.py test, without its exit-3 remap)",
                     "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe",
                     "python": "3.13.14",
                     "os": "Windows-11-10.0.26200-SP0",
                     "PW_BROWSER": "C:/Users/phili/AppData/Local/ms-playwright/chromium-1200/chrome-win64/chrome.exe",
                     "full_run": {
-                      "log": "evidence/history/all-test-run-3.1.8.txt (preserved 2026-09-11 before the 3.1.9 run overwrote evidence/all-test-run.txt)",
-                      "tests": 289,
-                      "passed": 288,
+                      "log": "evidence/history/all-test-run-3.1.9.txt (preserved before the 3.1.10 run)",
+                      "tests": 293,
+                      "passed": 292,
                       "failures": 0,
                       "errors": 0,
                       "skipped": 1,
-                      "seconds": 465.599,
+                      "seconds": 454.819,
                       "exit": 0,
-                      "note": "289 = the 288 of 3.1.7 plus the 1 handoff-skill case added here. 10 browser cases really executed against Playwright Chromium 1200."
+                      "note": "293 = the 289 of 3.1.8 plus the 4 cases of tests/test_fix_dispatch_method_paths.py. 10 browser cases really executed against Playwright Chromium 1200."
                     },
                     "skipped_tests": [
                       {
@@ -428,41 +419,47 @@
                         "reason": "symlinks unavailable on this host; reported as a skip, never as a pass"
                       }
                     ],
-                    "independent_review_of_previous_release": {
-                      "reviewer": "Codex gpt-6-astra, effort high, sandbox read-only (rollout JSONL evidence in live-evidence/codex-review-3.1.7-2026-09-11/MODEL-EVIDENCE.txt)",
-                      "verdict_on_3_1_7": "BLOCKERS: 3, NON-BLOCKING: 3, NOTES: 2",
-                      "disposition": "all accepted; two fixed by contract wording rather than by the engine change Codex named (see live-evidence/codex-review-3.1.7-2026-09-11/CLAUDE-ASSESSMENT.md and docs/CHANGELOG.md 3.1.8)",
-                      "not_done_from_review": "pushing the two rules into templates/PROJECT-AGENTS.md or CURSOR-USER-RULE.txt (scope widening; Philip to decide)"
+                    "engine_change": {
+                      "file": "engine/workers.py",
+                      "kind": "additive",
+                      "what": "method_inputs() and worker_prompt(); dispatch(home=None) preview/prompt/report carry method_inputs (id, operation, absolute SKILL.md path under the worker platform discovery root, installed flag); projected_inputs paths remain worktree-relative for inspect()/projection_check()",
+                      "no_new_refusal": "installed is reported, never required",
+                      "red_first": "tests/test_fix_dispatch_method_paths.py failed 4/4 before the change (AttributeError: method_inputs / unexpected keyword home) and passes after"
                     },
-                    "unchanged_since_3_1_7": "engine/, config/, examples/ and every skill other than cross-platform-handoff are byte-identical to the deployed 3.1.7 kit (checked by sha256 before the run)",
+                    "independent_review_of_previous_release": {
+                      "reviewer": "Codex gpt-6-astra, effort high, read-only (live-evidence/codex-review-3.1.7-2026-09-11/MODEL-EVIDENCE.txt, session 01a08df7-d53d-7643-a207-2a4be68e77b2)",
+                      "verdict_on_3_1_8": "B2 PARTIALLY (blocker: global skills had no path in the runner prompt); B1 PARTIALLY (Philip decision); B3/NB4/NB5/NB6/NOTES RESOLVED",
+                      "disposition": "B2 fixed here by the engine change Codex named; B1 still not done (scope decision for Philip)"
+                    },
                     "not_run": [
-                      "Python 3.11 (no engine change; the 3.11 log stays 3.1.3 evidence)",
+                      "Python 3.11 (this engine change is pure-Python string/dict building; the 3.11 log stays 3.1.3 evidence - re-run 3.11 if a reviewer asks)",
                       "fresh A01-A09 sweep (3.1.3 evidence)",
                       "Linux/macOS",
                       "Cursor native UI",
                       "any live model call",
+                      "native dispatch of a worker with a global-skill selection (the prompt content is verified by unit test, not by a real worker run)",
                       "workflow.py acceptance --execute (no promoted bundle in the kit source tree)"
                     ],
-                    "native_status": "This suite proves package bytes and installer/control/media code only. It is not a claim that any Claude/Codex/Cursor account, model or permission works, nor that Cursor has read the contract.",
+                    "native_status": "This suite proves package bytes and installer/control/media/prompt-building code only. It is not a claim that a real worker opened the named skill, nor that any account, model or permission works.",
                     "previous_release_evidence": {
-                      "version": "3.1.7",
-                      "date": "2026-09-10",
-                      "scope": "shared-contract text change plus one new protected-token test module; no engine or config change",
+                      "version": "3.1.8",
+                      "date": "2026-09-11",
+                      "scope": "remediation of the Codex independent review of 3.1.7: shared-contract wording, one control skill, one test module, documents and evidence; no engine or config change",
                       "runner": "python -m unittest discover -s tests -t . -v  (same discovery as workflow.py test, without its exit-3 remap)",
                       "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe",
                       "python": "3.13.14",
                       "os": "Windows-11-10.0.26200-SP0",
                       "PW_BROWSER": "C:/Users/phili/AppData/Local/ms-playwright/chromium-1200/chrome-win64/chrome.exe",
                       "full_run": {
-                        "log": "NOT PRESERVED: evidence/all-test-run.txt was overwritten by the 3.1.8 run on 2026-09-11 before a copy was kept. The numbers here were transcribed from it at the time, and Codex read the file independently on 2026-09-11 before it was overwritten (its 3.1.7 verdict quotes line 320: 288 tests, 286 ok, 1 skip, 1 error, exit 1). From 3.1.9 on, the previous log is moved to evidence/history/ before each run.",
-                        "tests": 288,
-                        "passed": 286,
+                        "log": "evidence/history/all-test-run-3.1.8.txt (preserved 2026-09-11 before the 3.1.9 run overwrote evidence/all-test-run.txt)",
+                        "tests": 289,
+                        "passed": 288,
                         "failures": 0,
-                        "errors": 1,
+                        "errors": 0,
                         "skipped": 1,
-                        "seconds": 634.33,
-                        "exit": 1,
-                        "note": "288 = the 276 of 3.1.5, plus 9 Codex policy cases added in 3.1.6, plus the 3 added here. The 10 browser cases really executed against Playwright Chromium 1200; they were not skipped."
+                        "seconds": 465.599,
+                        "exit": 0,
+                        "note": "289 = the 288 of 3.1.7 plus the 1 handoff-skill case added here. 10 browser cases really executed against Playwright Chromium 1200."
                       },
                       "skipped_tests": [
                         {
@@ -470,82 +467,125 @@
                           "reason": "symlinks unavailable on this host; reported as a skip, never as a pass"
                         }
                       ],
-                      "transient_environment_error": {
-                        "test": "tests.test_fix_install.BootstrapCases.test_doctor_reports_malformed_kit_checksums_without_crash",
-                        "error": "PermissionError [WinError 5] on os.replace of a temp managed.json inside the test's own TemporaryDirectory",
-                        "classification": "INFERRED environmental (WinError 5 on os.replace inside the test TemporaryDirectory); the locking process was not identified. Original 3.1.7 wording said \"environmental, not a code defect\" as if established - corrected 2026-09-11 after Codex review",
-                        "evidence": "green in the immediately preceding full run, and re-run 3 times in isolation after this run: OK, OK, OK",
-                        "engine_behaviour": "the failure path worked as designed: the apply rolled back, 43 new files were removed, and the previous deployment and managed state stayed intact",
-                        "residual_risk": "In this instance the rollback path completed and verified. That is one observed instance, not a guarantee that every such failure of a real bootstrap --apply rolls back cleanly. Original 3.1.7 wording generalised - corrected 2026-09-11",
-                        "not_done": "the full suite was NOT re-run to obtain a cosmetically clean log; both the real result and the isolated re-verification are recorded instead",
-                        "isolated_rerun_log": "evidence/focused-rerun-test_doctor_malformed.txt (3 attempts, UTC-stamped, 3/3 OK; captured 2026-09-11 because the original 3 re-runs left no log)"
+                      "independent_review_of_previous_release": {
+                        "reviewer": "Codex gpt-6-astra, effort high, sandbox read-only (rollout JSONL evidence in live-evidence/codex-review-3.1.7-2026-09-11/MODEL-EVIDENCE.txt)",
+                        "verdict_on_3_1_7": "BLOCKERS: 3, NON-BLOCKING: 3, NOTES: 2",
+                        "disposition": "all accepted; two fixed by contract wording rather than by the engine change Codex named (see live-evidence/codex-review-3.1.7-2026-09-11/CLAUDE-ASSESSMENT.md and docs/CHANGELOG.md 3.1.8)",
+                        "not_done_from_review": "pushing the two rules into templates/PROJECT-AGENTS.md or CURSOR-USER-RULE.txt (scope widening; Philip to decide)"
                       },
-                      "carried_over_defect_fixed_here": {
-                        "module": "tests/test_fix_r13.py",
-                        "shipped_broken_in": "3.1.6",
-                        "symptom": "3 errors, all 'Codex route refused: high-level work requires GPT-6 Astra'",
-                        "proof_not_caused_by_this_release": "tests/test_fix_r13.py, engine/core.py and engine/gates.py WERE byte-identical between this source tree and the untouched deployed 3.1.6 kit BEFORE the fixture fix (sha256 first 16: cb06ff0cd58f2686 / d7fd0fb244f33efc / b315d1cfc5e21db5), which is what shows the errors predate 3.1.7; after the fix test_fix_r13.py is 8f7da6f9cbd636f0 while the two engine files are unchanged. Codex re-derived these hashes independently on 2026-09-11",
-                        "root_cause": "3.1.6 added codex_route_error, which refuses Terra for a high-level role, while two fixtures still used control-tower + gpt-5.6-terra. For the two R1302ActivePromotion cases the refusal came from setUp (gates.approve -> validate); for the R1304 triad case it came from gates.validate inside the test body. Original 3.1.7 wording said setUp for all three - corrected 2026-09-11",
-                        "fix": "fixtures only, policy untouched: two control-tower agents moved to gpt-6-astra, and R1302ActivePromotion.setUp now builds availability() from both bundles' agents because that one record serves the promotion switch",
-                        "after": "tests.test_fix_r13 12/12"
-                      },
+                      "unchanged_since_3_1_7": "engine/, config/, examples/ and every skill other than cross-platform-handoff are byte-identical to the deployed 3.1.7 kit (checked by sha256 before the run)",
                       "not_run": [
-                        "Python 3.11 (no engine change in 3.1.7; the 3.11 log stays 3.1.3 evidence, same reasoning as 3.1.4/3.1.5/3.1.6)",
+                        "Python 3.11 (no engine change; the 3.11 log stays 3.1.3 evidence)",
                         "fresh A01-A09 sweep (3.1.3 evidence)",
                         "Linux/macOS",
                         "Cursor native UI",
-                        "any live model call"
+                        "any live model call",
+                        "workflow.py acceptance --execute (no promoted bundle in the kit source tree)"
                       ],
-                      "native_status": "This suite proves package bytes and installer/control/media code only. It is not a claim that any Claude/Codex/Cursor account, model or permission works.",
+                      "native_status": "This suite proves package bytes and installer/control/media code only. It is not a claim that any Claude/Codex/Cursor account, model or permission works, nor that Cursor has read the contract.",
                       "previous_release_evidence": {
-                        "version": "3.1.6",
+                        "version": "3.1.7",
                         "date": "2026-09-10",
-                        "scope": "bounded policy/install/control regression, not full release matrix",
-                        "review_root": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10",
-                        "fresh_runs": [
+                        "scope": "shared-contract text change plus one new protected-token test module; no engine or config change",
+                        "runner": "python -m unittest discover -s tests -t . -v  (same discovery as workflow.py test, without its exit-3 remap)",
+                        "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe",
+                        "python": "3.13.14",
+                        "os": "Windows-11-10.0.26200-SP0",
+                        "PW_BROWSER": "C:/Users/phili/AppData/Local/ms-playwright/chromium-1200/chrome-win64/chrome.exe",
+                        "full_run": {
+                          "log": "NOT PRESERVED: evidence/all-test-run.txt was overwritten by the 3.1.8 run on 2026-09-11 before a copy was kept. The numbers here were transcribed from it at the time, and Codex read the file independently on 2026-09-11 before it was overwritten (its 3.1.7 verdict quotes line 320: 288 tests, 286 ok, 1 skip, 1 error, exit 1). From 3.1.9 on, the previous log is moved to evidence/history/ before each run.",
+                          "tests": 288,
+                          "passed": 286,
+                          "failures": 0,
+                          "errors": 1,
+                          "skipped": 1,
+                          "seconds": 634.33,
+                          "exit": 1,
+                          "note": "288 = the 276 of 3.1.5, plus 9 Codex policy cases added in 3.1.6, plus the 3 added here. The 10 browser cases really executed against Playwright Chromium 1200; they were not skipped."
+                        },
+                        "skipped_tests": [
                           {
-                            "log": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\evidence\\focused-regression-run1.txt",
-                            "tests": 107,
-                            "failures": 4,
-                            "errors": 1,
-                            "note": "stale fixture/document expectations; all 46 control and 35 install cases passed"
-                          },
-                          {
-                            "log": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\evidence\\focused-regression-run2.txt",
-                            "tests": 34,
-                            "failures": 0,
-                            "errors": 0,
-                            "skips": 0,
-                            "exit": 0,
-                            "note": "corrected affected modules; includes all 9 new Codex policy cases"
+                            "test": "test_symlink_escape_rejected",
+                            "reason": "symlinks unavailable on this host; reported as a skip, never as a pass"
                           }
                         ],
-                        "red_evidence": {
-                          "log": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\evidence\\codex-policy-red-run2.txt",
-                          "tests": 6,
-                          "failures": 5,
-                          "passed": 1,
-                          "baseline": "3.1.5"
+                        "transient_environment_error": {
+                          "test": "tests.test_fix_install.BootstrapCases.test_doctor_reports_malformed_kit_checksums_without_crash",
+                          "error": "PermissionError [WinError 5] on os.replace of a temp managed.json inside the test's own TemporaryDirectory",
+                          "classification": "INFERRED environmental (WinError 5 on os.replace inside the test TemporaryDirectory); the locking process was not identified. Original 3.1.7 wording said \"environmental, not a code defect\" as if established - corrected 2026-09-11 after Codex review",
+                          "evidence": "green in the immediately preceding full run, and re-run 3 times in isolation after this run: OK, OK, OK",
+                          "engine_behaviour": "the failure path worked as designed: the apply rolled back, 43 new files were removed, and the previous deployment and managed state stayed intact",
+                          "residual_risk": "In this instance the rollback path completed and verified. That is one observed instance, not a guarantee that every such failure of a real bootstrap --apply rolls back cleanly. Original 3.1.7 wording generalised - corrected 2026-09-11",
+                          "not_done": "the full suite was NOT re-run to obtain a cosmetically clean log; both the real result and the isolated re-verification are recorded instead",
+                          "isolated_rerun_log": "evidence/focused-rerun-test_doctor_malformed.txt (3 attempts, UTC-stamped, 3/3 OK; captured 2026-09-11 because the original 3 re-runs left no log)"
                         },
-                        "independent_previous_fix_probes": [
-                          "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\evidence\\migration-and-staging.json",
-                          "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\evidence\\unverifiable-rollback.json"
-                        ],
-                        "claude_focus": {
-                          "model": "claude-opus-5",
-                          "first": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\claude-review-opus-summary.json",
-                          "closure": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\claude-closure-summary.json",
-                          "scope": "read-only static review of Codex modifications, not independent review by Codex"
+                        "carried_over_defect_fixed_here": {
+                          "module": "tests/test_fix_r13.py",
+                          "shipped_broken_in": "3.1.6",
+                          "symptom": "3 errors, all 'Codex route refused: high-level work requires GPT-6 Astra'",
+                          "proof_not_caused_by_this_release": "tests/test_fix_r13.py, engine/core.py and engine/gates.py WERE byte-identical between this source tree and the untouched deployed 3.1.6 kit BEFORE the fixture fix (sha256 first 16: cb06ff0cd58f2686 / d7fd0fb244f33efc / b315d1cfc5e21db5), which is what shows the errors predate 3.1.7; after the fix test_fix_r13.py is 8f7da6f9cbd636f0 while the two engine files are unchanged. Codex re-derived these hashes independently on 2026-09-11",
+                          "root_cause": "3.1.6 added codex_route_error, which refuses Terra for a high-level role, while two fixtures still used control-tower + gpt-5.6-terra. For the two R1302ActivePromotion cases the refusal came from setUp (gates.approve -> validate); for the R1304 triad case it came from gates.validate inside the test body. Original 3.1.7 wording said setUp for all three - corrected 2026-09-11",
+                          "fix": "fixtures only, policy untouched: two control-tower agents moved to gpt-6-astra, and R1302ActivePromotion.setUp now builds availability() from both bundles' agents because that one record serves the promotion switch",
+                          "after": "tests.test_fix_r13 12/12"
                         },
                         "not_run": [
-                          "3.1.6 full dual-Python suite",
-                          "fresh A01-A09 sweep",
+                          "Python 3.11 (no engine change in 3.1.7; the 3.11 log stays 3.1.3 evidence, same reasoning as 3.1.4/3.1.5/3.1.6)",
+                          "fresh A01-A09 sweep (3.1.3 evidence)",
                           "Linux/macOS",
-                          "Cursor native UI in this Codex session"
+                          "Cursor native UI",
+                          "any live model call"
                         ],
-                        "native_status": "See independent live-evidence CODEX-REVIEW-AND-SETUP-2026-09-10.md; static package results are not native PASS"
-                      },
-                      "corrected_2026_09_11": "Wording corrections above follow the Codex independent review of 3.1.7 (live-evidence/codex-review-3.1.7-2026-09-11/); the numbers were not changed"
+                        "native_status": "This suite proves package bytes and installer/control/media code only. It is not a claim that any Claude/Codex/Cursor account, model or permission works.",
+                        "previous_release_evidence": {
+                          "version": "3.1.6",
+                          "date": "2026-09-10",
+                          "scope": "bounded policy/install/control regression, not full release matrix",
+                          "review_root": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10",
+                          "fresh_runs": [
+                            {
+                              "log": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\evidence\\focused-regression-run1.txt",
+                              "tests": 107,
+                              "failures": 4,
+                              "errors": 1,
+                              "note": "stale fixture/document expectations; all 46 control and 35 install cases passed"
+                            },
+                            {
+                              "log": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\evidence\\focused-regression-run2.txt",
+                              "tests": 34,
+                              "failures": 0,
+                              "errors": 0,
+                              "skips": 0,
+                              "exit": 0,
+                              "note": "corrected affected modules; includes all 9 new Codex policy cases"
+                            }
+                          ],
+                          "red_evidence": {
+                            "log": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\evidence\\codex-policy-red-run2.txt",
+                            "tests": 6,
+                            "failures": 5,
+                            "passed": 1,
+                            "baseline": "3.1.5"
+                          },
+                          "independent_previous_fix_probes": [
+                            "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\evidence\\migration-and-staging.json",
+                            "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\evidence\\unverifiable-rollback.json"
+                          ],
+                          "claude_focus": {
+                            "model": "claude-opus-5",
+                            "first": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\claude-review-opus-summary.json",
+                            "closure": "C:\\Users\\phili\\.codex\\visualizations\\2026\\09\\05\\01a06fd5-b819-7351-9882-058609e1a0a5\\workflow-review-setup-2026-09-10\\claude-closure-summary.json",
+                            "scope": "read-only static review of Codex modifications, not independent review by Codex"
+                          },
+                          "not_run": [
+                            "3.1.6 full dual-Python suite",
+                            "fresh A01-A09 sweep",
+                            "Linux/macOS",
+                            "Cursor native UI in this Codex session"
+                          ],
+                          "native_status": "See independent live-evidence CODEX-REVIEW-AND-SETUP-2026-09-10.md; static package results are not native PASS"
+                        },
+                        "corrected_2026_09_11": "Wording corrections above follow the Codex independent review of 3.1.7 (live-evidence/codex-review-3.1.7-2026-09-11/); the numbers were not changed"
+                      }
                     }
                   }
                 }

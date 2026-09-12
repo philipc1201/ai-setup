@@ -1,0 +1,89 @@
+# 3.2.1 red run: tests/test_fix_first_dispatch.py against the unchanged 3.2.0 engine
+# 2026-09-12T02:49:17Z
+test_demotion_verifies_removal_and_names_what_is_left (tests.test_fix_first_dispatch.Demotion.test_demotion_verifies_removal_and_names_what_is_left) ... FAIL
+test_read_only_files_do_not_stop_the_demotion (tests.test_fix_first_dispatch.Demotion.test_read_only_files_do_not_stop_the_demotion) ... ERROR
+test_acceptance_timeout_cap_is_checked_before_any_command (tests.test_fix_first_dispatch.DispatchGates.test_acceptance_timeout_cap_is_checked_before_any_command) ... FAIL
+test_billing_gate_names_the_variable_never_its_value (tests.test_fix_first_dispatch.DispatchGates.test_billing_gate_names_the_variable_never_its_value) ... FAIL
+test_timeout_cap_is_checked_before_any_worktree_lock_or_log (tests.test_fix_first_dispatch.DispatchGates.test_timeout_cap_is_checked_before_any_worktree_lock_or_log) ... FAIL
+test_doctor_and_init_warn_under_onedrive (tests.test_fix_first_dispatch.OneDriveWarning.test_doctor_and_init_warn_under_onedrive) ... ERROR
+
+======================================================================
+ERROR: test_read_only_files_do_not_stop_the_demotion (tests.test_fix_first_dispatch.Demotion.test_read_only_files_do_not_stop_the_demotion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_first_dispatch.py", line 41, in test_read_only_files_do_not_stop_the_demotion
+    b2,r,v=self.next_phase();out=install.promote(self.root,self.repo,b2,r,v)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\install.py", line 476, in promote
+    elif link.exists():shutil.rmtree(link)
+                       ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 790, in rmtree
+    return _rmtree_unsafe(path, onexc)
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 629, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 625, in _rmtree_unsafe
+    os.unlink(fullname)
+    ~~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\phili\\AppData\\Local\\Temp\\tmpktrn_w34\\repo\\.agents\\skills\\social-visual-production\\SKILL.md'
+
+======================================================================
+ERROR: test_doctor_and_init_warn_under_onedrive (tests.test_fix_first_dispatch.OneDriveWarning.test_doctor_and_init_warn_under_onedrive)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_first_dispatch.py", line 80, in test_doctor_and_init_warn_under_onedrive
+    self.assertIn('OneDrive',install.doctor(home)['onedrive_warning'])
+                             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'onedrive_warning'
+
+======================================================================
+FAIL: test_demotion_verifies_removal_and_names_what_is_left (tests.test_fix_first_dispatch.Demotion.test_demotion_verifies_removal_and_names_what_is_left)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_first_dispatch.py", line 48, in test_demotion_verifies_removal_and_names_what_is_left
+    with self.assertRaises(GateError) as cm:install.promote(self.root,self.repo,b2,r,v)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: GateError not raised
+
+======================================================================
+FAIL: test_acceptance_timeout_cap_is_checked_before_any_command (tests.test_fix_first_dispatch.DispatchGates.test_acceptance_timeout_cap_is_checked_before_any_command)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_first_dispatch.py", line 73, in test_acceptance_timeout_cap_is_checked_before_any_command
+    with self.assertRaisesRegex(GateError,'timeout'):workers.acceptance(self.repo,b,r,v,None,execute=True,timeout=7200)
+                                                     ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\workers.py", line 251, in acceptance
+    r=process(spec['argv'],cwd,'',timeout)
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_first_dispatch.py", line 72, in <lambda>
+    with mock.patch.object(workers,'process',lambda *a,**k:self.fail('no command may run')):
+                                                           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: no command may run
+
+======================================================================
+FAIL: test_billing_gate_names_the_variable_never_its_value (tests.test_fix_first_dispatch.DispatchGates.test_billing_gate_names_the_variable_never_its_value)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_first_dispatch.py", line 57, in test_billing_gate_names_the_variable_never_its_value
+    msg=str(cm.exception);self.assertIn('ANTHROPIC_BASE_URL',msg);self.assertNotIn('secret-token',msg);self.assertIn('env -u',msg);self.assertIn('desktop',msg)
+                          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'ANTHROPIC_BASE_URL' not found in 'API/provider environment detected; confirm subscription-only auth in a clean shell'
+
+======================================================================
+FAIL: test_timeout_cap_is_checked_before_any_worktree_lock_or_log (tests.test_fix_first_dispatch.DispatchGates.test_timeout_cap_is_checked_before_any_worktree_lock_or_log)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_first_dispatch.py", line 67, in test_timeout_cap_is_checked_before_any_worktree_lock_or_log
+    with self.assertRaisesRegex(GateError,'timeout'):workers.dispatch(self.repo,b,r,v,'one',execute=True,timeout=t,home=self.home)
+                                                     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\engine\workers.py", line 226, in dispatch
+    agent=prepare(repo,bundle,receipt,availability,worker_id);projected=agent['projected_inputs']
+  File "C:\Users\phili\OneDrive\Documents\GitHub\ai-setup2\.claude\worktrees\angry-northcutt-fa4c33\tests\test_fix_first_dispatch.py", line 66, in <lambda>
+    mock.patch.object(workers,'prepare',lambda *a,**k:self.fail('prepare must not run')):
+                                                      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: prepare must not run
+
+----------------------------------------------------------------------
+Ran 6 tests in 32.694s
+
+FAILED (failures=4, errors=2)
+EXIT=1
