@@ -1,0 +1,9 @@
+今次工作係：[填寫項目目標及範圍]。
+
+先讀本 repo 現有嘅 AGENTS.md、PROJECT.md、.ai/CURRENT.md，以及 C:/Users/phili/.ai-dev-workflow/global/AGENTS.md，沿用已確認決定。再查 C:/Users/phili/.ai-dev-workflow/CATALOG-INDEX.md。
+
+網站／UI 設計預設用 pbakaus/impeccable（impeccable）作主要方法，唔同時載入 standalone frontend-design；Emil 只按相關互動、動畫、原型或手機需要選用。先簡短講明選擇及分工；細小修改毋須重做整套設計流程，既定項目選擇如有不同先交代。
+
+按 brief、真實素材、品牌及語言要求形成方向；需要時用已連接嘅 MotionSites.dev（signai）、21st、Godly，以及 C:/Users/phili/OneDrive/Documents/GitHub/ai-setup2/docs/WEBSITE-REPO-CATALOG.md 嘅模板／工程參考。唔要求每次用齊。方向未定先提出少量有實質差異嘅方案；已定就落地完成已授權工作。
+
+工具未接駁就如實講明，唔自動安裝或開新付費服務。交付時列實際用過嘅 skills、來源、工具同檢查結果，網站要睇實際桌面／手機及需要嘅中英文畫面。

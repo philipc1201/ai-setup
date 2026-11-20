@@ -1,0 +1,1470 @@
+{
+  "date": "2026-09-22",
+  "authorized_action": "Philip accepted the preceding recommendation: add four missing Emil skills and three purpose-scoped visual references to shared catalog; no global/project activation.",
+  "baseline_records": 357,
+  "result_records": 364,
+  "new_ids": [
+    "mobile-native",
+    "ask-sonner",
+    "animate-expo",
+    "write-swift",
+    "mono-color",
+    "muji-style-skill",
+    "saas-illustration"
+  ],
+  "sources": {
+    "emil": {
+      "repo": "https://github.com/emilkowalski/skills",
+      "commit": "85e8e2363b713506e1d5b6e07a0eb2da66be1bc3",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "git_blob": "a0652a605e6b418261a2b4fb1ad82576be0c3b53",
+          "sha256": "c7b91a8020b8144953c7e7096631324706c9b85a6bb04ba7aede9431f8105916",
+          "bytes": 68,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": ".gitignore",
+          "git_blob": "e43b0f988953ae3a84b00331d0ccf5f7d51cb3cf",
+          "sha256": "cf237c7aff44efbe6e502e645c3e06da03a69d7bdeb43392108ef3348143417e",
+          "bytes": 10,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": ".pl",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "LICENSE",
+          "git_blob": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "bytes": 1070,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "README.md",
+          "git_blob": "417e210120bcef8ab2e63cc396da32b145780cd9",
+          "sha256": "5efa320ad2fbc3d4d5cd933fececd8cd76966467228341ca1ef7ad1f1d27b48c",
+          "bytes": 4250,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "performance-cheatsheet.md",
+          "git_blob": "5b279577685cebabbfbb0197bd6b3a74591b3392",
+          "sha256": "016c7294ddd5fa17fd97b7125ffb799ffb94e27a9b465a6fbaedfd92685d4583",
+          "bytes": 932,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/animate-expo/RECIPES.md",
+          "git_blob": "a02e6b80f9dec86f196590f2f7a4fe3310ea1cb4",
+          "sha256": "1193cb71334da2e2341778dd92bec9ac79d989cb07fd55d661f324ed5871e718",
+          "bytes": 16808,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/animate-expo/SKILL.md",
+          "git_blob": "78b39e1d22e8c3c15be96ccebe04bf39792f3455",
+          "sha256": "9a01a91701e6563c67677dde6b66ab30f066a5341d42c21a90ba51d99679274a",
+          "bytes": 17891,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/animate/RECIPES.md",
+          "git_blob": "6744891261bdf0bb0473d77f2cc706f2d78b574e",
+          "sha256": "21ff63d84391db8d96ecdf9170095f55a42c836ccc36fd3269c4772bab031ba2",
+          "bytes": 7957,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/animate/SKILL.md",
+          "git_blob": "7c3b20c6ed681b2d47c9ca9e3ee0e659ed47d032",
+          "sha256": "b8ede161270458e6ae2e45e8a1985373515d4c63de5568ddb0f9012d7634356c",
+          "bytes": 11860,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/animation-vocabulary/SKILL.md",
+          "git_blob": "5ab2976514c74a194ebf069506d95ff3a5a0084f",
+          "sha256": "40d2b27adfdfeb0570a9f20e7d0255109d9233c50603878bcd0dcd04c923fd94",
+          "bytes": 13425,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/apple-design/SKILL.md",
+          "git_blob": "adf68c517f2d7d2781587d619de07f4de286da57",
+          "sha256": "77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
+          "bytes": 23036,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/ask-sonner/API.md",
+          "git_blob": "d2b0f3cf93d9495a8496275dc6e70199302df0f1",
+          "sha256": "4bb06f482c5757529e3d7a672a30fbeed42d24919a63e2571384a9ce1549aa7f",
+          "bytes": 4545,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/ask-sonner/SKILL.md",
+          "git_blob": "6cf9217f409315466ecfd7796de4591879983637",
+          "sha256": "39f3ee185b3aa2cf70a689052ff078953ce7ba5915ed7a9391d232e9d4dcf57f",
+          "bytes": 7233,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/emil-design-eng/SKILL.md",
+          "git_blob": "62ce902af8dd32c590ea7203e9ab2edb1d6ef81a",
+          "sha256": "ffbe68e6007fb42cb8149f089b400a1ca007d59ba23e8948e2be4476f3175939",
+          "bytes": 27123,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/find-animation-opportunities/SKILL.md",
+          "git_blob": "d3b030fbca9abad9220a032f72d425c6b7fa2de8",
+          "sha256": "d52a377819b84a71930f0c822cfe2849f40301605a2d5c7eccbfa3b257700df2",
+          "bytes": 9808,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/improve-animations/AUDIT.md",
+          "git_blob": "94056154e532d695b8792ea67d701625b4f43b6e",
+          "sha256": "551c8473e20e5f4774680bc24d45e1c68e50992582720905c6b077756b7b5a55",
+          "bytes": 7387,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/improve-animations/PLAN-TEMPLATE.md",
+          "git_blob": "239026b91f8032df191dde2085fd796b8c116d91",
+          "sha256": "0a08ac8e23fd2082d7ffb86aeed7b789de77328c3cf874b16f1a755f2ef0a6ad",
+          "bytes": 3100,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/improve-animations/SKILL.md",
+          "git_blob": "d6e77f37272329af0cc36f9eeedbe5226e86ce63",
+          "sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+          "bytes": 8208,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/mobile-native/SKILL.md",
+          "git_blob": "94bba21fcb990b850e06effbf5709c96a07446ad",
+          "sha256": "888b7651d66d66dbac4e72b7c554638eb19bd971d686d6cbdf030a5ef3788f55",
+          "bytes": 16838,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/pick-ui-library/SKILL.md",
+          "git_blob": "5e0028e988b88d2a88a019fdc978b4732243e467",
+          "sha256": "675fdce308683256ed617351a9b74d23457a5fbd0a562d9831b9c764b8c5e682",
+          "bytes": 4790,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/prototype/PICKER.md",
+          "git_blob": "aaa88c0eba38eb01c00d4eb2b144e39f808fc26a",
+          "sha256": "31a55eec94715cc79942e91e172e539e3031dcd5e2e5ee7c1446cf2caee960a6",
+          "bytes": 7548,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/prototype/SKILL.md",
+          "git_blob": "dbcc1a23c66933f7372c0aacbce2b0d7cc6100b6",
+          "sha256": "bba39c955eb1871c5a02733976ceec5d0324198e0812e667604756489c89f7b9",
+          "bytes": 7830,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/review-animations/SKILL.md",
+          "git_blob": "577a64397267ce20960de2202950594d5bd6f9b6",
+          "sha256": "6ff590d29e436766135aa3d137be1fac2a867165c7257fc315b189361f1873af",
+          "bytes": 8407,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/review-animations/STANDARDS.md",
+          "git_blob": "863ea12ea94c1f7a47b5f7e1019e976aa82bd4cd",
+          "sha256": "e7d3605034acda54ca13e43aec9e64d65b53de20f75b11b8d694e373012fbe07",
+          "bytes": 9801,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "skills/write-swift/SKILL.md",
+          "git_blob": "a09a8f693304fe1c04ed56d61dde9833a516849e",
+          "sha256": "16a4b6adb74e338e55e704ce5753ad54d825438b8a63930eeaede9f3c04c9447",
+          "bytes": 42445,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        }
+      ],
+      "verified_blobs": 26
+    },
+    "mono-color": {
+      "repo": "https://github.com/yanliudesign/mono-color-skill",
+      "commit": "c8ff70597ddedcd65f21a0b528f6a70c35690b0a",
+      "files": [
+        {
+          "path": ".github/workflows/validate.yml",
+          "git_blob": "d0820feab9b4af754744c86c85f3c2f0c787ee9d",
+          "sha256": "82cb4f4bb5025651c6c9e3baddbb07a83f3eaca3e986274e410a2f58209894de",
+          "bytes": 731,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": ".gitignore",
+          "git_blob": "f7341063a8cd48c69e11f7a2f4201835d82a5770",
+          "sha256": "ab147518991722f9cec90d0ff9cacd8d3f12ab963d5d21eefec9227a570db14f",
+          "bytes": 71,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "ASSET-LICENSE.md",
+          "git_blob": "92cb03241d589906630ce94b4dc0228da7645c30",
+          "sha256": "1a02a8b7a3bae6b21bb5182d6865a5d4db66777a8c5c064c64c84756eebf257f",
+          "bytes": 1108,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "git_blob": "913c116bd46aef2f0511489f16b8f4853390f087",
+          "sha256": "1d39555cf185b5a243b0f34e243fc39a2f9a1f1c44830afb5de3562c26ac0caf",
+          "bytes": 4588,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "LICENSE",
+          "git_blob": "435602ebc03972a554ea6780a527f57ffaa173ac",
+          "sha256": "2025880f6441e121c76c01bc5996e84a7498d9d5aa7222a10400d303bdd043cb",
+          "bytes": 1064,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "README.md",
+          "git_blob": "da66467275ed8e9d987a9f5e5570dbd7e494ed15",
+          "sha256": "e0fd0738cba2b955a6c79c9332838fb7656040fff65b66a3921230e0a2ec1f54",
+          "bytes": 19226,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "README.zh.md",
+          "git_blob": "7984d4223190154de31da859563e60df179958fb",
+          "sha256": "7ca79f38a7932edfc41e116a89b23b494f7038e6ec69a2caf620b7da0f784f27",
+          "bytes": 17521,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "REFERENCES.md",
+          "git_blob": "6a90db97570b71c25b80430f46685455c6d5998f",
+          "sha256": "4d43fd49246a55d338ee0f791ddc22100331979553c30201cdcb7319761925c5",
+          "bytes": 5283,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "SKILL.md",
+          "git_blob": "cda828401533d914bb43cf569b92f63003968dde",
+          "sha256": "8274bc1f30a92a9dc715c03c3fb9aeaa060fb5a12fd58dfe8d977ae98a26bd76",
+          "bytes": 34280,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "design-system/BOARD-DIRECTION.md",
+          "git_blob": "92fef400dbe8f185a10b1ebdc92d88dddf5cdee7",
+          "sha256": "84411f1a4d410fa324bc57b2693abfe0380090042232c64d46f8152a51b99308",
+          "bytes": 1285,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "design-system/carriers.json",
+          "git_blob": "297087c2bfc007a8bb3208d3a5518272b0fa2221",
+          "sha256": "32ad6bd5917c8d5ad4b0c8f78006848f941489649824f0857a7a94685914a8d7",
+          "bytes": 1619,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "design-system/colors.json",
+          "git_blob": "59d107b9d79295bcacc8cca94d14889ea21e40ad",
+          "sha256": "e299d6b4a2ec36e2e59b7095b85bae5f13609f505d21c9a83561088f7c446b48",
+          "bytes": 4341,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "design-system/compositions.json",
+          "git_blob": "0e0276a9922be65a131d487399038c0dc79e4194",
+          "sha256": "8faec6d102a6dcf15a465123f00265609afe271dd2998baa0d56f0fb39105703",
+          "bytes": 2378,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "design-system/imperfections.json",
+          "git_blob": "58f6b507611044a1bb603e4313f18c563f523193",
+          "sha256": "e281a1c7fb183af973179a7588df5745527a231462681797850227e791372715",
+          "bytes": 1566,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "design-system/rhythm.json",
+          "git_blob": "9a0c6614bfc6aabc6b0e682193094b6ed727606c",
+          "sha256": "02c8c4ca0bba218feeca7311b35b61362972bded129f050b288a384d61c0c920",
+          "bytes": 2800,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "design-system/typography.json",
+          "git_blob": "d1f8933550bc7a07cc6db2e6af7be9d6eff08966",
+          "sha256": "b20f558444aab2c93b6339b76aa3178ae9e04e25eed1059cd2db8044733db26f",
+          "bytes": 4240,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "evals/evals.json",
+          "git_blob": "79c1566e2e0c54ad6057c2d1b2d757e345fad277",
+          "sha256": "8e1c1dbd6c475aedf9ba58c74c4f67990b11649313b075e44eda6123f9236596",
+          "bytes": 13770,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "evals/schema.json",
+          "git_blob": "769a071f8d7921bf75e0e776eadb0687854004d4",
+          "sha256": "f3c7ed82148c78d1f49717e8eb237c60e97c2f8d517620fd31f278b1136ce7c0",
+          "bytes": 2982,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "examples/example-chair.png",
+          "git_blob": "5bb27649b708b7a6dac234bd4adc567f0bed1a7e",
+          "sha256": "367db356e20fc47df6b8ed3af182b94d52b62fd972cfcb30f2c2949af3b63d9e",
+          "bytes": 2567256,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-cycling.png",
+          "git_blob": "534bcdbedb054f087d759da0d0120f1001e3bad0",
+          "sha256": "68a70ac6ae74c4b4ff4eafa2dfb168599acafa3ec41a90253937e9ddf35a07cb",
+          "bytes": 2771834,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-headphones.png",
+          "git_blob": "aee203e89bfea3e3627a998e3c944791df3c51db",
+          "sha256": "080c955cc065b04962e7e4054ae84e88f8d68e3c59b3a793bb8c0da164896e62",
+          "bytes": 2184177,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-merchandise.png",
+          "git_blob": "92addc014aa8c5aaa43f43d422661ed177389700",
+          "sha256": "862fd4c658773752f3f1a45950117e5a3630ec49a728d34661c29bf584583afe",
+          "bytes": 2553282,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-night-market.png",
+          "git_blob": "715f904cdccb4d6037ac4a9c84dfae0ced6748fa",
+          "sha256": "f85fd67d212fe560c7f66ead388b12a0079d73102d7fc38862f611d6164b88ba",
+          "bytes": 2521222,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-night-photography.png",
+          "git_blob": "a54c667981055e48780bf65c6f9ac97ae4083842",
+          "sha256": "82537088b73f3d95ecb5053e4853dae7f5e6a837e5979f6efdfdaaab91c56bb5",
+          "bytes": 3783347,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-radio.png",
+          "git_blob": "a6517a1ca627699f904e31ceb38700b7300d553d",
+          "sha256": "b8e20fc2ee8272e4caf6cbb523a2dde87f2eb5a08340096f3f37dcd8fc019f88",
+          "bytes": 2535606,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-sardines.png",
+          "git_blob": "ab738850ec879e1cea1c101cd1994651104c30fc",
+          "sha256": "4688468742cb9ccf41f56d1d0816f9c43fec7fc8a4f0d6b32bfd205003ec97de",
+          "bytes": 7731735,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-sunscreen.png",
+          "git_blob": "3e73f02c404539f6bfef7d226b6e0013ce3ccaf1",
+          "sha256": "b1f212c9344f05fef28cdcd411d110b6b10d835a829292c31ed657696f8d1b72",
+          "bytes": 1928662,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-tea.png",
+          "git_blob": "db2bd4a06d99b0ace848e779e2962da0c809195a",
+          "sha256": "f3522f4b3744301336f70ad5de9dfca2c6db699898d63c3fc7ff5bd1cc14ae81",
+          "bytes": 2356602,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-teapot.png",
+          "git_blob": "eb8ccb7da4f48e90a8a79e84b85a1be7180a4c85",
+          "sha256": "a33d66ee3dc20edac5dd26ed80e8eacd2ce7d4bffc1ae24b30e724384b4a0f4a",
+          "bytes": 2957997,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/example-zebra.png",
+          "git_blob": "9ee98a2bc1a6c6102f1c08111de6b7e66c779081",
+          "sha256": "66507095d95138e1f868150d7f00fa71d876a1b81ef55c74ab96fbb1338ce71e",
+          "bytes": 2290717,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/mono-color-design-system-board.png",
+          "git_blob": "a18c074d2885a39cd7cd582ad6ff43a97c354c18",
+          "sha256": "4856afad4e6e6e0cec401d785d061ee619de25f731f933425e14530867db73c0",
+          "bytes": 350868,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-01.png",
+          "git_blob": "fffc5495724bd5b44dcebce7639fb0e748c20ccd",
+          "sha256": "55ad77e00def3649bba7d6694d5559a0a9bd2303991aa81ef58a51f0f043a2a9",
+          "bytes": 2185473,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-02.png",
+          "git_blob": "fc5680d4cfd77c6ca585ca3632d4c0787ccdaa06",
+          "sha256": "7a7b210d8020a4c55b30da4faace757ee6a0b211cbc4cafd9d57266667a52528",
+          "bytes": 1362571,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-03.png",
+          "git_blob": "0e36512402157dcd37b19722f0dfb9f3eb43a87e",
+          "sha256": "2acef778e92147e65991d8ae06c89270694929ea8bd0d8e4a13fb372473d5e9e",
+          "bytes": 2154376,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-04.png",
+          "git_blob": "98e6c18853322faf5b110fe2512b04366f0bd181",
+          "sha256": "2aa55742d7f78ca66e08ac2f928ca5fa23601b7f5ae1d102839a070138406199",
+          "bytes": 3234519,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-05.png",
+          "git_blob": "f95a59d4ec72459559072be39d4b258cffc40c2c",
+          "sha256": "11825573ae64232d4acf796adf0d77c3bb4a053af378dc01cdf805ad930946e8",
+          "bytes": 1944656,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-06.png",
+          "git_blob": "7916db43230c75e7a6095be6ab22d1591c838ac4",
+          "sha256": "069dc05dc105dcc2d8a94f84bae5da939546ecd81c03540a6a19ec85eafaa68c",
+          "bytes": 2119767,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-07.png",
+          "git_blob": "46ee6ddaa8367bf03d244656a88025a5934caef6",
+          "sha256": "05de125cb8909ea3ae77e693bb5cfd51102edd7bd043e1de7cfd064167de1432",
+          "bytes": 1000135,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-08.png",
+          "git_blob": "275933a71cfe0f650eba6a8f19f2d589991c7638",
+          "sha256": "cb30abf93b8c6c5b642ac1447ce718e866f1fa821d366f199267083d117e9208",
+          "bytes": 1111545,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-09.png",
+          "git_blob": "7344834500ee671cd56b5283cb299dba9492a636",
+          "sha256": "2e36b67904c65ab838b2b5802caec321466d7881d178400654c8e9175fbdfaea",
+          "bytes": 2282489,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-10.png",
+          "git_blob": "503891c242284e8fea775171979681094a4152ac",
+          "sha256": "52ce2727715bbe8a5e9f66f1e2a6f0aa5db6777bed9eccd7fca32631e8cbf008",
+          "bytes": 1694829,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-11.jpg",
+          "git_blob": "e3a34302559d02eabc3a328ee5b46020819ee336",
+          "sha256": "df46f8747cac6675b4d1762bad8cb962cfd9e270627743dc18b5bfffe47e0c7d",
+          "bytes": 53013,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-12.jpg",
+          "git_blob": "cdaa99be67392b54c71a6c801b59cf2a3aaed825",
+          "sha256": "e10d72579161fa0e6113b4e3cf54bf0c9a1616603c782629a4e8fb42f04bf363",
+          "bytes": 83495,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-system-v2-color.png",
+          "git_blob": "90fd00accf114230e8025d0703da2cccf8b710b6",
+          "sha256": "f0714ea69d0d1e9a0de0e35746decc03bc83b50dd7c598fb819f814f228ea74c",
+          "bytes": 1507661,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-system-v2-layout.png",
+          "git_blob": "568551b519929668c279500742d3c379846f671c",
+          "sha256": "06ee3a314f88aeeac2751845d011dd7823384df4081cfd3d59fe70d126a87b6d",
+          "bytes": 1925955,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-system-v2-style.png",
+          "git_blob": "8601a43df9d08c82d9af1f395297ee02a6e69cef",
+          "sha256": "bad160c0937a3224bf07ad8fb24015f7ea0370ec281d80736a45f6e4d62d0a12",
+          "bytes": 3349021,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "examples/reference-system-v2-typography.png",
+          "git_blob": "cdfb97fa7fedf8a8394c264b1190b89f675da073",
+          "sha256": "10c8585f1e05f408ed2ec1ff24847dd7cee607d33ac16742f7dae0fd2d385bea",
+          "bytes": 2265187,
+          "catalog_copy": "OMITTED_RESTRICTED_VISUAL_ASSET_LINK_ONLY"
+        },
+        {
+          "path": "scripts/build_design_system_board.py",
+          "git_blob": "6811cd77267b2c73589373e06e462bf92203f98c",
+          "sha256": "592a0ed60eaa7c401010bced39963460425d3db8a00ab66dbf56e592177db6f2",
+          "bytes": 14707,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "scripts/build_vibe_coding_poster.py",
+          "git_blob": "350a17dd2872211e3fbd799ad87349758b89b50a",
+          "sha256": "095d1736221aa1e0335ed68552f915a3715e3f2b198a1cb86938add3e482b43b",
+          "bytes": 5359,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "scripts/validate_design_system.py",
+          "git_blob": "75154fa09a030f83f2d4b42ff04609d6eefdd6ec",
+          "sha256": "3d61d28928b033788dd86260c8b4d4f4d04bb9ca81117e2079470c66bdd1276c",
+          "bytes": 9243,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "scripts/validate_evals.py",
+          "git_blob": "be50b6aa75ff97d251a21a8b72dbf1ecf2b889d5",
+          "sha256": "d87778e0c8ede4ac42a7480d192005acb426ac825b2d69f9773e32c1ff604b86",
+          "bytes": 4337,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/aubergine.svg",
+          "git_blob": "c9421d27a7747b19ee2691a0374cadc2c49ba84e",
+          "sha256": "49754cc72ecb773a2fac8ef89aa9f288c0a10df01c3eea04116d10528cb16b4e",
+          "bytes": 140,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/botanical-green-oxblood.svg",
+          "git_blob": "160f83a91b016c79dc6cb7b88f5b36f519c44b62",
+          "sha256": "02858fa494c1e5b06907b7292fbeb944322021c6ebf7f35204f5c0f2f458a640",
+          "bytes": 187,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/botanical-green.svg",
+          "git_blob": "a7975d2c0fed99534cb9de63d8006af42da082d0",
+          "sha256": "4b378335b4f7766a2042e2b0e5935d1af159fcc9cb2355e57cf02dcb60225db6",
+          "bytes": 140,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/charcoal-signal-red.svg",
+          "git_blob": "5f9d9617bc2be1ab07195bb8c98c03a818b51293",
+          "sha256": "88277383e742dd158f26743e940099800c5a9246beb75c5ed0d438d4fff92e0a",
+          "bytes": 187,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/charcoal.svg",
+          "git_blob": "841fe3896e33bc907941a705eedb9105ce42e26b",
+          "sha256": "7b4fd323c288ebefc20f633a1f13ada40fee4d00a501037071225c411f4cdb23",
+          "bytes": 140,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/cobalt-terracotta.svg",
+          "git_blob": "6009ae0a42028a403b6b7abc9dd3dbdf80e98951",
+          "sha256": "8e4457d1206e3e98360ec459ebe229caa9b9f68f10247996a875e8be8747ce8f",
+          "bytes": 187,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/cobalt.svg",
+          "git_blob": "e6fa6ba2db00e766ba01023578fd87b081546015",
+          "sha256": "0451e74d5bf7497292c3b28635fab1d78ce34936719ae511ae025b8a60b863c0",
+          "bytes": 140,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/cyan-brick-red.svg",
+          "git_blob": "cebb7f7a6351468cd63e6bb934b54b2d12f6dc7f",
+          "sha256": "6ccf50472402a2f9dfcafa170160e8f81a6ffaddaae59d591b5a8484fb122ca6",
+          "bytes": 187,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/electric-blue-carbon.svg",
+          "git_blob": "d9e67e20455ffc3eefa320865f658751fd75bf68",
+          "sha256": "58bbb268e6b0125c73ca5aae44751a07100e0facfad9cb2a9b21ff338fd5b3fc",
+          "bytes": 187,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/mint-green-charcoal.svg",
+          "git_blob": "e353445cee39245060cd82f3a745cb5e3547c49e",
+          "sha256": "a92c78b706575fd33bf42ac404dc6f5cdc639597ecc3e87bc1ece5920ac510eb",
+          "bytes": 187,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/mint-green.svg",
+          "git_blob": "f0aaf63acc2cde8d0a86c52f166440160ddc8692",
+          "sha256": "c9e53d5d306467f00cd62739249e346c9557fb6e25ce9de0783c5243670f0223",
+          "bytes": 140,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/powder-blue-signal-red.svg",
+          "git_blob": "f9c2bf59b843b6453430a51e45ddfdca58e9db15",
+          "sha256": "901ac3afa37b468898e8206186e8ae3caa1f49e8280efe5a69fee80c4c09a919",
+          "bytes": 187,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/royal-blue.svg",
+          "git_blob": "4f39da6b2ba859adc4cd270e41a5914ef532c8e6",
+          "sha256": "d847dfbc3d721c7fccaad6c534ed335db3578f08a74ca297e242285731aeb5e8",
+          "bytes": 140,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/signal-red.svg",
+          "git_blob": "2a5408471003a1c053c20de2425bacc3c2ed5b69",
+          "sha256": "995ce93dd4769f4a62538b69e80698fb76ca78ee3d1587ca3dcd1c1d41b2c01b",
+          "bytes": 140,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/tangerine-slate-blue.svg",
+          "git_blob": "4f0ea8b002dc482cc75b9c0cef47e4fdcdd3dc28",
+          "sha256": "e3ac0b792342425621bce345f893dfd5f60a06c5f05961f5c7a0377d521c7c46",
+          "bytes": 187,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/terracotta.svg",
+          "git_blob": "a3ac0d65be0644b6a31b9bc3c09405eea9a91553",
+          "sha256": "90ab477466acce0d1630a5ea9801f1ba79e9e3e0d970d58c3e338872fdb06c5d",
+          "bytes": 140,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "swatches/ultramarine-safety-orange.svg",
+          "git_blob": "d7c5c3e6af0b2590245a1d5b78fdc327a6426f90",
+          "sha256": "062f170d2e3c7937c1a8fa27bec5844700d2608d2a73e6c4ef3598e7337ec8c7",
+          "bytes": 187,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        }
+      ],
+      "verified_blobs": 68
+    },
+    "muji-style": {
+      "repo": "https://github.com/yanliudesign/muji-style-skill",
+      "commit": "f3d636c402e24f710f21255be4dad15125afd6d2",
+      "files": [
+        {
+          "path": "LICENSE",
+          "git_blob": "411a15ebcff6ca9adab2ac43feb543bd4370de89",
+          "sha256": "e96e9f2c6fe91b251c00c8668670e7321cde99d247ab3ddeae63ff10465224ec",
+          "bytes": 1063,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "README.md",
+          "git_blob": "d2b94c47d10569f7ed051d259cf8fd52a5071abc",
+          "sha256": "6b79deba9f523fc070354f8776565f9119614a9f550290596fd8351e0b6224ad",
+          "bytes": 8906,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "README.zh.md",
+          "git_blob": "5720397028ca4c3fbc3432af873579280dbe899b",
+          "sha256": "078ac2427b85ca336d0cced291d1b47c9da90f886a8e19d3048ec2bf46d28a81",
+          "bytes": 8448,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "SKILL.md",
+          "git_blob": "9cc2131c6ada8f34445530efd6a1b606a512682c",
+          "sha256": "14bc2d43c8addffa7de292a0b5adc533ac6f2db6c91f007c0b002453975cba9f",
+          "bytes": 12630,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "assets/readme-hero.svg",
+          "git_blob": "328703d2ce56c90eeada965f8bef2a58a10bc5e1",
+          "sha256": "322b6b171776085b4f59cea7a59292e2652cb9c5ba4781712211a6ded30e8f4e",
+          "bytes": 2588,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "evals/evals.json",
+          "git_blob": "e63e756531c786a86c55c68a6191cb02ce4486fd",
+          "sha256": "3959de38bfb41f63c86d739cb0157cbc45e98450e050e885dad4671d4b76d141",
+          "bytes": 1264,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        }
+      ],
+      "verified_blobs": 6
+    },
+    "saas-illustration": {
+      "repo": "https://github.com/yanliudesign/saas-illustration",
+      "commit": "d1655ac4e172c6b86934328b6e6e3897323ac674",
+      "files": [
+        {
+          "path": "LICENSE",
+          "git_blob": "8a74ba3e49ce902c880e3bdaaf31fc0978d96036",
+          "sha256": "2870bb9c760365c3767d36fcd79a55dc600d3d451cf030871cb1e636ee3db4e6",
+          "bytes": 1069,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "README.md",
+          "git_blob": "8d56aeabc5a26101dd8aa6b6287ad2551fb77422",
+          "sha256": "b1883654c5fb96d84f7818f7dca9fa36f5b475cdce29f2068f2e6ed54e130de9",
+          "bytes": 6518,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "README.zh.md",
+          "git_blob": "0abbdf511eea368ea69ac010f2f0646cd56f5c29",
+          "sha256": "2f9d674ff3ffafb8f004d45debe6e30a229b98cc6a5cffac877199bd46ab81f0",
+          "bytes": 6289,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "SKILL.md",
+          "git_blob": "0c13e822813467d33cf2ea1c2f778ed59b30909a",
+          "sha256": "6587eda027d3f547f17567c0427eed9a64ea2bbb6ebd7eb730951aed7bea7361",
+          "bytes": 6403,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "examples/01-teams-copilot.md",
+          "git_blob": "d5a431f6a8a7bc4c69ce66bcbc97e90b337a4a19",
+          "sha256": "3e9798a61ac15231eba92093a1cb6cb2e7deebe0c299760ed12c27a01aac07e6",
+          "bytes": 4726,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "examples/01-teams-copilot.png",
+          "git_blob": "85b491bd05d7005c645334b9e34624aabdd65001",
+          "sha256": "32f404ee5d5a8cf40af87cb3f598ee94bbbf2dafc969b4cd12923fe01f37663e",
+          "bytes": 736455,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "examples/02-meetly-transcript.md",
+          "git_blob": "7489a2ee69cfc41b0e3814153dab3d5e7c5ca6ee",
+          "sha256": "852285500ad0309e72db698e1e4bf43c868750d0eaaa7854d04e7cdf0b5f8505",
+          "bytes": 4609,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "examples/02-meetly-transcript.png",
+          "git_blob": "26a6a95ba8e77c42444db1112090c7fa1bafb059",
+          "sha256": "6e2ebe007a647d91dbf949dc06bb618e936a5d3b58a8d69032ee4d51ff903ab6",
+          "bytes": 1813608,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "examples/03-meetly-agenda.md",
+          "git_blob": "f25115b0ce2f6137d1a80f0c40eec788d4044687",
+          "sha256": "0acd2ecd722b427ce4126cc4bbfa3a847a8f4d749a2270194c4dbb90dd1c976f",
+          "bytes": 4278,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "examples/03-meetly-agenda.png",
+          "git_blob": "8da6e4854b0d899479d273f6b6321e542aff5e63",
+          "sha256": "bec2fae639ee53cce0a17615eea1db2e33c038c20fc53c07e0c27ba2cffacda1",
+          "bytes": 1392854,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "examples/README.md",
+          "git_blob": "2ad7fab3a7a9e2918575a0e1be34483cd2fcdda8",
+          "sha256": "d6a4355f72a9986dcf9ad7c84c1f90ac66fe2edfbbb0ffb174899f801cd2248c",
+          "bytes": 1877,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "references/composition-patterns.md",
+          "git_blob": "e6df085c4d1b1961457aaf14e31f358dc769026a",
+          "sha256": "e0b851ddebf63f8cbddc62f7f177ed994dacf9019582bf58531cdee2f7f3448d",
+          "bytes": 4944,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "references/prompt-template.md",
+          "git_blob": "fa3b36d793c333016d8a930937e6042673a28603",
+          "sha256": "7037df5f0116f4a002ec7ad238b77967b45607630a0b617a05fa00dc077bb3e2",
+          "bytes": 7616,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "references/qa-checklist.md",
+          "git_blob": "7297c0275f7a6fb3110ba556b362dcef7451df50",
+          "sha256": "ec3bd2ac62643fa8604748d0cb8f924ab1ef2e86ae27ce99b0836352a463c602",
+          "bytes": 2793,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        },
+        {
+          "path": "references/style-dna.md",
+          "git_blob": "9494cdb574f2a1d943341d6a77f997e2a3e5f81a",
+          "sha256": "0d1f2bd36d5623a84566fa91bc91c406f96519f32b7033d5ae4b595cfcef104d",
+          "bytes": 3280,
+          "catalog_copy": "AVAILABLE_SOFTWARE_OR_SOURCE"
+        }
+      ],
+      "verified_blobs": 15
+    }
+  },
+  "packages": {
+    "mobile-native": {
+      "tree_hash": "e414cb1001a69f67d356991831081f443282ca047b47cfc162b55e8fdcdb2392",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "888b7651d66d66dbac4e72b7c554638eb19bd971d686d6cbdf030a5ef3788f55",
+          "bytes": 16838
+        },
+        {
+          "path": "_UPSTREAM_LICENSES/0-LICENSE",
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "bytes": 1070
+        }
+      ]
+    },
+    "ask-sonner": {
+      "tree_hash": "afdc142431adf908e34a5f291cd7426ba04983ae21354ead6916db8d7973c9e7",
+      "files": [
+        {
+          "path": "API.md",
+          "sha256": "4bb06f482c5757529e3d7a672a30fbeed42d24919a63e2571384a9ce1549aa7f",
+          "bytes": 4545
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "39f3ee185b3aa2cf70a689052ff078953ce7ba5915ed7a9391d232e9d4dcf57f",
+          "bytes": 7233
+        },
+        {
+          "path": "_UPSTREAM_LICENSES/0-LICENSE",
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "bytes": 1070
+        }
+      ]
+    },
+    "animate-expo": {
+      "tree_hash": "70931b2caf77e477acc8ede17f8da89325e7f95a300186f127477822f869832a",
+      "files": [
+        {
+          "path": "RECIPES.md",
+          "sha256": "1193cb71334da2e2341778dd92bec9ac79d989cb07fd55d661f324ed5871e718",
+          "bytes": 16808
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "9a01a91701e6563c67677dde6b66ab30f066a5341d42c21a90ba51d99679274a",
+          "bytes": 17891
+        },
+        {
+          "path": "_UPSTREAM_LICENSES/0-LICENSE",
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "bytes": 1070
+        }
+      ]
+    },
+    "write-swift": {
+      "tree_hash": "aaeba076f4c7ade2da06ff760b8c5e4896217e5c9cbce16b8a94787c8d105660",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "16a4b6adb74e338e55e704ce5753ad54d825438b8a63930eeaede9f3c04c9447",
+          "bytes": 42445
+        },
+        {
+          "path": "_UPSTREAM_LICENSES/0-LICENSE",
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "bytes": 1070
+        }
+      ]
+    },
+    "mono-color": {
+      "tree_hash": "1275595980248cddf37fcb319385846c7f1a60ad96f3148c6a01eeeb55ea791e",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b452e1d733f0ab27b4bfd4fab1b8eff729af5cf12f90c60df9d0d8aaa02623c5",
+          "bytes": 1956
+        },
+        {
+          "path": "upstream/.github/workflows/validate.yml",
+          "sha256": "82cb4f4bb5025651c6c9e3baddbb07a83f3eaca3e986274e410a2f58209894de",
+          "bytes": 731
+        },
+        {
+          "path": "upstream/.gitignore",
+          "sha256": "ab147518991722f9cec90d0ff9cacd8d3f12ab963d5d21eefec9227a570db14f",
+          "bytes": 71
+        },
+        {
+          "path": "upstream/ASSET-LICENSE.md",
+          "sha256": "1a02a8b7a3bae6b21bb5182d6865a5d4db66777a8c5c064c64c84756eebf257f",
+          "bytes": 1108
+        },
+        {
+          "path": "upstream/CHANGELOG.md",
+          "sha256": "1d39555cf185b5a243b0f34e243fc39a2f9a1f1c44830afb5de3562c26ac0caf",
+          "bytes": 4588
+        },
+        {
+          "path": "upstream/LICENSE",
+          "sha256": "2025880f6441e121c76c01bc5996e84a7498d9d5aa7222a10400d303bdd043cb",
+          "bytes": 1064
+        },
+        {
+          "path": "upstream/README.md",
+          "sha256": "e0fd0738cba2b955a6c79c9332838fb7656040fff65b66a3921230e0a2ec1f54",
+          "bytes": 19226
+        },
+        {
+          "path": "upstream/README.zh.md",
+          "sha256": "7ca79f38a7932edfc41e116a89b23b494f7038e6ec69a2caf620b7da0f784f27",
+          "bytes": 17521
+        },
+        {
+          "path": "upstream/REFERENCES.md",
+          "sha256": "4d43fd49246a55d338ee0f791ddc22100331979553c30201cdcb7319761925c5",
+          "bytes": 5283
+        },
+        {
+          "path": "upstream/SKILL.md",
+          "sha256": "8274bc1f30a92a9dc715c03c3fb9aeaa060fb5a12fd58dfe8d977ae98a26bd76",
+          "bytes": 34280
+        },
+        {
+          "path": "upstream/design-system/BOARD-DIRECTION.md",
+          "sha256": "84411f1a4d410fa324bc57b2693abfe0380090042232c64d46f8152a51b99308",
+          "bytes": 1285
+        },
+        {
+          "path": "upstream/design-system/carriers.json",
+          "sha256": "32ad6bd5917c8d5ad4b0c8f78006848f941489649824f0857a7a94685914a8d7",
+          "bytes": 1619
+        },
+        {
+          "path": "upstream/design-system/colors.json",
+          "sha256": "e299d6b4a2ec36e2e59b7095b85bae5f13609f505d21c9a83561088f7c446b48",
+          "bytes": 4341
+        },
+        {
+          "path": "upstream/design-system/compositions.json",
+          "sha256": "8faec6d102a6dcf15a465123f00265609afe271dd2998baa0d56f0fb39105703",
+          "bytes": 2378
+        },
+        {
+          "path": "upstream/design-system/imperfections.json",
+          "sha256": "e281a1c7fb183af973179a7588df5745527a231462681797850227e791372715",
+          "bytes": 1566
+        },
+        {
+          "path": "upstream/design-system/rhythm.json",
+          "sha256": "02c8c4ca0bba218feeca7311b35b61362972bded129f050b288a384d61c0c920",
+          "bytes": 2800
+        },
+        {
+          "path": "upstream/design-system/typography.json",
+          "sha256": "b20f558444aab2c93b6339b76aa3178ae9e04e25eed1059cd2db8044733db26f",
+          "bytes": 4240
+        },
+        {
+          "path": "upstream/evals/evals.json",
+          "sha256": "8e1c1dbd6c475aedf9ba58c74c4f67990b11649313b075e44eda6123f9236596",
+          "bytes": 13770
+        },
+        {
+          "path": "upstream/evals/schema.json",
+          "sha256": "f3c7ed82148c78d1f49717e8eb237c60e97c2f8d517620fd31f278b1136ce7c0",
+          "bytes": 2982
+        },
+        {
+          "path": "upstream/scripts/build_design_system_board.py",
+          "sha256": "592a0ed60eaa7c401010bced39963460425d3db8a00ab66dbf56e592177db6f2",
+          "bytes": 14707
+        },
+        {
+          "path": "upstream/scripts/build_vibe_coding_poster.py",
+          "sha256": "095d1736221aa1e0335ed68552f915a3715e3f2b198a1cb86938add3e482b43b",
+          "bytes": 5359
+        },
+        {
+          "path": "upstream/scripts/validate_design_system.py",
+          "sha256": "3d61d28928b033788dd86260c8b4d4f4d04bb9ca81117e2079470c66bdd1276c",
+          "bytes": 9243
+        },
+        {
+          "path": "upstream/scripts/validate_evals.py",
+          "sha256": "d87778e0c8ede4ac42a7480d192005acb426ac825b2d69f9773e32c1ff604b86",
+          "bytes": 4337
+        },
+        {
+          "path": "upstream/swatches/aubergine.svg",
+          "sha256": "49754cc72ecb773a2fac8ef89aa9f288c0a10df01c3eea04116d10528cb16b4e",
+          "bytes": 140
+        },
+        {
+          "path": "upstream/swatches/botanical-green-oxblood.svg",
+          "sha256": "02858fa494c1e5b06907b7292fbeb944322021c6ebf7f35204f5c0f2f458a640",
+          "bytes": 187
+        },
+        {
+          "path": "upstream/swatches/botanical-green.svg",
+          "sha256": "4b378335b4f7766a2042e2b0e5935d1af159fcc9cb2355e57cf02dcb60225db6",
+          "bytes": 140
+        },
+        {
+          "path": "upstream/swatches/charcoal-signal-red.svg",
+          "sha256": "88277383e742dd158f26743e940099800c5a9246beb75c5ed0d438d4fff92e0a",
+          "bytes": 187
+        },
+        {
+          "path": "upstream/swatches/charcoal.svg",
+          "sha256": "7b4fd323c288ebefc20f633a1f13ada40fee4d00a501037071225c411f4cdb23",
+          "bytes": 140
+        },
+        {
+          "path": "upstream/swatches/cobalt-terracotta.svg",
+          "sha256": "8e4457d1206e3e98360ec459ebe229caa9b9f68f10247996a875e8be8747ce8f",
+          "bytes": 187
+        },
+        {
+          "path": "upstream/swatches/cobalt.svg",
+          "sha256": "0451e74d5bf7497292c3b28635fab1d78ce34936719ae511ae025b8a60b863c0",
+          "bytes": 140
+        },
+        {
+          "path": "upstream/swatches/cyan-brick-red.svg",
+          "sha256": "6ccf50472402a2f9dfcafa170160e8f81a6ffaddaae59d591b5a8484fb122ca6",
+          "bytes": 187
+        },
+        {
+          "path": "upstream/swatches/electric-blue-carbon.svg",
+          "sha256": "58bbb268e6b0125c73ca5aae44751a07100e0facfad9cb2a9b21ff338fd5b3fc",
+          "bytes": 187
+        },
+        {
+          "path": "upstream/swatches/mint-green-charcoal.svg",
+          "sha256": "a92c78b706575fd33bf42ac404dc6f5cdc639597ecc3e87bc1ece5920ac510eb",
+          "bytes": 187
+        },
+        {
+          "path": "upstream/swatches/mint-green.svg",
+          "sha256": "c9e53d5d306467f00cd62739249e346c9557fb6e25ce9de0783c5243670f0223",
+          "bytes": 140
+        },
+        {
+          "path": "upstream/swatches/powder-blue-signal-red.svg",
+          "sha256": "901ac3afa37b468898e8206186e8ae3caa1f49e8280efe5a69fee80c4c09a919",
+          "bytes": 187
+        },
+        {
+          "path": "upstream/swatches/royal-blue.svg",
+          "sha256": "d847dfbc3d721c7fccaad6c534ed335db3578f08a74ca297e242285731aeb5e8",
+          "bytes": 140
+        },
+        {
+          "path": "upstream/swatches/signal-red.svg",
+          "sha256": "995ce93dd4769f4a62538b69e80698fb76ca78ee3d1587ca3dcd1c1d41b2c01b",
+          "bytes": 140
+        },
+        {
+          "path": "upstream/swatches/tangerine-slate-blue.svg",
+          "sha256": "e3ac0b792342425621bce345f893dfd5f60a06c5f05961f5c7a0377d521c7c46",
+          "bytes": 187
+        },
+        {
+          "path": "upstream/swatches/terracotta.svg",
+          "sha256": "90ab477466acce0d1630a5ea9801f1ba79e9e3e0d970d58c3e338872fdb06c5d",
+          "bytes": 140
+        },
+        {
+          "path": "upstream/swatches/ultramarine-safety-orange.svg",
+          "sha256": "062f170d2e3c7937c1a8fa27bec5844700d2608d2a73e6c4ef3598e7337ec8c7",
+          "bytes": 187
+        }
+      ]
+    },
+    "muji-style-skill": {
+      "tree_hash": "ce08d10cab5039260ad8d441d630923808b0be60257c88f9d71a25632965f366",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "0e1438ddcaf0d1b83008ea4f97be520e411f9832be3542ee84e83ec86c180602",
+          "bytes": 1527
+        },
+        {
+          "path": "upstream/LICENSE",
+          "sha256": "e96e9f2c6fe91b251c00c8668670e7321cde99d247ab3ddeae63ff10465224ec",
+          "bytes": 1063
+        },
+        {
+          "path": "upstream/README.md",
+          "sha256": "6b79deba9f523fc070354f8776565f9119614a9f550290596fd8351e0b6224ad",
+          "bytes": 8906
+        },
+        {
+          "path": "upstream/README.zh.md",
+          "sha256": "078ac2427b85ca336d0cced291d1b47c9da90f886a8e19d3048ec2bf46d28a81",
+          "bytes": 8448
+        },
+        {
+          "path": "upstream/SKILL.md",
+          "sha256": "14bc2d43c8addffa7de292a0b5adc533ac6f2db6c91f007c0b002453975cba9f",
+          "bytes": 12630
+        },
+        {
+          "path": "upstream/assets/readme-hero.svg",
+          "sha256": "322b6b171776085b4f59cea7a59292e2652cb9c5ba4781712211a6ded30e8f4e",
+          "bytes": 2588
+        },
+        {
+          "path": "upstream/evals/evals.json",
+          "sha256": "3959de38bfb41f63c86d739cb0157cbc45e98450e050e885dad4671d4b76d141",
+          "bytes": 1264
+        }
+      ]
+    },
+    "saas-illustration": {
+      "tree_hash": "3174050799b9211972a09ede4e6283f0d3c22305578bcd8635fb464027eeaab3",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ef97f629264f06fb6a45dec69e2f5845b586e81c3c6765a33026a6bc2ba50383",
+          "bytes": 1715
+        },
+        {
+          "path": "upstream/LICENSE",
+          "sha256": "2870bb9c760365c3767d36fcd79a55dc600d3d451cf030871cb1e636ee3db4e6",
+          "bytes": 1069
+        },
+        {
+          "path": "upstream/README.md",
+          "sha256": "b1883654c5fb96d84f7818f7dca9fa36f5b475cdce29f2068f2e6ed54e130de9",
+          "bytes": 6518
+        },
+        {
+          "path": "upstream/README.zh.md",
+          "sha256": "2f9d674ff3ffafb8f004d45debe6e30a229b98cc6a5cffac877199bd46ab81f0",
+          "bytes": 6289
+        },
+        {
+          "path": "upstream/SKILL.md",
+          "sha256": "6587eda027d3f547f17567c0427eed9a64ea2bbb6ebd7eb730951aed7bea7361",
+          "bytes": 6403
+        },
+        {
+          "path": "upstream/examples/01-teams-copilot.md",
+          "sha256": "3e9798a61ac15231eba92093a1cb6cb2e7deebe0c299760ed12c27a01aac07e6",
+          "bytes": 4726
+        },
+        {
+          "path": "upstream/examples/01-teams-copilot.png",
+          "sha256": "32f404ee5d5a8cf40af87cb3f598ee94bbbf2dafc969b4cd12923fe01f37663e",
+          "bytes": 736455
+        },
+        {
+          "path": "upstream/examples/02-meetly-transcript.md",
+          "sha256": "852285500ad0309e72db698e1e4bf43c868750d0eaaa7854d04e7cdf0b5f8505",
+          "bytes": 4609
+        },
+        {
+          "path": "upstream/examples/02-meetly-transcript.png",
+          "sha256": "6e2ebe007a647d91dbf949dc06bb618e936a5d3b58a8d69032ee4d51ff903ab6",
+          "bytes": 1813608
+        },
+        {
+          "path": "upstream/examples/03-meetly-agenda.md",
+          "sha256": "0acd2ecd722b427ce4126cc4bbfa3a847a8f4d749a2270194c4dbb90dd1c976f",
+          "bytes": 4278
+        },
+        {
+          "path": "upstream/examples/03-meetly-agenda.png",
+          "sha256": "bec2fae639ee53cce0a17615eea1db2e33c038c20fc53c07e0c27ba2cffacda1",
+          "bytes": 1392854
+        },
+        {
+          "path": "upstream/examples/README.md",
+          "sha256": "d6a4355f72a9986dcf9ad7c84c1f90ac66fe2edfbbb0ffb174899f801cd2248c",
+          "bytes": 1877
+        },
+        {
+          "path": "upstream/references/composition-patterns.md",
+          "sha256": "e0b851ddebf63f8cbddc62f7f177ed994dacf9019582bf58531cdee2f7f3448d",
+          "bytes": 4944
+        },
+        {
+          "path": "upstream/references/prompt-template.md",
+          "sha256": "7037df5f0116f4a002ec7ad238b77967b45607630a0b617a05fa00dc077bb3e2",
+          "bytes": 7616
+        },
+        {
+          "path": "upstream/references/qa-checklist.md",
+          "sha256": "ec3bd2ac62643fa8604748d0cb8f924ab1ef2e86ae27ce99b0836352a463c602",
+          "bytes": 2793
+        },
+        {
+          "path": "upstream/references/style-dna.md",
+          "sha256": "0d1f2bd36d5623a84566fa91bc91c406f96519f32b7033d5ae4b595cfcef104d",
+          "bytes": 3280
+        }
+      ]
+    }
+  },
+  "existing_emil_packages": [
+    {
+      "id": "apple-design",
+      "retained_commit": "d23d7f88a2e21c9e4b1418c7abe420f5c1052ba7",
+      "retained_tree_hash": "15e6c05a505a763f68133ba93e08e010938b683f417dc27657734d31e5082b2b",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "current_sha256": "da9581408c2b37a49565a9c7e32f26763f78b581c7e802dfa2357738e43ba7d5",
+          "latest_sha256": "77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
+          "normalized_text_equal": false
+        }
+      ],
+      "source_review": "All package texts reviewed by same-platform explorer in preceding turn; greeting-only changes; existing package retained."
+    },
+    {
+      "id": "emil-design-eng",
+      "retained_commit": "d23d7f88a2e21c9e4b1418c7abe420f5c1052ba7",
+      "retained_tree_hash": "53c760e0ff69e9234d2f542d5870134c9bf9a4041a656f83dc87307f6e243bf9",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "current_sha256": "defffff8bea4583897b001b9173ccd6fb6f8341fffc63a1891a38372137a1848",
+          "latest_sha256": "ffbe68e6007fb42cb8149f089b400a1ca007d59ba23e8948e2be4476f3175939",
+          "normalized_text_equal": false
+        }
+      ],
+      "source_review": "All package texts reviewed by same-platform explorer in preceding turn; greeting-only changes; existing package retained."
+    },
+    {
+      "id": "animate",
+      "retained_commit": "d23d7f88a2e21c9e4b1418c7abe420f5c1052ba7",
+      "retained_tree_hash": "6d7e91408f124bf6dfbc087dc7f2bc1225a1af3503e4ccab8b856c1931ee1178",
+      "files": [
+        {
+          "path": "RECIPES.md",
+          "current_sha256": "7b835d46748f13e05048ef1a7f3b49587a1b7fee4a72854c788992e184af9cf5",
+          "latest_sha256": "21ff63d84391db8d96ecdf9170095f55a42c836ccc36fd3269c4772bab031ba2",
+          "normalized_text_equal": true
+        },
+        {
+          "path": "SKILL.md",
+          "current_sha256": "58306092db4b965f050047791c94b91dad57d5ac612a6156773d4633f4697818",
+          "latest_sha256": "b8ede161270458e6ae2e45e8a1985373515d4c63de5568ddb0f9012d7634356c",
+          "normalized_text_equal": false
+        }
+      ],
+      "source_review": "All package texts reviewed by same-platform explorer in preceding turn; greeting-only changes; existing package retained."
+    },
+    {
+      "id": "animation-vocabulary",
+      "retained_commit": "d23d7f88a2e21c9e4b1418c7abe420f5c1052ba7",
+      "retained_tree_hash": "0e3e3bdb6acf02ac36306eb668e7f91ebe7b228974804959a2d5eda62b426fe3",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "current_sha256": "de5828e11055239691504b288519b894fd4b355d6bfc418a88762e9d75568267",
+          "latest_sha256": "40d2b27adfdfeb0570a9f20e7d0255109d9233c50603878bcd0dcd04c923fd94",
+          "normalized_text_equal": false
+        }
+      ],
+      "source_review": "All package texts reviewed by same-platform explorer in preceding turn; greeting-only changes; existing package retained."
+    },
+    {
+      "id": "find-animation-opportunities",
+      "retained_commit": "d23d7f88a2e21c9e4b1418c7abe420f5c1052ba7",
+      "retained_tree_hash": "fb47e6ddb7ed5902c2ff3f300fd4cc0fad80e371e76d1949bb600d6574b5a6bc",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "current_sha256": "38edd3c52f6fad37a27934b947c9e807736459ba0eeebf6ccf1fc869aadc01cc",
+          "latest_sha256": "d52a377819b84a71930f0c822cfe2849f40301605a2d5c7eccbfa3b257700df2",
+          "normalized_text_equal": false
+        }
+      ],
+      "source_review": "All package texts reviewed by same-platform explorer in preceding turn; greeting-only changes; existing package retained."
+    },
+    {
+      "id": "improve-animations",
+      "retained_commit": "d23d7f88a2e21c9e4b1418c7abe420f5c1052ba7",
+      "retained_tree_hash": "91e72e8b26e81bb8402b88ff027bc1491da48f3c7ee4ad605c553488c0034d2f",
+      "files": [
+        {
+          "path": "AUDIT.md",
+          "current_sha256": "4c7e350c639564b4e572c9f0e20bab2d427f5c9c469daa8aa9b7ac5275728ea1",
+          "latest_sha256": "551c8473e20e5f4774680bc24d45e1c68e50992582720905c6b077756b7b5a55",
+          "normalized_text_equal": true
+        },
+        {
+          "path": "PLAN-TEMPLATE.md",
+          "current_sha256": "886e54b73ac550749b434eebe928df7be0683684f5a66a1bf0cf8326e09fe50b",
+          "latest_sha256": "0a08ac8e23fd2082d7ffb86aeed7b789de77328c3cf874b16f1a755f2ef0a6ad",
+          "normalized_text_equal": true
+        },
+        {
+          "path": "SKILL.md",
+          "current_sha256": "f7bcd002f28be07c3c4d53a57af59950cff80645a9b4b94f59fa1f4810b66d5b",
+          "latest_sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+          "normalized_text_equal": false
+        }
+      ],
+      "source_review": "All package texts reviewed by same-platform explorer in preceding turn; greeting-only changes; existing package retained."
+    },
+    {
+      "id": "pick-ui-library",
+      "retained_commit": "d23d7f88a2e21c9e4b1418c7abe420f5c1052ba7",
+      "retained_tree_hash": "a0ebae080df496d3a7ecf92462962d8027e98fd5f0f4293bc464927684cc9b50",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "current_sha256": "26c7dc79e9f38550076bd2643f591bbbd2b839895e4861fdd3e8354af4f0775d",
+          "latest_sha256": "675fdce308683256ed617351a9b74d23457a5fbd0a562d9831b9c764b8c5e682",
+          "normalized_text_equal": false
+        }
+      ],
+      "source_review": "All package texts reviewed by same-platform explorer in preceding turn; greeting-only changes; existing package retained."
+    },
+    {
+      "id": "prototype",
+      "retained_commit": "d23d7f88a2e21c9e4b1418c7abe420f5c1052ba7",
+      "retained_tree_hash": "efb336c30a1f6853eeab538a71d3a1eb7f1530e56070bb3bf2d8324b5142172a",
+      "files": [
+        {
+          "path": "PICKER.md",
+          "current_sha256": "e04b8ceb7686888f05eefc301dc1197963cfa699189c95966e5a39b1f1cf6c24",
+          "latest_sha256": "31a55eec94715cc79942e91e172e539e3031dcd5e2e5ee7c1446cf2caee960a6",
+          "normalized_text_equal": true
+        },
+        {
+          "path": "SKILL.md",
+          "current_sha256": "848a67552f2df8cd61cdcbacdbf7eb6f59567ae0bb79dfbb56ba7e762793a88a",
+          "latest_sha256": "bba39c955eb1871c5a02733976ceec5d0324198e0812e667604756489c89f7b9",
+          "normalized_text_equal": false
+        }
+      ],
+      "source_review": "All package texts reviewed by same-platform explorer in preceding turn; greeting-only changes; existing package retained."
+    },
+    {
+      "id": "review-animations",
+      "retained_commit": "d23d7f88a2e21c9e4b1418c7abe420f5c1052ba7",
+      "retained_tree_hash": "d8a5f428f939c05cb0192d44baa99548b34a0be95efe374a1c6462c76ece22ab",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "current_sha256": "9b9766965a0d9ca2afd0a1b44e74386810008a1afdd968c62b6aa84c150cc20f",
+          "latest_sha256": "6ff590d29e436766135aa3d137be1fac2a867165c7257fc315b189361f1873af",
+          "normalized_text_equal": false
+        },
+        {
+          "path": "STANDARDS.md",
+          "current_sha256": "ca2b681e825638ea78cb8b6adc76234d849663cc3774eb2ad8d47181bad3098f",
+          "latest_sha256": "e7d3605034acda54ca13e43aec9e64d65b53de20f75b11b8d694e373012fbe07",
+          "normalized_text_equal": true
+        }
+      ],
+      "source_review": "All package texts reviewed by same-platform explorer in preceding turn; greeting-only changes; existing package retained."
+    }
+  ],
+  "existing_registry_reconciliation": "Correct nine stale source/review/license status records using actual existing runtime state, verified tree hashes and unchanged review evidence. Preserve their older commit and all skill bytes.",
+  "source_review": {
+    "emil": "Same-platform explorer reported full reading of all 26 tracked files, all 13 skills and companions; no application or executable-script run.",
+    "mono-color": "Lead read all software/instruction/reference/script/license/eval files and 17 SVG swatches; visually inspected example-night-market.png, example-chair.png and mono-color-design-system-board.png only. Third-party attribution remains partly unverified.",
+    "muji-style": "Same-platform explorer reported all 6 text/SVG/eval/license files read; SVG source only, not rendered.",
+    "saas-illustration": "Same-platform explorer reported all 12 text files read and all 3 supplied PNGs visually inspected; not new generation evidence."
+  },
+  "previous_turn_checks": {
+    "mono_evaluation_data_validator": "PASS, 16 cases; no model execution",
+    "mono_design_data_validator": "PASS; no visual quality acceptance",
+    "mono_board_build_svg": "FAIL: KeyError type_poetic reproduced before renderer; original source remains unchanged",
+    "restricted_assets": "29 mono-color examples/ images omitted from catalog; retain exact source links and asset license"
+  },
+  "structural_validation": [
+    {
+      "id": "mobile-native",
+      "frontmatter_validation": "PASS",
+      "source_bytes_preserved": true
+    },
+    {
+      "id": "ask-sonner",
+      "frontmatter_validation": "PASS",
+      "source_bytes_preserved": true
+    },
+    {
+      "id": "animate-expo",
+      "frontmatter_validation": "PASS",
+      "source_bytes_preserved": true
+    },
+    {
+      "id": "write-swift",
+      "frontmatter_validation": "PASS",
+      "source_bytes_preserved": true
+    },
+    {
+      "id": "mono-color",
+      "frontmatter_validation": "PASS",
+      "source_bytes_preserved": true
+    },
+    {
+      "id": "muji-style-skill",
+      "frontmatter_validation": "PASS",
+      "source_bytes_preserved": true
+    },
+    {
+      "id": "saas-illustration",
+      "frontmatter_validation": "PASS",
+      "source_bytes_preserved": true
+    }
+  ],
+  "limits": [
+    "No image generation, external media upload, credits or credentials",
+    "No native skill invocation or full website, Expo or Swift toolchain acceptance",
+    "Third-party component APIs and linked external articles not independently revalidated",
+    "Existing nine Emil packages retain their previous audited version because technical methods are unchanged; only greeting differences reviewed"
+  ],
+  "preexisting_managed_drift_preserved": [
+    "C:\\Users\\phili\\.codex\\config.toml"
+  ],
+  "actual_skill_use": "system skill-creator for local catalog-card structure/validation; imported skills were source inspection only"
+}

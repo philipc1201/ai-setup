@@ -1,0 +1,164 @@
+{
+  "date": "2026-09-20",
+  "authorization": "task-graded effort; ordinary workers may test medium",
+  "worker_trials": {
+    "codex": {
+      "platform": "codex",
+      "selected_model": "gpt-5.6-terra",
+      "selected_effort": "medium",
+      "exit": 0,
+      "seconds": 103.68,
+      "checks": [
+        {
+          "case": 0,
+          "pass": true
+        },
+        {
+          "case": 1,
+          "pass": true
+        },
+        {
+          "case": 2,
+          "pass": true
+        },
+        {
+          "case": 3,
+          "pass": true
+        },
+        {
+          "case": 4,
+          "pass": true
+        },
+        {
+          "case": 5,
+          "pass": true
+        },
+        {
+          "case": 6,
+          "pass": true
+        }
+      ],
+      "protected_unchanged": true,
+      "only_allowed_files": true,
+      "canonical_provider_model": "NOT_EXPOSED",
+      "permission_denials": [],
+      "scope": "synthetic bounded edit; not native subagent isolation or comparative performance proof",
+      "status": "PASS"
+    },
+    "claude": {
+      "platform": "claude",
+      "selected_model": "claude-sonnet-5",
+      "selected_effort": "medium",
+      "exit": 0,
+      "seconds": 10.8,
+      "checks": [
+        {
+          "case": 0,
+          "pass": true
+        },
+        {
+          "case": 1,
+          "pass": true
+        },
+        {
+          "case": 2,
+          "pass": true
+        },
+        {
+          "case": 3,
+          "pass": true
+        },
+        {
+          "case": 4,
+          "pass": true
+        },
+        {
+          "case": 5,
+          "pass": true
+        },
+        {
+          "case": 6,
+          "pass": true
+        }
+      ],
+      "protected_unchanged": true,
+      "only_allowed_files": true,
+      "canonical_provider_model": [
+        "claude-sonnet-5"
+      ],
+      "permission_denials": [],
+      "scope": "synthetic bounded edit; not native subagent isolation or comparative performance proof",
+      "result": "normalize.py rewritten: `None`/`\"\"` → `[]`; otherwise splits on commas, strips whitespace, drops empty tokens, dedups by casefold keeping first spelling and original order, doesn't mutate input. protected.txt untouched (not read or written).\n\nChecks performed: only a read-through of the new logic against the spec — no test suite was run, and no execution/tests were performed in this turn.",
+      "status": "PASS"
+    }
+  },
+  "codex_initial_attempt": "Config override formatting prevented startup; corrected before successful trial. Not a model-quality failure.",
+  "typesafe": {
+    "date": "2026-09-20",
+    "endpoint": "https://api.typesafe.ai/v1/models",
+    "http_status": 200,
+    "models": [
+      "jev-latest",
+      "jev-preview"
+    ],
+    "credential_storage": "NONE; process memory only",
+    "inference_requests": 0
+  },
+  "catalog": {
+    "before": 107,
+    "added": 14,
+    "after": 121,
+    "global_methods": 10,
+    "new_installs": 0,
+    "complete_reviews": 0
+  },
+  "review": "independent same-platform official-alignment audit completed; no source edits by reviewer",
+  "not_run": [
+    "native child-agent role execution",
+    "parallel writer integration",
+    "cross-platform GED review",
+    "Cursor/Antigravity new UI probes",
+    "TypeSafe inference",
+    "skill quality A/B"
+  ],
+  "unit_tests": {
+    "run": 20,
+    "passed": 19,
+    "skipped": 1,
+    "skip": "symlink creation unavailable",
+    "worker_medium_regression_observed_red": true,
+    "claude_picker_regression_observed_red": true
+  },
+  "runtime": {
+    "doctor": {
+      "version": "4.0.0",
+      "installation": "PASS",
+      "checked_files": 99,
+      "drift": [],
+      "retired_files_restored": [],
+      "native_discovery": "NOT_PROVEN_BY_FILE_CHECK",
+      "behavior": "NOT_PROVEN_BY_FILE_CHECK",
+      "end_to_end": "NOT_PROVEN_BY_FILE_CHECK"
+    },
+    "repeat_operations": 0,
+    "changed_files": 11,
+    "backups_verified": 11,
+    "receipt": "C:\\Users\\phili\\.ai-dev-workflow\\.local-backups\\20260919T214909Z-1a3f8fbd\\receipt.json",
+    "codex_personal_effort": "max preserved",
+    "claude_personal_effort": "existing value preserved; high only when absent"
+  },
+  "source_review": {
+    "files": {
+      "native/deploy.py": "cda5d902815166e2f8a01c21a6d073722d53ccfb10bb2c165aef052c8a219b35",
+      "tests/test_native_deploy.py": "d9b4e9ac54d6ae6e85e4fef513e9e3dc7ed95b234ca06a079d1b2505aa71e651",
+      "config/native-policy.json": "40a0b361d008ce5408fcd9fa7154126c35d97aad31796619149f2b8d6cc09aaf",
+      "config/account-plan.json": "aba6ce491b4357679c39485308d2c51d32b1ab45ddd67dbfa6fafe38e02dee48",
+      "templates/GLOBAL-AGENTS.md": "1c799836ded506e3a8504ca5e375587ab296eea483429e329e913f6f684423be",
+      "templates/CLAUDE-ADDENDUM.md": "2aa3665e9ba4756d18400b4780e0b8f887474cc8a2f616d43201339c10ce6ac0",
+      "templates/CURSOR-USER-RULE.txt": "85dbfcdcdcc92f8552fef8feca234ef75c0f57817bbe99854e9d71ebceeca770"
+    },
+    "finding": "Existing unconditional Claude effort overwrite reproduced and fixed using setdefault; reviewer confirmed source closure",
+    "independent_test_execution": false,
+    "remaining_findings": 0
+  }
+}

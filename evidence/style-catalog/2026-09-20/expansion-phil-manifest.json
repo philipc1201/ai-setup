@@ -1,0 +1,2269 @@
+{
+  "repository": "https://github.com/FANzR-arch/Phil-design-skills",
+  "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+  "tree_truncated": false,
+  "skill_count": 20,
+  "downloaded_text_count": 85,
+  "downloaded_text_bytes": 761286,
+  "omitted": [
+    {
+      "path": "acid-depth-poster/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35761c7e58d13cb023100c5895c49e81e0013406",
+      "size": 1776407,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/35761c7e58d13cb023100c5895c49e81e0013406"
+    },
+    {
+      "path": "bauhaus-visual/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9839943edaccab90a2cae3957a94717a56b5da2d",
+      "size": 1297224,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/9839943edaccab90a2cae3957a94717a56b5da2d"
+    },
+    {
+      "path": "brand-icon-banner/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "187574f4dc863a8e74f46f62b69f23887d9bf9e3",
+      "size": 805229,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/187574f4dc863a8e74f46f62b69f23887d9bf9e3"
+    },
+    {
+      "path": "craft-diorama-still-life/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "798620df0a2c09111ed02ad69cdde59f096f7a4e",
+      "size": 1682860,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/798620df0a2c09111ed02ad69cdde59f096f7a4e"
+    },
+    {
+      "path": "cyber-terminal-schematic/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d124b96bf8abdcc274def08bb2f06f74393bd3f7",
+      "size": 1914743,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/d124b96bf8abdcc274def08bb2f06f74393bd3f7"
+    },
+    {
+      "path": "duotone-press-collage/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3ef98ee7d062d6b2a9e9a453f6934bf6c764ef1",
+      "size": 2497629,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/d3ef98ee7d062d6b2a9e9a453f6934bf6c764ef1"
+    },
+    {
+      "path": "engineering-blueprint-sheet/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e64a4f7478a299c03f5828b1b6026afadae6eef",
+      "size": 2690155,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/8e64a4f7478a299c03f5828b1b6026afadae6eef"
+    },
+    {
+      "path": "flat-field-cover-poster/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "097cd14b7fe9790d248973c8240f822b10d2dab3",
+      "size": 1517951,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/097cd14b7fe9790d248973c8240f822b10d2dab3"
+    },
+    {
+      "path": "grainy-plane-style/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe8d9c37cf929af4500e6ef0428d28dff98ac6e3",
+      "size": 1744174,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/fe8d9c37cf929af4500e6ef0428d28dff98ac6e3"
+    },
+    {
+      "path": "halftone-ui-collage/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ca236d93e0946c8985798704ce4f532b3f6d20d",
+      "size": 2635698,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/4ca236d93e0946c8985798704ce4f532b3f6d20d"
+    },
+    {
+      "path": "ink-satire-figures/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d94e5941126f86178f7f28f9a4f9536692da517d",
+      "size": 4492878,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/d94e5941126f86178f7f28f9a4f9536692da517d"
+    },
+    {
+      "path": "mono-editorial-banner/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3558fffcbebeb6ab3901110ba7858a70dd5d051",
+      "size": 664151,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/d3558fffcbebeb6ab3901110ba7858a70dd5d051"
+    },
+    {
+      "path": "neo-brutalist-poster/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdd5e2196316eea42f38acbfc00eca19ad4634bb",
+      "size": 1409884,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/fdd5e2196316eea42f38acbfc00eca19ad4634bb"
+    },
+    {
+      "path": "outline-figure-explainer/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86f97bbcb4a39e65ea4a3e126501d02657fe8f0b",
+      "size": 718679,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/86f97bbcb4a39e65ea4a3e126501d02657fe8f0b"
+    },
+    {
+      "path": "paper-workflow-hero/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65204a3e4b56c798286a0f6f0bf830bc8f48f632",
+      "size": 1698063,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/65204a3e4b56c798286a0f6f0bf830bc8f48f632"
+    },
+    {
+      "path": "plakatstil-object-poster/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24d591e3955652e23185467b232767a3e99760f1",
+      "size": 1876736,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/24d591e3955652e23185467b232767a3e99760f1"
+    },
+    {
+      "path": "quiet-paper-specimen/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc994ef15f45d47be442746991bfd86fbefd39fa",
+      "size": 1794382,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/fc994ef15f45d47be442746991bfd86fbefd39fa"
+    },
+    {
+      "path": "swiss-typographic-poster/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6626c653023fb4fa711c80e03d9c6c2128be790",
+      "size": 1098470,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/f6626c653023fb4fa711c80e03d9c6c2128be790"
+    },
+    {
+      "path": "travel-collage-postcard/assets/preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d145d5b3f724e0f8970b3ec0b78dbe15cdf63fd8",
+      "size": 2177891,
+      "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/git/blobs/d145d5b3f724e0f8970b3ec0b78dbe15cdf63fd8"
+    }
+  ],
+  "upstream_code_execution": false,
+  "skill_application": false,
+  "company_data_transferred": false,
+  "manual_full_read_paths": [
+    ".gitignore",
+    "CHINESE-TYPOGRAPHY.md",
+    "acid-depth-poster/SKILL.md",
+    "grainy-plane-style/SKILL.md",
+    "mono-editorial-banner/SKILL.md",
+    "paper-workflow-hero/SKILL.md",
+    "quiet-paper-specimen/SKILL.md",
+    "visual-identity-expander/SKILL.md",
+    "visual-identity-expander/agents/openai.yaml",
+    "visual-identity-expander/references/prompt-contract.md"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 110,
+      "sha256": "025e31768c9b909195fb9c86df0956e262a2f4bc74eae5df11f41bb7b83a8cb9",
+      "git_blob_sha1": "d50627771ef59fd80f19db15ba2413d194bfc819",
+      "pinned_blob_match": true,
+      "manual_full_read": true,
+      "scan_hits": {
+        "external_dependency": [
+          {
+            "line": 8,
+            "text": "*/references/test-log.md"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acid-depth-poster/ARTICLE-COPY.md",
+      "bytes": 15413,
+      "sha256": "3f755cd68e0051f0d287627880fbf5959f49115dfe595f86551c9d533b796fc5",
+      "git_blob_sha1": "1f77a7f598bb07a993e8adbd4edee9d50390e785",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 21,
+            "text": "文字语言："
+          },
+          {
+            "line": 62,
+            "text": "巨型中文主标题；"
+          },
+          {
+            "line": 64,
+            "text": "粗黑体、窄体、宽体或经过适度变形的字体（中文点名思源黑体这类真实字族，不要写斜体、花体——中文没有这两类）；"
+          },
+          {
+            "line": 162,
+            "text": "超粗黑体（思源黑体 Heavy）；"
+          },
+          {
+            "line": 168,
+            "text": "拉丁文可另加斜体和花体，中文不用这两类；"
+          },
+          {
+            "line": 177,
+            "text": "中文是主要信息语言时，可加入少量英文、数字、年份、时间、编号和标签，用于丰富节奏，但不要让无意义英文占据主要位置。"
+          },
+          {
+            "line": 359,
+            "text": "文字语言：中文为主"
+          },
+          {
+            "line": 370,
+            "text": "文字语言：中文为主"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acid-depth-poster/references/master-template.md",
+      "bytes": 14680,
+      "sha256": "42c85976b477fafcf7d03289df06a76ce7d52046bd154415fd41fdce6464b0ab",
+      "git_blob_sha1": "e9e387b4066bc2cfce64cf6f51ee0096744160e1",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 21,
+            "text": "文字语言："
+          },
+          {
+            "line": 67,
+            "text": "巨型中文主标题；"
+          },
+          {
+            "line": 69,
+            "text": "粗黑体、窄体、宽体或经过适度变形的字体（中文点名思源黑体这类真实字族，不要写斜体、花体——中文没有这两类）；"
+          },
+          {
+            "line": 167,
+            "text": "超粗黑体（思源黑体 Heavy）；"
+          },
+          {
+            "line": 173,
+            "text": "拉丁文可另加斜体和花体，中文不用这两类；"
+          },
+          {
+            "line": 182,
+            "text": "中文是主要信息语言时，可加入少量英文、数字、年份、时间、编号和标签，用于丰富节奏，但不要让无意义英文占据主要位置。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acid-depth-poster/SKILL.md",
+      "bytes": 6998,
+      "sha256": "bc1a9e430b1d4f2439c3a3b816bbd7b6eeab37a0b71980a72c1f65070c18850a",
+      "git_blob_sha1": "144515c811b1f775d95841afc2537f492aaa7db7",
+      "pinned_blob_match": true,
+      "manual_full_read": true,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 33,
+            "text": "| 文字语言 | 默认中文为主；用户要英文版才改 |"
+          }
+        ]
+      }
+    },
+    {
+      "path": "bauhaus-visual/ARTICLE-COPY.md",
+      "bytes": 6017,
+      "sha256": "7e412b712921c1626cfc524bc01474e63e804f523d48b578e5c59d1811822873",
+      "git_blob_sha1": "6a63541f322f50cfe83a8e826d87734eb6bf9a67",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "bauhaus-visual/references/compile-contract.md",
+      "bytes": 2511,
+      "sha256": "254945c2768e4aaf03ad5e38fa02c70f00a1c1973df2140671c19fa378dcf2a1",
+      "git_blob_sha1": "59f11ba80d682a84170997917f71c573705bece2",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 10,
+            "text": "4. **正文零中文注释**：提示词正文只写英文美术指导；唯一例外是需要渲染进图里的中文标题。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "bauhaus-visual/references/module-library.md",
+      "bytes": 3964,
+      "sha256": "8ab93856d5be0a8b4f19a9755b40af36ee8f69e2f5c17e584c4b4a8b628ad1b1",
+      "git_blob_sha1": "577ed17f1072222de5f2e22e07ddae567441d16a",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 48,
+            "text": "| T1 | 英文主标 + 中文小标 | 大英文词承担视觉冲击，中文短标题承担意义 |"
+          },
+          {
+            "line": 49,
+            "text": "| T2 | 中文主标 + 英文小标 | 面向传播封面，中文必须短且可读 |"
+          }
+        ]
+      }
+    },
+    {
+      "path": "bauhaus-visual/references/presets.md",
+      "bytes": 5239,
+      "sha256": "f08976907ebdce3fb6d8ada8bd5d1ebc28e4febb2f40b6fe7a10d1a684d68ab8",
+      "git_blob_sha1": "f5a02651d03dd3ba369beb8c6e9a9f67243b862f",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 9,
+            "text": "A vertical 4:5 editorial article cover for \"<LATIN>\" and 「<中文标题>」."
+          },
+          {
+            "line": 13,
+            "text": "TYPOGRAPHY / TEXT — bold modernist sans-serif for the Latin, a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) for the Chinese, with clear hierarchy; render exactly \"<LATIN>\" as the dominant visual title and 「<中文标题>」 as a smaller supporting line; no long body text."
+          }
+        ]
+      }
+    },
+    {
+      "path": "bauhaus-visual/SKILL.md",
+      "bytes": 4263,
+      "sha256": "873b30acf28c9be3eb8be1f910150b5ab69ca48c4fa1c684509cba550a53a67e",
+      "git_blob_sha1": "a5d352c7926bc08af75e0be3217482c7347c7d92",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 35,
+            "text": "3. **编译提示词**：按 `compile-contract.md` 的字段顺序输出一条英文美术指导。解析掉所有 `{}`、`/` 选项和中文注释；标题文字例外。"
+          },
+          {
+            "line": 75,
+            "text": "- 输出里不能保留 `{变量}`、斜杠菜单、中文注释或多套方案。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "brand-icon-banner/references/compile-contract.md",
+      "bytes": 8175,
+      "sha256": "6140debd5a937ab41087901b565b983d94cf6a1d5e0500336c25c764bac377f4",
+      "git_blob_sha1": "92fcfdf8beedcb692b68f09eb09ada510d6f68b1",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 8,
+            "text": "2. 正文全英文，只有渲染进画面的中文放引号里。"
+          },
+          {
+            "line": 60,
+            "text": "Kicker: \"<kicker>\" in a Chinese sans (思源黑体 / Source Han Sans, Regular), cool mid-grey, height about 4% of the frame, widely letter-spaced. The gap between the kicker and the headline is nine tenths of the kicker's height."
+          },
+          {
+            "line": 61,
+            "text": "Headline, one line, cap height about 15% of the frame height, tight tracking: the first <n> characters \"<强调词>\" are knocked out in pure white inside a solid <强调色> rounded rectangle whose padding equals eighteen hundredths of the cap height and whose corner radius equals twelve hundredths of the cap height; immediately after the block and on the same baseline, the characters \"<尾词>\" are set in near-black in the same 思源黑体 / Source Han Sans at Heavy weight. No brackets, no quotation marks."
+          },
+          {
+            "line": 62,
+            "text": "Subtitle, one line set below the headline by one and a half times the subtitle's own height: \"<副标题>\" in a light Chinese sans (思源黑体 / Source Han Sans, Light), cool mid-grey, loosely letter-spaced, about 38% the size of the headline; the single <点缀字符> is <强调色> and every other character is mid-grey."
+          }
+        ]
+      }
+    },
+    {
+      "path": "brand-icon-banner/references/examples.md",
+      "bytes": 9606,
+      "sha256": "c37a6e85b11bbc829b291c8bd0eb0b80d2ff55f23aa9f50afa36cf0fdc73343e",
+      "git_blob_sha1": "9c024b3b2518625c1376a846b7c86bf4821bb3a9",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 57,
+            "text": "Kicker: \"平台观察\" in a Chinese sans (思源黑体 / Source Han Sans, Regular), cool mid-grey, height about 4% of the frame, widely letter-spaced. The gap between the kicker and the headline is nine tenths of the kicker's height."
+          },
+          {
+            "line": 58,
+            "text": "Headline, one line, cap height about 15% of the frame height, tight tracking: the first five characters \"创作者分成\" are knocked out in pure white inside a solid pure black rounded rectangle whose padding equals eighteen hundredths of the cap height and whose corner radius equals twelve hundredths of the cap height; immediately after the block and on the same baseline, the three characters \"新规则\" are set in near-black in the same 思源黑体 / Source Han Sans at Heavy weight. No brackets, no quotation marks."
+          },
+          {
+            "line": 59,
+            "text": "Subtitle, one line set below the headline by one and a half times the subtitle's own height: \"商业分析 & 潜在机会\" in a light Chinese sans (思源黑体 / Source Han Sans, Light), cool mid-grey, loosely letter-spaced, about 38% the size of the headline; the single ampersand \"&\" is pure black and every other character is mid-grey."
+          }
+        ]
+      }
+    },
+    {
+      "path": "brand-icon-banner/SKILL.md",
+      "bytes": 6637,
+      "sha256": "ae5abc36916e187d326d2f685bfb6561bdcea9e78e1c69be6136f62766ad31d6",
+      "git_blob_sha1": "3976c9cba1d9630e4284abf329575146fed50f26",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 3,
+            "text": "description: \"把一条平台观察、政策解读或产品判断编译成「立体品牌图标横幅」生图提示词：近白影棚虚空里悬一枚厚圆角立体 App 图标，图标上是真实品牌 logo，左侧压三层中文文字（小标签 / 反白块大标题 / 灰副标题），5:2 超宽横板。用户提到品牌图标封面、平台观察封面、3D App 图标横幅、logo 立体封面、政策解读头图、brand icon banner，或要给一组平台/产品文章成套做同骨架换品牌的横幅时使用。先调研品牌当前 logo 版本，再编译单条确定性提示词。不用于插画风格、写实摄影、信息图或纯字体海报。\""
+          },
+          {
+            "line": 8,
+            "text": "把**一条关于某个平台/产品的判断**编译成**一条**可直接交给图像模型的提示词。风格锁死：近白影棚虚空，右侧悬一枚厚圆角立体 App 图标载着真实品牌 logo，左侧三层中文文字压在同一条水平轴上。"
+          },
+          {
+            "line": 14,
+            "text": "**5:2 超宽横板锁死。** 出图参数用 `2560×1024`、quality `high`——中文密排小字和图标倒角的窄高光都吃分辨率。"
+          },
+          {
+            "line": 69,
+            "text": "5. **编译提示词**：按 `compile-contract.md` 的固定骨架输出成品，无占位符、无菜单、正文零中文（渲染文字除外）。"
+          },
+          {
+            "line": 82,
+            "text": "- **中文精确**：只出现指定的三行，必带 verbatim 条款。画面里出现第四行字、水印或多余标点即失败。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "CHINESE-TYPOGRAPHY.md",
+      "bytes": 4341,
+      "sha256": "c0044aae110181b5efe6f898659de2ff17658d04b7498509c6c7f911895d75ff",
+      "git_blob_sha1": "8d517eca0181f3a723449ce77fec4bb5fdcc554c",
+      "pinned_blob_match": true,
+      "manual_full_read": true,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 1,
+            "text": "# 中文排版规范（全仓库共享）"
+          },
+          {
+            "line": 3,
+            "text": "所有 skill 在提示词里指挥中文时都按这份写。"
+          },
+          {
+            "line": 5,
+            "text": "核心区分一句话：**字体类别按主题选，拉丁专属属性不要往中文上套。**"
+          },
+          {
+            "line": 9,
+            "text": "衬线 / 无衬线 / 手写这三类在中文里都有真实对应物，**指令有效，可以放心用**，而且应该跟着主题走——不同类别带的语气完全不同，锁死一种等于所有主题长一个样。"
+          },
+          {
+            "line": 11,
+            "text": "| 类别 | 中文对应 | 语气 | 适合的主题 |"
+          },
+          {
+            "line": 26,
+            "text": "| 粗黑体（标题、标签块、强调） | `a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy)` |"
+          },
+          {
+            "line": 27,
+            "text": "| 常规黑体（副标、说明、字段） | `a Chinese sans (思源黑体 / Source Han Sans, Regular)` |"
+          },
+          {
+            "line": 28,
+            "text": "| 细黑体（弱化的小字） | `a light Chinese sans (思源黑体 / Source Han Sans, Light)` |"
+          },
+          {
+            "line": 29,
+            "text": "| 宋体（编辑感、高对比标题） | `a high-contrast Chinese serif (思源宋体 / Source Han Serif) with thin horizontal strokes, thick vertical strokes and sharp triangular serifs` |"
+          },
+          {
+            "line": 33,
+            "text": "字重用 Light / Regular / Medium / Bold / Heavy，这个维度中文和拉丁是通的。"
+          },
+          {
+            "line": 37,
+            "text": "## 三、这些词不要用在中文上"
+          },
+          {
+            "line": 39,
+            "text": "它们是拉丁字体的专属属性或谱系名，中文没有对应物："
+          },
+          {
+            "line": 43,
+            "text": "| `monospace` / `typewriter` | 中文没有等宽体和打字机体的常规概念 |"
+          },
+          {
+            "line": 44,
+            "text": "| `uppercase` / `lowercase` / `all-caps` / `capitals` | 中文无大小写 |"
+          },
+          {
+            "line": 45,
+            "text": "| `italic` / `oblique` / `斜体` | 中文无真斜体，模型会做机械倾斜或字形畸变。要动势就写倾斜排版（整行倾斜），不要写字体倾斜 |"
+          },
+          {
+            "line": 46,
+            "text": "| `grotesk` / `geometric sans` / `humanist sans` / `modernist sans-serif` / `Didone` | 拉丁字体史谱系，中文无对应血统 |"
+          },
+          {
+            "line": 47,
+            "text": "| `technical drafting lettering` | 制图技术字是拉丁工程字规范，中文无此标准 |"
+          },
+          {
+            "line": 48,
+            "text": "| `condensed capitals` / 极端 `letter-spacing` | 中文本身等宽排布；要窄要疏直接写 `condensed` / `loosely spaced`，不要带 capitals |"
+          },
+          {
+            "line": 50,
+            "text": "注意 `serif` / `sans-serif` / `handwritten` / `script` **不在此列**——它们是通用类别，对中文有效，见第一节。"
+          },
+          {
+            "line": 54,
+            "text": "一条提示词里同时有中文和拉丁文时，**两套字体指令分开声明**，不要一句话罩住两边："
+          },
+          {
+            "line": 58,
+            "text": "the Chinese headline in a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy)."
+          },
+          {
+            "line": 66,
+            "text": "- 画面有中文小字时 quality 拉到 `high`；"
+          },
+          {
+            "line": 67,
+            "text": "- 中文文案放引号里，并补 `render verbatim, no extra words or characters`；"
+          }
+        ]
+      }
+    },
+    {
+      "path": "craft-diorama-still-life/ARTICLE-COPY.md",
+      "bytes": 12488,
+      "sha256": "664cea396bce0a713f93af728f5d38fc6574b577a0e949ed89e7317247b93bd5",
+      "git_blob_sha1": "cffc3b197670f962bf0f516b610791f727338287",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 17,
+            "text": "先判断要封面（5:2）还是章节图（16:9）还是两者都要。标题语言从主题本身推断——中文主题就配中文"
+          },
+          {
+            "line": 69,
+            "text": "封面：**大标题和副标题永远成对**，不能只有大标题。大标题用古典衬线（中文明宋体、拉丁配套衬线），"
+          }
+        ]
+      }
+    },
+    {
+      "path": "craft-diorama-still-life/references/object-domains.md",
+      "bytes": 3035,
+      "sha256": "7d404b95033faaeef2f94f8239a37b4fd454961f7e177e6d80364fa04bc539d7",
+      "git_blob_sha1": "77ebcb72b76bd54145c1f379b0b5e7e87697d1e6",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "craft-diorama-still-life/references/palette-contract.md",
+      "bytes": 4388,
+      "sha256": "65d6ea2f17fbb3d30635ca69276ce174d0ad56fd1646c04166d5abd29321ad76",
+      "git_blob_sha1": "fbf09edb1cf66d201aacee269956cea03890b9ac",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "craft-diorama-still-life/SKILL.md",
+      "bytes": 13570,
+      "sha256": "5e38a9bece689c8cb9d8876d70537669c7b5e324b99e21a4388aee9144521b57",
+      "git_blob_sha1": "09682f8720373719ab4b2fd6e1319e708d320dbf",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 24,
+            "text": "从文章或主题本身推断标题语言——中文标题就配中文标题和副标题。用一句话说明选了哪种，让用户能翻，**不要停下来等回答**；只有源头真的没给出任何语言信号时才问。印在道具上的字串一律英文。章节图永远不带大标题。"
+          },
+          {
+            "line": 49,
+            "text": "给了本地文章路径就先读全文（终端可能吞中文时显式按 UTF-8 读）。抽出：标题、核心论点、最强的那处张力、承诺、逐章的隐喻（章节模式），以及任何能当小细节用的具体信号、数字、时间戳和短标签。"
+          },
+          {
+            "line": 96,
+            "text": "- 封面文字：**大标题和副标题永远成对**，不能只有大标题。大标题用古典衬线（中文明宋体、拉丁文配套衬线）；副标题小一号无衬线，紧贴其下，同为 Anchor 色。两者都烧进画面。印在道具上的字串保持英文。章节图只有英文，无大标题。"
+          },
+          {
+            "line": 127,
+            "text": "**封面**：大标题和副标题都写进提示词，并且**真的生成在画面里**——不能只有大标题，也不要默认留一块空白区。副标题承担主张的后半句，不是重复大标题：大标题点出事情或抛出问题，副标题落地那句判断（`小模型什么时候就够用` / `匹配任务，不是越大越好`）。中文标题就把准确中文写进提示词，生成后检查有没有糊字，先重生成；只有反复重生成都糊才退回留白构图＋后期合成。"
+          },
+          {
+            "line": 131,
+            "text": "**章节**：只用英文，无大标题、无中文。**印在道具上的文字是主要的意义载体，不是点缀**——小胶囊（`4:12`、`300+`、`T+24h`、`Ready`）、索引标签、字段名、状态行、铭牌刻字、手写便签、真实数字都可以用。密度按篇定：文字是用来让关系和数据变得可读的，不是用来填空的。"
+          },
+          {
+            "line": 164,
+            "text": "Text in image: headline \"[大标题]\" in a classic serif typeface, Ming/Song-style characters[ and a matching serif for the Latin words], [Anchor 色], large, upper left, two lines allowed. Directly below it the subtitle \"[副标题]\" in a smaller Chinese sans (思源黑体 / Source Han Sans), same [Anchor 色]. [每一串印在道具上的字，逐一写出并指明落在哪件物件上]. Render all text verbatim, no extra words."
+          }
+        ]
+      }
+    },
+    {
+      "path": "cyber-terminal-schematic/references/compile-contract.md",
+      "bytes": 22712,
+      "sha256": "781ac81c961a7fec5ca48a8de9f73daec40df684bb0689f0cbdfb8c3079f2e53",
+      "git_blob_sha1": "aa84afe5e529479e7925c28636aa8693da22d660",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 8,
+            "text": "2. **正文零中文**：提示词正文只能出现英文美术指导；例外只有两处——「要渲染进画面的标题文字」和「要渲染进画面的中文标签」，两者都必须放在引号里、写在 TEXT 段。任何中文注释一律不留——模型会把它画进海报。字体名（思源黑体 / Source Han Sans）不算注释，可以出现在 TYPOGRAPHY 段。"
+          },
+          {
+            "line": 13,
+            "text": "6. **中文一律不写 monospace**：等宽只管拉丁字。中文没有等宽体的常规概念，对中文写 monospace 是无效指令；所有中文——主标题和图面标签一视同仁——走 `heavy geometric sans（黑体）`，按需也可点名思源黑体这类字族。"
+          },
+          {
+            "line": 15,
+            "text": "   - **HUD 层全拉丁**：角落面板、图例、状态行、角标一律短拉丁字段（PROJECT / TYPE / VERSION / NODE / EDGE / FLOW / SYS READY / LINK ACTIVE / [ok]），tiny、锁网格、有功能感。这层不开中文口子——中英混在同一个部件里显脏。"
+          },
+          {
+            "line": 16,
+            "text": "   - **图面层可中文**：节点标签、条目名、轴标、行标可用短中文，**2-6 字、粗黑体、全图 ≤8 个**。超过 8 个说明这张图该拆成两张。中文标签必须在 TEXT 段里**逐个列出**并要求 verbatim，不列就等着模型造假字。仍禁中文长句和中文段落。"
+          },
+          {
+            "line": 24,
+            "text": "- **等宽字体**贯穿全图的拉丁字；所有中文（标题和图面标签）走粗黑体（思源黑体 / Source Han Sans, Heavy）；"
+          },
+          {
+            "line": 116,
+            "text": "TYPOGRAPHY — monospace for all Latin text; <有中文时: Chinese labels in a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy)>; <封面: the main title set very large across the center, glowing / 插图: only tiny field labels, no large title>."
+          },
+          {
+            "line": 118,
+            "text": "TEXT — main title must render verbatim, with no extra words or characters added: \"<主标题>\". <封面可加一行小副标>. <有中文标签时逐个列出: The following labels must also render verbatim: \"<标签1>\", \"<标签2>\", \"<标签3>\".> Remaining labels are short Latin field tags only; no years or calendar dates, URLs, fake brands, long paragraphs, QR codes, or real code."
+          },
+          {
+            "line": 138,
+            "text": "**加了屏幕质感层之后还有一条**：辉光和扫描线是两个方向相反的力——bloom 让标题往外糊，scanline 让标题被横向切碎，两个叠在一起最先牺牲的就是最大的那几个字。所以 SCREEN TEXTURE 段末尾那句 `every glyph stays sharp and fully legible through the texture` 是硬性的，不许删；标题笔画本来就细的字（细体、纤细中文）在这套风格里直接不用。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "cyber-terminal-schematic/references/examples.md",
+      "bytes": 26607,
+      "sha256": "ecbe33f814b097551b76db40ba61ef3c81ee739b63a6ac9712bae8688fe24b14",
+      "git_blob_sha1": "e6fc81f9bcc8ff7b548cef8c762372c4efe28c86",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 8,
+            "text": "> 这一篇是**图面族扩容之前**做的，全篇只用了拓扑族和拉丁标签，HUD 也是手写不是预设，看结构和文风照抄没问题。要看新增能力（非拓扑族 / 中文标签 / HUD-EDGE）怎么落地，看文末「新能力示例」那节。"
+          },
+          {
+            "line": 31,
+            "text": "TYPOGRAPHY — monospace for all Latin text; the Chinese title is set in a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy)."
+          },
+          {
+            "line": 176,
+            "text": "下面两条演示扩容后的三样东西：非拓扑族、短中文标签、HUD-EDGE。两条同属一篇（HUD-EDGE + CRT-02），可以并排看一致性。"
+          },
+          {
+            "line": 178,
+            "text": "### 示例 A（16:9）— BAR RANK 条形排行 + 中文标签"
+          },
+          {
+            "line": 191,
+            "text": "TYPOGRAPHY — monospace for all Latin text and all numerals; Chinese row labels in a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy), small and set flush left."
+          },
+          {
+            "line": 202,
+            "text": "要点：条形**用方块点阵填充不用实心块**（AVOID 里专门加了 `solid filled bars`）；五个中文标签逐个列进 TEXT 并要求 verbatim；图面自带底轴，所以 HUD 退到 EDGE 只留一条标尺，AVOID 里补 `two competing sets of tick-marked scales` 兜底。"
+          },
+          {
+            "line": 204,
+            "text": "### 示例 B（16:9）— STACK 层级堆叠 + 中文标签"
+          },
+          {
+            "line": 217,
+            "text": "TYPOGRAPHY — monospace for all Latin text; Chinese band labels in a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy), centered inside each band."
+          },
+          {
+            "line": 228,
+            "text": "要点：band 里**不填色只放字**；中文标签 4 个，远在 8 个上限之内；HUD 和 SCREEN TEXTURE 跟示例 A 一字不差，所以两张并排是同一系列。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "cyber-terminal-schematic/SKILL.md",
+      "bytes": 12137,
+      "sha256": "c530308757ec946be05ac058e262a6374b6b87adc533aed7a4b4cb3620c3cb1b",
+      "git_blob_sha1": "6b93cfcd80d7323aec7ccb1757b975be64b24304",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 3,
+            "text": "description: \"把文章主题、AI/技术概念、Agent 工作流、数据判断编译成「赛博终端示意图」风格生图提示词：纯黑底 + 单一霓虹绿荧光，八族终端原生图面（节点拓扑 / 条形排行 / 时序折线 / 矩阵网格 / 层级堆叠 / 时间轴 / 巨型指标 / 左右对照）任选一族作主视觉，可配置 HUD 边框（角落数据面板、图例、标尺、系统状态行），等宽字巨型标题，节点标签支持短中文，外加一层可调强度的 CRT 屏幕质感（横向扫描线、荧光颗粒、辉光溢出、屏幕弧度、刷新条、烧屏残影）。用户提到终端风、赛博终端、HUD、拓扑图、节点图、schematic、示意图海报、排行图、时序图、数据面板、扫描线、CRT、显像管、老屏幕质感、荧光屏、绿色终端，或要按这个风格批量产文章封面和插图时使用。封面锁 5:2 横板，插图锁 16:9。先判封面/插图 + 图面族 + HUD 预设 + 质感强度档，再编译单条确定性提示词。要蓝底白线的工程图纸、三视图、爆炸图、标题栏那一套，用 engineering-blueprint-sheet，不用本 skill。\""
+          },
+          {
+            "line": 81,
+            "text": "## 标签语言（中文可用，受控）"
+          },
+          {
+            "line": 86,
+            "text": "- **图面层可中文**：节点标签、条目名、轴标、行标可以用短中文，**2-6 字、粗黑体、全图上限 8 个**。超过 8 个说明这张图该拆成两张。"
+          },
+          {
+            "line": 88,
+            "text": "中文标签必须逐个列进 TEXT 段并要求 verbatim 渲染，不然模型会造假字。仍然禁止：长中文句子、中文段落、中文写进 HUD 部件。"
+          },
+          {
+            "line": 103,
+            "text": "5. **主标题**：用户原文照抄，不翻译不润色；中文主标建议 2-8 字，最多一行小副标。只有封面渲染大标题。"
+          },
+          {
+            "line": 104,
+            "text": "6. **图面内容**：把段落逻辑转译成选中那一族的具体几何（节点/条目/轴/层各是什么），以及要出现的中文标签。"
+          },
+          {
+            "line": 111,
+            "text": "4. **定标签**：先定中文标签（≤8 个、2-6 字），再补拉丁 HUD 字段。中文标签逐个写进 TEXT 段并要求 verbatim。"
+          },
+          {
+            "line": 113,
+            "text": "6. **编译提示词**：按 `compile-contract.md` 的固定骨架输出成品，无占位符、无菜单、正文零中文（要渲染进画面的标题和标签除外）；SCREEN TEXTURE 段整段照抄不改写。"
+          },
+          {
+            "line": 126,
+            "text": "- 主标题精确渲染，放引号里并补 `render verbatim, no extra words or characters`；中文标题用用户原文，不出现假中文字。"
+          },
+          {
+            "line": 127,
+            "text": "- **所有中文文字都走粗黑体，不写 monospace**（那对中文无效）——这条对主标题和中文标签一视同仁。"
+          },
+          {
+            "line": 128,
+            "text": "- 中文标签受控：只出现在图面层（节点/条目/轴/行），2-6 字，全图 ≤8 个，逐个列进 TEXT 段并要求 verbatim。HUD 部件里不出现中文。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "duotone-press-collage/references/compile-contract.md",
+      "bytes": 7547,
+      "sha256": "541716abeb3638bd717b5173e217cafae751b999311630f088aadc6a4fa59a55",
+      "git_blob_sha1": "35d50692c5d9477cb327102a8fef3390a1ab62a7",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 8,
+            "text": "2. **正文零中文**。提示词正文只能出现英文美术指导；唯一例外是要渲染进画面的文字。任何中文注释一律不留——模型会把它画进画面。"
+          },
+          {
+            "line": 82,
+            "text": "<corner>, white heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) inside a solid black rectangle with a {{SPOT}} vertical"
+          },
+          {
+            "line": 105,
+            "text": "Text in image: On a pulp off-white torn block, very large heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) in"
+          },
+          {
+            "line": 106,
+            "text": "black: \"<主标>\". Directly beneath, on a narrower kraft strip, medium-weight black Chinese sans (思源黑体 / Source Han Sans):"
+          }
+        ]
+      }
+    },
+    {
+      "path": "duotone-press-collage/references/examples.md",
+      "bytes": 24213,
+      "sha256": "cb38073e8cf1c6627e9718c1a4ecb836cc0eebf5ecc9eb5c86d60ff85a081e92",
+      "git_blob_sha1": "2423ada12f3a2eef224b8adf0d913f0717fb48ad",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 18,
+            "text": "- 中文四层文字（kicker / 主标 / 副标 / 底部长句）逐字渲染正确"
+          },
+          {
+            "line": 52,
+            "text": "Text in image: On a pulp off-white torn block, very large heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) in black: \"一眼就假\". Directly beneath, on a narrower kraft strip, medium-weight black Chinese sans (思源黑体 / Source Han Sans): \"AI 写的东西差在哪\". Above the headline, small white Chinese inside a thin mustard bar: \"去 AI 味\". Along the lower right, small white Chinese on a black bar: \"差的从来不是文笔，是这五处\". Render all text verbatim, no extra words."
+          },
+          {
+            "line": 70,
+            "text": "Text in image: On the stopwatch dial, small black numerals \"0\", \"15\", \"30\", \"45\" around the rim. The revealed grid boxes stay empty. At the lower right, white heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) inside a solid black rectangle with a signal-red vertical bar along its left edge and a clipped upper-right corner: \"三秒露馅\". Render all text verbatim, no extra words."
+          },
+          {
+            "line": 88,
+            "text": "Text in image: No lettering on the type sorts — they read as blank metal blocks. At the lower right, white heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) inside a solid black rectangle with a deep-teal vertical bar along its left edge and a clipped upper-right corner: \"水词堆\". Render all text verbatim, no extra words."
+          },
+          {
+            "line": 106,
+            "text": "Text in image: The body rows are solid black bars carrying no readable letters. The circled line is handwritten and illegible. At the lower right, white heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) inside a solid black rectangle with a rust-orange vertical bar along its left edge and a clipped upper-right corner: \"太整齐\". Render all text verbatim, no extra words."
+          },
+          {
+            "line": 124,
+            "text": "Text in image: On the floating clean receipt, small black monospaced type: \"TOTAL  0.00\". The pierced old receipts carry smudged illegible lines only. At the lower right, white heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) inside a solid black rectangle with a brick-red vertical bar along its left edge and a clipped upper-right corner: \"没代价\". Render all text verbatim, no extra words."
+          },
+          {
+            "line": 142,
+            "text": "Text in image: Small black numerals \"1\", \"2\", \"3\" inside the three margin circles. The body rows are solid black bars carrying no readable letters. At the lower left, white heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) inside a solid black rectangle with a signal-red vertical bar along its left edge and a clipped upper-right corner: \"只动三处\". Render all text verbatim, no extra words."
+          },
+          {
+            "line": 175,
+            "text": "Text in image: On the clean proof sheet, one line of black monospaced type, letterpress-crisp: \"npm install -g @anthropic-ai/claude-code\". The crumpled proofs carry smeared illegible lines only. At the lower right, white heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) inside a solid black rectangle with a rust-orange vertical bar along its left edge and a clipped upper-right corner: \"一行命令\". Render all text verbatim, no extra words."
+          }
+        ],
+        "network_or_install": [
+          {
+            "line": 175,
+            "text": "Text in image: On the clean proof sheet, one line of black monospaced type, letterpress-crisp: \"npm install -g @anthropic-ai/claude-code\". The crumpled proofs carry smeared illegible lines only. At the lower right, white heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) inside a solid black rectangle with a rust-orange vertical bar along its left edge and a clipped upper-right corner: \"一行命令\". Render all text verbatim, no extra words."
+          }
+        ]
+      }
+    },
+    {
+      "path": "duotone-press-collage/references/module-library.md",
+      "bytes": 5879,
+      "sha256": "04c55303740575e055c41f97d7853cb13e2f5347ae7b580cb05b10826231adee",
+      "git_blob_sha1": "829367da6d62c4a77f278d440fb38fc5eb3b4967",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 75,
+            "text": "white heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) inside a solid black rectangle with a {{SPOT}} vertical bar"
+          },
+          {
+            "line": 79,
+            "text": "四项必须齐：黑矩形 / 专色左竖条 / 右上切角 / 白色重量级中文。缺一项就退化成普通黑标签。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "duotone-press-collage/SKILL.md",
+      "bytes": 9332,
+      "sha256": "5559e8a20656d48b32377d43c35517fc2597b9de4af397bde7629e4b6b0a1e61",
+      "git_blob_sha1": "5c0712705bd0c3f4e5872f45cdd0f9521547d531",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 3,
+            "text": "description: \"把文章主题、判断句或工作流小节编译成「双色套印拼贴」提示词——纯色平涂底上，实物被处理成粗网点双色套印剪影、带白色刀切描边贴上去，画面里必须有一件可见的连接物把关系画出来，角上配裁切线、套版十字线和色条，右下挂一个黑底白字的中文标签块。用户提到套印拼贴、双色套印、印厂拼贴、网点剪贴、撕纸拼贴封面、复古印刷拼贴、letterpress collage、duotone halftone collage，或要给一篇文章做「一张封面 + 若干章节配图」的成套配图时使用。先定连接物再选器物和色寄存器，然后编译单条确定性提示词。不用于写实摄影、3D 渲染、扁平矢量插画或纯字体海报。\""
+          },
+          {
+            "line": 33,
+            "text": "7. **标签块规格固定**：黑色实心矩形 + 左缘一条专色竖条 + 右上角切角 + 白色重量级中文，2–4 字。"
+          },
+          {
+            "line": 61,
+            "text": "3. **标签文字**：2–4 字中文，用户原文照抄，不润色。"
+          },
+          {
+            "line": 72,
+            "text": "7. **编译**：按 `compile-contract.md` 的七段骨架输出，基座逐字带全，无占位符、无菜单、正文零中文（渲染文字除外）。"
+          },
+          {
+            "line": 96,
+            "text": "首图验证成立：平涂底全程干净无网点、双色套印偏移清晰、白色刀切描边只跟剪贴物、放大镜下的粗网点与全图网点形成两档密度差、四角裁切线与底部色条到位、中文标题与副标题全部逐字渲染正确。"
+          },
+          {
+            "line": 106,
+            "text": "| 中文标签块字形 | 首图已验证 5:2 封面标题与标签正常。16:9 章节图的小字标签块**未单独验证** |"
+          }
+        ],
+        "external_dependency": [
+          {
+            "line": 113,
+            "text": "- 器物是泛型物件，不复刻真实品牌标识；确需真 logo 的场合走 `gpt-image-prompt-spec` 的全量还原路径（点名品牌与版本，不拆字形、不留白后期合成）。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "engineering-blueprint-sheet/references/compile-contract.md",
+      "bytes": 13784,
+      "sha256": "8372953251f007155e777883dbdaf973d4769addaf5f579757407136a5767227",
+      "git_blob_sha1": "e26b5ebf3a2b9f4791ab20c511c8a9c8067d31e4",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 8,
+            "text": "2. **正文零中文**：提示词正文只能出现英文美术指导；唯一例外是「要渲染进画面的标题文字」。任何中文注释一律不留——模型会把它画进图纸。"
+          },
+          {
+            "line": 144,
+            "text": "TYPOGRAPHY — Latin labels, codes and figures in technical drafting lettering, uppercase, evenly spaced; any Chinese title set in a heavy condensed Chinese sans (思源黑体 / Source Han Sans, Heavy) with solid filled strokes."
+          }
+        ]
+      }
+    },
+    {
+      "path": "engineering-blueprint-sheet/references/examples.md",
+      "bytes": 16333,
+      "sha256": "378f8fb626c67865f8646e97f4d17ca2b0f39572ae66a741d89435ca0a102134",
+      "git_blob_sha1": "4afac06f6cbee6f9516761b13c97338e7942a7fe",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 30,
+            "text": "TYPOGRAPHY — Latin labels, codes and figures in technical drafting lettering, uppercase, evenly spaced; any Chinese title set in a heavy condensed Chinese sans (思源黑体 / Source Han Sans, Heavy) with solid filled strokes."
+          },
+          {
+            "line": 60,
+            "text": "TYPOGRAPHY — Latin labels, codes and figures in technical drafting lettering, uppercase, evenly spaced; any Chinese title set in a heavy condensed Chinese sans (思源黑体 / Source Han Sans, Heavy) with solid filled strokes."
+          },
+          {
+            "line": 90,
+            "text": "TYPOGRAPHY — Latin labels, codes and figures in technical drafting lettering, uppercase, evenly spaced; any Chinese title set in a heavy condensed Chinese sans (思源黑体 / Source Han Sans, Heavy) with solid filled strokes."
+          },
+          {
+            "line": 120,
+            "text": "TYPOGRAPHY — Latin labels, codes and figures in technical drafting lettering, uppercase, evenly spaced; any Chinese title set in a heavy condensed Chinese sans (思源黑体 / Source Han Sans, Heavy) with solid filled strokes."
+          }
+        ]
+      }
+    },
+    {
+      "path": "engineering-blueprint-sheet/SKILL.md",
+      "bytes": 7443,
+      "sha256": "460e6b613ff2ef9628314648bbe21187e5672b885b6d3fa94c81e74999dff184",
+      "git_blob_sha1": "8106c1bed597748dc343b4bac93bbdce8810fa87",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 69,
+            "text": "5. **主标题**：用户原文照抄，不翻译不润色；中文主标建议 2-8 字。只有封面渲染大标题。"
+          },
+          {
+            "line": 79,
+            "text": "6. **编译提示词**：按 `compile-contract.md` 的固定骨架输出成品，无占位符、无菜单、正文零中文（渲染标题除外）；PRINT TEXTURE 段整段照抄。"
+          },
+          {
+            "line": 90,
+            "text": "- 主标题精确渲染，中文标题用用户原文，不出现假中文字；次级小字用拉丁字段标签和数字。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "flat-field-cover-poster/references/compile-contract.md",
+      "bytes": 7533,
+      "sha256": "02aeb40001a71582d740acbed42312f833254e0212d6d8975220d3c2528cf942",
+      "git_blob_sha1": "2d2be7e561bf0e4e414ca40fa3e878159ae116b1",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 8,
+            "text": "2. **正文零中文**：提示词正文只能出现英文美术指导；唯一例外是「要渲染进画面的标题文字」。任何中文注释一律不留——模型会把它画进画面。"
+          },
+          {
+            "line": 88,
+            "text": "**中文标题未实测**：四条实测全是拉丁字母，`tall condensed capitals` 是拉丁字形特征，中文没有对应物。用户要中文时，把 Composition 和 Text 里的 `tall condensed capitals` 整体换成 `an oversized headline in a heavy condensed Chinese sans (思源黑体 / Source Han Sans, Heavy)`，删掉 `capitals`。字形逐字核对；笔画多的字偶尔会糊，多生成两张挑，不要退回后期排字。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "flat-field-cover-poster/references/examples.md",
+      "bytes": 10818,
+      "sha256": "3a14b04e34c5822d48d1d8f0c3d5c14be75bd1fa8297785eb0f7aae3d1387818",
+      "git_blob_sha1": "51002dfbc3d6dd51d8277456165e13da893e719b",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "flat-field-cover-poster/references/registers.md",
+      "bytes": 5269,
+      "sha256": "3c55189a0bd6c6e9a080cab8e77b42a376089cf29e918014a25fb6d24e893c40",
+      "git_blob_sha1": "1b5b1eede6ef88d2f32089663e333da473b44172",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "flat-field-cover-poster/SKILL.md",
+      "bytes": 5796,
+      "sha256": "0cd8dc589f0026979ad6f57862b5784291bc35c9e6ba4f833156c0df8816ba0f",
+      "git_blob_sha1": "9e8cfab54c0dfdc9c93ba1d186aaeefcdc77a313",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 53,
+            "text": "6. **编译提示词**：按 `compile-contract.md` 的固定骨架输出成品，无占位符、无菜单、正文零中文（渲染标题除外）。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "grainy-plane-style/ARTICLE-COPY.md",
+      "bytes": 15553,
+      "sha256": "03cc9fb8abefb0a2ded569884ac97aa65cd22ecf4826eb4e3c9f8b573f9e7286",
+      "git_blob_sha1": "434ab9b7354783667225dab428a7a0b49e75ce49",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "grainy-plane-style/references/examples.md",
+      "bytes": 11616,
+      "sha256": "3d134432b0f2008bf6721d835ef33ef797ccdeb5f7cb0938b4f5742833816208",
+      "git_blob_sha1": "1848cbd58e0fb48787264cde63ed1779965406c3",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "grainy-plane-style/references/from-scratch.md",
+      "bytes": 4184,
+      "sha256": "293ae46a13114663b2543747128f5b1c073d3b5843f153602274fc5e64d4927c",
+      "git_blob_sha1": "5e287f3ba8e9a3cad68c7bc17b17d0daa6699405",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "grainy-plane-style/references/photo-restyle.md",
+      "bytes": 5574,
+      "sha256": "f040f850b4790158aaf530d602b0f8debc83c558b74331f4e129a2c96ccc1779",
+      "git_blob_sha1": "591b9ceb0bcef711b69b3b2e4bdc02c938242040",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "grainy-plane-style/SKILL.md",
+      "bytes": 4309,
+      "sha256": "3c50dfb91395a99e2071d1a0f6d8ec01cd889eef15597caf9a24ff62a61ad3a1",
+      "git_blob_sha1": "b8911b6ea7d397e6eef1b3187f051587425db1ef",
+      "pinned_blob_match": true,
+      "manual_full_read": true,
+      "scan_hits": {
+        "external_dependency": [
+          {
+            "line": 58,
+            "text": "| 背景色相偏蓝 | 接受项，不再修。历史见 `references/test-log.md` |"
+          },
+          {
+            "line": 59,
+            "text": "| 脸型趋同（各种脸型都被拉长/变尖） | 接受项，不再修——风格强度优先于脸型还原，修法会削弱造型强度，得不偿失。历史见 `references/test-log.md` |"
+          }
+        ]
+      }
+    },
+    {
+      "path": "halftone-ui-collage/references/compile-contract.md",
+      "bytes": 3729,
+      "sha256": "eb5621a7291b6f0547d71e3dec2df84d6d4494877fae33c18a113b345cecdebb",
+      "git_blob_sha1": "c95fc61961ca0001cce5282f3fbea80df0886912",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "halftone-ui-collage/references/examples.md",
+      "bytes": 1298,
+      "sha256": "667bd4ff683631b2dfa4d1e31e575173c8036f9d540d252b17ef7bf446dedcdc",
+      "git_blob_sha1": "92c13a41c108bb47ea048a64f5595665986614c4",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "halftone-ui-collage/references/module-library.md",
+      "bytes": 6360,
+      "sha256": "5993500a31cadbc782da4935042553ac96ed5b1257135635bca51a54504fb9eb",
+      "git_blob_sha1": "76045781c154f3882f8b21892ca8fc17e02767e8",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "halftone-ui-collage/SKILL.md",
+      "bytes": 4225,
+      "sha256": "3a573eb01a4c07e93f530eb16659bf0b9ebb92f9df3f666080167f483b5451ce",
+      "git_blob_sha1": "2ec2ec3d254563a8ad57cef4d23bcfc9c7f6dfa9",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 32,
+            "text": "**标题语言规则：**严格继承用户的标题语言。中文输入就输出中文 kicker、标题和卡片标签；英文输入就输出英文。单张图内所有可读文字只能用同一种语言，绝不自行中英混排。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "ink-satire-figures/ARTICLE-COPY.md",
+      "bytes": 7345,
+      "sha256": "1b85b3a6d2f89c9d0e51179b218e9c0796cd4868ec35844cbd706a97f910ecae",
+      "git_blob_sha1": "ca189cbd53790657bd210458d3fe161d699ecbbd",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 18,
+            "text": "2. 按七段结构输出并保留段落标签：Use case / Scene / Subject / Key details / Composition / Text in image / Constraints。正文一律英文，不要出现任何中文。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "ink-satire-figures/references/compile-contract.md",
+      "bytes": 7980,
+      "sha256": "25bb4833ddcdbd834a37a0626b476fcd04223a30d5ceec8bbc2401f2b4e30319",
+      "git_blob_sha1": "1c856abc025f05f1763e097213b2e3afc7de58e9",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 8,
+            "text": "2. **正文零中文**：提示词正文只能出现英文美术指导。任何中文注释一律不留——模型会把它画进画面。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "ink-satire-figures/references/examples.md",
+      "bytes": 19245,
+      "sha256": "d3be746f592455f2d8c5f9196f4ddc3bf94b8d4958e6f2a04a4349c8bb2df6b6",
+      "git_blob_sha1": "3225c40a6c6a5c92e74f33c577fdee78c99b0f17",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "ink-satire-figures/SKILL.md",
+      "bytes": 12679,
+      "sha256": "e1962254866c700b664628947598ff85058b280b117ea67250fcdd54934fbf4c",
+      "git_blob_sha1": "c15e3eb6ba00b41620176cf61fdf7ef77ea3e65e",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "mono-editorial-banner/ARTICLE-COPY.md",
+      "bytes": 6637,
+      "sha256": "bdb720eeb25c62b1d0c9ae6863831b2748b41ea1fcbc0982fe40b5822af71696",
+      "git_blob_sha1": "3b44da02f20024fd689b87fa17242e95913dd8aa",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 13,
+            "text": "【标题语言：中文 / 英文】"
+          },
+          {
+            "line": 23,
+            "text": "7. Text in image 段只渲染两行：上方小字 descriptor，下方超大主标题。**两行都用衬线体**。英文用 Didone 衬线（极端粗细对比 + 发丝衬线），descriptor ≤3 词、主标题 ≤4 词；中文用高对比中文衬线并点名思源宋体 / Source Han Serif（横细竖粗 + 尖锐三角衬角），descriptor ≤6 字、主标题 ≤8 字，**不要给中文写 Didone**。段尾必须带 verbatim 条款。"
+          },
+          {
+            "line": 24,
+            "text": "8. 选中文时，Text 段末尾加一句 `Render every Chinese character exactly as given, with correct and complete strokes; no invented, malformed or extra glyphs.`，并在 Constraints 末尾追加 `no malformed or invented Chinese characters, no Latin text anywhere in the image.`"
+          },
+          {
+            "line": 41,
+            "text": "中文 —— Text in image: two lines only, centered, rendered as flat solid-black graphic type with no shadow, no bevel, no perspective. Line 1: \"［descriptor］\" in a small, widely letterspaced high-contrast Chinese serif (思源宋体 / Source Han Serif). Line 2: \"［主标题］\" in a very large high-contrast Chinese serif (思源宋体 / Source Han Serif) with thin horizontal strokes, thick vertical strokes and sharp triangular serifs, the first visual focus; size ratio about 1:5. Render every Chinese character exactly as given, with correct and complete strokes; no invented, malformed or extra glyphs."
+          }
+        ]
+      }
+    },
+    {
+      "path": "mono-editorial-banner/references/compile-contract.md",
+      "bytes": 8423,
+      "sha256": "b37e81972466a6fb0a383753716d9a0f676b5f876526851bfabc05b7477906a9",
+      "git_blob_sha1": "adffb7d81b4d508cbdc201e6cc65cf9dd822ca22",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 8,
+            "text": "2. **正文零中文**：提示词正文只能出现英文美术指导；唯一例外是「要渲染进画面的标题文字」。任何中文注释一律不留——模型会把它画进画面。"
+          },
+          {
+            "line": 59,
+            "text": "Text in image: two lines only, centered, rendered as flat solid-black graphic type with no shadow, no bevel, no perspective. Line 1: \"<DESCRIPTOR>\" in a small, widely letterspaced high-contrast Chinese serif (思源宋体 / Source Han Serif). Line 2: \"<HEADLINE>\" in a very large high-contrast Chinese serif (思源宋体 / Source Han Serif) with thin horizontal strokes, thick vertical strokes and sharp triangular serifs, the first visual focus; size ratio about 1:5. Render every Chinese character exactly as given, with correct and complete strokes; no invented, malformed, simplified-into-nonsense or extra glyphs."
+          },
+          {
+            "line": 64,
+            "text": "## 中文渲染专项"
+          },
+          {
+            "line": 66,
+            "text": "CN 和 EN 是对等的两个寄存器，中文标题按下面这套走："
+          },
+          {
+            "line": 68,
+            "text": "- **点名字族**：`高对比中文衬线（思源宋体 / Source Han Serif）` + 横细竖粗 + 尖锐三角衬角。只写 `Song/Ming serif` 字形稳定性明显低一档。**不要给中文写 `Didone`**——那是拉丁字体谱系名，中文没有对应血统，写了等于没写。"
+          },
+          {
+            "line": 70,
+            "text": "- **quality 必须 high**，size `3200×1280`。中文字形密度高，低分辨率下必糊。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "mono-editorial-banner/references/examples.md",
+      "bytes": 10549,
+      "sha256": "2175915f4eee2fc77d71950d2dddd4be30f8083543f11d1464932fbbd04a2ca9",
+      "git_blob_sha1": "6007c83e77f9dca14fa5eb5cdb5fa109d882f216",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 88,
+            "text": "Text in image: two lines only, centered, rendered as flat solid-black graphic type with no shadow, no bevel, no perspective. Line 1: \"上下文层\" in a small, widely letterspaced high-contrast Chinese serif (思源宋体 / Source Han Serif). Line 2: \"记忆才是护城河\" in a very large high-contrast Chinese serif (思源宋体 / Source Han Serif) with thin horizontal strokes, thick vertical strokes and sharp triangular serifs, the first visual focus; size ratio about 1:5. Render every Chinese character exactly as given, with correct and complete strokes; no invented, malformed, simplified-into-nonsense or extra glyphs."
+          },
+          {
+            "line": 93,
+            "text": "上面七条 Subject 的中文文案对照，装配时直接取用（descriptor ≤6 字，主标题 ≤8 字）："
+          }
+        ]
+      }
+    },
+    {
+      "path": "mono-editorial-banner/SKILL.md",
+      "bytes": 6358,
+      "sha256": "5f2579f4f2429c87ccfdfceb2e7c8f7cfa4511f6ca4a6342fea0e93bd7693464",
+      "git_blob_sha1": "41909041060b8b9518cc39599580f78fc65dcde0",
+      "pinned_blob_match": true,
+      "manual_full_read": true,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 3,
+            "text": "description: \"把一句判断、观点或标题编译成「黑白编辑横幅」生图提示词：白色虚空罩一层极浅的一点透视网格衬底（地面 / 顶面 / 两侧墙面收进画面中心的消失点），里面放一个自带纯黑锚点的写实主体，超大高反差衬线主标题压在上方，5:2 超宽横板。中英文标题对等，都走衬线——拉丁用 Didone，中文用高对比宋体（思源宋体 / Source Han Serif）。用户提到黑白封面、极简黑白横幅、编辑感封面、透视网格背景、Didone 大标题、高级黑白、黑白 banner、mono editorial，或要给一批判断句成套做黑白封面时使用。先定主体装置再编译单条确定性提示词。不用于彩色海报、插画风格或信息图。\""
+          },
+          {
+            "line": 32,
+            "text": "一次选一个，整组统一。两个寄存器**地位对等**，中文不是英文的降级版。**所有渲染文字都是衬线体**，这是本风格的身份特征。"
+          },
+          {
+            "line": 35,
+            "text": "- **CN**：主标题高对比中文衬线，**点名思源宋体 / Source Han Serif**，横细竖粗、尖锐三角衬角；descriptor 小号宽字距同族。"
+          },
+          {
+            "line": 37,
+            "text": "用户给的标题是什么语言就用哪个寄存器，不翻译不润色。**`Didone` 只写给拉丁**——它是拉丁字体谱系名，中文没有对应血统，写在中文上等于没写。中文的字数上限和核对办法见 `compile-contract.md` 的中文渲染专项。"
+          },
+          {
+            "line": 59,
+            "text": "5. **编译提示词**：按 `compile-contract.md` 的固定骨架输出成品，无占位符、无菜单、正文零中文（渲染标题除外）。"
+          },
+          {
+            "line": 72,
+            "text": "- **中文逐字核对**：CN 寄存器出图后核对字形，有错字或造字原样重抽，多出两张挑一张。不预设乱码，也不退回留白后期排字。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "neo-brutalist-poster/ARTICLE-COPY.md",
+      "bytes": 4097,
+      "sha256": "ba55fd5aec647971ea3d52aa98332eb563abb253931c6db9d3f965aa009ca841",
+      "git_blob_sha1": "0792de47b17e5168c968c015a5d358215be973b1",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 31,
+            "text": "One large Chinese headline in a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy). Add at most one small subtitle line. Do not create fake UI labels."
+          },
+          {
+            "line": 54,
+            "text": "One large heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) headline \"自动\" in black, positioned top-left, sitting on a flat yellow color block. No subtitle."
+          }
+        ]
+      }
+    },
+    {
+      "path": "neo-brutalist-poster/references/compile-templates.md",
+      "bytes": 5879,
+      "sha256": "2856622f215a147f1543fea0228c13ad7b8683d0fcde658c071330e28665cd87",
+      "git_blob_sha1": "bff70a8a539265518be1c7c280b4c1624189c33c",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 43,
+            "text": "One large Chinese headline in a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy). Add at most one small subtitle line. Do not create fake UI labels."
+          }
+        ]
+      }
+    },
+    {
+      "path": "neo-brutalist-poster/references/examples.md",
+      "bytes": 5703,
+      "sha256": "c334b046c8f9cc46fd6bd5e8b3ff07cf4a0040c5d97b53af35a5f7c0717388d4",
+      "git_blob_sha1": "9363660ca6df33e14832473ca854120352f4bcd5",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 17,
+            "text": "One large heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) headline \"粗野\" in black, placed on the button shape itself."
+          },
+          {
+            "line": 41,
+            "text": "One large heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) headline \"自动\" in black, positioned top-left, sitting on a flat yellow color block. No subtitle."
+          },
+          {
+            "line": 65,
+            "text": "One large heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) headline \"提示词\" in white, placed above the terminal card on a flat black color block. No subtitle."
+          },
+          {
+            "line": 89,
+            "text": "One large heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) headline \"资产\" in black, positioned top-left on a flat off-white background."
+          }
+        ],
+        "network_or_install": [
+          {
+            "line": 105,
+            "text": "- Gumroad — https://gumroad.com/ ｜厚黑边框、硬偏移阴影、扁平撞色块，Neubrutalism 代表作"
+          },
+          {
+            "line": 106,
+            "text": "- Figma — https://www.figma.com/ ｜高对比几何色块、粗体无衬线，早期采用者"
+          },
+          {
+            "line": 107,
+            "text": "- RetroUI 官网 — https://retroui.dev/ ｜NeoBrutalism React + Tailwind 组件库官方演示站"
+          },
+          {
+            "line": 108,
+            "text": "- Panda CSS — https://panda-css.com/ ｜开发者向样式库，营销页本身就是新粗野主义"
+          },
+          {
+            "line": 112,
+            "text": "- Logging-Studio/RetroUI — https://github.com/Logging-Studio/RetroUI ｜React + Tailwind，维护中"
+          },
+          {
+            "line": 113,
+            "text": "- ANIBIT14/boldkit — https://github.com/ANIBIT14/boldkit ｜基于 shadcn/ui"
+          },
+          {
+            "line": 114,
+            "text": "- ekmas/neobrutalism-components — https://github.com/ekmas/neobrutalism-components ｜最热门但已停止维护，只做视觉参考"
+          },
+          {
+            "line": 115,
+            "text": "- khangtrannn/ng-brutalism — https://github.com/khangtrannn/ng-brutalism ｜Angular"
+          },
+          {
+            "line": 116,
+            "text": "- Bridgetamana/neobrutal-ui — https://github.com/Bridgetamana/neobrutal-ui ｜Base UI + Tailwind"
+          },
+          {
+            "line": 117,
+            "text": "- matifandy8/NeoBrutalismCSS — https://github.com/matifandy8/NeoBrutalismCSS ｜极简 CSS 框架"
+          },
+          {
+            "line": 118,
+            "text": "- ComradeAERGO/Awesome-Neobrutalism — https://github.com/ComradeAERGO/Awesome-Neobrutalism ｜资源索引"
+          },
+          {
+            "line": 122,
+            "text": "- Webflow — Made in Webflow: Neobrutalism — https://webflow.com/made-in-webflow/neobrutalism ｜官方分类，可 clone 的真实站点"
+          }
+        ]
+      }
+    },
+    {
+      "path": "neo-brutalist-poster/SKILL.md",
+      "bytes": 3570,
+      "sha256": "7637a774d5fd139d581133447af4f78b8cff6c4a797eba616ab128b11c14d3ed",
+      "git_blob_sha1": "868291227f5ed8c47566394b0905a948a96aa5dd",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 22,
+            "text": "2. **主标题**：用户给了原文照抄，不翻译不润色；中文标题建议 2-4 字，最多一行小副标题。"
+          },
+          {
+            "line": 41,
+            "text": "- 不编造假 UI 微文案、假标签；中文标题必须用用户原文，不出现假中文字。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "outline-figure-explainer/references/examples.md",
+      "bytes": 13846,
+      "sha256": "73ff3229aea77ce2e22f82ea12765117dc9b53a4e1b3879dac38bf8727113321",
+      "git_blob_sha1": "7bda88e26a12579683399e566fe98f4205afebdc",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 26,
+            "text": "Text in image: five small labels in black — Latin lowercase sans-serif, Chinese in a clean Chinese sans (思源黑体 / Source Han Sans) only, one centred under each block from left to right: \"lead\", \"demo\", \"validate\", \"deliver\", \"maintain\". Render all text verbatim, no extra words."
+          },
+          {
+            "line": 77,
+            "text": "配套 Text：每行一个标签：英文小写无衬线，中文用思源黑体这类干净黑体（不写 lowercase），贴在图标下方或右侧。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "outline-figure-explainer/SKILL.md",
+      "bytes": 7844,
+      "sha256": "8ada59bb8b3b35b3e10e4962b86baa56d57aa35dce415390e85cb508848fa662",
+      "git_blob_sha1": "636c6c2143cb4b6cf8de88db8b45354f40daa721",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 81,
+            "text": "2. **标签文字**：色块下方的小字。**中英文都可以直接写**，中文按原样渲染，不要因为怕出错就改成英文或改成留白后期加。"
+          }
+        ],
+        "external_dependency": [
+          {
+            "line": 94,
+            "text": "七槽的通用写法规则见 `gpt-image-prompt-spec`，本 skill 只管这套风格的内容。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "paper-workflow-hero/ARTICLE-COPY.md",
+      "bytes": 5698,
+      "sha256": "2d81e01cb1edee01f502e9b005733ef9745bab7c9113ea6a80af0e902aaec2c4",
+      "git_blob_sha1": "95d0e560c13899ff291732bed58567161a4cbf4a",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 28,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin purple line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible fabric weave, metal, layered paper edges, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight deep-violet lines with rounded right-angle bends and small solid triangular arrowheads. One single deep-violet accent used for every icon, connector, checkmark and badge; one saturated orange allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          }
+        ]
+      }
+    },
+    {
+      "path": "paper-workflow-hero/evals/test-prompts-round2.md",
+      "bytes": 22180,
+      "sha256": "1ce33a5df0f6d91d881ca50338af5a9b6ab3f242eee911cc868397f0c9b05fb8",
+      "git_blob_sha1": "1203b3224c9bdc23137363ecf66f4088d84c5034",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 36,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin purple line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible wood grain, metal, layered paper edges, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight deep-violet lines with rounded right-angle bends and small solid triangular arrowheads. One single deep-violet accent used for every icon, connector, checkmark and badge; one saturated orange allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          },
+          {
+            "line": 62,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin ink-blue line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible metal, paper edges, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight deep ink-blue lines with rounded right-angle bends and small solid triangular arrowheads. One single deep ink-blue accent used for every icon, connector, checkmark and badge; one saturated marigold yellow allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          },
+          {
+            "line": 88,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin forest-green line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible brass, wood grain, layered paper edges, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight deep forest-green lines with rounded right-angle bends and small solid triangular arrowheads. One single deep forest-green accent used for every icon, connector, checkmark and badge; one saturated brick red allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          },
+          {
+            "line": 114,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin terracotta line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible brass, glass, wood grain, layered paper edges, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight burnt-terracotta lines with rounded right-angle bends and small solid triangular arrowheads. One single burnt-terracotta accent used for every icon, connector, checkmark and badge; one saturated teal allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          },
+          {
+            "line": 140,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin purple line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible wood grain, layered paper edges, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight deep-violet lines with rounded right-angle bends and small solid triangular arrowheads. One single deep-violet accent used for every icon, connector, checkmark and badge; one saturated orange allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          }
+        ]
+      }
+    },
+    {
+      "path": "paper-workflow-hero/evals/test-prompts.md",
+      "bytes": 24170,
+      "sha256": "f8689eebebeb8b38adeaec1eaced590b88723943029a7868ab12c958d64f9bee",
+      "git_blob_sha1": "fe39fb7796f1285a6b6933e9fcbfc4ca8860c6af",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 9,
+            "text": "> 未验证：中文字形（实测时五张全走了英文）。"
+          },
+          {
+            "line": 19,
+            "text": "| 5 | 合同审查（中文） | wooden drawer | 默认 | 双人 | 5:2 | 中文字形渲染 | 待测 |"
+          },
+          {
+            "line": 21,
+            "text": "第 5 条风险最高：中文标题在 gpt-image-2 上错字率明显高于英文。若字形崩坏，先减字数（标题缩到 5 字以内），再考虑标题留英文、卡片标签用中文的混排。"
+          },
+          {
+            "line": 41,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin purple line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible fabric weave, metal, layered paper edges, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight deep-violet lines with rounded right-angle bends and small solid triangular arrowheads. One single deep-violet accent used for every icon, connector, checkmark and badge; one saturated orange allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          },
+          {
+            "line": 68,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin ink-blue line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible metal, paper edges, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight deep ink-blue lines with rounded right-angle bends and small solid triangular arrowheads. One single deep ink-blue accent used for every icon, connector, checkmark and badge; one saturated marigold yellow allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          },
+          {
+            "line": 95,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin forest-green line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible brushed metal, worn card edges, layered paper, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight deep forest-green lines with rounded right-angle bends and small solid triangular arrowheads. One single deep forest-green accent used for every icon, connector, checkmark and badge; one saturated brick red allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          },
+          {
+            "line": 122,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin terracotta line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible wood grain, scuffed metal, layered paper edges, soft contact shadows), and painted semi-realistic hands (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight burnt-terracotta lines with rounded right-angle bends and small solid triangular arrowheads. One single burnt-terracotta accent used for every icon, connector, checkmark and badge; one saturated teal allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and hands."
+          },
+          {
+            "line": 133,
+            "text": "## 5 · 合同审查 · 中文（默认色板 / 木抽屉 / 双人 / 5:2）"
+          },
+          {
+            "line": 135,
+            "text": "中文字形是本轮最高风险项。若崩坏，先缩短标题，再考虑标题留英文、卡片标签用中文的混排。"
+          },
+          {
+            "line": 151,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin purple line icons, clean Chinese sans labels (思源黑体 / Source Han Sans), no gradients), photoreal tactile props (visible wood grain, brass, layered paper edges, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight deep-violet lines with rounded right-angle bends and small solid triangular arrowheads. One single deep-violet accent used for every icon, connector, checkmark and badge; one saturated orange allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          },
+          {
+            "line": 153,
+            "text": "Composition: 5:2 horizontal. Large Chinese serif headline (思源宋体 / Source Han Serif) in near-black forest green at top center-left, its top edge at roughly 8% of frame height; the flowchart occupies the left 65–70% of the width, reading strictly left to right with the feedback loop along the bottom edge of the diagram; the two people occupy the right 30%, cropped at the waist by the table edge; generous cream breathing room around every element; small Chinese serif tagline (思源宋体 / Source Han Serif) at the bottom right."
+          },
+          {
+            "line": 155,
+            "text": "Text in image: headline \"合同交出去。\" and \"风险标回来。\" stacked on two lines, large elegant high-contrast Chinese serif (思源宋体 / Source Han Serif), near-black green; all card labels and list items in a clean Chinese sans (思源黑体 / Source Han Sans); tagline \"红线你划，其余交给明契。\" at bottom right in a smaller 思源宋体 / Source Han Serif with only the two characters \"明契\" in the accent violet; every Chinese character must be a correct, well-formed standard Simplified Chinese glyph; render all text verbatim, no extra words."
+          }
+        ]
+      }
+    },
+    {
+      "path": "paper-workflow-hero/references/from-scratch.md",
+      "bytes": 13279,
+      "sha256": "c2e61b868e220f3220afa7e570a2424caa145882a7d8c344c9c78b9dad7c2405",
+      "git_blob_sha1": "172537d07a447c0944aebb082c2fac4783518d24",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 27,
+            "text": "Key details: three rendering registers coexist and must stay distinct — flat UI cards (matte off-white, rounded corners, soft diffuse drop shadows, thin purple line icons, clean humanist sans labels for Latin, 思源黑体 / Source Han Sans for Chinese, no gradients), photoreal tactile props (visible fabric weave, metal, layered paper edges, soft contact shadows), and painted semi-realistic people (warm natural skin tones, soft brushed edges, fine canvas grain, no outlines, not photographic). All connectors are medium-weight deep-violet lines with rounded right-angle bends and small solid triangular arrowheads. One single deep-violet accent used for every icon, connector, checkmark and badge; one saturated orange allowed only on the sticky note. Lighting soft and warm from the upper left, shadow direction identical across cards, props and people."
+          }
+        ]
+      }
+    },
+    {
+      "path": "paper-workflow-hero/SKILL.md",
+      "bytes": 5117,
+      "sha256": "8bc33dca255943f46f38169273bc7ca49e50b3f2c0c16783568dd65e87a12d5f",
+      "git_blob_sha1": "99e5635c3b86fd5755fcaea5a4db9c2d94bdaaaf",
+      "pinned_blob_match": true,
+      "manual_full_read": true,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 55,
+            "text": "| 中文字形 | **未验证**——首轮五张全走英文。真要用中文按 evals 里那条测，崩了先缩标题字数 |"
+          }
+        ]
+      }
+    },
+    {
+      "path": "plakatstil-object-poster/ARTICLE-COPY.md",
+      "bytes": 25266,
+      "sha256": "0ce8f85bf019620169dd347ca2eb53385f5af1371ed94aba34fa0517c1612874",
+      "git_blob_sha1": "155ce4a557dc443cabf221aaec4e358d560b732b",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 52,
+            "text": "下面三段是 reusable template mode 的标准结构。中文字段给用户改，英文部分负责锁定风格和质量底线。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "plakatstil-object-poster/references/compile-contract.md",
+      "bytes": 9170,
+      "sha256": "0cfb0e40cf16b44d6653fb57cc30700253258725a608388cd7716e2228ca34dd",
+      "git_blob_sha1": "0e118e60d8059fdd7a635258c1b5e9d45a79bbdf",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 138,
+            "text": "- may use exact Chinese title characters when requested; Chinese title text should usually be 2-4 characters, drawn as custom hand-painted commercial display lettering rather than a digital font — but built on a correct 黑体 / 思源黑体 stroke skeleton with even stroke weight and structurally correct 笔画, never Latin poster letterforms wearing Chinese strokes"
+          }
+        ]
+      }
+    },
+    {
+      "path": "plakatstil-object-poster/references/evaluation-rubric.md",
+      "bytes": 2535,
+      "sha256": "d4f38ca9f4e8db88ad18ad17f084097006c99c3f43e95bcb7ddfc479a3a396a6",
+      "git_blob_sha1": "6c3204e01600aadd9bcf4084ab126e769fbc98dd",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "plakatstil-object-poster/references/examples.md",
+      "bytes": 895,
+      "sha256": "1efaf78a4384f1a888f41d74a4fd474103c72d44d9c5a01c1f305ec2f286e9ce",
+      "git_blob_sha1": "c89118d91aa3284963a49677289ce59674d4088b",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "plakatstil-object-poster/references/module-library.md",
+      "bytes": 9076,
+      "sha256": "f1f73f129aa7c097b335a3de9fbd577d55b332644930a8898ec48c60570ea1d0",
+      "git_blob_sha1": "b1f01bf091e26de3f21766ed6074f98c30a60e6f",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "plakatstil-object-poster/SKILL.md",
+      "bytes": 6337,
+      "sha256": "213f1433b63b8fcfde67b8fbdbc54c688ee2ca168355aaabe2769ed2281f9d5c",
+      "git_blob_sha1": "e74210b2b1af41cb9edf36cd9c506c0ce9e8c04d",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 10,
+            "text": "核心原则：**风格锁死，方案放开；默认输出已决策的成品 prompt；用户要模板时，输出中文可改字段在前、英文固定风格在后的复制即用结构。**"
+          },
+          {
+            "line": 26,
+            "text": "3. **文字**：可包含中文短词、英文短词、品牌词、商品词、包装/标签字，以及可选的一行小副标题。用户指定中文时必须保留原中文，不要默认改成英文；不要强制只有一行字、两行字或固定位置。"
+          },
+          {
+            "line": 34,
+            "text": "4. **编译提示词**：按 `compile-contract.md` 输出。默认输出已决策的英文美术指导，不留下 `{}`、斜杠菜单、either/or 布局、未决选项。用户明确要求“复制即用模板 / reusable template / 文章提示词结构”时，输出中文输入字段在前、英文风格锚定在后的模板。"
+          },
+          {
+            "line": 103,
+            "text": "- 用户要求中文时，可以输出中文手绘标题字；中文建议 2-4 个汉字，必须使用用户指定原文，避免假中文、乱码字和随机标签。"
+          },
+          {
+            "line": 104,
+            "text": "- 可根据主题或用途增加一行小副标题。副标题只能一行，中文建议 6-12 个汉字，英文建议 2-6 个词；它必须明显小于主标题，像手绘广告小标签或窄条文案。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "quiet-paper-specimen/references/compile-contract.md",
+      "bytes": 11383,
+      "sha256": "f201c6a095298d5ebea0edfd9547f544b9d92800f1368d9290ea2e4128c776d8",
+      "git_blob_sha1": "0765e1c5ab8723c0e80716cc242e89a1c107796d",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 110,
+            "text": "- Chinese titles default to `T11 大字中文手写标题`: exact characters, 2-5 of them, brush / fountain pen / soft pencil, character height 10-18% of canvas height."
+          },
+          {
+            "line": 121,
+            "text": "- for Latin: serif, typewriter, monospace or restrained hand lettering; for Chinese: a light 思源宋体 / Source Han Serif, a light 思源黑体 / Source Han Sans, or restrained hand lettering — small and sparse either way"
+          },
+          {
+            "line": 200,
+            "text": "指定主标题（默认中文手写大字）："
+          }
+        ]
+      }
+    },
+    {
+      "path": "quiet-paper-specimen/references/module-library.md",
+      "bytes": 11662,
+      "sha256": "156b1290f7ee98339101c6a403506edc9fcc7484b4b3d0de6c216dbecfd544b3",
+      "git_blob_sha1": "99e88209c69b906d940209114078c4833eb6018b",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 69,
+            "text": "- `T3 archival caption`: tiny typewriter/mono caption for Latin, or a small 思源宋体 / Source Han Serif caption for Chinese, like a museum tag or archive stamp."
+          },
+          {
+            "line": 75,
+            "text": "- `T9 Chinese quiet title`: exact Chinese characters (usually 2-4), set small in a light Chinese serif (思源宋体 / Source Han Serif, Light); edge-set or beside the subject. Use when the title should stay a whisper."
+          },
+          {
+            "line": 77,
+            "text": "- `T11 大字中文手写标题`: **the default whenever a Chinese title or a cover title is wanted.** Exact Chinese characters (best at 2-5), written by hand in ink brush, fountain pen, or soft pencil — visible stroke entry and exit, slight irregularity, real handwriting rather than a computer script font. Character height is roughly 10-18% of the canvas height, so the title reads instantly at thumbnail size and clearly outweighs any caption. It stays a handwritten mark on paper, not a printed display headline: no heavy black poster type, no outlined or filled logo lettering."
+          },
+          {
+            "line": 117,
+            "text": "- Chinese title requested -> use T11 大字中文手写标题, keep the exact characters, and choose a layout that leaves one clear open field for the handwriting so the paper still dominates around it."
+          }
+        ],
+        "network_or_install": [
+          {
+            "line": 26,
+            "text": "- `W 纸与文字`: torn ticket stub, faded photograph fragment, envelope corner with a stamp, page corner folded down, receipt curl, index card, postage stamp, library due-date slip, a single line of someone else's handwriting, ink blot."
+          }
+        ]
+      }
+    },
+    {
+      "path": "quiet-paper-specimen/SKILL.md",
+      "bytes": 7585,
+      "sha256": "cd0aa3925bac376dd08749b1dba4e385425c5022ba232fe2323137fa2e73ba5d",
+      "git_blob_sha1": "a439ec171915b6e8418c87440cd93818aa4d1e07",
+      "pinned_blob_match": true,
+      "manual_full_read": true,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 3,
+            "text": "description: \"把主题、句子、物件、情绪或文章摘要编译成「安静纸面标本」封面提示词：大留白陈纸背景、单一可想象的主体（十大意象家族任选）、中文手写大标题、一个落在主体上的高饱和色点、复印/网点/铅笔/凸版/扫描纸质感。用户提到纸面标本、留白封面、陈纸封面、单物件封面、手写标题封面、极简纸感海报、安静编辑设计、quiet paper specimen，或要把随笔、情绪、记忆向主题做成安静留白封面时使用。先内部选模块，再输出一条确定性提示词，不展示模块菜单。不用于满版商业海报、信息密集封面或其他设计流派。\""
+          },
+          {
+            "line": 12,
+            "text": "核心原则：**风格锁死，方案放开；默认输出已决策的成品 prompt；用户要模板时，输出中文可改字段在前、英文固定风格在后的复制即用结构。**"
+          },
+          {
+            "line": 29,
+            "text": "3. **文字**：主标题默认**中文手写大字**（笔刷/钢笔/铅笔手写，字高约画面高 10-18%，缩略图可读），另可加一行存档式微文本或小副标题。用户指定中文时必须保留原中文，不默认改成英文；次要文字保持安静稀疏，但主标题必须清楚——糊进纸里的标题算缺陷。"
+          },
+          {
+            "line": 37,
+            "text": "4. **编译提示词**：按 `compile-contract.md` 输出。默认输出已决策的英文美术指导，不留下 `{}`、斜杠菜单、either/or 布局、未决选项。用户明确要求「复制即用模板 / reusable template / 文章提示词结构」时，输出中文输入字段在前、英文风格锚定在后的模板。"
+          },
+          {
+            "line": 44,
+            "text": "- **文章封面**：默认给中文手写大标题；可再加一行小副标题（存档微文本或短句贴边），副标必须明显小于主标题，不做信息密集封面。"
+          },
+          {
+            "line": 108,
+            "text": "- 主标题默认中文手写大字：用户原文、字高约画面高 10%-18%、笔触有真实手写不规则感；不用电脑手写体字库，不做粗黑印刷标题霸屏。"
+          },
+          {
+            "line": 110,
+            "text": "- 用户要求中文时必须使用用户指定原文；避免假中文、乱码字、随机标签。"
+          },
+          {
+            "line": 111,
+            "text": "- 副标题只能一行，明显小于主标题；中文建议 6-12 字，英文 2-6 词。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "README.md",
+      "bytes": 24645,
+      "sha256": "1bca2776372a996a81614893965a8cdf70ff3c7d3b5b3b88d18c92c00a59230c",
+      "git_blob_sha1": "27ff2adb00008bd18d1495ad403fdf4fad7da6d7",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 12,
+            "text": "中文排版的统一写法见 [`CHINESE-TYPOGRAPHY.md`](CHINESE-TYPOGRAPHY.md)——衬线/无衬线/手写这些类别按主题选，但拉丁专属属性（`monospace` / `uppercase` / `italic` / `grotesk`）对中文无效。"
+          },
+          {
+            "line": 44,
+            "text": "| 安静纸面标本 | [`quiet-paper-specimen`](quiet-paper-specimen/) | 随笔、情绪、记忆向主题，单物件加大留白加中文手写标题的安静封面 |"
+          },
+          {
+            "line": 50,
+            "text": "| 黑白编辑横幅 | [`mono-editorial-banner`](mono-editorial-banner/) | 观点长文、判断句和思想类内容的极简黑白超宽封面，中英文标题 |"
+          },
+          {
+            "line": 53,
+            "text": "| 立体品牌图标横幅 | [`brand-icon-banner`](brand-icon-banner/) | 平台观察、政策解读和产品判断的超宽封面，立体 App 图标配反白块中文标题 |"
+          },
+          {
+            "line": 175,
+            "text": "大留白陈纸背景、单一主体、中文手写大标题、一个落在主体上的高饱和色点，编译成「安静纸面标本」封面提示词。核心意象从十大家族的意象库里选，避免每张都退回叶子和旧照片。"
+          },
+          {
+            "line": 188,
+            "text": "用 quiet-paper-specimen，做一张 5:2 横版封面，标题用中文手写：凉了。"
+          },
+          {
+            "line": 240,
+            "text": "用 craft-diorama-still-life，给这篇文章做一张 5:2 封面，标题用中文。"
+          },
+          {
+            "line": 285,
+            "text": "白色虚空罩一层极浅的一点透视网格衬底——地面、顶面和两侧墙面都铺发丝浅灰线，收进画面正中的消失点，把纯白撑出纵深；里面放一个写实主体，主体自身带出纯黑作为画面唯一的黑色锚点，超大高反差衬线主标题压在上方，5:2 超宽横板。中英文标题对等，都走衬线——拉丁用 Didone，中文用高对比宋体（思源宋体 / Source Han Serif）。附一张主体词汇表，把「表面光鲜 vs 底下代价」「看不见的东西在承重」这类关系直接映射成具体装置。"
+          },
+          {
+            "line": 298,
+            "text": "用 mono-editorial-banner，中文标题，做一张 5:2 封面：记忆才是护城河。"
+          },
+          {
+            "line": 305,
+            "text": "标题严格继承用户输入语言：中文输入就全图中文，英文输入就全图英文；一张图不混用中英文。骨架固定、配色寄存器可换，五套寄存器加四张模块表（人物姿态 / 卡片结构 / 屏幕内容 / 主题映射），成组产出每张重抽不会撞脸。"
+          },
+          {
+            "line": 345,
+            "text": "近白影棚虚空里悬一枚厚圆角立体 App 图标，图标上是**真实品牌 logo**，左侧压三层中文文字——小标签、反白块大标题、灰副标题，全部落在与图标光心同一条水平轴上，5:2 超宽横板。适合平台观察、政策解读和产品判断这类要一眼认出「讲的是哪家」的内容。"
+          },
+          {
+            "line": 369,
+            "text": "纯色平涂底上贴一组粗网点双色套印的实物剪影，每件带白色刀切描边，角上配裁切线、套版十字线和色条，右下挂一个黑底白字的中文标签块。**为「一篇文章配一张封面加若干章节图」设计**——封面走 5:2，章节图走 16:9，共用同一套基座，成组产出不会撞脸。"
+          },
+          {
+            "line": 458,
+            "text": "├── CHINESE-TYPOGRAPHY.md   # 中文排版共享规范"
+          }
+        ],
+        "network_or_install": [
+          {
+            "line": 20,
+            "text": "https://github.com/FANzR-arch/Phil-design-skills"
+          },
+          {
+            "line": 27,
+            "text": "https://github.com/FANzR-arch/Phil-design-skills/tree/main/acid-depth-poster"
+          }
+        ]
+      }
+    },
+    {
+      "path": "swiss-typographic-poster/ARTICLE-COPY.md",
+      "bytes": 15405,
+      "sha256": "77032656a0ec8b2901082b6ca71dc15e405eaaf73b2ccb27404a3b003c0242ba",
+      "git_blob_sha1": "483d1182e0de4e5250abc2959eb7bebf257efffa",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 13,
+            "text": "3. **拉丁扛冲击，中文扛意义。** 瑞士排印的节奏长在拉丁字母上，纯中文大字容易变标语。大拉丁词当主视觉 + 一行小中文交代主题，都对齐同一套网格。"
+          },
+          {
+            "line": 18,
+            "text": "- 复制对应一套，把 `\"<LATIN>\"` 换成你的大拉丁词，把 `「<标题>」` 换成中文主题。"
+          },
+          {
+            "line": 19,
+            "text": "- 想要**纯拉丁炫技图**：删掉中文那行。"
+          },
+          {
+            "line": 20,
+            "text": "- 想要**传播封面**（读者要秒懂）：把中文调大、拉丁缩小当副标。"
+          },
+          {
+            "line": 21,
+            "text": "- 模型推荐 gpt-image-2 / ChatGPT Images。中文短标题能稳定渲染；超长中文建议留区域后期叠加。"
+          },
+          {
+            "line": 22,
+            "text": "- 提示词里允许 AI 自己加一层功能性小字（拉丁标签、字段编号、index/module 标记、细线），这是瑞士信息层级的正常质感，不是噪声——但**主标题必须准确**，次级小字优先用拉丁/抽象字段，少用小中文。"
+          },
+          {
+            "line": 31,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 48,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 65,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 82,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 99,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 116,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          }
+        ]
+      }
+    },
+    {
+      "path": "swiss-typographic-poster/references/compile-contract.md",
+      "bytes": 6100,
+      "sha256": "6cc97819f6cbdc3982b4fab1c4c1028fd60c60c28b0c4818ea979221592f1072",
+      "git_blob_sha1": "6f56b1b89cc505ec73f5f9f118b6aa3877b3cacb",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 8,
+            "text": "2. **正文零中文**：提示词正文只能出现英文美术指导；唯一例外是「要渲染进画面的标题文字」。任何中文注释（如「需要照片时改为…」）一律不能留——模型会把它画进海报。"
+          },
+          {
+            "line": 11,
+            "text": "5. **主标题精确，次级 micro-text 受控放开**：主标题必须精确渲染（如 `GRID`、`信息的秩序`，重点标题不能错）。允许 AI 增加瑞士式信息层级的次级文字——短拉丁标签、字段编号、index/module 标记、坐标式标签、极细 caption——但必须 tiny、锁网格、有功能感。新增小字优先用**拉丁/抽象字段**（F1 / 01 / INDEX / MODULE / FIELD），小中文易错少用。禁随机日期、URL、假品牌名、长段落、二维码、装饰图标。"
+          },
+          {
+            "line": 19,
+            "text": "- **单一中性 grotesk** 字族，中等字重（禁衬线 / 手写 / 重装饰中文美术黑体 / 粗海报体）；"
+          },
+          {
+            "line": 36,
+            "text": "> 中文标题：中等字重中性黑体，不用粗海报体；最多一个大中文主标 + 一行小字。"
+          },
+          {
+            "line": 55,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 61,
+            "text": "TYPOGRAPHY — one neutral grotesk family for Latin and 思源黑体 / Source Han Sans for Chinese, medium weight (Latin may go bold; Chinese stays medium, never bold poster type), tight optical spacing, two or three sizes; hierarchy by scale and position, not decoration."
+          },
+          {
+            "line": 77,
+            "text": "- **TA 纯拉丁**：headline = 一个大拉丁词 + 可选一行小拉丁副标；不出现中文。"
+          },
+          {
+            "line": 78,
+            "text": "- **TB 中文主标 + 拉丁小字**：大中文标题承担意义，小拉丁副标承担纹理。用于传播封面。"
+          },
+          {
+            "line": 79,
+            "text": "- **TC 拉丁主标 + 中文小标**：大拉丁词当视觉冲击，一行小中文交代主题。用于展示图。"
+          },
+          {
+            "line": 81,
+            "text": "三种模式都遵守铁律 2/5：中文只作为「要渲染的标题」出现，且在 TEXT 行声明。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "swiss-typographic-poster/references/module-library.md",
+      "bytes": 5856,
+      "sha256": "1a7d05a4c5a796c565a024f6465a5ce904978f532e781c4cbfabefae148b0c3a",
+      "git_blob_sha1": "ac80460b563065b1a6d2f0ec87b0f1ac15962812",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 65,
+            "text": "`TA 纯拉丁` / `TB 中文主标+拉丁小字` / `TC 拉丁主标+中文小标`（落法见编译契约）。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "swiss-typographic-poster/references/presets.md",
+      "bytes": 23316,
+      "sha256": "df404075085ec1c9253f1ca43321d2da81ebd28ee6192b9142902ba5ae26cee3",
+      "git_blob_sha1": "8ed1edba755c738023c1003727940268ebf59818",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 3,
+            "text": "每套都符合编译契约：单变量、零选项、否定只在 AVOID。使用时只替换 `\"<LATIN>\"`（大拉丁词）和 `「<标题>」`（中文小标）两处。要纯拉丁就删掉中文那行；要传播封面就把中文调大、拉丁缩小。"
+          },
+          {
+            "line": 14,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 31,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 48,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 65,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 82,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 99,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 116,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 133,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 150,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          },
+          {
+            "line": 167,
+            "text": "LOCKED — everything aligns to one underlying modular grid; one grotesk sans-serif family for all Latin, and a neutral Chinese sans (思源黑体 / Source Han Sans, Medium) for all Chinese; flat color with hard edges; no gradient, 3D, shadow, texture or ornament; objective, rational, asymmetric."
+          }
+        ]
+      }
+    },
+    {
+      "path": "swiss-typographic-poster/SKILL.md",
+      "bytes": 4540,
+      "sha256": "9b21c1f7f08bd533640df813a612e69f3c235699f328cc412c42e4e5c8a43154",
+      "git_blob_sha1": "6c70b586c7168f989e0319af605921b7a4074513",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 25,
+            "text": "1. **标题**（必需）——中文主题词或一句短标题。缺失时只问这一个问题。"
+          },
+          {
+            "line": 34,
+            "text": "3. **编译**：按 `compile-contract.md` 的字段顺序与 5 条铁律，组装成一条扁平提示词——解析掉所有选项、零中文注释、否定只进 AVOID、只声明一次要渲染的文字。"
+          },
+          {
+            "line": 41,
+            "text": "- **用途**：展示图/作品集 → 文字模式 TC（拉丁主标+中文小标）或 TA（纯拉丁）；传播封面 → TB（中文主标+拉丁小字，中文必须可读）。"
+          },
+          {
+            "line": 58,
+            "text": "- 输出里**零斜杠选项、零大括号、零中文注释**（标题文字除外）。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "travel-collage-postcard/ARTICLE-COPY.md",
+      "bytes": 8912,
+      "sha256": "931aa05da78a19d69b1c8cdc8489daaa2753d2440c54de9c3e9ebecaecc8fcc8",
+      "git_blob_sha1": "a2fbac4c6a2812274dc0d6fa040a697374bab39d",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 86,
+            "text": "- 中文城市默认不出现拼音、英文或拉丁字母，坐标写作“北纬、南纬、东经、西经”；"
+          },
+          {
+            "line": 166,
+            "text": "1. 可见文字语言和准确呈现要求；"
+          }
+        ]
+      }
+    },
+    {
+      "path": "travel-collage-postcard/evals/evals.json",
+      "bytes": 1845,
+      "sha256": "aacd1f1d892f2dc562eeae55dad2a628db157788c89a906e6167e3fcad546696",
+      "git_blob_sha1": "9551ffa0d97a81695da8b7c637f72d10279f40dc",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 7,
+            "text": "      \"expected_output\": \"在城市明信片视觉创作上下文中，直接输出一段中文可见文字的3:4现代写实旅行拼贴提示词，并补全4个具体地标、当前日期和城市中心坐标。\","
+          }
+        ]
+      }
+    },
+    {
+      "path": "travel-collage-postcard/references/examples.md",
+      "bytes": 4924,
+      "sha256": "7bee3ccf021db71cb45f5d3edd0adb3cf25931f4679a87515980517ec4d4bfc5",
+      "git_blob_sha1": "306e777012c276c8b267abb6c581212d4c94c186",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 7,
+            "text": "成图中的全部可见文字只使用中文汉字、阿拉伯数字和必要标点，不出现拼音、英文、拉丁字母或未经指定的额外文字，并准确呈现下列引号内文本。一张现代旅行拼贴明信片，竖版3:4，干净米白背景，清爽轻纸纹，白色现代边框，以米白、灰绿、芥末黄、砖红为主色，不做旧、不发黄、无厚重颗粒和半调网点。左上角手写感城市名“北京”，下方细体标语“红墙映日，古都新行”；右上角砖红圆点后列出“故宫、八达岭长城、天坛、颐和园”；右侧竖排原创短句“风过城墙，时光仍在缓缓向前”。中部以故宫角楼、八达岭长城、天坛祈年殿、颐和园十七孔桥的写实彩色去背景图像做自由拼贴，不规则边缘、大小不一、轻微旋转、自由叠压、错落灵动，形成空间层次；不要线条插画、卡通、扁平图标、矩形照片墙、整齐网格或单张大图。底部加入线条干净、只含少量中文标注的北京抽象地图；右下角放故宫角楼图案的城市主题邮票，不编造邮政机构名称或面值，并叠加圆形邮戳，邮戳清晰写“2026.06.18”；左下角写“北纬39.90度，东经116.41度”。背景以少量芥末黄、灰绿、砖红几何色块轻盈点缀，整体现代、清爽、有旅行剪贴感，禁止乱码、假文字和额外装饰词。"
+          }
+        ]
+      }
+    },
+    {
+      "path": "travel-collage-postcard/SKILL.md",
+      "bytes": 9268,
+      "sha256": "f8b6f0bc8fe4f1355c54f150bf55b3be5fe4847f148f0df71ab63b3e6f546ea3",
+      "git_blob_sha1": "5bf6dbc6bc0734993d407a77b41fbb693a622082",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {
+        "chinese": [
+          {
+            "line": 80,
+            "text": "- 中文城市默认不出现拼音、英文和拉丁字母，方向写作“北纬、南纬、东经、西经”；"
+          },
+          {
+            "line": 165,
+            "text": "1. 可见文字语言和准确呈现要求；"
+          }
+        ]
+      }
+    },
+    {
+      "path": "visual-identity-expander/agents/openai.yaml",
+      "bytes": 264,
+      "sha256": "eec71b2805d3d1938332edbe9c289ad09afe8cf08d2415e9e927768b4e32072a",
+      "git_blob_sha1": "7bc488105d5595898a800dfc7a1fc74ec0ed60cf",
+      "pinned_blob_match": true,
+      "manual_full_read": true,
+      "scan_hits": {}
+    },
+    {
+      "path": "visual-identity-expander/ARTICLE-COPY.md",
+      "bytes": 3438,
+      "sha256": "c2c7b7b2250490998ccfcb095cbd9ff96e60b6e21691d4bdd501fe44700e7d47",
+      "git_blob_sha1": "7c1c369bc381a37cb3ea1c27f501a9ebf7b49d05",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "visual-identity-expander/references/deliverables.md",
+      "bytes": 3758,
+      "sha256": "201d45f83f5531b904d11ae0e63b1c28d5b6f654956285d3e585561527498670",
+      "git_blob_sha1": "b90bfb4774cd2c5df4ef8e02ce0bd2ab9f95d7ab",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "visual-identity-expander/references/examples.md",
+      "bytes": 5429,
+      "sha256": "0ea27b3c246620f1ede830ba78552217179e7c2be6e1ff50c47a2a274ce483ef",
+      "git_blob_sha1": "128fefb76eadd12d3a5ab43ecfc67e79ffe23d20",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "visual-identity-expander/references/prompt-contract.md",
+      "bytes": 4959,
+      "sha256": "88f6d511ad3b102a74c1cf15e3cfd4fadeb0d98fe3486611b9f03b32a66f4754",
+      "git_blob_sha1": "a347a792ea5ac9f6c6f21e37a4d1fff9c35101a6",
+      "pinned_blob_match": true,
+      "manual_full_read": true,
+      "scan_hits": {
+        "external_dependency": [
+          {
+            "line": 31,
+            "text": "对齐 `gpt-image-prompt-spec`。定序，可省略不可乱序。分段带标签写，正文英文，画面内文字按用户给的语言。"
+          },
+          {
+            "line": 63,
+            "text": "继承自 `gpt-image-prompt-spec`，逐条适用："
+          }
+        ]
+      }
+    },
+    {
+      "path": "visual-identity-expander/references/visual-dna.md",
+      "bytes": 3615,
+      "sha256": "51961349ab6d07457d4a9b296a3f1c0a7cbdc22769aa99a70d3efdc85c72840c",
+      "git_blob_sha1": "66f034136fa5354f67d9a9f63ac93b198d39c62f",
+      "pinned_blob_match": true,
+      "manual_full_read": false,
+      "scan_hits": {}
+    },
+    {
+      "path": "visual-identity-expander/SKILL.md",
+      "bytes": 6818,
+      "sha256": "a602b350d0778889176a82f80edae2bc1895788b349f223ab6e745122afcbdd9",
+      "git_blob_sha1": "3ba33601811a53946fe63f636e7b24ad01fda4f7",
+      "pinned_blob_match": true,
+      "manual_full_read": true,
+      "scan_hits": {
+        "external_dependency": [
+          {
+            "line": 30,
+            "text": "底层写法规则继承 `gpt-image-prompt-spec` 的七槽与五条硬规则，本 skill 不重复定义，只做身份延展这一层的补充。"
+          }
+        ]
+      }
+    }
+  ]
+}

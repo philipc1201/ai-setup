@@ -1,0 +1,917 @@
+{
+  "id": "web-design",
+  "repo": "https://github.com/xiaopu-ai/web-design",
+  "commit": "22a4f482cc4caa2394391c0c31ff0aefd1908774",
+  "review_by": "same-platform read-only agent; detailed full-text scope in audit",
+  "audit": "# xiaopu-ai/web-design source audit\n\nResearch date: 2026-09-20. Agent: web_design_audit. Scope: public source inspection only; no installation, skill activation, upstream script execution, company-material transfer or product edits.\n\n## Identity and install boundary\n\n- Discovery: https://skillsllm.com/skill/xiaopu-ai-web-design\n- Canonical repository: https://github.com/xiaopu-ai/web-design\n- Pinned commit: `22a4f482cc4caa2394391c0c31ff0aefd1908774` (2026-06-24T16:39:17Z).\n- Source copy: `unpacked/xiaopu-ai-web-design-22a4f48/` beside this report. Complete public repository archive is preserved as `source.zip`; API evidence is in `head.json` and `tree.json`.\n- Install root: repository root. Reviewed install subset: `SKILL.md`, `README.md`, `LICENSE`, every file under `references/`, every file under `scripts/`.\n- Exact reviewed package: 74 files, 1,051,946 bytes. `package-manifest.json` lists every relative path, size, SHA-256 and Git blob SHA-1. All 74 local Git blob hashes match the pinned GitHub recursive tree.\n- Exclude `.gitignore` and `docs/**` from skill installation. `.gitignore` was read and is ordinary editor/build ignores. `docs/` is an upstream marketing showcase (four HTML/CSS/JS/DESIGN files and 44 WebP images), not referenced runtime skill dependencies. It was inventoried but not fully source/visually reviewed. Do not describe the whole repository as completely reviewed or install its unreviewed showcase by accident.\n- README still contains the former `KAOPU-XiaoPu` owner spelling; the canonical downloaded repository identity is `xiaopu-ai`.\n\n## Complete reviewed content\n\nFull-text inspection completed for SKILL.md, README.md, LICENSE, all three Python scripts, all nine general reference Markdown files, the design-system INDEX, and all 58 brand reference Markdown files. Long references were read in small batches, with truncated outputs reread. No upstream source bytes were changed.\n\nThe nine general references are design-md-template, icon-library, interaction-patterns, motion-library, quality-checklist, scene-defaults, scroll-story-patterns, style-seeds, and text-decoration-rules. Brand references are pure Markdown guidance: palette/type/spacing/component tokens, narrative, inferred responsive behavior, example prompts. The source contains ten style seeds and 58 brand references inside ONE installable skill; these are not 68 independent skills.\n\n## Chinese and bilingual evidence\n\nStrong, explicit support at core-skill level, not just Chinese README prose:\n\n- SKILL.md lines 339–361: input-language following; on-demand i18n; Chinese font families Noto Sans SC / Noto Serif SC / LXGW WenKai; Chinese line-height at least 1.7; tracking 0.02em; body at least 15px and long reading at least 16px; mixed Chinese/English family ordering.\n- `references/style-seeds.md` lines 105–125: Chinese Elegant seed, with Noto Serif SC heading, Noto Sans SC body and LXGW WenKai accent. Paper #FAF8F5, ink #2C2C2C, ochre #C45C3C, blue-gray #2C5F6E, body line-height 1.8, narrow reading column.\n- MongoDB and Sanity brand references also list SC/Chinese system fallbacks. Some other references only list Japanese/CJK fallback claims; these are not specific Traditional Chinese guarantees.\n\nNo explicit zh-HK typography, TC/HK glyph selection, traditional-character coverage tests or rendered bilingual acceptance evidence is included. For GED, adapt the explicit SC rules to a checked TC/HK family and use independent English/Traditional Chinese layouts; do not blindly apply Latin negative tracking/0.85–1.0 line-heights from brand references to Chinese.\n\n## Scripts and external effects\n\n1. `scripts/crawl_website.py`: Playwright Chromium opens a supplied URL, scrolls/screenshots, evaluates DOM/computed styles, and writes screenshots plus token/structure/style outputs to a selected local output directory. Existing filenames can be overwritten. No URL allowlist; arbitrary browser target and webpage network behavior. No credential harvesting, private directory enumeration or telemetry found in inspected code.\n2. `scripts/extract_design_tokens.py`: reads URL/local file/stdin, fetches linked CSS unless disabled, parses to JSON. Uses urllib and a list-argument subprocess curl fallback (not shell interpolation). Local linked styles can resolve outside the original file directory; remote HTML controls secondary CSS fetches. No target allowlist or robust response-size cap. No remote evaluation or credential access found.\n3. `scripts/fetch_unsplash_images.py`: despite its name, generates URLs from curated image IDs and Chinese/English keywords; it does not make a network request. Requires placeholder-use and acknowledgement arguments. Generated URLs are remote image loads if placed in a site; suitability/rights are not verified by this script.\n\nNo scripts were run, dependencies installed, reference sites crawled, API keys used or browser acceptance tests performed by this audit. Script review is not runtime verification.\n\n## License and content risks\n\n- MIT license, copyright 2026 KAOPU-XiaoPu; preserve license and attribution.\n- Credits cite DavidHDev vue-bits/react-bits and VoltAgent awesome-design-md as MIT sources. These linked codebases are not vendored in the reviewed package and were not recursively audited. Reusing their code requires its own exact-source/license review.\n- Brand references name proprietary fonts and logos. The repository MIT license covers its source text; it does not establish rights to third-party font files, logos, photos or endorsements. No fonts are bundled.\n- SkillsLLM automated-scan/Verified label is not a manual security certification or bilingual quality validation.\n\n## Application limits relevant to GED\n\n- Core skill includes strong mandates for multiple wow moments, six categories of L2 animation and cinematic L3/WebGL patterns. Existing user-approved project constraints govern whether any such effect is appropriate; preserve upstream SKILL.md but keep project applicability notes outside it. Static-first, real event photography, factual copy, reduced motion and accessible navigation remain GED requirements.\n- Google Fonts, jsDelivr motion libraries, Unsplash URLs and external component-source links appear as optional suggested assets/dependencies. Using them introduces network requests and/or dependencies; this inspection did not activate them.\n- `interaction-patterns.md` text-reveal example reconstructs text with unescaped `innerHTML`. Do not copy it for untrusted text; use DOM/textContent construction. Its Chinese detection range and `split('')` are incomplete for CJK/grapheme handling.\n- Some reveal examples hide content with opacity before JavaScript, and animation samples omit the complete visibility/reduced-motion controls demanded elsewhere. Some pointer examples are not rAF-throttled. Treat examples as recipes requiring implementation review.\n- Brand docs repeatedly present inferred breakpoints/hover behavior as inspiration. Accessibility claims are not reliable without testing: e.g. Tesla says a 40px-high button is above a 44px requirement. Several samples use very small text, weak contrast or proprietary Latin typography. Do not inherit those claims as GED validation.\n- Brand example trust bars, testimonials and performance metrics are sample content, never evidence for GED. Do not create endorsements or measured outcomes from them.\n\n## Distinct demo recipe\n\nAn independently identifiable xiaopu web-design demo can use its Chinese Elegant seed as a programme-led editorial presentation: warm paper #FAF8F5, ochre #C45C3C solid primary CTA, blue-gray #2C5F6E metadata, large TC serif headlines, generous 1.8 Chinese body leading, near-square corners, very light rules and shadows. Use a restrained asymmetrical title/real-event-photo composition, numbered programme/service sections and a wide Housing I&T Summit case strip with a plain underlined case link. The enquiry button has no automatic arrow; a gallery advance control may use one because it conveys direction. Use separate locale copy and natural Chinese wrapping, not a translated Latin layout. Keep imagery genuine and already authorized. This is a proposed source-derived recipe, not an implemented or validated demo.\n\n## Verdict and actual skill use\n\nEligible for catalog inclusion as one explicitly Chinese-capable website design skill, with 10 seeds/58 brand references disclosed. The 74-file reviewed subset is ready for the lead's installation decision; preserve source and keep scripts dormant unless needed. No observed malicious instruction in the reviewed subset, but this is a bounded source audit, not a security guarantee.\n\nActual use: discovery and full source inspection only. No external style skill was activated/applied to product output; no upstream tools/scripts executed. Verification performed: exact package inventory plus all 74 local blob hashes matched the pinned remote tree. Unverified: installation/native discovery, script runtime, fonts/glyph coverage, generated-site behavior and visual/bilingual/accessibility acceptance.\n",
+  "manifest": {
+    "source": "https://github.com/xiaopu-ai/web-design",
+    "commit": "22a4f482cc4caa2394391c0c31ff0aefd1908774",
+    "install_root": ".",
+    "includes": [
+      "SKILL.md",
+      "README.md",
+      "LICENSE",
+      "references/**",
+      "scripts/**"
+    ],
+    "excludes": [
+      ".gitignore",
+      "docs/**"
+    ],
+    "file_count": 74,
+    "total_bytes": 1051946.0,
+    "files": [
+      {
+        "path": "LICENSE",
+        "bytes": 1069,
+        "sha256": "accaa8b92e66bed9a85ac82db706d8d143a5f7540e34fed92f5eba88f147ae21",
+        "git_blob": "a8d020a98cd9e5959b7efda0e65dac2c4f37f976",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "README.md",
+        "bytes": 3776,
+        "sha256": "4fcc9abd2e65e9cd3254dca760ba6cff73c3d5bf3a7be5541f695ef1f035e0d4",
+        "git_blob": "b7deb037b0eb872420c090c61d5ecd39acd63d67",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-md-template.md",
+        "bytes": 5380,
+        "sha256": "3c5f89537619e30cd21c6701b8a6d5c55e77550e0ed2b4c74d35c30a2be0df48",
+        "git_blob": "34b9a2c6fc02d4e80822dab84116a816e9ef52a8",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/airbnb.md",
+        "bytes": 14051,
+        "sha256": "06ab677dbc15696e3e5eb72e88c679ab00c1f764198ea9ba2a14b5bb923269e3",
+        "git_blob": "fdce24a31b4655b13eb29dd471ce77c4a0c294ee",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/airtable.md",
+        "bytes": 3559,
+        "sha256": "e1f7733a48ebd03ae80090b5cd68536c5bbb08b2a413cd86540ae42ae96fc433",
+        "git_blob": "a6ebb8ab9952dc7a660031c245deec3310283bc1",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/apple.md",
+        "bytes": 20418,
+        "sha256": "685f82343656c65617e68dff6c2cc28f50f3586adea1c89c1b86b8d0db2cb682",
+        "git_blob": "8d9449867d2d65e893e70053f33bbd9354b07c22",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/bmw.md",
+        "bytes": 9812,
+        "sha256": "4ca29b57e955beba5d3fe003957ea00a9a833abc3ca912665f0b8293cc7b1a83",
+        "git_blob": "dfaf526455e1372c66149feb759ba40f807ba965",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/cal.md",
+        "bytes": 17801,
+        "sha256": "483fa8b01cd1c1fcb7cf230f0cbe9251816b9508a49ea5f572b0fc170f31ee36",
+        "git_blob": "d8f9743d73be02313217233b73936c1de2d23a28",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/claude.md",
+        "bytes": 20296,
+        "sha256": "8cade52537515a45ed9152a3fb1da2ea882726e134ab23b33b19b1646db38af7",
+        "git_blob": "346aac56e8ffc72b51544639c25b38e381c20cf2",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/clay.md",
+        "bytes": 17332,
+        "sha256": "c42b9e13859a9b78d2560e140b6a87b41bbc619e047856a900bb9ab7a4f633d3",
+        "git_blob": "d7de7a1424d0e314dacfdf95ffffe82a8a52d060",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/clickhouse.md",
+        "bytes": 15394,
+        "sha256": "b121b041d88dc1686d51af995448df25c6013bde336505344dde6baa1100a5ce",
+        "git_blob": "1a9fbff023a579c456d74ec86e168f5dc9e91508",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/cohere.md",
+        "bytes": 14757,
+        "sha256": "ba4ff31c47cc0430172c2e884fb5e1d16a1bdbb9eecd2f66adbeea27bce3cc2f",
+        "git_blob": "788af66aa516f8b2f5e290e4f965d6fed16f99e2",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/coinbase.md",
+        "bytes": 5008,
+        "sha256": "951ed4230e169272e310f4490ddda6960648a54b23a17cafafe5ff21d136b03d",
+        "git_blob": "d6c92b38f5023036579c0af292359d22bbf5aa48",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/composio.md",
+        "bytes": 20914,
+        "sha256": "1b28d2573f8e63f79ad4b3a4bd6b3c8ed2ccae3a75d39bbdb6e2161add9ae8ef",
+        "git_blob": "6d2a48a861938b51b6411ebe5e439cc38259fe58",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/cursor.md",
+        "bytes": 19081,
+        "sha256": "7e9ca29b7efb13366331f1bd49f4dd24b5c0443343d975fd6fad4070cdc4a74a",
+        "git_blob": "c89dd036f18b5474d5c725ae5a3dad31d187e8ff",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/elevenlabs.md",
+        "bytes": 15192,
+        "sha256": "ac1ef3d01ad19bf6aa35c0f856099ca8b50dd88cf7e83b18caff9683331e978a",
+        "git_blob": "94505887f8b1a08862a8fe2e4bb13d58a3a9c7a8",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/expo.md",
+        "bytes": 18680,
+        "sha256": "aebb4c4878a83a78499072a0f6849553ab211abe3d4d521855dcafbeb56f09fb",
+        "git_blob": "9883361b4a710c3a7d5006ef2beb8dad7283e9e0",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/ferrari.md",
+        "bytes": 25490,
+        "sha256": "bb47b52cd5a971f40d9f99caa13e8b8383511c46ec1334ea7ed8e9fdff23460c",
+        "git_blob": "7e9e0649be12e854690fdfbeac602bfbe0dabec1",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/figma.md",
+        "bytes": 11617,
+        "sha256": "11eff29a84d0eaf509436286e4d1d997e3ee94fc81a5a89fd64c6262f8419d36",
+        "git_blob": "9a022e2eba8abe196a5fd67a2d0c34707f76c188",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/framer.md",
+        "bytes": 17570,
+        "sha256": "792918848683a1c9f18bce058a63300dbc57033dc52b582640fa45360bfe5f32",
+        "git_blob": "9e133638282f8c4f7c34e4818e2e810e1c1533f6",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/hashicorp.md",
+        "bytes": 15639,
+        "sha256": "89855806734a147bdd1962e3122a408a3119308d152cc1bb0577917fadf65397",
+        "git_blob": "785f4fdf7b377243e6b33ec46b7465a2e64b013c",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/ibm.md",
+        "bytes": 19555,
+        "sha256": "00a29200f8278bc04ed3e25205f375a6268c94068fc0c0687f048712934ef446",
+        "git_blob": "5befe45d16b5d54b8106738cf2958cb2d9919016",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/INDEX.md",
+        "bytes": 2367,
+        "sha256": "809eef20e5ad66b7f54f14d1e8a160ed0be34347e77a71e5396b9956eb472249",
+        "git_blob": "98c3d344e750db5b5bb134bd6e61be8a1e7cae25",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/intercom.md",
+        "bytes": 6421,
+        "sha256": "1e7e446f530416b6093966303da4dfacf5969b1e6beaff2364fd57cfa83ad4e7",
+        "git_blob": "f5d548c4f795b9d40c89f502eb713d76b8ec5a66",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/kraken.md",
+        "bytes": 4353,
+        "sha256": "bf760e4034c161bea4558c148b15b3152506954c890e9ab5bb6746c83a8f3fb0",
+        "git_blob": "a9c69e13da605d9fc8bccd42a752c29f05a153ba",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/lamborghini.md",
+        "bytes": 21122,
+        "sha256": "ab5c0eeda471fc1fb12ae09b5503d3e9860c0f1b142791d7af507230031a033c",
+        "git_blob": "16f16ac73f648eada176f5baae94d0c1d57867be",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/linear.app.md",
+        "bytes": 22449,
+        "sha256": "64f634df9baf4cf9e8b9f95b9d0892c3d9d85af900b6b5d77905c5ad7205c906",
+        "git_blob": "3a70171a21702c9a0fc8737510d7217de0e48b4e",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/lovable.md",
+        "bytes": 17387,
+        "sha256": "c773b90d95fc610489059ec837e844797f68aba785e8743de789e0ce70f81c60",
+        "git_blob": "7a41ce825a47f4939cd9ca8800bc77d18f8f1a72",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/minimax.md",
+        "bytes": 14285,
+        "sha256": "f813d03b579cb7206932c591a43026f0ab112e1a35fda1e1925df2c754dffe61",
+        "git_blob": "f9ad88e774adad039282f98ce84eb1273dda2716",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/mintlify.md",
+        "bytes": 17429,
+        "sha256": "438219f01fa714d1a72664d527eae7185480762ffd75e9a609332f45b16d890f",
+        "git_blob": "0eb4b1041425f29036cda7ed0f8f4d5a62bcb0f2",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/miro.md",
+        "bytes": 4797,
+        "sha256": "84a4b699ca8957f1015f235be86eac774e21365c7c2a00362f9723c82d1970cb",
+        "git_blob": "6e2571d44ed0dc123a50afcee32bd58e78e21797",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/mistral.ai.md",
+        "bytes": 15635,
+        "sha256": "cc96c576eee1af9d76a668dc0146019550cf1b836a702e2cde079cc9907f153a",
+        "git_blob": "76b9b2c7762e0df5ea2a0619c43af1cc75a51153",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/mongodb.md",
+        "bytes": 15015,
+        "sha256": "003cd5fdbbc97090961020758afdf0c88e3f194984d9ab3fff04339584f8b6ae",
+        "git_blob": "7c481fa118a8dbd686c2abf08eca7378a2a05b79",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/notion.md",
+        "bytes": 18349,
+        "sha256": "9ac7c7d32a49377e8e83e2b18a1e43e8f6511132b9ed7c1b65045ce98d713c1e",
+        "git_blob": "5e6b718b1fdecd5da5cdedb1ad9b4f55e67dbd6e",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/nvidia.md",
+        "bytes": 17093,
+        "sha256": "496cfd3fe7763865746afa1155be51bbe3ba215bb3af6e9c3de81717c538a20b",
+        "git_blob": "3a467c2358a6ba86a67958a6485e3626d55a0d39",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/ollama.md",
+        "bytes": 15521,
+        "sha256": "146aefde2fd345b4a45fca2fd40ee5ac2ad29397a688c2baacb5a441e3fe04c6",
+        "git_blob": "d1efd4f780baf7d3ecf360fbf74d570b5f6bcc1c",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/opencode.ai.md",
+        "bytes": 15529,
+        "sha256": "2452e5d3b614dd127c501688ce9e77c72b503d768065f5fb65ef78180215c53f",
+        "git_blob": "3340971f49597493b80f259de22dde29fdd47ccb",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/pinterest.md",
+        "bytes": 11921,
+        "sha256": "a39638f47fb86f576187bb0f7607d370ede152b69eff22d72b96c737d8f0fb9e",
+        "git_blob": "047e48550a44ef7fde44403f99fe098d1ce60456",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/posthog.md",
+        "bytes": 18561,
+        "sha256": "2e5ea885325641451420bce97b1024b08bda7322f0d8b7b2334ebfa406bdc0b4",
+        "git_blob": "e785bccec9ac7f5fb079e9d7ca8c258894b34fd9",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/raycast.md",
+        "bytes": 18487,
+        "sha256": "b7620b8d308931760846942bdd7200f8d564ff514ebb602c8d9a0303abcb6c3e",
+        "git_blob": "e179b0fefde9299e4eb3f8f6ce1f4b8b578cb9eb",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/renault.md",
+        "bytes": 24297,
+        "sha256": "3b97a821240bed4122a2c1755cfb6afa5c2ca14dbc48de80758678e6925ca283",
+        "git_blob": "b21b47ac4c5366ddf94e4cf701c8731bc4de6af0",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/replicate.md",
+        "bytes": 14161,
+        "sha256": "aafc376349c52bee75625580007175bb8b785eb7212fd77e0618f6b2934042e4",
+        "git_blob": "5693dfaf3db61de9641fa4bc53e088396c0559ed",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/resend.md",
+        "bytes": 18431,
+        "sha256": "196e1f456f4af0e5c0063ebba3dc7637006e899f8feb996d92978767a4dfb658",
+        "git_blob": "c5cca8a0d49fead5252a8d87cffecc528da450b6",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/revolut.md",
+        "bytes": 8622,
+        "sha256": "6e1d12ac94cda28dfed8e29e44b96982056eca9ded382fdcf85e971344146e9a",
+        "git_blob": "fd40b4682ee2a32f29682209a33111fd0954c5d5",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/runwayml.md",
+        "bytes": 14356,
+        "sha256": "e359d97cd694d44f6dcf89500b65afd5190baa492609cba67a18f33761f8aed1",
+        "git_blob": "0e4f8e209d6a39e2dd30069aa3ca6251df57bcaa",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/sanity.md",
+        "bytes": 21234,
+        "sha256": "45eaed231faf949a0b8f17baba94bcda7a6f10b72307e6710d4b5bd8fd81ef22",
+        "git_blob": "2682df062b8c1186e9629115e5e1e6bd1a929f48",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/sentry.md",
+        "bytes": 14753,
+        "sha256": "5e10d6a5a5606443b9f937e8911a3ae5e20300cca4112d9bee2ba82e57e53274",
+        "git_blob": "b64456b53044e5ffe42693e65ff7eb377461f3e1",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/spacex.md",
+        "bytes": 11323,
+        "sha256": "1a76cac6f92e5c5fc9b870dea2458596654399bd73b52712bf30b1fdf1d14ad1",
+        "git_blob": "02a13d74422650c6615ff794cc2c5e5c587cf7d2",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/spotify.md",
+        "bytes": 12958,
+        "sha256": "867ab58c2cbcbfdaff20b2aed4d0a45470709a89678db8708a343799a2678fe6",
+        "git_blob": "360c1b67229d40b6c9f5dc8c954212d695e57459",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/stripe.md",
+        "bytes": 20450,
+        "sha256": "8a8c73d51dd125ec3712ad2b0950904826e65fe164d1d3e7be8de6647c0e5825",
+        "git_blob": "ba4f1bf16b49da05bd271081acb891fb2683f8dc",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/supabase.md",
+        "bytes": 14803,
+        "sha256": "01bfdc6db369f3890b62efb6baee0ba20d6910901052b392a41632d67303367c",
+        "git_blob": "176d8fb9f2134debb3a1196bc241701135265522",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/superhuman.md",
+        "bytes": 18928,
+        "sha256": "050a4e3da3607328b93f9d81652f52a6b627304070228cc91eb37536577a8a8e",
+        "git_blob": "c28286dc32d5df17a7e2413bb06726f4e6e54b83",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/tesla.md",
+        "bytes": 22215,
+        "sha256": "5f9b93f798f606700bfb6073f0ef90787ad51fac1760a11c9d0e789c55641a12",
+        "git_blob": "34cc820469e463404840bdb548a7fbc0526bd71f",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/together.ai.md",
+        "bytes": 14287,
+        "sha256": "b7cee5e1ba931abcbe0d31b1ed738215ba77a388644c8e6aa271e53ea879086d",
+        "git_blob": "f406b80fbf3aff6c2986b2771d135a090cb4febc",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/uber.md",
+        "bytes": 18657,
+        "sha256": "f20b9f796b438c5f0cd58744b847dd96ffd59c51c199de47df9bf22b10b0b199",
+        "git_blob": "9d126c5becd59a8ccb8375e66146e8548428361e",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/vercel.md",
+        "bytes": 19457,
+        "sha256": "d3e20ee2a6bbb9d49d3251bd8e05e72837acfa2a7e8c7ea1989ef57b6b73f08a",
+        "git_blob": "b942a5f22ea2005accd39d29bf8fb96a253399c3",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/voltagent.md",
+        "bytes": 26323,
+        "sha256": "43013270684dd9621995062f968c36c8fdd77df51513f168762483b22b1254e9",
+        "git_blob": "2c77c5b09ae2457f4cad295b59601c1425181f38",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/warp.md",
+        "bytes": 16671,
+        "sha256": "4103a809076eca82ac7a0b3c73569d9371608250a2e51cbf1ac2a8d9f7216595",
+        "git_blob": "0f5a44c1bf6a84fe6627088fd08dd0415ffb9dfb",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/webflow.md",
+        "bytes": 4122,
+        "sha256": "c656da6c667cff865d34a1f0a28a683c348e8ec4e62729b7b0ef7ab60641465b",
+        "git_blob": "40cbc993f137590cc485891d49d26fe634742844",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/wise.md",
+        "bytes": 8467,
+        "sha256": "a855eed2d63b9218f02e0aa4ff4a1dcafd3fa26f77a74791089d94d97d626568",
+        "git_blob": "6be31d9225a859426ae19d277c647a233afd9c30",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/x.ai.md",
+        "bytes": 16285,
+        "sha256": "a23e2bed6cdb9fdc133df9708cbbcd94f97671850639b1f6c46174f3cb3af2e5",
+        "git_blob": "31e1f31e98fa4ee49140f4d2cd39f62a9219d405",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/design-systems/zapier.md",
+        "bytes": 18743,
+        "sha256": "fd57a70c4558610be86df56ba11499c6245b384c91ecac0f2858e90f39602a8c",
+        "git_blob": "12c15296597f868df30038217cf28e03a0704959",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/icon-library.md",
+        "bytes": 4102,
+        "sha256": "4de80146bb176772699cf68eb02010aac810caced7456b278ff8348ec67a639a",
+        "git_blob": "edff3dc7c3fef167058c075427de935d37a0fac3",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/interaction-patterns.md",
+        "bytes": 15600,
+        "sha256": "c66953bc589c419153ac06adf6df7c81f52773caa7ef1b0bb914a758343356a3",
+        "git_blob": "53744ddc7d97093329d0ade2568f5f0f103021ff",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/motion-library.md",
+        "bytes": 11966,
+        "sha256": "a1127988e20a68f669db666cf5de4792b73143faf3ac7d29f4e81f4a5a6895ee",
+        "git_blob": "fdb3f4f70abfba43d38ed6ae4cf20dc429f64427",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/quality-checklist.md",
+        "bytes": 2234,
+        "sha256": "b3fc67dc15a1262015d0716802e1f9268f6e6cd6fdc9143e86c63b93c9dc5daa",
+        "git_blob": "ac3ff554bf0374e7b3de796d8ba4ef26c2cedfa9",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/scene-defaults.md",
+        "bytes": 6486,
+        "sha256": "ac291c95fe008f2fa1ac9421acee737e8f8f060ab75b9de3c9df05a09d21da25",
+        "git_blob": "a005865cf8c22a1ae2d0ae5febc81d3128d44b10",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/scroll-story-patterns.md",
+        "bytes": 12551,
+        "sha256": "8f749a4ee1ff5147eb8ee820d9a77b977eb4c210d1e45ca2349c89de19d1494f",
+        "git_blob": "e9448b357bf2f967a322d78da6380a9e0c48e854",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/style-seeds.md",
+        "bytes": 5759,
+        "sha256": "477764afdc5774f66e5677f264d7c4fac1443a9fd5e230293b819a2fb169b1c9",
+        "git_blob": "b32330e61e025b212f7ad9bda485e083172fbd8a",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "references/text-decoration-rules.md",
+        "bytes": 1772,
+        "sha256": "ba9e37a69edd4e8ce6b26d96fee420382d2d094a3b46147c45e823cd394af31f",
+        "git_blob": "509e2d8d0350c7b96ebfc367136d787ae48e8985",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "scripts/crawl_website.py",
+        "bytes": 14279,
+        "sha256": "06e1cedf0dfc1f2905f17bacaf042ae039de0125b26fa4c36b8d28084527f016",
+        "git_blob": "e181372e2ff5e77311bacdc0dce608bc49c2d9f5",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "scripts/extract_design_tokens.py",
+        "bytes": 20537,
+        "sha256": "7fa9ef00f2298700781e0d312113de1dd28fb6c89dcc65957ac3c8a0adedeacf",
+        "git_blob": "03b6d431670c3387043ad1eb95e6342b1ee1e42f",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "scripts/fetch_unsplash_images.py",
+        "bytes": 8197,
+        "sha256": "a91284901390cf5985f81655131c137d4a918a8bb3c4e2be1eafaa56774398e9",
+        "git_blob": "df3007c5ca60f4a432f05b91d28a324f1991c11f",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 19808,
+        "sha256": "41421d16f6097c8ddca2be55370fb48bd8df7dc2f06ec953ecdc30c619e9b567",
+        "git_blob": "711ea0164adcffe32289a3fddf69095f48dee4ad",
+        "matches_github_tree": true,
+        "review": "full-text source inspection; not executed"
+      }
+    ]
+  },
+  "installed_files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "41421d16f6097c8ddca2be55370fb48bd8df7dc2f06ec953ecdc30c619e9b567"
+    },
+    {
+      "path": "README.md",
+      "sha256": "4fcc9abd2e65e9cd3254dca760ba6cff73c3d5bf3a7be5541f695ef1f035e0d4"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "accaa8b92e66bed9a85ac82db706d8d143a5f7540e34fed92f5eba88f147ae21"
+    },
+    {
+      "path": "references/design-md-template.md",
+      "sha256": "3c5f89537619e30cd21c6701b8a6d5c55e77550e0ed2b4c74d35c30a2be0df48"
+    },
+    {
+      "path": "references/icon-library.md",
+      "sha256": "4de80146bb176772699cf68eb02010aac810caced7456b278ff8348ec67a639a"
+    },
+    {
+      "path": "references/interaction-patterns.md",
+      "sha256": "c66953bc589c419153ac06adf6df7c81f52773caa7ef1b0bb914a758343356a3"
+    },
+    {
+      "path": "references/motion-library.md",
+      "sha256": "a1127988e20a68f669db666cf5de4792b73143faf3ac7d29f4e81f4a5a6895ee"
+    },
+    {
+      "path": "references/quality-checklist.md",
+      "sha256": "b3fc67dc15a1262015d0716802e1f9268f6e6cd6fdc9143e86c63b93c9dc5daa"
+    },
+    {
+      "path": "references/scene-defaults.md",
+      "sha256": "ac291c95fe008f2fa1ac9421acee737e8f8f060ab75b9de3c9df05a09d21da25"
+    },
+    {
+      "path": "references/scroll-story-patterns.md",
+      "sha256": "8f749a4ee1ff5147eb8ee820d9a77b977eb4c210d1e45ca2349c89de19d1494f"
+    },
+    {
+      "path": "references/style-seeds.md",
+      "sha256": "477764afdc5774f66e5677f264d7c4fac1443a9fd5e230293b819a2fb169b1c9"
+    },
+    {
+      "path": "references/text-decoration-rules.md",
+      "sha256": "ba9e37a69edd4e8ce6b26d96fee420382d2d094a3b46147c45e823cd394af31f"
+    },
+    {
+      "path": "references/design-systems/airbnb.md",
+      "sha256": "06ab677dbc15696e3e5eb72e88c679ab00c1f764198ea9ba2a14b5bb923269e3"
+    },
+    {
+      "path": "references/design-systems/airtable.md",
+      "sha256": "e1f7733a48ebd03ae80090b5cd68536c5bbb08b2a413cd86540ae42ae96fc433"
+    },
+    {
+      "path": "references/design-systems/apple.md",
+      "sha256": "685f82343656c65617e68dff6c2cc28f50f3586adea1c89c1b86b8d0db2cb682"
+    },
+    {
+      "path": "references/design-systems/bmw.md",
+      "sha256": "4ca29b57e955beba5d3fe003957ea00a9a833abc3ca912665f0b8293cc7b1a83"
+    },
+    {
+      "path": "references/design-systems/cal.md",
+      "sha256": "483fa8b01cd1c1fcb7cf230f0cbe9251816b9508a49ea5f572b0fc170f31ee36"
+    },
+    {
+      "path": "references/design-systems/claude.md",
+      "sha256": "8cade52537515a45ed9152a3fb1da2ea882726e134ab23b33b19b1646db38af7"
+    },
+    {
+      "path": "references/design-systems/clay.md",
+      "sha256": "c42b9e13859a9b78d2560e140b6a87b41bbc619e047856a900bb9ab7a4f633d3"
+    },
+    {
+      "path": "references/design-systems/clickhouse.md",
+      "sha256": "b121b041d88dc1686d51af995448df25c6013bde336505344dde6baa1100a5ce"
+    },
+    {
+      "path": "references/design-systems/cohere.md",
+      "sha256": "ba4ff31c47cc0430172c2e884fb5e1d16a1bdbb9eecd2f66adbeea27bce3cc2f"
+    },
+    {
+      "path": "references/design-systems/coinbase.md",
+      "sha256": "951ed4230e169272e310f4490ddda6960648a54b23a17cafafe5ff21d136b03d"
+    },
+    {
+      "path": "references/design-systems/composio.md",
+      "sha256": "1b28d2573f8e63f79ad4b3a4bd6b3c8ed2ccae3a75d39bbdb6e2161add9ae8ef"
+    },
+    {
+      "path": "references/design-systems/cursor.md",
+      "sha256": "7e9ca29b7efb13366331f1bd49f4dd24b5c0443343d975fd6fad4070cdc4a74a"
+    },
+    {
+      "path": "references/design-systems/elevenlabs.md",
+      "sha256": "ac1ef3d01ad19bf6aa35c0f856099ca8b50dd88cf7e83b18caff9683331e978a"
+    },
+    {
+      "path": "references/design-systems/expo.md",
+      "sha256": "aebb4c4878a83a78499072a0f6849553ab211abe3d4d521855dcafbeb56f09fb"
+    },
+    {
+      "path": "references/design-systems/ferrari.md",
+      "sha256": "bb47b52cd5a971f40d9f99caa13e8b8383511c46ec1334ea7ed8e9fdff23460c"
+    },
+    {
+      "path": "references/design-systems/figma.md",
+      "sha256": "11eff29a84d0eaf509436286e4d1d997e3ee94fc81a5a89fd64c6262f8419d36"
+    },
+    {
+      "path": "references/design-systems/framer.md",
+      "sha256": "792918848683a1c9f18bce058a63300dbc57033dc52b582640fa45360bfe5f32"
+    },
+    {
+      "path": "references/design-systems/hashicorp.md",
+      "sha256": "89855806734a147bdd1962e3122a408a3119308d152cc1bb0577917fadf65397"
+    },
+    {
+      "path": "references/design-systems/ibm.md",
+      "sha256": "00a29200f8278bc04ed3e25205f375a6268c94068fc0c0687f048712934ef446"
+    },
+    {
+      "path": "references/design-systems/INDEX.md",
+      "sha256": "809eef20e5ad66b7f54f14d1e8a160ed0be34347e77a71e5396b9956eb472249"
+    },
+    {
+      "path": "references/design-systems/intercom.md",
+      "sha256": "1e7e446f530416b6093966303da4dfacf5969b1e6beaff2364fd57cfa83ad4e7"
+    },
+    {
+      "path": "references/design-systems/kraken.md",
+      "sha256": "bf760e4034c161bea4558c148b15b3152506954c890e9ab5bb6746c83a8f3fb0"
+    },
+    {
+      "path": "references/design-systems/lamborghini.md",
+      "sha256": "ab5c0eeda471fc1fb12ae09b5503d3e9860c0f1b142791d7af507230031a033c"
+    },
+    {
+      "path": "references/design-systems/linear.app.md",
+      "sha256": "64f634df9baf4cf9e8b9f95b9d0892c3d9d85af900b6b5d77905c5ad7205c906"
+    },
+    {
+      "path": "references/design-systems/lovable.md",
+      "sha256": "c773b90d95fc610489059ec837e844797f68aba785e8743de789e0ce70f81c60"
+    },
+    {
+      "path": "references/design-systems/minimax.md",
+      "sha256": "f813d03b579cb7206932c591a43026f0ab112e1a35fda1e1925df2c754dffe61"
+    },
+    {
+      "path": "references/design-systems/mintlify.md",
+      "sha256": "438219f01fa714d1a72664d527eae7185480762ffd75e9a609332f45b16d890f"
+    },
+    {
+      "path": "references/design-systems/miro.md",
+      "sha256": "84a4b699ca8957f1015f235be86eac774e21365c7c2a00362f9723c82d1970cb"
+    },
+    {
+      "path": "references/design-systems/mistral.ai.md",
+      "sha256": "cc96c576eee1af9d76a668dc0146019550cf1b836a702e2cde079cc9907f153a"
+    },
+    {
+      "path": "references/design-systems/mongodb.md",
+      "sha256": "003cd5fdbbc97090961020758afdf0c88e3f194984d9ab3fff04339584f8b6ae"
+    },
+    {
+      "path": "references/design-systems/notion.md",
+      "sha256": "9ac7c7d32a49377e8e83e2b18a1e43e8f6511132b9ed7c1b65045ce98d713c1e"
+    },
+    {
+      "path": "references/design-systems/nvidia.md",
+      "sha256": "496cfd3fe7763865746afa1155be51bbe3ba215bb3af6e9c3de81717c538a20b"
+    },
+    {
+      "path": "references/design-systems/ollama.md",
+      "sha256": "146aefde2fd345b4a45fca2fd40ee5ac2ad29397a688c2baacb5a441e3fe04c6"
+    },
+    {
+      "path": "references/design-systems/opencode.ai.md",
+      "sha256": "2452e5d3b614dd127c501688ce9e77c72b503d768065f5fb65ef78180215c53f"
+    },
+    {
+      "path": "references/design-systems/pinterest.md",
+      "sha256": "a39638f47fb86f576187bb0f7607d370ede152b69eff22d72b96c737d8f0fb9e"
+    },
+    {
+      "path": "references/design-systems/posthog.md",
+      "sha256": "2e5ea885325641451420bce97b1024b08bda7322f0d8b7b2334ebfa406bdc0b4"
+    },
+    {
+      "path": "references/design-systems/raycast.md",
+      "sha256": "b7620b8d308931760846942bdd7200f8d564ff514ebb602c8d9a0303abcb6c3e"
+    },
+    {
+      "path": "references/design-systems/renault.md",
+      "sha256": "3b97a821240bed4122a2c1755cfb6afa5c2ca14dbc48de80758678e6925ca283"
+    },
+    {
+      "path": "references/design-systems/replicate.md",
+      "sha256": "aafc376349c52bee75625580007175bb8b785eb7212fd77e0618f6b2934042e4"
+    },
+    {
+      "path": "references/design-systems/resend.md",
+      "sha256": "196e1f456f4af0e5c0063ebba3dc7637006e899f8feb996d92978767a4dfb658"
+    },
+    {
+      "path": "references/design-systems/revolut.md",
+      "sha256": "6e1d12ac94cda28dfed8e29e44b96982056eca9ded382fdcf85e971344146e9a"
+    },
+    {
+      "path": "references/design-systems/runwayml.md",
+      "sha256": "e359d97cd694d44f6dcf89500b65afd5190baa492609cba67a18f33761f8aed1"
+    },
+    {
+      "path": "references/design-systems/sanity.md",
+      "sha256": "45eaed231faf949a0b8f17baba94bcda7a6f10b72307e6710d4b5bd8fd81ef22"
+    },
+    {
+      "path": "references/design-systems/sentry.md",
+      "sha256": "5e10d6a5a5606443b9f937e8911a3ae5e20300cca4112d9bee2ba82e57e53274"
+    },
+    {
+      "path": "references/design-systems/spacex.md",
+      "sha256": "1a76cac6f92e5c5fc9b870dea2458596654399bd73b52712bf30b1fdf1d14ad1"
+    },
+    {
+      "path": "references/design-systems/spotify.md",
+      "sha256": "867ab58c2cbcbfdaff20b2aed4d0a45470709a89678db8708a343799a2678fe6"
+    },
+    {
+      "path": "references/design-systems/stripe.md",
+      "sha256": "8a8c73d51dd125ec3712ad2b0950904826e65fe164d1d3e7be8de6647c0e5825"
+    },
+    {
+      "path": "references/design-systems/supabase.md",
+      "sha256": "01bfdc6db369f3890b62efb6baee0ba20d6910901052b392a41632d67303367c"
+    },
+    {
+      "path": "references/design-systems/superhuman.md",
+      "sha256": "050a4e3da3607328b93f9d81652f52a6b627304070228cc91eb37536577a8a8e"
+    },
+    {
+      "path": "references/design-systems/tesla.md",
+      "sha256": "5f9b93f798f606700bfb6073f0ef90787ad51fac1760a11c9d0e789c55641a12"
+    },
+    {
+      "path": "references/design-systems/together.ai.md",
+      "sha256": "b7cee5e1ba931abcbe0d31b1ed738215ba77a388644c8e6aa271e53ea879086d"
+    },
+    {
+      "path": "references/design-systems/uber.md",
+      "sha256": "f20b9f796b438c5f0cd58744b847dd96ffd59c51c199de47df9bf22b10b0b199"
+    },
+    {
+      "path": "references/design-systems/vercel.md",
+      "sha256": "d3e20ee2a6bbb9d49d3251bd8e05e72837acfa2a7e8c7ea1989ef57b6b73f08a"
+    },
+    {
+      "path": "references/design-systems/voltagent.md",
+      "sha256": "43013270684dd9621995062f968c36c8fdd77df51513f168762483b22b1254e9"
+    },
+    {
+      "path": "references/design-systems/warp.md",
+      "sha256": "4103a809076eca82ac7a0b3c73569d9371608250a2e51cbf1ac2a8d9f7216595"
+    },
+    {
+      "path": "references/design-systems/webflow.md",
+      "sha256": "c656da6c667cff865d34a1f0a28a683c348e8ec4e62729b7b0ef7ab60641465b"
+    },
+    {
+      "path": "references/design-systems/wise.md",
+      "sha256": "a855eed2d63b9218f02e0aa4ff4a1dcafd3fa26f77a74791089d94d97d626568"
+    },
+    {
+      "path": "references/design-systems/x.ai.md",
+      "sha256": "a23e2bed6cdb9fdc133df9708cbbcd94f97671850639b1f6c46174f3cb3af2e5"
+    },
+    {
+      "path": "references/design-systems/zapier.md",
+      "sha256": "fd57a70c4558610be86df56ba11499c6245b384c91ecac0f2858e90f39602a8c"
+    },
+    {
+      "path": "scripts/crawl_website.py",
+      "sha256": "06e1cedf0dfc1f2905f17bacaf042ae039de0125b26fa4c36b8d28084527f016"
+    },
+    {
+      "path": "scripts/extract_design_tokens.py",
+      "sha256": "7fa9ef00f2298700781e0d312113de1dd28fb6c89dcc65957ac3c8a0adedeacf"
+    },
+    {
+      "path": "scripts/fetch_unsplash_images.py",
+      "sha256": "a91284901390cf5985f81655131c137d4a918a8bb3c4e2be1eafaa56774398e9"
+    }
+  ]
+}

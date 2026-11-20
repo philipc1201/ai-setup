@@ -1,0 +1,12 @@
+{
+  "endpoint": "https://motionsites.dev/api/mcp",
+  "scope": "user",
+  "backup_directory": "C:\\Users\\phili\\.config\\signai\\backups\\20260920-173909",
+  "credential_storage": "Windows user environment variable SIGNAI_MCP_TOKEN; no plaintext credential in either MCP config",
+  "codex_before_sha256": "7d614091f6619d7a3df970e9580450100f70878a85fd0087d5546162aa9983c8",
+  "codex_after_sha256": "fcb019f9769d4bb1e8509c80edfc52e72c0b4f3cda8a237cc1b67ade5fd35710",
+  "claude_before_sha256": "fcfb4f97f2d527158d1bf57b3d9cba97c753d921f6f3ce5f2eb764a7e5c0ecdd",
+  "claude_after_sha256": "a0f8677c36b2e16eb54a1d550a262b99d4c418b948e6d1babc8a60ba36a78949",
+  "codex_unrelated_config_preserved": true,
+  "claude_unrelated_config_preserved": true
+}

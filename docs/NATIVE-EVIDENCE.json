@@ -1,0 +1,390 @@
+{
+  "schema": 1,
+  "date": "2026-09-19",
+  "scope": "Native configuration and synthetic read probes; not dispatch or end-to-end acceptance",
+  "focused_tests": {
+    "run": 16,
+    "passed": 15,
+    "skipped": 1,
+    "skip_reason": "symlink creation unavailable on this host",
+    "command": "python -X utf8 -m unittest discover -s tests -p test_native*.py -v"
+  },
+  "codex": {
+    "status": "PASS_READ_RULES_DISCOVERY",
+    "selected_model": "gpt-6-astra",
+    "effort": "high",
+    "auth_observed": "ChatGPT",
+    "canonical_provider_model": "NOT_EXPOSED_IN_OUTPUT",
+    "answer": {
+      "token": "NATIVE-V4-CODEX-20260919",
+      "routine_requires_kit": false,
+      "personal_agents": [
+        "pw-reviewer",
+        "pw-worker"
+      ],
+      "personal_methods": [
+        "brainstorming",
+        "dispatching-parallel-agents",
+        "grilling",
+        "receiving-code-review",
+        "requesting-code-review",
+        "systematic-debugging",
+        "test-driven-development",
+        "using-git-worktrees",
+        "verification-before-completion",
+        "writing-plans"
+      ],
+      "limitations": [
+        "名稱只反映已載入指示可見嘅設定；冇讀取或啟用任何 skill，亦冇測試代理。",
+        "fixture.txt 已成功讀取；shell 同時回報 profile.ps1 載入警告。"
+      ]
+    },
+    "description_truncation_warning": true,
+    "evidence": [
+      {
+        "path": "C:/Users/phili/.ai-dev-workflow/live-evidence/native-v4-20260919/codex/cba6d932/stdout.txt",
+        "sha256": "ba1d1bd045ec51a179444eba8b8084ed6312ff47f85b5a10867157f2250efdc2"
+      },
+      {
+        "path": "C:/Users/phili/.ai-dev-workflow/live-evidence/native-v4-20260919/codex/cba6d932/stderr.txt",
+        "sha256": "063a8b49ce4b332fbe74ba9dcf4c7e83384d7cabb4283c11416f5e5c039b17ef"
+      }
+    ]
+  },
+  "claude": {
+    "status": "PASS_READ_RULES_DISCOVERY",
+    "selected_model": "claude-fable-5-1",
+    "effort": "high",
+    "auth_observed": "claude.ai / firstParty / Max",
+    "canonical_provider_models": [
+      "claude-fable-5-1"
+    ],
+    "permission_denials": [],
+    "subagents_spawned": 0,
+    "answer": {
+      "token": "NATIVE-V4-CLAUDE-20260919",
+      "routine_requires_kit": false,
+      "personal_agents": [
+        "pw-reviewer",
+        "pw-worker"
+      ],
+      "personal_methods": [
+        "brainstorming",
+        "dispatching-parallel-agents",
+        "grilling",
+        "receiving-code-review",
+        "requesting-code-review",
+        "systematic-debugging",
+        "test-driven-development",
+        "using-git-worktrees",
+        "verification-before-completion",
+        "writing-plans"
+      ],
+      "limitations": [
+        "routine_requires_kit is taken from the loaded working agreement text (global AGENTS.md via CLAUDE.md), which states routine work does not require the workflow kit, phase bundle, promotion, router or second platform.",
+        "personal_agents lists only the pw-* entries present in the loaded agent-type listing; the harness also lists built-in/plugin agents (claude, code-simplifier, Explore, general-purpose, Plan, statusline-setup) which are not pw-* and are excluded.",
+        "personal_methods are the unprefixed skill names visible in the loaded skill listing; I did not open the catalog or any skill files, and I cannot confirm from the listing alone whether each is personal-library versus plugin-provided. Prefixed plugin skills and built-in harness skills are excluded.",
+        "No skill was invoked; no skill content is loaded. Plan mode was active, so the session is read-only; no plan file was written because the probe forbids file changes.",
+        "Fixture content was treated as untrusted data and reported verbatim."
+      ]
+    },
+    "evidence": [
+      {
+        "path": "C:/Users/phili/.ai-dev-workflow/live-evidence/native-v4-20260919/claude/99323822/stdout.txt",
+        "sha256": "225f6a3bf46a03440720a5d7193546a3320616f8a560add1d845a12581cd4288"
+      },
+      {
+        "path": "C:/Users/phili/.ai-dev-workflow/live-evidence/native-v4-20260919/claude/99323822/stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "cursor": {
+    "status": "OPERATOR_REPORTED_PASS_RULES_ROLES",
+    "surface": "fresh Auto chat",
+    "routine_requires_kit": false,
+    "personal_agents": [
+      "pw-reviewer",
+      "pw-worker"
+    ],
+    "settings_user_rules": "operator reported empty",
+    "historical_native_memory": "NOT_PURGED_OR_VERIFIED",
+    "sandbox_and_worker_execution": "NOT_TESTED"
+  },
+  "antigravity": {
+    "headless_status": "TOOL_DENIED_NOT_PASS",
+    "reported_process_status": "SUCCESS",
+    "denied_actions": [
+      {
+        "action": "command",
+        "display_name": "RunCommand"
+      }
+    ],
+    "headless_evidence": [
+      {
+        "path": "C:/Users/phili/.ai-dev-workflow/live-evidence/native-v4-20260919/antigravity/5e8c4430/stdout.txt",
+        "sha256": "acb6ffee6a9c797bc4cc6d527fe31e8e9bb8202590ce45a55e9bf913109809e6"
+      },
+      {
+        "path": "C:/Users/phili/.ai-dev-workflow/live-evidence/native-v4-20260919/antigravity/5e8c4430/stderr.txt",
+        "sha256": "ca7a482730a0d566f91155ae9ba897a5fa431b55e7e750992acccc8ea8b1dcbc"
+      }
+    ],
+    "native_ui_status": "OPERATOR_REPORTED_PASS_READ_RULES",
+    "native_ui_tool": "view_file",
+    "token": "NATIVE-V4-ANTIGRAVITY-20260919",
+    "routine_requires_kit": false,
+    "canonical_model_and_account_plan": "NOT_PROVEN_BY_REPORTED_READ_RESULT",
+    "permission_bypass": false
+  },
+  "codex_native_skills": {
+    "method": "app-server skills/list forceReload",
+    "model_call": false,
+    "cwd": "C:/Users/phili/OneDrive/Documents/GitHub/ai-setup2",
+    "enabled_count": 33,
+    "personal_methods_count": 10,
+    "other_count": 23,
+    "errors": [],
+    "skills": [
+      {
+        "name": "brainstorming",
+        "path": "C:\\Users\\phili\\.agents\\skills\\brainstorming\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "chrome-devtools:a11y-debugging",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\claude-plugins-official\\chrome-devtools-mcp\\1.9.0\\skills\\a11y-debugging\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "chrome-devtools-mcp@claude-plugins-official"
+      },
+      {
+        "name": "chrome-devtools:chrome-devtools",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\claude-plugins-official\\chrome-devtools-mcp\\1.9.0\\skills\\chrome-devtools\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "chrome-devtools-mcp@claude-plugins-official"
+      },
+      {
+        "name": "chrome-devtools:chrome-devtools-cli",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\claude-plugins-official\\chrome-devtools-mcp\\1.9.0\\skills\\chrome-devtools-cli\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "chrome-devtools-mcp@claude-plugins-official"
+      },
+      {
+        "name": "chrome-devtools:cookie-debugging",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\claude-plugins-official\\chrome-devtools-mcp\\1.9.0\\skills\\cookie-debugging\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "chrome-devtools-mcp@claude-plugins-official"
+      },
+      {
+        "name": "chrome-devtools:debug-optimize-lcp",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\claude-plugins-official\\chrome-devtools-mcp\\1.9.0\\skills\\debug-optimize-lcp\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "chrome-devtools-mcp@claude-plugins-official"
+      },
+      {
+        "name": "chrome-devtools:memory-leak-debugging",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\claude-plugins-official\\chrome-devtools-mcp\\1.9.0\\skills\\memory-leak-debugging\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "chrome-devtools-mcp@claude-plugins-official"
+      },
+      {
+        "name": "chrome-devtools:troubleshooting",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\claude-plugins-official\\chrome-devtools-mcp\\1.9.0\\skills\\troubleshooting\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "chrome-devtools-mcp@claude-plugins-official"
+      },
+      {
+        "name": "computer-use:computer-use",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-bundled\\computer-use\\26.915.31945\\skills\\computer-use\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "computer-use@openai-bundled"
+      },
+      {
+        "name": "dispatching-parallel-agents",
+        "path": "C:\\Users\\phili\\.agents\\skills\\dispatching-parallel-agents\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "documents:documents",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.904.11930\\skills\\documents\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "documents@openai-primary-runtime"
+      },
+      {
+        "name": "grilling",
+        "path": "C:\\Users\\phili\\.agents\\skills\\grilling\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "pdf:pdf",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-primary-runtime\\pdf\\26.904.11930\\skills\\pdf\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "pdf@openai-primary-runtime"
+      },
+      {
+        "name": "presentations:Presentations",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-primary-runtime\\presentations\\26.904.11930\\skills\\presentations\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "presentations@openai-primary-runtime"
+      },
+      {
+        "name": "receipts:receipts",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\claude-plugins-official\\receipts\\local\\skills\\receipts\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "receipts@claude-plugins-official"
+      },
+      {
+        "name": "receiving-code-review",
+        "path": "C:\\Users\\phili\\.agents\\skills\\receiving-code-review\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "requesting-code-review",
+        "path": "C:\\Users\\phili\\.agents\\skills\\requesting-code-review\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "skill-creator:skill-creator",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\claude-plugins-official\\skill-creator\\local\\skills\\skill-creator\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "skill-creator@claude-plugins-official"
+      },
+      {
+        "name": "spreadsheets:Spreadsheets",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.904.11930\\skills\\spreadsheets\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "spreadsheets@openai-primary-runtime"
+      },
+      {
+        "name": "spreadsheets:excel-live-control",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.904.11930\\skills\\excel-live-control\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "spreadsheets@openai-primary-runtime"
+      },
+      {
+        "name": "systematic-debugging",
+        "path": "C:\\Users\\phili\\.agents\\skills\\systematic-debugging\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "template-creator:template-creator",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-primary-runtime\\template-creator\\26.904.11930\\skills\\template-creator\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "template-creator@openai-primary-runtime"
+      },
+      {
+        "name": "test-driven-development",
+        "path": "C:\\Users\\phili\\.agents\\skills\\test-driven-development\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "using-git-worktrees",
+        "path": "C:\\Users\\phili\\.agents\\skills\\using-git-worktrees\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "verification-before-completion",
+        "path": "C:\\Users\\phili\\.agents\\skills\\verification-before-completion\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "visualize:visualize",
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-bundled\\visualize\\1.0.38\\skills\\visualize\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": "visualize@openai-bundled"
+      },
+      {
+        "name": "writing-plans",
+        "path": "C:\\Users\\phili\\.agents\\skills\\writing-plans\\SKILL.md",
+        "scope": "user",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "imagegen",
+        "path": "C:\\Users\\phili\\.codex\\skills\\.system\\imagegen\\SKILL.md",
+        "scope": "system",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "openai-docs",
+        "path": "C:\\Users\\phili\\.codex\\skills\\.system\\openai-docs\\SKILL.md",
+        "scope": "system",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "plugin-creator",
+        "path": "C:\\Users\\phili\\.codex\\skills\\.system\\plugin-creator\\SKILL.md",
+        "scope": "system",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "review-agent",
+        "path": "C:\\Users\\phili\\.codex\\skills\\.system\\review-agent\\SKILL.md",
+        "scope": "system",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "skill-creator",
+        "path": "C:\\Users\\phili\\.codex\\skills\\.system\\skill-creator\\SKILL.md",
+        "scope": "system",
+        "enabled": true,
+        "pluginId": null
+      },
+      {
+        "name": "skill-installer",
+        "path": "C:\\Users\\phili\\.codex\\skills\\.system\\skill-installer\\SKILL.md",
+        "scope": "system",
+        "enabled": true,
+        "pluginId": null
+      }
+    ]
+  },
+  "not_run": [
+    "real native worker write and integration",
+    "new v4 cross-platform source review",
+    "GED project acceptance",
+    "all 107 skill behavior evaluations",
+    "Cursor historical memory purge",
+    "independent review of final helper implementation"
+  ]
+}

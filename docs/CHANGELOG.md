@@ -1,3 +1,5 @@
+> Historical v3 record. For current native-first operation read [WORKFLOW-GUIDE.md](WORKFLOW-GUIDE.md) and [RESET-STATUS.md](RESET-STATUS.md). Do not execute old bootstrap/promotion procedures.
+
 # CHANGELOG
 
 ## 3.2.3（2026-09-12）— OneDrive 鎖住 managed.json：replace 重試 ＋ journal 寫唔到就還原；大 repo fetch 唔再撞 60 秒；hyperframes 三條記錄補 curator 條件

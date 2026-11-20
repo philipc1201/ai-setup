@@ -1,0 +1,13 @@
+{
+  "endpoint": "https://21st.dev/api/mcp",
+  "scope": "user",
+  "backup_directory": "C:\\Users\\phili\\.config\\21st-mcp\\backups\\20260920-181847",
+  "credential_storage": "Windows user environment variable API_KEY_21ST; no literal credential in either MCP entry",
+  "codex_before_sha256": "fcb019f9769d4bb1e8509c80edfc52e72c0b4f3cda8a237cc1b67ade5fd35710",
+  "codex_after_sha256": "996425b85b65ff0f68ea395c4071e309124a67d7044283a6a0a2d1944ebc5a8a",
+  "claude_before_sha256": "6032cc59b37fa29f10cea65340edab09a134e1714904b3c4adce7f7eaf41e06e",
+  "claude_after_sha256": "d1d3f0f501ade8aaef95f65395b3efd3a57a2c5808ef59e8954d3485e88782c5",
+  "codex_unrelated_config_preserved": true,
+  "claude_unrelated_config_preserved": true,
+  "new_packages_or_skills_installed": false
+}

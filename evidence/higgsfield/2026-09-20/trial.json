@@ -1,0 +1,98 @@
+{
+  "date": "2026-09-20",
+  "scope": "Authorized 100-credit maximum; one synthetic still and one image-to-video clip, no client media.",
+  "cli": {
+    "version": "1.1.20",
+    "commit": "d28d28f23e5cb825c022397116336f30f1da2f46",
+    "already_installed": true,
+    "reinstalled": false
+  },
+  "source_pins": {
+    "generative_media_skills": "5519622e885abc60217a65c8e090bcb1d9830746",
+    "official_higgsfield_skills": "d071406147a37b835bed09543d85ab3e9bd85c7d"
+  },
+  "jobs": [
+    {
+      "id": "43232773-0b0d-4e45-86ed-4dcc9fa704c8",
+      "model": "nano_banana_flash",
+      "status": "completed",
+      "quote": 1.5,
+      "output_size": [
+        1376,
+        768
+      ]
+    },
+    {
+      "id": "0144ff3d-62b6-4f57-b4de-551d9b1b71e5",
+      "model": "seedance_2_5",
+      "status": "completed",
+      "quote": 35,
+      "output_size": [
+        1280,
+        720
+      ],
+      "duration_seconds": 5.041667,
+      "frames": 121,
+      "fps": "24/1",
+      "audio_streams": 0
+    }
+  ],
+  "matched_spend_records": [
+    {
+      "action": "spend",
+      "created_at": "2026-09-20T11:36:36.248042Z",
+      "credits": -1.5,
+      "display_name": "Nano Banana 2"
+    },
+    {
+      "action": "spend",
+      "created_at": "2026-09-20T11:37:36.965384Z",
+      "credits": -35,
+      "display_name": "Seedance 2.5"
+    }
+  ],
+  "transaction_matching_limit": "API records contain model/time/credits, not job IDs. Each record matches the corresponding job within two seconds and quote; balance difference also agrees.",
+  "observed_spend_credits": 36.5,
+  "account_balance_change_matches": true,
+  "generation_retries": 0,
+  "client_uploads": 0,
+  "render_review": {
+    "all_frames_decoded": true,
+    "ffmpeg_errors": false,
+    "five_sampled_frames_inspected": true,
+    "browser_replay_action": true,
+    "browser_started_seconds": 0.721562,
+    "browser_ended_seconds": 5.041667,
+    "browser_error": null,
+    "visual_observation": "Recognizable turquoise paper sculpture and lighting preserved in a continuous push-in; no obvious cuts or gross morphing in inspected frames. Subtle shading/detail changes remain; not a frame-perfect identity guarantee.",
+    "not_tested": [
+      "Cantonese audio or transcription",
+      "Chinese typography",
+      "long-video clipping",
+      "multi-track editing",
+      "all models",
+      "Claude/Cursor native execution",
+      "comparative advantage over MuAPI"
+    ]
+  },
+  "skill_validation": {
+    "quick_validate": "PASS",
+    "lead_live_application": "still and image-to-video route",
+    "independent_forward_test": "Two text-only hypothetical budget/retry/upload and clipping scenarios; no runtime. No blocking issue, clarified recovery when create returns no ID."
+  },
+  "package_tree_hash": "08a137e4004feff0d4bde6ec0e35b550eace44220de738831f0ae339f1b8b8fa",
+  "package_files": [
+    {
+      "path": "LICENSES.txt",
+      "sha256": "e8fe00696ba32019570a5ae3b5c1e6f1e4bd51686d51c1f6a9c1e3e14a5eb492"
+    },
+    {
+      "path": "references/provider-map.md",
+      "sha256": "4012bb7b730df1a79ca63b3991777092b21efea35669198c4695639e35dfe3d7"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "1053a5b1381b3ccfd6cee167678b1da947034f526889e7b6a2172fb8c9dedbad"
+    }
+  ]
+}

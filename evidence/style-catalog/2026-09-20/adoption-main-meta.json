@@ -1,0 +1,109 @@
+[
+  {
+    "repo": "anthropics/skills",
+    "stars": 177194,
+    "forks": 20991,
+    "pushed_at": "2026-09-10T19:44:11Z",
+    "created_at": "2025-09-22T15:53:31Z",
+    "open_issues": 1254,
+    "archived": false,
+    "source": "https://github.com/anthropics/skills",
+    "checked_at": "2026-09-20T04:35:04.932Z"
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "stars": 88532,
+    "forks": 6028,
+    "pushed_at": "2026-09-16T15:01:43Z",
+    "created_at": "2026-02-19T21:44:05Z",
+    "open_issues": 69,
+    "archived": false,
+    "license": "MIT",
+    "source": "https://github.com/Leonxlnx/taste-skill",
+    "checked_at": "2026-09-20T04:35:04.931Z"
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "stars": 38900,
+    "forks": 2202,
+    "pushed_at": "2026-09-15T15:52:14Z",
+    "created_at": "2026-03-16T13:52:31Z",
+    "open_issues": 0,
+    "archived": false,
+    "license": "MIT",
+    "source": "https://github.com/emilkowalski/skills",
+    "checked_at": "2026-09-20T04:35:04.919Z"
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 129115,
+    "forks": 13759,
+    "pushed_at": "2026-09-19T00:58:38Z",
+    "created_at": "2025-11-30T11:36:31Z",
+    "open_issues": 84,
+    "archived": false,
+    "license": "MIT",
+    "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "checked_at": "2026-09-20T04:35:04.911Z"
+  },
+  {
+    "repo": "xdx888999/xdx-lab-design-skill",
+    "stars": 31,
+    "forks": 2,
+    "pushed_at": "2026-07-04T02:08:16Z",
+    "created_at": "2026-06-22T09:28:47Z",
+    "open_issues": 0,
+    "archived": false,
+    "license": "MIT",
+    "source": "https://github.com/xdx888999/xdx-lab-design-skill",
+    "checked_at": "2026-09-20T04:35:04.911Z"
+  },
+  {
+    "repo": "xiaopu-ai/web-design",
+    "stars": 774,
+    "forks": 77,
+    "pushed_at": "2026-06-24T16:39:29Z",
+    "created_at": "2026-04-16T19:24:52Z",
+    "open_issues": 4,
+    "archived": false,
+    "license": "MIT",
+    "source": "https://github.com/xiaopu-ai/web-design",
+    "checked_at": "2026-09-20T04:35:04.926Z"
+  },
+  {
+    "repo": "joeseesun/qiaomu-design",
+    "stars": 560,
+    "forks": 43,
+    "pushed_at": "2026-09-04T02:16:32Z",
+    "created_at": "2026-03-02T18:12:22Z",
+    "open_issues": 1,
+    "archived": false,
+    "license": "MIT",
+    "source": "https://github.com/joeseesun/qiaomu-design",
+    "checked_at": "2026-09-20T04:35:04.904Z"
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "stars": 28919,
+    "forks": 1488,
+    "pushed_at": "2026-08-06T16:19:18Z",
+    "created_at": "2026-04-27T20:47:10Z",
+    "open_issues": 47,
+    "archived": false,
+    "license": "MIT",
+    "source": "https://github.com/Nutlope/hallmark",
+    "checked_at": "2026-09-20T04:35:04.933Z"
+  },
+  {
+    "repo": "pbakaus/impeccable",
+    "stars": 69202,
+    "forks": 4227,
+    "pushed_at": "2026-09-19T01:09:27Z",
+    "created_at": "2025-11-16T01:52:04Z",
+    "open_issues": 43,
+    "archived": false,
+    "license": "Apache-2.0",
+    "source": "https://github.com/pbakaus/impeccable",
+    "checked_at": "2026-09-20T04:35:04.933Z"
+  }
+]

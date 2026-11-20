@@ -1,0 +1,1087 @@
+{
+  "date": "2026-09-20",
+  "baseline_records": 356,
+  "scope": "Reversible recommendation triage, no removal of original source files, no activation. Full supporting-source review and comparative-output testing of all downloaded skills has NOT been done.",
+  "local_unique": 170,
+  "local_disposition_counts": {
+    "ARCHIVED": 21,
+    "CANDIDATE": 70,
+    "PRIORITY_CANDIDATE": 10,
+    "REFERENCE_ONLY": 1,
+    "REPAIR_HOLD": 3,
+    "STYLE_REFERENCE": 65
+  },
+  "extra_plugin_archived": 1,
+  "website_references": 16,
+  "decisions": {
+    "local-commerce-ab-testing": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 ab-testing 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-account-plan": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-ad-creative": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 ad-creative 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-ads": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 ads 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-ai-seo": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 ai-seo 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-analytics": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 analytics 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-aso": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-campaign-analytics": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-churn-prevention": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-co-marketing": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-cold-email": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-competitive-analysis": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-competitive-intelligence-monitor": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-competitor-alternatives": {
+      "disposition": "ARCHIVED",
+      "reason": "與 competitors 的四類頁型及大段內容重疊；暫留 competitors 作發現入口，此版只存比較，未審其额外腳本。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-competitor-profiling": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-competitors": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-conversion-rate-optimization": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-copywriting": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 copywriting 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-cro": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 cro 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-customer-journey-map": {
+      "disposition": "PRIORITY_CANDIDATE",
+      "reason": "與 Philip 的客戶網站、內容或數據工具直接相關；優先比較，仍不是已實測優勝。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-customer-research": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 customer-research 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-directory-submissions": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-email-campaign": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-free-tools": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-go-to-market": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-growth-experiment-backlog": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-launch": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-lead-magnets": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-lifecycle-crm-plan": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-marketing-council": {
+      "disposition": "REFERENCE_ONLY",
+      "reason": "模擬行銷人物觀點只供明確要求的發想；並非真人專家或獨立agent覆核，不設為日常程序。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-marketing-funnel-plan": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-marketing-loops": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-marketing-psychology": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-messaging-framework": {
+      "disposition": "PRIORITY_CANDIDATE",
+      "reason": "與 Philip 的客戶網站、內容或數據工具直接相關；優先比較，仍不是已實測優勝。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-offers": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-onboarding": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-paid-acquisition-plan": {
+      "disposition": "REPAIR_HOLD",
+      "reason": "CAC公式未定清楚時間及單位，不能直接指導預算。先修正及驗算，提綱只作參考。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-partnership-proposal": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-paywalls": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-popups": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-pricing": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-pricing-strategy": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-product-marketing": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 product-marketing 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-programmatic-seo": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-proposal-writer": {
+      "disposition": "PRIORITY_CANDIDATE",
+      "reason": "與 Philip 的客戶網站、內容或數據工具直接相關；優先比較，仍不是已實測優勝。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-prospecting": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-referral-program-design": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-referrals": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-retention-loop-design": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-revops": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-sales-battlecard": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-sales-enablement": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-sales-forecasting-model": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-schema": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-seo-audit": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 seo, seo-audit 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-seo-content-brief": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-signup": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-site-architecture": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 site-architecture 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-sms": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-social-ad-campaign": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-commerce-user-research-synthesis": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-algorithmic-art": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-canvas-design": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 canvas-design 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-community-marketing": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-content-humanizer": {
+      "disposition": "ARCHIVED",
+      "reason": "未驗證的人味評分及全面重寫門檻；中文效果未驗，個人經歷不可捏造。優先既有 copy-editing 配合真實品牌稿；不等同禁用 humanizer-zh。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-content-repurposer": {
+      "disposition": "PRIORITY_CANDIDATE",
+      "reason": "與 Philip 的客戶網站、內容或數據工具直接相關；優先比較，仍不是已實測優勝。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-content-strategy": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 content-strategy 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-copy-editing": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 copy-editing 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-creator-brand-kit": {
+      "disposition": "PRIORITY_CANDIDATE",
+      "reason": "與 Philip 的客戶網站、內容或數據工具直接相關；優先比較，仍不是已實測優勝。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-creator-media-kit": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-emails": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-go-to-market-planner": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-hook-writer": {
+      "disposition": "PRIORITY_CANDIDATE",
+      "reason": "與 Philip 的客戶網站、內容或數據工具直接相關；優先比較，仍不是已實測優勝。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-image": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 image 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-launch-readiness": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-marketing-ideas": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-marketing-plan": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-newsletter-writer": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-press-release": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-public-relations": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-short-form-script": {
+      "disposition": "PRIORITY_CANDIDATE",
+      "reason": "與 Philip 的客戶網站、內容或數據工具直接相關；優先比較，仍不是已實測優勝。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-social": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 social 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-speech": {
+      "disposition": "ARCHIVED",
+      "reason": "原版要求 OpenAI 模型 API key；與現行模型訂閱路線不符，退出正常推薦。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-transcribe": {
+      "disposition": "ARCHIVED",
+      "reason": "原版要求 OpenAI 模型 API key；與現行模型訂閱路線不符，退出正常推薦。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-video": {
+      "disposition": "ARCHIVED",
+      "reason": "已有 video 來源；本地版本未證明額外價值，退出正常推薦但保留版本比較。非完全相同或較差的判定。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-content-youtube-full": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-ab-test-readout": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-chart-data-extractor": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-cohort-analysis": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-dashboard-brief": {
+      "disposition": "PRIORITY_CANDIDATE",
+      "reason": "與 Philip 的客戶網站、內容或數據工具直接相關；優先比較，仍不是已實測優勝。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-dask": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-data-analysis-standard": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-data-pipeline-spec": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-data-quality-audit": {
+      "disposition": "PRIORITY_CANDIDATE",
+      "reason": "與 Philip 的客戶網站、內容或數據工具直接相關；優先比較，仍不是已實測優勝。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-jupyter-notebook": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-metric-tree-builder": {
+      "disposition": "PRIORITY_CANDIDATE",
+      "reason": "與 Philip 的客戶網站、內容或數據工具直接相關；優先比較，仍不是已實測優勝。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-metrics-framework": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-pdf": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-polars": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-product-health-analysis": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-retention-analysis": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-scikit-learn": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-data-sql-query-explainer": {
+      "disposition": "CANDIDATE",
+      "reason": "用途可能適合個別任務；未證明比現有方法更好，選中才補完整來源及成品驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-agentic": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-ant": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-application": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-artistic": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-bento": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-bold": {
+      "disposition": "REPAIR_HOLD",
+      "reason": "bold 的深色 surface 與深色 text 相撞；採用tokens前需修正並實際渲染。未聲稱做過a11y驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-brutalism": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-cafe": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-claude": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-claymorphism": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-clean": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-codex": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-colorful": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-contemporary": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-corporate": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-cosmic": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-creative": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-dashboard": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-dithered": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-doodle": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-dramatic": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-editorial": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-elegant": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-energetic": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-enterprise": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-expressive": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-fantasy": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-fiction": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-flat": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-friendly": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-futuristic": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-glassmorphism": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-gradient": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-immersive": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-impeccable": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。這是 typeui 風格，並非原 catalog 的 Impeccable 工具套件。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-levels": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-lingo": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-luxury": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-material": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-matrix": {
+      "disposition": "REPAIR_HOLD",
+      "reason": "matrix 稱 dark-only 卻指定白色 surface；採用tokens前需修正並實際渲染。未聲稱做過a11y驗收。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-minimal": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-modern": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-mono": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-neobrutalism": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-neon": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-neumorphism": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-pacman": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-paper": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-perspective": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-premium": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-professional": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-publication": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-refined": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-retro": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-riso": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-sega": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-shadcn": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-simple": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-sketch": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-skeumorphism": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-sleek": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-spacious": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-storytelling": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-terracotta": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-tetris": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-vibrant": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-design-vintage": {
+      "disposition": "STYLE_REFERENCE",
+      "reason": "固定風格／tokens，只作明確選中方向的視覺材料；不當獨特設計主引擎，不在日常技能推薦中逐份載入。",
+      "evidence_scope": "Purpose triage; only the ten skills named in the independent report had full additional SKILL.md reads. Supporting source/license/runtime not fully reviewed."
+    },
+    "local-plugin-codex-autoresearch": {
+      "disposition": "ARCHIVED",
+      "reason": "本地缺 skills/scripts/root README；流程控制亦與已退役重kit重疊。只保留來源快照，不加入日常推薦。",
+      "evidence_scope": "Previously inventoried incomplete package; not run."
+    },
+    "webref-shipany-two": {
+      "disposition": "STACK_ALTERNATIVE",
+      "reason": "有指定架構、部署或會員需求時再比較，不全部安裝。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-nexty-dev": {
+      "disposition": "WEBSITE_SHORTLIST",
+      "reason": "按品牌站／管理後台／目錄站／付費工具場景優先比較，揀一個合適底座；未作成品優劣排名。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-shipany-tanstack": {
+      "disposition": "STACK_ALTERNATIVE",
+      "reason": "有指定架構、部署或會員需求時再比較，不全部安裝。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-shipany-one": {
+      "disposition": "LOW_PRIORITY_REFERENCE",
+      "reason": "已觀察快照較早／用途有替代，移出優先清單；不代表原產品最新版過時或不安全。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-shipfast": {
+      "disposition": "LOW_PRIORITY_REFERENCE",
+      "reason": "已觀察快照較早／用途有替代，移出優先清單；不代表原產品最新版過時或不安全。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-minimal-dashboard": {
+      "disposition": "WEBSITE_SHORTLIST",
+      "reason": "按品牌站／管理後台／目錄站／付費工具場景優先比較，揀一個合適底座；未作成品優劣排名。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-mksaas": {
+      "disposition": "WEBSITE_SHORTLIST",
+      "reason": "按品牌站／管理後台／目錄站／付費工具場景優先比較，揀一個合適底座；未作成品優劣排名。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-mkdirs-template": {
+      "disposition": "WEBSITE_SHORTLIST",
+      "reason": "按品牌站／管理後台／目錄站／付費工具場景優先比較，揀一個合適底座；未作成品優劣排名。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-mkdirs-indiehub": {
+      "disposition": "FAMILY_REFERENCE",
+      "reason": "歸入Mkdirs家族：主題變體或文件，不當另一套全新引擎。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-mkdirs-boilerplatehunt": {
+      "disposition": "FAMILY_REFERENCE",
+      "reason": "歸入Mkdirs家族：主題變體或文件，不當另一套全新引擎。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-mkdirs-docs": {
+      "disposition": "FAMILY_REFERENCE",
+      "reason": "歸入Mkdirs家族：主題變體或文件，不當另一套全新引擎。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-supastarter": {
+      "disposition": "STACK_ALTERNATIVE",
+      "reason": "有指定架構、部署或會員需求時再比較，不全部安裝。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-reactbits-templates": {
+      "disposition": "WEBSITE_SHORTLIST",
+      "reason": "按品牌站／管理後台／目錄站／付費工具場景優先比較，揀一個合適底座；未作成品優劣排名。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-sb-templates": {
+      "disposition": "WEBSITE_SHORTLIST",
+      "reason": "按品牌站／管理後台／目錄站／付費工具場景優先比較，揀一個合適底座；未作成品優劣排名。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-bento-cards-simplelist": {
+      "disposition": "LOW_PRIORITY_REFERENCE",
+      "reason": "已觀察快照較早／用途有替代，移出優先清單；不代表原產品最新版過時或不安全。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    },
+    "webref-makerkit": {
+      "disposition": "STACK_ALTERNATIVE",
+      "reason": "有指定架構、部署或會員需求時再比較，不全部安裝。",
+      "evidence_scope": "Prior signed-in root/README and selected package/license observations only; no fresh repository runtime or dependency/security audit."
+    }
+  },
+  "independent_review": {
+    "reviewer": "catalog_pruning_review",
+    "date": "2026-09-20",
+    "baseline": "356 catalog records",
+    "scope": "Read-only: local catalog introduction and commerce section, complete website catalog and all 16 website source summaries; selected local-curation metadata including all 18 name-overlap rows; complete original SKILL.md for ten selected candidates. No supporting-source/license audit, execution, live tests, web research, or commercial entitlement verification.",
+    "actual_skill_use": "no additional skill",
+    "full_skill_reads": [
+      {
+        "id": "local-commerce-competitor-alternatives",
+        "path": "C:\\baidunetdiskdownload\\电商运营包\\Skills\\competitor-alternatives（竞品替代页策划）\\SKILL.md",
+        "sha256": "4fb425b9e5e61298447c78ec944ceac74287849efb95c7aa046ada53f3d0e365"
+      },
+      {
+        "id": "local-commerce-competitors",
+        "path": "C:\\baidunetdiskdownload\\电商运营包\\Skills\\competitors（竞争对手研究）\\SKILL.md",
+        "sha256": "ed3f85962b99c3b7b9b97de25a3f908bcb0c944e294d865bae36d0211da3faba"
+      },
+      {
+        "id": "local-commerce-customer-journey-map",
+        "path": "C:\\baidunetdiskdownload\\电商运营包\\Skills\\customer-journey-map（客户旅程地图）\\SKILL.md",
+        "sha256": "668df2179fc470240f8ae10478c3a66a525ce23b27da55fde9a1055b89f28bba"
+      },
+      {
+        "id": "local-commerce-marketing-council",
+        "path": "C:\\baidunetdiskdownload\\电商运营包\\Skills\\marketing-council（营销专家会诊）\\SKILL.md",
+        "sha256": "0b94358427c344e1f5f50169770cce44e0b065ec8b05fc887a800daed008ac31"
+      },
+      {
+        "id": "local-commerce-paid-acquisition-plan",
+        "path": "C:\\baidunetdiskdownload\\电商运营包\\Skills\\paid-acquisition-plan（付费获客计划）\\SKILL.md",
+        "sha256": "259da822e4403f6c6335abe35fcb261e852e534ed8817adfb8fa05c9eb24f864"
+      },
+      {
+        "id": "local-content-content-humanizer",
+        "path": "C:\\baidunetdiskdownload\\自媒体内容包\\Skills\\content-humanizer（内容去AI味）\\SKILL.md",
+        "sha256": "394c104c21992e984d1d14e0de40f0b244a59407e7d16232d6ea8c55ee892cdb"
+      },
+      {
+        "id": "local-content-speech",
+        "path": "C:\\baidunetdiskdownload\\自媒体内容包\\Skills\\speech（语音内容生成）\\SKILL.md",
+        "sha256": "d6120efc03ea0e80204f687801cfaec8efc4519a3430b68e13e4ebd8e1c69b52"
+      },
+      {
+        "id": "local-content-transcribe",
+        "path": "C:\\baidunetdiskdownload\\自媒体内容包\\Skills\\transcribe（音频转文字）\\SKILL.md",
+        "sha256": "f530021da9f377362ee4214e0bc689cbb5404640d2eb88ee272d51d61f530a09"
+      },
+      {
+        "id": "local-design-bold",
+        "path": "C:\\baidunetdiskdownload\\Awesome-Design-Skills设计技能安装包\\install-ready\\skills\\bold\\SKILL.md",
+        "sha256": "7108731d587d368e92c75c9c61aee14644867510a0c9cb7524157407f8a5d4e5"
+      },
+      {
+        "id": "local-design-matrix",
+        "path": "C:\\baidunetdiskdownload\\Awesome-Design-Skills设计技能安装包\\install-ready\\skills\\matrix\\SKILL.md",
+        "sha256": "23e125152f1a64ad326568bee576601996c0b2f529dd21eab1416fe951bde78a"
+      }
+    ],
+    "recommendations": [
+      {
+        "scope": "local-content-speech, local-content-transcribe",
+        "disposition": "archive from normal discovery",
+        "reason": "Original requires live OpenAI API key; incompatible with current subscription-only model policy. Preserve source; reconsider only after explicit future policy change."
+      },
+      {
+        "scope": "local-content-content-humanizer",
+        "disposition": "archive from normal discovery",
+        "reason": "English heuristic human-ness score mandates rewrite thresholds without validation; experience/voice prompts require additional fact safeguards. Existing copy-editing plus genuine brand samples is preferable for Philip. No claim this is prohibited humanizer-zh."
+      },
+      {
+        "scope": "local-commerce-paid-acquisition-plan",
+        "disposition": "repair hold",
+        "reason": "Line 25 derives max CAC as LTV × margin ÷ payback target without defining period or units; cannot serve as operational economics. Keep budget/testing outline only until corrected and checked."
+      },
+      {
+        "scope": "67 local-design presets",
+        "disposition": "reference-only collection",
+        "reason": "Purpose metadata identifies style presets, not 67 independently demonstrated design capabilities. Fully-read bold and matrix contain token inconsistencies. Do not generalize that all are broken. Hide individual presets from normal skill recommendations; browse on explicit style request."
+      },
+      {
+        "scope": "local-design-bold, local-design-matrix",
+        "disposition": "repair before token adoption",
+        "reason": "bold line 22 pairs #111111 surface with #111827 text; matrix line 16 says dark-only, line 21 uses #FFFFFF surface. Not rendered or accessibility-tested."
+      },
+      {
+        "scope": "local-commerce-competitors + local-commerce-competitor-alternatives",
+        "disposition": "one discovery slot, second archived alternative",
+        "reason": "Both complete files share four page formats and large identical guidance. competitors is shorter and avoids the mandatory script-based canonical table in alternatives (lines 270–272). Neither is yet installation approved."
+      },
+      {
+        "scope": "17 same-name local candidates excluding typeui impeccable",
+        "disposition": "archive-as-alternatives pending comparison",
+        "reason": "Prefer established catalog version until a concrete capability gap justifies comparing local fork. Name overlap is not proof byte equality or inferiority. impeccable is a different typeui style preset; keep reference-only, clearly named."
+      },
+      {
+        "scope": "local-commerce-marketing-council",
+        "disposition": "reference-only",
+        "reason": "Explicit persona simulation (line 12), default 3–5 views, not independent real expert review or agent ensemble. Has useful grounding/no fabricated quotes rules; not a broken skill. Optional creative lens only."
+      },
+      {
+        "scope": "local-commerce-customer-journey-map",
+        "disposition": "keep candidate",
+        "reason": "Complete file has real research input, separate current/future state and explicit research gaps. Useful for client-site journeys; adapt SaaS example stages and avoid inventing stakeholder emotions."
+      }
+    ],
+    "website_groups": {
+      "priority_reference": [
+        "sb-templates",
+        "reactbits-templates",
+        "minimal-dashboard",
+        "mkdirs-template",
+        "nexty-dev",
+        "mksaas"
+      ],
+      "conditional_reference": [
+        "shipany-two",
+        "shipany-tanstack",
+        "supastarter",
+        "makerkit"
+      ],
+      "family_reference": [
+        "mkdirs-indiehub",
+        "mkdirs-boilerplatehunt",
+        "mkdirs-docs"
+      ],
+      "archive_from_shortlist": [
+        "shipany-one",
+        "shipfast",
+        "bento-cards-simplelist"
+      ]
+    },
+    "website_limits": "All 16 remain reference cards, not installed skills. Groups reflect purpose and earlier observed snapshots, not current upstream maintenance or security certification. Older snapshots need dependency review; do not claim newest product is insecure. All source reuse needs actual license entitlement check."
+  },
+  "skills_applied_by_triage_reviewer": "no additional skill"
+}

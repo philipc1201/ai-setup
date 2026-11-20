@@ -1,0 +1,279 @@
+{
+  "date": "2026-09-20",
+  "scope": "workflow reset plus synthetic acceptance; no real GED development",
+  "durable_evidence": "C:\\Users\\phili\\.ai-dev-workflow\\live-evidence\\workflow-collab-20260920",
+  "baseline_digest": "382c22a24e62923535c717fecd1f344da9699dcb07c8eaf6bfefaa55cf40eb74",
+  "model_policy": {
+    "personal_picker_preserved": true,
+    "claude_initial_choices": [
+      "Fable 5.1",
+      "Opus 5"
+    ],
+    "reviewer_claude": "inherit/high",
+    "codex_worker": "Terra/medium",
+    "claude_worker": "Sonnet/medium",
+    "reviewer_codex": "Astra/high"
+  },
+  "skills": {
+    "catalog_total": 121,
+    "personal_global": [
+      "grilling"
+    ],
+    "catalog_on_demand": 110,
+    "legacy_reference": 6,
+    "prohibited_in_registry": 4,
+    "upstream_rewritten": false
+  },
+  "native_discovery": {
+    "codex_enabled": 24,
+    "codex_personal": [
+      "grilling"
+    ],
+    "codex_errors": 0,
+    "claude_personal_global": "grilling",
+    "claude_pw_roles": [
+      "pw-worker",
+      "pw-reviewer"
+    ]
+  },
+  "multi_writer": {
+    "baseline": "382c22a24e62923535c717fecd1f344da9699dcb07c8eaf6bfefaa55cf40eb74",
+    "writers": [
+      {
+        "worker": "writer-a",
+        "selected_model": "gpt-5.6-terra",
+        "selected_effort": "medium",
+        "only_changed": [
+          "src/enquiry.mjs"
+        ],
+        "output_sha256": "6156de0d5cc10a04c74bb15180c8f5b0f7c84caa9fe851f84c741c2b42fe11c9"
+      },
+      {
+        "worker": "writer-b",
+        "selected_model": "gpt-5.6-terra",
+        "selected_effort": "medium",
+        "only_changed": [
+          "src/events.mjs"
+        ],
+        "output_sha256": "fd8935ea487611d73b27e59e308fb3513778a458224f11dcbe87ca7949f9dde3"
+      }
+    ],
+    "protected_preserved": true,
+    "post_baseline_user_edit_preserved": true,
+    "conflict_drill": {
+      "result": "REFUSED_AS_EXPECTED",
+      "reason": "Changed since preview: C:\\Users\\phili\\AppData\\Local\\Temp\\workflow-collab-20260920\\conflict-drill\\owned.txt",
+      "other_edit_preserved": true
+    },
+    "integration": {
+      "AGENTS.md": "df6238ce249d454dc9bbe0eba6546025b344b6cb20c10d66c627e98fceae00c3",
+      "CONTRACT.md": "a48d5c3f006a227bb345f6d9bd70eec1e325b81d844144968a181c60f5083fc1",
+      "index.html": "619d7257541027c6700da8dccb2e571478618c396c28c6fd23df1acd340c6978",
+      "package.json": "dc92b0c256ad97b3f7ff637d21344f0e17f122d6d319a3ed067054df7367381b",
+      "protected.txt": "03534c42bb1ce091ad40e9fc4286d386bef43559c63eaf266fb0e281080c04d8",
+      "style.css": "b21e519be2948924e33b7025f5bc5a1822c5f34107f1653d9eef3447e0e28837",
+      "user-edit.txt": "c189697aca9fbbc35d54a35b03b1a0a5de13151dc571ee96e5c1f9a326be7fa6",
+      "src/data.mjs": "081434ea8e353b55ea2aa7f03b356d49f51f056d89f360499e788ca8b207924b",
+      "src/enquiry.mjs": "6156de0d5cc10a04c74bb15180c8f5b0f7c84caa9fe851f84c741c2b42fe11c9",
+      "src/events.mjs": "fd8935ea487611d73b27e59e308fb3513778a458224f11dcbe87ca7949f9dde3",
+      "tests/enquiry.test.mjs": "f6b606974470ef014df2c0cdf9ced8cee94d353516e40cec02fce35c3055bf64",
+      "tests/events.test.mjs": "4c2af2a1059836755c1f8527af155855d3cb804ecdce909733c9d0582042cf96"
+    }
+  },
+  "native_conflict": {
+    "baseline_patch_check": 0,
+    "overlap_apply_exit": 1,
+    "other_edit_preserved": true,
+    "native_git_error": "error: patch failed: owned.txt:1\nerror: owned.txt: patch does not apply",
+    "no_commit_or_kit_required": true
+  },
+  "units": {
+    "initial_node_test": "workers reported child-process spawn EPERM before assertions; no baseline RED claimed",
+    "after_integration": {
+      "runner": "node --test --test-isolation=none",
+      "run": 12,
+      "pass": 12,
+      "fail": 0
+    },
+    "checks": [
+      "required whitespace inputs",
+      "valid fields",
+      "invalid email",
+      "consent",
+      "input immutability",
+      "missing fields",
+      "original ordering",
+      "category",
+      "trimmed English",
+      "Traditional Chinese",
+      "intersection",
+      "no matches"
+    ]
+  },
+  "browser": {
+    "assertions_passed": 43,
+    "widths": [
+      390,
+      1440
+    ],
+    "languages": [
+      "en",
+      "zh-Hant"
+    ],
+    "screenshots_rendered_and_viewed": 4,
+    "page_errors": 0,
+    "non_local_requests": 0,
+    "screen_reader_or_full_wcag": "NOT_TESTED"
+  },
+  "cross_platform": {
+    "auth": {
+      "loggedIn": true,
+      "authMethod": "claude.ai",
+      "apiProvider": "firstParty",
+      "subscriptionType": "max"
+    },
+    "selected_model": "claude-opus-5",
+    "selected_effort": "high",
+    "observed_message_models": [
+      {
+        "child": false,
+        "model": "claude-opus-5",
+        "messages": 8
+      },
+      {
+        "child": true,
+        "model": "claude-opus-5",
+        "messages": 28
+      }
+    ],
+    "child_role": "pw-reviewer",
+    "invocation_model_override": false,
+    "spawned": 1,
+    "completed": 1,
+    "permission_denials": [],
+    "payload_digest": "b51d8d6955e94c243a73e0345438a3f38ea870b083acb164c015f511eb51a6aa",
+    "files_unchanged": true,
+    "elapsed_seconds": 331.9,
+    "actual_effort_attestation": "selected/configured; no independent provider effort field",
+    "billing": "Max subscription observed; CLI costUSD is list-price telemetry, not a charged invoice",
+    "tool_boundary_audit": {
+      "read_calls": 28,
+      "agent_calls": 1,
+      "attempted_unavailable_tools": [
+        {
+          "tool": "Bash",
+          "purpose": "list files inside review package",
+          "executed": false,
+          "task_forbade_commands": true
+        },
+        {
+          "tool": "Glob",
+          "purpose": "enumerate review package",
+          "executed": false,
+          "parent_allowlist_omitted_tool": true
+        }
+      ],
+      "tool_results": "No such tool available; disabled for session and subagents",
+      "out_of_scope_reads": [],
+      "conclusion": "Read-only capability boundary held; do not claim perfect prompt compliance. permission_denials=[] does not mean no tool errors."
+    }
+  },
+  "review_adjudication": {
+    "seeded_literal_html_defect": "detected and validated in actual browser DOM; isolated variant not imported by app",
+    "safe_control": "correctly accepted and browser-validated",
+    "accepted_blocking_main_app_defects": [],
+    "unsupported_language": "fr renders empty title (not undefined string); outside current en/zh callers, record limitation",
+    "other_lows": "same heading/button label and unused CSS are not contract defects; Safari/VoiceOver hypothesis remains unverified",
+    "reviewer_coverage": "Read-only source inspection; parent tool allowlist restricted child to Read; browser/ownership evidence independently verified by lead, not reviewer"
+  },
+  "resume_check": "fresh Claude process read CURRENT and recovered project state/next action without history; not long-duration resume or memory proof",
+  "maintenance": {
+    "initial_suite": {
+      "run": 20,
+      "pass": 18,
+      "skip": 1,
+      "error": 1,
+      "error_stage": "os.replace receipt.json",
+      "winerror": 5,
+      "transient_lock_inference": "possible; OneDrive causation not proven"
+    },
+    "retry_regression_red": {
+      "tests": 3,
+      "success": false,
+      "transient_errors": [
+        5,
+        32,
+        33
+      ],
+      "persistent_limit_failed": true,
+      "other_error_immediate_pass": true
+    },
+    "after_retry_fix": {
+      "run": 23,
+      "pass": 22,
+      "skip": 1,
+      "skip_reason": "host symlink unavailable"
+    },
+    "after_test_entry_guard_move": {
+      "entry": "direct file via runpy with source import path",
+      "run": 12,
+      "pass": 11,
+      "skip": 1
+    },
+    "retry_policy": {
+      "attempts": 4,
+      "delay_seconds": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "only_winerrors": [
+        5,
+        32,
+        33
+      ],
+      "persistent_errors_still_raised": true
+    },
+    "independent_source_review": {
+      "finding": "direct unittest.main guard before new test class",
+      "resolved": "guard moved to end and direct entry verified",
+      "other_substantiated_findings": []
+    }
+  },
+  "runtime": {
+    "status": "APPLIED",
+    "changed_files": 89,
+    "receipt": "C:\\Users\\phili\\.ai-dev-workflow\\.local-backups\\20260919T221815Z-f548a329\\receipt.json",
+    "doctor": {
+      "version": "4.0.0",
+      "installation": "PASS",
+      "checked_files": 23,
+      "drift": [],
+      "retired_files_restored": [],
+      "native_discovery": "NOT_PROVEN_BY_FILE_CHECK",
+      "behavior": "NOT_PROVEN_BY_FILE_CHECK",
+      "end_to_end": "NOT_PROVEN_BY_FILE_CHECK"
+    },
+    "repeat_changes": 0
+  },
+  "limits": [
+    "No actual GED slice delivered",
+    "Codex two built-in worker subagents exercised; installed pw-worker adapter itself not invoked in that test",
+    "No single-agent comparison or proven speed/quality advantage",
+    "Cursor latest pasted report supplied step 2 only",
+    "Antigravity model selection operator-reported; Google account/provider execution not independently verified",
+    "Latest picker/method changes not separately re-tested in fresh Cursor/Antigravity UI",
+    "Catalog candidates are not all installed/full-package-audited"
+  ],
+  "source_hashes": {
+    "native/deploy.py": "4801586643e6e49c519e57bf8a36630b63e77e61c76ad747bc4cc38ff0e9de84",
+    "native/transaction.py": "15753e12354bafd3cbb7be0e1621d8de29cd649964a89da2071702a6b4d04f08",
+    "tests/test_native.py": "43855a0aed87622f91b038c1aa9d8ab9aa89007c5a600ae4e7e25021acc309d7",
+    "tests/test_native_deploy.py": "190bd345ad322823a8f0e4d51a2ce874e0104e7ec841cf6f027aa85bb63eaf22",
+    "config/native-policy.json": "d99ee8ac6ee23464091cb08204498c07bdcb17f799e604bf5aa5a889e2b2821e",
+    "config/account-plan.json": "911223e85b6b1b977ba1e971f1cde4e4cbd04210163eeb4b33b566c1c65b5cf0",
+    "config/registry.json": "31dd389df1b20426cdc5d602c45487eaee790587d72d9bd690b749a6c575658e",
+    "templates/GLOBAL-AGENTS.md": "cd75071d4022175f47ebcd85bd118d2b8a9f44119610fe820d2bd3eee90fc201",
+    "templates/CLAUDE-ADDENDUM.md": "ee0c7f669dc1ad61780e7c5a1dbd22dc3c863fb1e86cb5370c1bfe2c3e650a72"
+  }
+}

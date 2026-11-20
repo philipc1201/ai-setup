@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "at": "2026-09-19T11:40:42.733963+00:00",
+  "scope": "Candidate document integrity and source comparison only",
+  "proposal_version": "0.2",
+  "entrypoints": 21,
+  "global_recommendations": 10,
+  "catalog_entries": 11,
+  "overlap_counts": {
+    "personal_entrypoints": 21,
+    "matching_plugin_names": 13,
+    "identical_entrypoint_bytes": 6,
+    "different_entrypoint_bytes": 7
+  },
+  "json_files_parsed": 7,
+  "local_links_checked": 19,
+  "source_hashes_rechecked": 55,
+  "unique_partition": "PASS",
+  "source_and_registry_unchanged": "PASS",
+  "candidate_text_and_links": "PASS",
+  "canary_matches_original_rendered_bytes": "PASS",
+  "other_delivered_artifacts_unchanged": "PASS",
+  "primary_tracked_unchanged": true,
+  "runtime_changes": 0,
+  "agents_changed": 0,
+  "memory_changes": 0,
+  "native_discovery": "NOT_RUN",
+  "behavioral_skill_evaluation": "NOT_RUN",
+  "external_review": "NOT_RUN",
+  "committed": false,
+  "delivered_copy_sha_match": "PASS",
+  "validation_target": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\docs\\ai\\reset-vnext"
+}

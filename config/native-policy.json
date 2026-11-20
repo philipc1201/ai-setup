@@ -1,0 +1,221 @@
+{
+  "schema": 4,
+  "version": "4.0.0",
+  "architecture": "native-first",
+  "source_of_truth": "ai-setup2",
+  "global_methods": [
+    "grilling"
+  ],
+  "retire_global": [
+    "capability-router",
+    "cross-platform-handoff",
+    "evidence-ledger",
+    "external-code-worker",
+    "project-kickoff",
+    "release-gate",
+    "executing-plans",
+    "finishing-a-development-branch",
+    "grill-me",
+    "subagent-driven-development",
+    "writing-skills",
+    "brainstorming",
+    "writing-plans",
+    "systematic-debugging",
+    "test-driven-development",
+    "verification-before-completion",
+    "requesting-code-review",
+    "receiving-code-review",
+    "dispatching-parallel-agents",
+    "using-git-worktrees"
+  ],
+  "retire_agents": [
+    "researcher",
+    "architecture-advisor",
+    "design-director",
+    "marketing-content-specialist",
+    "independent-reviewer",
+    "release-verifier",
+    "isolated-code-worker",
+    "skill-curator"
+  ],
+  "prohibited_skills": [
+    "hk-tw-marketing",
+    "humanizer-zh",
+    "redesign-existing-projects",
+    "gpt-taste",
+    "image-to-code",
+    "full-output-enforcement",
+    "claude-handoff"
+  ],
+  "roles": {
+    "worker": {
+      "scope": "ordinary bounded implementation in isolated checkout",
+      "codex": "gpt-6-luna",
+      "claude": "claude-sonnet-5-5",
+      "effort": "medium",
+      "effort_by_platform": {
+        "codex": "high"
+      }
+    },
+    "reviewer": {
+      "scope": "independent source-read-only review",
+      "codex": "gpt-6-astra",
+      "claude": "inherit",
+      "effort": "high"
+    },
+    "worker-sol": {
+      "kind": "worker",
+      "platforms": [
+        "codex"
+      ],
+      "scope": "more complex bounded implementation in isolated checkout; lead owns architecture and integration",
+      "codex": "gpt-6.1-sol",
+      "effort": "medium"
+    },
+    "worker-opus": {
+      "kind": "worker",
+      "platforms": [
+        "claude"
+      ],
+      "scope": "important or complex bounded implementation in isolated checkout when Fable leads; lead owns architecture, decisions, integration and review",
+      "claude": "claude-opus-5-5",
+      "effort": "high"
+    }
+  },
+  "memory": {
+    "authority": "global contract plus project files",
+    "codex": "disable old generated recall until native review",
+    "claude": "archive obsolete workflow notes; retain project facts"
+  },
+  "retired_commands": [
+    "bootstrap",
+    "activate-core",
+    "approve",
+    "promote",
+    "dispatch",
+    "draft",
+    "validate",
+    "record-binding",
+    "fallback",
+    "catalog",
+    "init",
+    "handoff"
+  ],
+  "new_candidates": [
+    "context-engineering-patterns",
+    "last30days",
+    "ml4t-methodology",
+    "remotion",
+    "ui-ux-pro-max",
+    "addy-methods"
+  ],
+  "dormant_plugins": {
+    "codex": [
+      "cloudflare@openai-curated-remote",
+      "codex-security@openai-curated-remote",
+      "data-analytics@openai-curated-remote",
+      "hyperframes@openai-curated-remote",
+      "sites@openai-curated-remote",
+      "build-web-apps@openai-curated",
+      "stripe@claude-plugins-official",
+      "codex@openai-codex",
+      "claude-md-management@claude-plugins-official",
+      "claude-code-setup@claude-plugins-official"
+    ],
+    "claude": [
+      "stripe@claude-plugins-official",
+      "codex@openai-codex",
+      "claude-md-management@claude-plugins-official",
+      "claude-code-setup@claude-plugins-official"
+    ]
+  },
+  "maintenance": {
+    "code_location": "source-only",
+    "retire_owned_runtime_directories": [
+      "kit",
+      "native-helper"
+    ],
+    "commands": [
+      "preview",
+      "apply",
+      "rollback",
+      "doctor",
+      "verify-package",
+      "activate"
+    ],
+    "daily_commands": []
+  },
+  "delegation": {
+    "same_platform": "lead-discretion-within-agreed-scope",
+    "important_decisions": "lead",
+    "cross_platform": "optional listed reviewer/worker within agreed task and data scope; starting lead retains decisions and integration",
+    "starting_platforms": {
+      "claude": {
+        "leads": [
+          "claude-fable-5-1",
+          "claude-opus-5-5"
+        ],
+        "preferred_arrangement": "Fable leads, plans, integrates, reviews and gatekeeps; lead chooses the worker per task (decided 2026-11-20)",
+        "native_worker": "claude-sonnet-5-5",
+        "main_native_worker": "claude-opus-5-5",
+        "optional_external_reviewer": "gpt-6-astra",
+        "optional_external_worker": "gpt-6-luna"
+      },
+      "codex": {
+        "leads": [
+          "gpt-6-astra",
+          "gpt-6.1-sol"
+        ],
+        "native_worker": "gpt-6-luna",
+        "complex_native_worker": "gpt-6.1-sol",
+        "optional_external_reviewer": "claude-fable-5-1",
+        "optional_external_worker": "claude-sonnet-5-5"
+      }
+    }
+  },
+  "effort_policy": {
+    "approved": "2026-10-01",
+    "personal_picker": "preserve Philip-selected main model and effort; no automatic upgrade/downgrade",
+    "recommended_start": {
+      "gpt-6-astra": "high for consequential lead/review work",
+      "gpt-6.1-sol": "medium",
+      "gpt-6-luna": "high",
+      "claude-fable-5-1": "high",
+      "claude-opus-5-5": "medium; high for consequential work and for the pw-worker-opus implementation worker",
+      "claude-sonnet-5-5": "medium for ordinary workers"
+    },
+    "important_review": "high; higher supported effort only when useful",
+    "new_dispatch": "GPT-6 only on Codex; no GPT-5.6 or other legacy fallback",
+    "shared_roles": "one shared worker/reviewer contract; explicit effort_by_platform is a model setting, not another workflow"
+  },
+  "method_placement_review": {
+    "date": "2026-09-20",
+    "dormant_methods": [
+      "brainstorming",
+      "writing-plans",
+      "systematic-debugging",
+      "test-driven-development",
+      "verification-before-completion",
+      "requesting-code-review",
+      "receiving-code-review",
+      "dispatching-parallel-agents",
+      "using-git-worktrees"
+    ],
+    "reason": "Broad triggers and mandatory approval/commit/retesting recipes; core principles stay in shared rules; preserve upstream in catalog."
+  },
+  "explicit_only_methods": [
+    "grilling"
+  ],
+  "platforms": {
+    "primary": [
+      "codex",
+      "claude"
+    ],
+    "optional": [
+      "antigravity"
+    ],
+    "retired": [
+      "cursor"
+    ]
+  }
+}

@@ -1,0 +1,3513 @@
+{
+  "id": "qiaomu-design",
+  "audit": "# Public style skill audit — 2026-09-20\n\nRead-only subtask for GED. No project source, catalog, agent settings or skills were changed. Only this research directory was written. No upstream executable was run. No company content was transmitted. No additional skill was applied; SKILL.md files were inspected as source.\n\n## Source identity and completeness\n\n- qiaomu-design: https://github.com/joeseesun/qiaomu-design at `cbee5b8ba2ec7261846be9fe37085547e149abfc`, declared v3.9.0; MIT © 2026 joeseesun.\n- design-taste: https://github.com/madebymustafa/design-taste at `c4a6bff0871eb4b15371b0e7d2751628b0ed4608`; MIT © 2026 Mustafa.\n- `source-audit.json` records all 96 qiaomu text sources and 33 design-taste text sources, exact SHA-256, Git blob SHA-1, pinned-tree comparison, complete-content scan hits and deliberately omitted tree entries. All downloaded bytes matched their pinned Git tree blobs.\n- qiaomu download includes all 81 references, including all 58 brand DESIGN.md files, all three Node scripts, root SKILL.md, license, manifest, interface, evaluation/report/test text. Omitted files are promotional binaries and `.gitignore`; they are not runtime design dependencies. README image links refer to omitted promotional assets. Do not claim this text-only payload is a byte-complete clone.\n- design-taste download includes all 24 SKILL.md files, license, README/security/install/contributing/gallery notes and all three repository scripts. Examples HTML/media/images and `.gitignore` were not downloaded. The standalone skills have no executable files inside their skill directories.\n\n## Review scope\n\nFully read all 96 downloaded qiaomu text files: root SKILL.md, README.md, LICENSE, CHANGELOG.md, manifest.json, agents/interface.yaml, tests/test_package.py, all three scripts, all 81 references (58 complete brand DESIGN.md files, 20 guidance references including all five Carbon documents, three historical evolution JSONL ledgers), evals/trigger_cases.json and all four reports. Long output that truncated was reread in smaller batches, including Apple, Cal, Composio, Linear, Vercel and the Carbon foundations/components/patterns files. Inline HTML/JavaScript in style-preview.md was included. The exact file list and per-file hashes are in source-audit.json; manual-review.json records the completed full-reading scope.\n\nEvery downloaded source, including all 58 brand references and all Carbon references, was also scanned over its complete decoded text for network/install commands, subprocess/eval/file writes, global paths, credentials, instruction overrides and Chinese evidence. Matched network/process/instruction directives were inspected in context. A second complete-reference scan checked destructive commands, executable HTML, obfuscation/base64 and upload/secret patterns. This is full text source reading and dependency/safety review, **not expert validation of every design claim, practical application of all 58 styles, or browser/runtime proof for upstream scripts**. Upstream reports of passing tests or publication are historical author assertions, not checks run in this audit.\n\nFully read design-taste core, taste-typography, japanese-minimal, taste-ux-copy, license and all three repository scripts. All 24 skill sources were scanned for Chinese support and dependency/safety directives. Its other style/craft rules were not fully applied or individually rendered.\n\n## Chinese qualification\n\n### qiaomu-design — explicit Chinese support\n\n`references/chinese-typography.md` is a dedicated Chinese typography guide: Chinese system fonts, CJK webfont subsetting, line height 1.5–1.75, no negative Chinese tracking, Chinese/Latin spacing, full-width punctuation, no Chinese faux italics, tabular numerals and darker-theme contrast. README and root router explicitly activate this guide for Chinese pages.\n\nDefault families are PingFang SC / Hiragino Sans GB / Microsoft YaHei / Noto Sans SC; this qualifies under Philip's latest SC-or-TC requirement. It does **not** establish complete Hong Kong glyph, TC font fallback or browser verification. GED can keep its own TC content and tested TC system stack without changing upstream source.\n\nFurther explicit evidence exists in the MongoDB reference (Noto Sans SC fallback) and Sanity reference (Hiragino Sans GB, STXihei, Microsoft YaHei and WenQuanYi Micro Hei). These are supplementary examples; the dedicated Chinese guide is the primary qualification evidence.\n\n### design-taste — Chinese support unverified\n\nNo explicit Chinese/CJK/SC/TC guide or font pairing was found in the complete text scan. Japanese-minimal uses Shippori Mincho and Zen Kaku Gothic New: Japanese support is not evidence of Chinese support. Taste-ux-copy has generic translation-ready writing advice, but no Chinese typography. Do not label it Chinese-supported merely because an agent can adapt arbitrary CSS. A discovery catalog record may preserve this qualification honestly; inclusion in demos is Philip's scope decision, not an aesthetic exclusion by this audit.\n\n## Dependencies and concrete boundaries\n\nqiaomu:\n\n- Preserve upstream SKILL.md and references. Source author preferences and historic ledger entries are not Philip's preferences. Current user/project instructions override them.\n- Root requires a four-direction fitting-room workflow, own Node preview server and selection watcher, and an evolution ledger. Philip's requested per-skill comparison, GED's existing loopback-only site server and ai-setup2 ownership override this procedural routing. Do not import global author memories or mutate the skill's preference ledger.\n- `divergence-playbook.md` mentions `gpt-taste` inspiration and routes an Awwwards mode to `gpt-tasteskill`; that route is dormant because the personal catalog prohibits gpt-taste. It is a reference conflict, not grounds to silently exclude qiaomu.\n- K3/model CLI is explicit-only in current root and P-46. P-40/P-45 are marked retired. No K3 dependency is necessary for local use and no company transfer is authorized.\n- Preview server imports only Node standard modules. Defaults host 127.0.0.1; supports arbitrary --host, serves all files inside the entry HTML directory rather than an asset allowlist, writes --selection/selection.json, logs selected text, can open browser via platform command. It has lexical path containment but no realpath/symlink containment, and no origin/authentication check on local POST /api/select. Do not run it for GED; no server testing or exploit verification occurred.\n- Watcher reads a selection file/stdin and polls; no external service.\n- Evolution script appends JSONL and user-preferences. Even verify/report call ensureStore and can create missing directories/files. Default root handling uses URL.pathname rather than fileURLToPath; Windows paths/spaces require separate validation before any future execution.\n- Chinese guide includes optional Google Fonts subset fetch; design-systems-catalog includes optional unpinned `npx getdesign@latest`; Carbon refresh notes include curl/git clone. These are documented dependencies, not executed or authorized by installation.\n- Root says media depends on authorization; older assets reference says image tools must be used. GED's real-photo requirement and current user scope take precedence. No generated images needed.\n- Brand reference files contain no executable code dependencies except a VoltAgent npm command as visual example content. Do not execute it or copy its product claims into GED.\n- Upstream license applies to this package; proprietary brand fonts/names are design references, not licensed font assets or client endorsements.\n- Brand references include very tight English leading, negative tracking, light text values, unsupported font weights and some unverified accessibility claims. They are design observations rather than production-ready accessibility specifications. Apply the Chinese guide and GED requirements, then test actual rendered contrast, wrapping and behavior.\n- Evolution ledgers contain another user's historical instructions and private-artifact placeholders, not accessible GED evidence or permission. Reports/skill-ir.json also contains author profile defaults; never inject those into GED. Its resources.scripts list is empty despite the three actual scripts, so the pinned tree and this inventory are authoritative for package completeness.\n\ndesign-taste:\n\n- The 24 individual folders each contain only SKILL.md. Genre packs reference the core design-taste skill; craft/code skills supplement it.\n- Repository install.sh copies every skill into multiple detected global agent directories and overwrites matching files. Do not execute blanket installer; any eventual installation should copy explicitly approved pinned folders only.\n- capture-screenshots.mjs depends on Playwright/Chromium, fetches Google Fonts, gstatic fonts and jsDelivr scripts, writes cache/prepared/gallery files, runs examples in a browser. None run here.\n- validate.sh reads skill metadata and counts lines; no network. Not run.\n\n## One distinctive qiaomu demo recipe\n\nName: 「開放對話 / Open Dialogue」. Use qiaomu's content-first functional contract and Chinese typography, with selected Wise reference DNA: warm white canvas, near-black text, restrained fresh green primary action with dark-green label, minimal ring borders, generous rounded photo corners. Offset large title above a wide real conference photograph; services as a compact plain-language directory; two cases as asymmetrical image/text rows. This is a brighter, more open contemporary alternative to navy institutional, ink and Art Deco demos.\n\nTranslate only 3–5 concrete values/behaviors; do not copy Wise branding, proprietary fonts, 900-weight/0.85 Chinese leading or finance content. Use GED's exact existing bilingual facts and TC system fonts, Chinese title line-height at least 1.3 and body 1.75, no negative Chinese tracking, body at least 16px. Local system fonts and static CSS suffice. Return links, language switch, menu and contact behavior remain testable. This recipe is one independently inspectable result for the skill; it does not select the final GED direction for Philip.\n\n## Recommended audit status\n\nqiaomu: `SOURCE_TEXT_REVIEW_COMPLETE`, explicit Chinese source evidence; all 96 downloaded text files fully read and byte-checked. Local installation can preserve the upstream source with project overrides and dormant scripts. This status applies to the text package and is not an unconditional security/quality certification, binary/media audit, native-discovery proof or runtime acceptance.\n\ndesign-taste: discovery/source-audit record, Chinese support `UNVERIFIED`; do not mislabel. No installation or selection action was made by this reviewer.\n",
+  "manual_review": {
+    "source": "https://github.com/joeseesun/qiaomu-design",
+    "commit": "cbee5b8ba2ec7261846be9fe37085547e149abfc",
+    "status": "SOURCE_TEXT_REVIEW_COMPLETE",
+    "files": [
+      {
+        "path": "agents/interface.yaml",
+        "sha256": "32cd8fe762cf24e4728a6316b306416616a1809d69ea34f56bd7af40ee113f1a",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "sha256": "cfb97378a0ac14d912670011130c462b12e1abb697197376e62323067531c102",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "evals/trigger_cases.json",
+        "sha256": "6013df011bae2094a1b8718c183ae13d36ae9b18609b4c1439f109c3fb33b39a",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "54ab321ca83fe9c9a853974adfe70aff9b74f9038c4cd9adc7c670052b5dbfc3",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "manifest.json",
+        "sha256": "15c9e8f5b97b49383a6b20cfec27c48a006cf851a168631952747eab475d629d",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "README.md",
+        "sha256": "43fbb7a7fe646762a20acbf3d463b9c6d24e7e9020381899e0f48fa9bb75420a",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/animation-vocabulary.md",
+        "sha256": "68695cc8a182a4df6539065b455cc837c011468bffac1bc8b77cc0e2fcada333",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/apple-fluid-interfaces.md",
+        "sha256": "9964ae0e907e136ff44fa48ca182549a7ab9192e2df8e3b9f8c6adefcec5fe93",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/assets-and-readability.md",
+        "sha256": "17838dc0cbe4e961c3feab5dcb065f7b7c422bf920333f99c25d84c7db52ce1f",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/carbon-components.md",
+        "sha256": "ea341fb0c3abf3b49173ba81d0665819ffdd35b5a3f7606e15afe496eeb4ba15",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/carbon-data-visualization.md",
+        "sha256": "40a6b7afe4c08e2f12d67edec6d8b0ef2e902bc4f8bce291f15ceb14448f7abe",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/carbon-foundations.md",
+        "sha256": "f8fa34200b04706af2ddeefda113f1dc049ed1a7be3131890e3cb70666f8b482",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/carbon-patterns.md",
+        "sha256": "4edb48207d85fb241c0b052d5847db30b0b6d2069300b10699a76239cd7dd886",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/carbon-source-map.md",
+        "sha256": "293ba2ef87622cccdcf94e3d2d71ededf0730c2914299d76fca2d353f2f89a98",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/chinese-typography.md",
+        "sha256": "a851dc72f99d127f83102a43efc48e7479056c8f05dc0f01f8f35c92a7f1e801",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/craft-loop.md",
+        "sha256": "46e595c41b28c1ec69eccce08d8de67375b99d3b5130d2cd5fd8dff7416c52cd",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/creative-prompting.md",
+        "sha256": "958c367a92075536429668de2bfe0e4541cf34a27e94f9cc20fddac900760a34",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems-catalog.md",
+        "sha256": "36cb621b679c260ce328515476e4d8377c944943a25ac6a8d128405930fa78f4",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/airbnb/DESIGN.md",
+        "sha256": "06ab677dbc15696e3e5eb72e88c679ab00c1f764198ea9ba2a14b5bb923269e3",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/airtable/DESIGN.md",
+        "sha256": "e1f7733a48ebd03ae80090b5cd68536c5bbb08b2a413cd86540ae42ae96fc433",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/apple/DESIGN.md",
+        "sha256": "685f82343656c65617e68dff6c2cc28f50f3586adea1c89c1b86b8d0db2cb682",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/bmw/DESIGN.md",
+        "sha256": "4ca29b57e955beba5d3fe003957ea00a9a833abc3ca912665f0b8293cc7b1a83",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/cal/DESIGN.md",
+        "sha256": "483fa8b01cd1c1fcb7cf230f0cbe9251816b9508a49ea5f572b0fc170f31ee36",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/claude/DESIGN.md",
+        "sha256": "8cade52537515a45ed9152a3fb1da2ea882726e134ab23b33b19b1646db38af7",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/clay/DESIGN.md",
+        "sha256": "c42b9e13859a9b78d2560e140b6a87b41bbc619e047856a900bb9ab7a4f633d3",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/clickhouse/DESIGN.md",
+        "sha256": "b121b041d88dc1686d51af995448df25c6013bde336505344dde6baa1100a5ce",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/cohere/DESIGN.md",
+        "sha256": "ba4ff31c47cc0430172c2e884fb5e1d16a1bdbb9eecd2f66adbeea27bce3cc2f",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/coinbase/DESIGN.md",
+        "sha256": "951ed4230e169272e310f4490ddda6960648a54b23a17cafafe5ff21d136b03d",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/composio/DESIGN.md",
+        "sha256": "1b28d2573f8e63f79ad4b3a4bd6b3c8ed2ccae3a75d39bbdb6e2161add9ae8ef",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/cursor/DESIGN.md",
+        "sha256": "7e9ca29b7efb13366331f1bd49f4dd24b5c0443343d975fd6fad4070cdc4a74a",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/elevenlabs/DESIGN.md",
+        "sha256": "ac1ef3d01ad19bf6aa35c0f856099ca8b50dd88cf7e83b18caff9683331e978a",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/expo/DESIGN.md",
+        "sha256": "aebb4c4878a83a78499072a0f6849553ab211abe3d4d521855dcafbeb56f09fb",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/ferrari/DESIGN.md",
+        "sha256": "bb47b52cd5a971f40d9f99caa13e8b8383511c46ec1334ea7ed8e9fdff23460c",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/figma/DESIGN.md",
+        "sha256": "11eff29a84d0eaf509436286e4d1d997e3ee94fc81a5a89fd64c6262f8419d36",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/framer/DESIGN.md",
+        "sha256": "792918848683a1c9f18bce058a63300dbc57033dc52b582640fa45360bfe5f32",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/hashicorp/DESIGN.md",
+        "sha256": "89855806734a147bdd1962e3122a408a3119308d152cc1bb0577917fadf65397",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/ibm/DESIGN.md",
+        "sha256": "00a29200f8278bc04ed3e25205f375a6268c94068fc0c0687f048712934ef446",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/intercom/DESIGN.md",
+        "sha256": "1e7e446f530416b6093966303da4dfacf5969b1e6beaff2364fd57cfa83ad4e7",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/kraken/DESIGN.md",
+        "sha256": "bf760e4034c161bea4558c148b15b3152506954c890e9ab5bb6746c83a8f3fb0",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/lamborghini/DESIGN.md",
+        "sha256": "ab5c0eeda471fc1fb12ae09b5503d3e9860c0f1b142791d7af507230031a033c",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/linear.app/DESIGN.md",
+        "sha256": "64f634df9baf4cf9e8b9f95b9d0892c3d9d85af900b6b5d77905c5ad7205c906",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/lovable/DESIGN.md",
+        "sha256": "c773b90d95fc610489059ec837e844797f68aba785e8743de789e0ce70f81c60",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/minimax/DESIGN.md",
+        "sha256": "f813d03b579cb7206932c591a43026f0ab112e1a35fda1e1925df2c754dffe61",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/mintlify/DESIGN.md",
+        "sha256": "438219f01fa714d1a72664d527eae7185480762ffd75e9a609332f45b16d890f",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/miro/DESIGN.md",
+        "sha256": "84a4b699ca8957f1015f235be86eac774e21365c7c2a00362f9723c82d1970cb",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/mistral.ai/DESIGN.md",
+        "sha256": "cc96c576eee1af9d76a668dc0146019550cf1b836a702e2cde079cc9907f153a",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/mongodb/DESIGN.md",
+        "sha256": "003cd5fdbbc97090961020758afdf0c88e3f194984d9ab3fff04339584f8b6ae",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/notion/DESIGN.md",
+        "sha256": "9ac7c7d32a49377e8e83e2b18a1e43e8f6511132b9ed7c1b65045ce98d713c1e",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/nvidia/DESIGN.md",
+        "sha256": "496cfd3fe7763865746afa1155be51bbe3ba215bb3af6e9c3de81717c538a20b",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/ollama/DESIGN.md",
+        "sha256": "146aefde2fd345b4a45fca2fd40ee5ac2ad29397a688c2baacb5a441e3fe04c6",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/opencode.ai/DESIGN.md",
+        "sha256": "2452e5d3b614dd127c501688ce9e77c72b503d768065f5fb65ef78180215c53f",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/pinterest/DESIGN.md",
+        "sha256": "a39638f47fb86f576187bb0f7607d370ede152b69eff22d72b96c737d8f0fb9e",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/posthog/DESIGN.md",
+        "sha256": "2e5ea885325641451420bce97b1024b08bda7322f0d8b7b2334ebfa406bdc0b4",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/raycast/DESIGN.md",
+        "sha256": "b7620b8d308931760846942bdd7200f8d564ff514ebb602c8d9a0303abcb6c3e",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/renault/DESIGN.md",
+        "sha256": "3b97a821240bed4122a2c1755cfb6afa5c2ca14dbc48de80758678e6925ca283",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/replicate/DESIGN.md",
+        "sha256": "aafc376349c52bee75625580007175bb8b785eb7212fd77e0618f6b2934042e4",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/resend/DESIGN.md",
+        "sha256": "196e1f456f4af0e5c0063ebba3dc7637006e899f8feb996d92978767a4dfb658",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/revolut/DESIGN.md",
+        "sha256": "6e1d12ac94cda28dfed8e29e44b96982056eca9ded382fdcf85e971344146e9a",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/runwayml/DESIGN.md",
+        "sha256": "e359d97cd694d44f6dcf89500b65afd5190baa492609cba67a18f33761f8aed1",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/sanity/DESIGN.md",
+        "sha256": "45eaed231faf949a0b8f17baba94bcda7a6f10b72307e6710d4b5bd8fd81ef22",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/sentry/DESIGN.md",
+        "sha256": "5e10d6a5a5606443b9f937e8911a3ae5e20300cca4112d9bee2ba82e57e53274",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/spacex/DESIGN.md",
+        "sha256": "1a76cac6f92e5c5fc9b870dea2458596654399bd73b52712bf30b1fdf1d14ad1",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/spotify/DESIGN.md",
+        "sha256": "867ab58c2cbcbfdaff20b2aed4d0a45470709a89678db8708a343799a2678fe6",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/stripe/DESIGN.md",
+        "sha256": "8a8c73d51dd125ec3712ad2b0950904826e65fe164d1d3e7be8de6647c0e5825",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/supabase/DESIGN.md",
+        "sha256": "01bfdc6db369f3890b62efb6baee0ba20d6910901052b392a41632d67303367c",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/superhuman/DESIGN.md",
+        "sha256": "050a4e3da3607328b93f9d81652f52a6b627304070228cc91eb37536577a8a8e",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/tesla/DESIGN.md",
+        "sha256": "5f9b93f798f606700bfb6073f0ef90787ad51fac1760a11c9d0e789c55641a12",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/together.ai/DESIGN.md",
+        "sha256": "b7cee5e1ba931abcbe0d31b1ed738215ba77a388644c8e6aa271e53ea879086d",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/uber/DESIGN.md",
+        "sha256": "f20b9f796b438c5f0cd58744b847dd96ffd59c51c199de47df9bf22b10b0b199",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/vercel/DESIGN.md",
+        "sha256": "d3e20ee2a6bbb9d49d3251bd8e05e72837acfa2a7e8c7ea1989ef57b6b73f08a",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/voltagent/DESIGN.md",
+        "sha256": "43013270684dd9621995062f968c36c8fdd77df51513f168762483b22b1254e9",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/warp/DESIGN.md",
+        "sha256": "4103a809076eca82ac7a0b3c73569d9371608250a2e51cbf1ac2a8d9f7216595",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/webflow/DESIGN.md",
+        "sha256": "c656da6c667cff865d34a1f0a28a683c348e8ec4e62729b7b0ef7ab60641465b",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/wise/DESIGN.md",
+        "sha256": "a855eed2d63b9218f02e0aa4ff4a1dcafd3fa26f77a74791089d94d97d626568",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/x.ai/DESIGN.md",
+        "sha256": "a23e2bed6cdb9fdc133df9708cbbcd94f97671850639b1f6c46174f3cb3af2e5",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/design-systems/zapier/DESIGN.md",
+        "sha256": "fd57a70c4558610be86df56ba11499c6245b384c91ecac0f2858e90f39602a8c",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/divergence-playbook.md",
+        "sha256": "4a4d0e4ab79d549fe15f19938493c0e9b6468aa27a0f6ae72d518dda36f746ff",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/engineering-checklist.md",
+        "sha256": "530e233cc8a2ccc93cf20e575f9343120e62c1badc1ccf491c85df586e9edc8d",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/evolution-protocol.md",
+        "sha256": "b30df472e019a6bd1b8a97a2e6185f5b6e47fb40c8fe8529d62b4daed7b683cc",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/evolution/candidates.jsonl",
+        "sha256": "8b43fd65b4b7bd8657209db1f36534ef5d4f492af52bb68424299092446164a0",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/evolution/decisions.jsonl",
+        "sha256": "743e889246e16319c32b8f2cd0ccb33721b1017464ff7d9fee6cdc37900d48a0",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/evolution/events.jsonl",
+        "sha256": "1aa3abaa4a663bdd026d0c91a7175fb63b1f834f1b6d250c3cee3689c2ccd485",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/motion-craft.md",
+        "sha256": "aac1f7c670141a005e89e40fac62e9535f5aa12b13293ea36ae7dedd728fdeed",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/motion-review.md",
+        "sha256": "7377f54a5acab9cad96c62a0742b3128b70d6bfd9930b928f74939bfddd9de07",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/preflight.md",
+        "sha256": "c5ce15e2cb96a31f101ee19a52cf539adee8191192c61d2fb7670282753dd676",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/style-preview.md",
+        "sha256": "b19068d87dcd988681a0df63d708987689ecdb6a98fb58e4194053f819c45d3b",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "references/user-preferences.md",
+        "sha256": "0db8283db565fda90371f915f5c1ef0323a9878fd8789a2bc5e013daca2625b3",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "reports/creation-handoff.md",
+        "sha256": "3d3226a717fa7ace7113989efb08c7fa8e1c941f06644d0cd684008ef860d09e",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "reports/prior-art-research.md",
+        "sha256": "c47f4a4c92260831b7c6b7be3b6776c7dd4ef05ed5042276c6abe042ad217bc1",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "reports/skill-ir.json",
+        "sha256": "ad6603911ee4de6c775fcb0ae75baa94916db6e610f44349bd2ab30f338508e9",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "reports/trigger-eval.json",
+        "sha256": "c56bb2fb879d5d16b01646b09bb8800341fe90736fafc3710c36e2a5ac728568",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "scripts/qiaomu-design-evolution.mjs",
+        "sha256": "84451ce500f739c12dd0b92d39d72bab7e3e6b4aa738e74cc020f6a8df5711ea",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "scripts/qiaomu-design-preview-server.mjs",
+        "sha256": "2ad697bec513ce5a889fe986e6b3e73ebbb2548cdc4d1968b13b7f2efafdc498",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "scripts/qiaomu-design-watch-selection.mjs",
+        "sha256": "8ad6d8414c6a2f9b257d51fc05baf944a02f0a95a01e1128b50cd9660bdbea1a",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "SKILL.md",
+        "sha256": "da59db68437a50deafb8ed25d55678faf3d837bf3fd105964e84f16e1c1510e1",
+        "scope": "full-text-read-and-security-dependency-scan"
+      },
+      {
+        "path": "tests/test_package.py",
+        "sha256": "75960c17d756aac08e990cd02a0c857ffe311e56e6ff576aaff9f110ff43a3cf",
+        "scope": "full-text-read-and-security-dependency-scan"
+      }
+    ],
+    "limitations": [
+      "Text-only payload; promotional binaries omitted",
+      "No upstream script executed",
+      "No installation, native discovery, rendering or runtime acceptance performed",
+      "Design claims not independently certified; project overrides required"
+    ]
+  },
+  "provenance": {
+    "repository": "https://github.com/joeseesun/qiaomu-design",
+    "commit": "cbee5b8ba2ec7261846be9fe37085547e149abfc",
+    "audit_kind": "complete downloaded text content dependency/safety scan; matched directives inspected separately; not line-by-line design critique",
+    "files": [
+      {
+        "path": "agents/interface.yaml",
+        "bytes": 2658,
+        "sha256": "32cd8fe762cf24e4728a6316b306416616a1809d69ea34f56bd7af40ee113f1a",
+        "git_blob_sha1": "b597b161bf4664d3d374bb1a6eb9e18767d6142d",
+        "git_tree_match": true,
+        "scan_categories": [
+          "instruction_override"
+        ]
+      },
+      {
+        "path": "CHANGELOG.md",
+        "bytes": 12999,
+        "sha256": "cfb97378a0ac14d912670011130c462b12e1abb697197376e62323067531c102",
+        "git_blob_sha1": "6062ce49b326c84338fe5ffd40d96c437b333060",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "credentials",
+          "instruction_override"
+        ]
+      },
+      {
+        "path": "evals/trigger_cases.json",
+        "bytes": 3022,
+        "sha256": "6013df011bae2094a1b8718c183ae13d36ae9b18609b4c1439f109c3fb33b39a",
+        "git_blob_sha1": "925f28fadf5b93cf03f2c76865ec07227415608a",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1066,
+        "sha256": "54ab321ca83fe9c9a853974adfe70aff9b74f9038c4cd9adc7c670052b5dbfc3",
+        "git_blob_sha1": "3c30469afe6f8d79a778f8c053998bea1d7bd8f5",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "manifest.json",
+        "bytes": 1848,
+        "sha256": "15c9e8f5b97b49383a6b20cfec27c48a006cf851a168631952747eab475d629d",
+        "git_blob_sha1": "41e759fbe44ca4b93fa25405d163581f62514e9f",
+        "git_tree_match": true,
+        "scan_categories": [
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "README.md",
+        "bytes": 18741,
+        "sha256": "43fbb7a7fe646762a20acbf3d463b9c6d24e7e9020381899e0f48fa9bb75420a",
+        "git_blob_sha1": "7d5191dfa07bc127e57e6b2a831beecacbad50dc",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "credentials",
+          "instruction_override",
+          "network_or_install",
+          "process_or_file"
+        ]
+      },
+      {
+        "path": "references/animation-vocabulary.md",
+        "bytes": 6489,
+        "sha256": "68695cc8a182a4df6539065b455cc837c011468bffac1bc8b77cc0e2fcada333",
+        "git_blob_sha1": "abe941b70f9dace157974d8f1a88ac7aa45b73a1",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese"
+        ]
+      },
+      {
+        "path": "references/apple-fluid-interfaces.md",
+        "bytes": 7682,
+        "sha256": "9964ae0e907e136ff44fa48ca182549a7ab9192e2df8e3b9f8c6adefcec5fe93",
+        "git_blob_sha1": "cfdb2606985860f02e2c1b7156f9df49a4ab55bb",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese"
+        ]
+      },
+      {
+        "path": "references/assets-and-readability.md",
+        "bytes": 6832,
+        "sha256": "17838dc0cbe4e961c3feab5dcb065f7b7c422bf920333f99c25d84c7db52ce1f",
+        "git_blob_sha1": "92e3bc506eca6163d83c6334340fba29deb91eac",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese"
+        ]
+      },
+      {
+        "path": "references/carbon-components.md",
+        "bytes": 9479,
+        "sha256": "ea341fb0c3abf3b49173ba81d0665819ffdd35b5a3f7606e15afe496eeb4ba15",
+        "git_blob_sha1": "75856f060e2803d9c702d13dc734e587dc39b151",
+        "git_tree_match": true,
+        "scan_categories": [
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/carbon-data-visualization.md",
+        "bytes": 5435,
+        "sha256": "40a6b7afe4c08e2f12d67edec6d8b0ef2e902bc4f8bce291f15ceb14448f7abe",
+        "git_blob_sha1": "5b4ef11a81b96a893250672e5f1904aae13ea29e",
+        "git_tree_match": true,
+        "scan_categories": [
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/carbon-foundations.md",
+        "bytes": 9023,
+        "sha256": "f8fa34200b04706af2ddeefda113f1dc049ed1a7be3131890e3cb70666f8b482",
+        "git_blob_sha1": "59fbc051bf9734301f55f3ced247767e1208e5b6",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/carbon-patterns.md",
+        "bytes": 8672,
+        "sha256": "4edb48207d85fb241c0b052d5847db30b0b6d2069300b10699a76239cd7dd886",
+        "git_blob_sha1": "02b62e46505ed5a74305afa108e5ebaeede4066b",
+        "git_tree_match": true,
+        "scan_categories": [
+          "credentials",
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/carbon-source-map.md",
+        "bytes": 6942,
+        "sha256": "293ba2ef87622cccdcf94e3d2d71ededf0730c2914299d76fca2d353f2f89a98",
+        "git_blob_sha1": "38acbd231f6a14059bc116bbb38d3bc9d37b05b4",
+        "git_tree_match": true,
+        "scan_categories": [
+          "credentials",
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/chinese-typography.md",
+        "bytes": 5001,
+        "sha256": "a851dc72f99d127f83102a43efc48e7479056c8f05dc0f01f8f35c92a7f1e801",
+        "git_blob_sha1": "110c860a44663949ecb7fb378a8a337b41aae95d",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/craft-loop.md",
+        "bytes": 4178,
+        "sha256": "46e595c41b28c1ec69eccce08d8de67375b99d3b5130d2cd5fd8dff7416c52cd",
+        "git_blob_sha1": "efeb8eb8ea1a47b874d56e611de032073d18a368",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese"
+        ]
+      },
+      {
+        "path": "references/creative-prompting.md",
+        "bytes": 8151,
+        "sha256": "958c367a92075536429668de2bfe0e4541cf34a27e94f9cc20fddac900760a34",
+        "git_blob_sha1": "58df4cb2a94f6d80b17450559026f369ca692294",
+        "git_tree_match": true,
+        "scan_categories": [
+          "credentials",
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/design-systems/airbnb/DESIGN.md",
+        "bytes": 14051,
+        "sha256": "06ab677dbc15696e3e5eb72e88c679ab00c1f764198ea9ba2a14b5bb923269e3",
+        "git_blob_sha1": "fdce24a31b4655b13eb29dd471ce77c4a0c294ee",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/airtable/DESIGN.md",
+        "bytes": 3559,
+        "sha256": "e1f7733a48ebd03ae80090b5cd68536c5bbb08b2a413cd86540ae42ae96fc433",
+        "git_blob_sha1": "a6ebb8ab9952dc7a660031c245deec3310283bc1",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/apple/DESIGN.md",
+        "bytes": 20418,
+        "sha256": "685f82343656c65617e68dff6c2cc28f50f3586adea1c89c1b86b8d0db2cb682",
+        "git_blob_sha1": "8d9449867d2d65e893e70053f33bbd9354b07c22",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/bmw/DESIGN.md",
+        "bytes": 9812,
+        "sha256": "4ca29b57e955beba5d3fe003957ea00a9a833abc3ca912665f0b8293cc7b1a83",
+        "git_blob_sha1": "dfaf526455e1372c66149feb759ba40f807ba965",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/cal/DESIGN.md",
+        "bytes": 17801,
+        "sha256": "483fa8b01cd1c1fcb7cf230f0cbe9251816b9508a49ea5f572b0fc170f31ee36",
+        "git_blob_sha1": "d8f9743d73be02313217233b73936c1de2d23a28",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/claude/DESIGN.md",
+        "bytes": 20296,
+        "sha256": "8cade52537515a45ed9152a3fb1da2ea882726e134ab23b33b19b1646db38af7",
+        "git_blob_sha1": "346aac56e8ffc72b51544639c25b38e381c20cf2",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/clay/DESIGN.md",
+        "bytes": 17332,
+        "sha256": "c42b9e13859a9b78d2560e140b6a87b41bbc619e047856a900bb9ab7a4f633d3",
+        "git_blob_sha1": "d7de7a1424d0e314dacfdf95ffffe82a8a52d060",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/clickhouse/DESIGN.md",
+        "bytes": 15394,
+        "sha256": "b121b041d88dc1686d51af995448df25c6013bde336505344dde6baa1100a5ce",
+        "git_blob_sha1": "1a9fbff023a579c456d74ec86e168f5dc9e91508",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/cohere/DESIGN.md",
+        "bytes": 14757,
+        "sha256": "ba4ff31c47cc0430172c2e884fb5e1d16a1bdbb9eecd2f66adbeea27bce3cc2f",
+        "git_blob_sha1": "788af66aa516f8b2f5e290e4f965d6fed16f99e2",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/coinbase/DESIGN.md",
+        "bytes": 5008,
+        "sha256": "951ed4230e169272e310f4490ddda6960648a54b23a17cafafe5ff21d136b03d",
+        "git_blob_sha1": "d6c92b38f5023036579c0af292359d22bbf5aa48",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/composio/DESIGN.md",
+        "bytes": 20914,
+        "sha256": "1b28d2573f8e63f79ad4b3a4bd6b3c8ed2ccae3a75d39bbdb6e2161add9ae8ef",
+        "git_blob_sha1": "6d2a48a861938b51b6411ebe5e439cc38259fe58",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/cursor/DESIGN.md",
+        "bytes": 19081,
+        "sha256": "7e9ca29b7efb13366331f1bd49f4dd24b5c0443343d975fd6fad4070cdc4a74a",
+        "git_blob_sha1": "c89dd036f18b5474d5c725ae5a3dad31d187e8ff",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/elevenlabs/DESIGN.md",
+        "bytes": 15192,
+        "sha256": "ac1ef3d01ad19bf6aa35c0f856099ca8b50dd88cf7e83b18caff9683331e978a",
+        "git_blob_sha1": "94505887f8b1a08862a8fe2e4bb13d58a3a9c7a8",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/expo/DESIGN.md",
+        "bytes": 18680,
+        "sha256": "aebb4c4878a83a78499072a0f6849553ab211abe3d4d521855dcafbeb56f09fb",
+        "git_blob_sha1": "9883361b4a710c3a7d5006ef2beb8dad7283e9e0",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/ferrari/DESIGN.md",
+        "bytes": 25490,
+        "sha256": "bb47b52cd5a971f40d9f99caa13e8b8383511c46ec1334ea7ed8e9fdff23460c",
+        "git_blob_sha1": "7e9e0649be12e854690fdfbeac602bfbe0dabec1",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/figma/DESIGN.md",
+        "bytes": 11617,
+        "sha256": "11eff29a84d0eaf509436286e4d1d997e3ee94fc81a5a89fd64c6262f8419d36",
+        "git_blob_sha1": "9a022e2eba8abe196a5fd67a2d0c34707f76c188",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/framer/DESIGN.md",
+        "bytes": 17570,
+        "sha256": "792918848683a1c9f18bce058a63300dbc57033dc52b582640fa45360bfe5f32",
+        "git_blob_sha1": "9e133638282f8c4f7c34e4818e2e810e1c1533f6",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/hashicorp/DESIGN.md",
+        "bytes": 15639,
+        "sha256": "89855806734a147bdd1962e3122a408a3119308d152cc1bb0577917fadf65397",
+        "git_blob_sha1": "785f4fdf7b377243e6b33ec46b7465a2e64b013c",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/ibm/DESIGN.md",
+        "bytes": 19555,
+        "sha256": "00a29200f8278bc04ed3e25205f375a6268c94068fc0c0687f048712934ef446",
+        "git_blob_sha1": "5befe45d16b5d54b8106738cf2958cb2d9919016",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/intercom/DESIGN.md",
+        "bytes": 6421,
+        "sha256": "1e7e446f530416b6093966303da4dfacf5969b1e6beaff2364fd57cfa83ad4e7",
+        "git_blob_sha1": "f5d548c4f795b9d40c89f502eb713d76b8ec5a66",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/kraken/DESIGN.md",
+        "bytes": 4353,
+        "sha256": "bf760e4034c161bea4558c148b15b3152506954c890e9ab5bb6746c83a8f3fb0",
+        "git_blob_sha1": "a9c69e13da605d9fc8bccd42a752c29f05a153ba",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/lamborghini/DESIGN.md",
+        "bytes": 21122,
+        "sha256": "ab5c0eeda471fc1fb12ae09b5503d3e9860c0f1b142791d7af507230031a033c",
+        "git_blob_sha1": "16f16ac73f648eada176f5baae94d0c1d57867be",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/linear.app/DESIGN.md",
+        "bytes": 22449,
+        "sha256": "64f634df9baf4cf9e8b9f95b9d0892c3d9d85af900b6b5d77905c5ad7205c906",
+        "git_blob_sha1": "3a70171a21702c9a0fc8737510d7217de0e48b4e",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/lovable/DESIGN.md",
+        "bytes": 17387,
+        "sha256": "c773b90d95fc610489059ec837e844797f68aba785e8743de789e0ce70f81c60",
+        "git_blob_sha1": "7a41ce825a47f4939cd9ca8800bc77d18f8f1a72",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/minimax/DESIGN.md",
+        "bytes": 14285,
+        "sha256": "f813d03b579cb7206932c591a43026f0ab112e1a35fda1e1925df2c754dffe61",
+        "git_blob_sha1": "f9ad88e774adad039282f98ce84eb1273dda2716",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese"
+        ]
+      },
+      {
+        "path": "references/design-systems/mintlify/DESIGN.md",
+        "bytes": 17429,
+        "sha256": "438219f01fa714d1a72664d527eae7185480762ffd75e9a609332f45b16d890f",
+        "git_blob_sha1": "0eb4b1041425f29036cda7ed0f8f4d5a62bcb0f2",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/miro/DESIGN.md",
+        "bytes": 4797,
+        "sha256": "84a4b699ca8957f1015f235be86eac774e21365c7c2a00362f9723c82d1970cb",
+        "git_blob_sha1": "6e2571d44ed0dc123a50afcee32bd58e78e21797",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/mistral.ai/DESIGN.md",
+        "bytes": 15635,
+        "sha256": "cc96c576eee1af9d76a668dc0146019550cf1b836a702e2cde079cc9907f153a",
+        "git_blob_sha1": "76b9b2c7762e0df5ea2a0619c43af1cc75a51153",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/mongodb/DESIGN.md",
+        "bytes": 15015,
+        "sha256": "003cd5fdbbc97090961020758afdf0c88e3f194984d9ab3fff04339584f8b6ae",
+        "git_blob_sha1": "7c481fa118a8dbd686c2abf08eca7378a2a05b79",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese"
+        ]
+      },
+      {
+        "path": "references/design-systems/notion/DESIGN.md",
+        "bytes": 18349,
+        "sha256": "9ac7c7d32a49377e8e83e2b18a1e43e8f6511132b9ed7c1b65045ce98d713c1e",
+        "git_blob_sha1": "5e6b718b1fdecd5da5cdedb1ad9b4f55e67dbd6e",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/nvidia/DESIGN.md",
+        "bytes": 17093,
+        "sha256": "496cfd3fe7763865746afa1155be51bbe3ba215bb3af6e9c3de81717c538a20b",
+        "git_blob_sha1": "3a467c2358a6ba86a67958a6485e3626d55a0d39",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/ollama/DESIGN.md",
+        "bytes": 15521,
+        "sha256": "146aefde2fd345b4a45fca2fd40ee5ac2ad29397a688c2baacb5a441e3fe04c6",
+        "git_blob_sha1": "d1efd4f780baf7d3ecf360fbf74d570b5f6bcc1c",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/opencode.ai/DESIGN.md",
+        "bytes": 15529,
+        "sha256": "2452e5d3b614dd127c501688ce9e77c72b503d768065f5fb65ef78180215c53f",
+        "git_blob_sha1": "3340971f49597493b80f259de22dde29fdd47ccb",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/pinterest/DESIGN.md",
+        "bytes": 11921,
+        "sha256": "a39638f47fb86f576187bb0f7607d370ede152b69eff22d72b96c737d8f0fb9e",
+        "git_blob_sha1": "047e48550a44ef7fde44403f99fe098d1ce60456",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese"
+        ]
+      },
+      {
+        "path": "references/design-systems/posthog/DESIGN.md",
+        "bytes": 18561,
+        "sha256": "2e5ea885325641451420bce97b1024b08bda7322f0d8b7b2334ebfa406bdc0b4",
+        "git_blob_sha1": "e785bccec9ac7f5fb079e9d7ca8c258894b34fd9",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/raycast/DESIGN.md",
+        "bytes": 18487,
+        "sha256": "b7620b8d308931760846942bdd7200f8d564ff514ebb602c8d9a0303abcb6c3e",
+        "git_blob_sha1": "e179b0fefde9299e4eb3f8f6ce1f4b8b578cb9eb",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/renault/DESIGN.md",
+        "bytes": 24297,
+        "sha256": "3b97a821240bed4122a2c1755cfb6afa5c2ca14dbc48de80758678e6925ca283",
+        "git_blob_sha1": "b21b47ac4c5366ddf94e4cf701c8731bc4de6af0",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/replicate/DESIGN.md",
+        "bytes": 14161,
+        "sha256": "aafc376349c52bee75625580007175bb8b785eb7212fd77e0618f6b2934042e4",
+        "git_blob_sha1": "5693dfaf3db61de9641fa4bc53e088396c0559ed",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/resend/DESIGN.md",
+        "bytes": 18431,
+        "sha256": "196e1f456f4af0e5c0063ebba3dc7637006e899f8feb996d92978767a4dfb658",
+        "git_blob_sha1": "c5cca8a0d49fead5252a8d87cffecc528da450b6",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/revolut/DESIGN.md",
+        "bytes": 8622,
+        "sha256": "6e1d12ac94cda28dfed8e29e44b96982056eca9ded382fdcf85e971344146e9a",
+        "git_blob_sha1": "fd40b4682ee2a32f29682209a33111fd0954c5d5",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/runwayml/DESIGN.md",
+        "bytes": 14356,
+        "sha256": "e359d97cd694d44f6dcf89500b65afd5190baa492609cba67a18f33761f8aed1",
+        "git_blob_sha1": "0e4f8e209d6a39e2dd30069aa3ca6251df57bcaa",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/sanity/DESIGN.md",
+        "bytes": 21234,
+        "sha256": "45eaed231faf949a0b8f17baba94bcda7a6f10b72307e6710d4b5bd8fd81ef22",
+        "git_blob_sha1": "2682df062b8c1186e9629115e5e1e6bd1a929f48",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese"
+        ]
+      },
+      {
+        "path": "references/design-systems/sentry/DESIGN.md",
+        "bytes": 14753,
+        "sha256": "5e10d6a5a5606443b9f937e8911a3ae5e20300cca4112d9bee2ba82e57e53274",
+        "git_blob_sha1": "b64456b53044e5ffe42693e65ff7eb377461f3e1",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/spacex/DESIGN.md",
+        "bytes": 11323,
+        "sha256": "1a76cac6f92e5c5fc9b870dea2458596654399bd73b52712bf30b1fdf1d14ad1",
+        "git_blob_sha1": "02a13d74422650c6615ff794cc2c5e5c587cf7d2",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/spotify/DESIGN.md",
+        "bytes": 12958,
+        "sha256": "867ab58c2cbcbfdaff20b2aed4d0a45470709a89678db8708a343799a2678fe6",
+        "git_blob_sha1": "360c1b67229d40b6c9f5dc8c954212d695e57459",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese"
+        ]
+      },
+      {
+        "path": "references/design-systems/stripe/DESIGN.md",
+        "bytes": 20450,
+        "sha256": "8a8c73d51dd125ec3712ad2b0950904826e65fe164d1d3e7be8de6647c0e5825",
+        "git_blob_sha1": "ba4f1bf16b49da05bd271081acb891fb2683f8dc",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/supabase/DESIGN.md",
+        "bytes": 14803,
+        "sha256": "01bfdc6db369f3890b62efb6baee0ba20d6910901052b392a41632d67303367c",
+        "git_blob_sha1": "176d8fb9f2134debb3a1196bc241701135265522",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/superhuman/DESIGN.md",
+        "bytes": 18928,
+        "sha256": "050a4e3da3607328b93f9d81652f52a6b627304070228cc91eb37536577a8a8e",
+        "git_blob_sha1": "c28286dc32d5df17a7e2413bb06726f4e6e54b83",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/tesla/DESIGN.md",
+        "bytes": 22215,
+        "sha256": "5f9b93f798f606700bfb6073f0ef90787ad51fac1760a11c9d0e789c55641a12",
+        "git_blob_sha1": "34cc820469e463404840bdb548a7fbc0526bd71f",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/together.ai/DESIGN.md",
+        "bytes": 14287,
+        "sha256": "b7cee5e1ba931abcbe0d31b1ed738215ba77a388644c8e6aa271e53ea879086d",
+        "git_blob_sha1": "f406b80fbf3aff6c2986b2771d135a090cb4febc",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/uber/DESIGN.md",
+        "bytes": 18657,
+        "sha256": "f20b9f796b438c5f0cd58744b847dd96ffd59c51c199de47df9bf22b10b0b199",
+        "git_blob_sha1": "9d126c5becd59a8ccb8375e66146e8548428361e",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/vercel/DESIGN.md",
+        "bytes": 19457,
+        "sha256": "d3e20ee2a6bbb9d49d3251bd8e05e72837acfa2a7e8c7ea1989ef57b6b73f08a",
+        "git_blob_sha1": "b942a5f22ea2005accd39d29bf8fb96a253399c3",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/voltagent/DESIGN.md",
+        "bytes": 26323,
+        "sha256": "43013270684dd9621995062f968c36c8fdd77df51513f168762483b22b1254e9",
+        "git_blob_sha1": "2c77c5b09ae2457f4cad295b59601c1425181f38",
+        "git_tree_match": true,
+        "scan_categories": [
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/design-systems/warp/DESIGN.md",
+        "bytes": 16671,
+        "sha256": "4103a809076eca82ac7a0b3c73569d9371608250a2e51cbf1ac2a8d9f7216595",
+        "git_blob_sha1": "0f5a44c1bf6a84fe6627088fd08dd0415ffb9dfb",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/webflow/DESIGN.md",
+        "bytes": 4122,
+        "sha256": "c656da6c667cff865d34a1f0a28a683c348e8ec4e62729b7b0ef7ab60641465b",
+        "git_blob_sha1": "40cbc993f137590cc485891d49d26fe634742844",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/wise/DESIGN.md",
+        "bytes": 8467,
+        "sha256": "a855eed2d63b9218f02e0aa4ff4a1dcafd3fa26f77a74791089d94d97d626568",
+        "git_blob_sha1": "6be31d9225a859426ae19d277c647a233afd9c30",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/x.ai/DESIGN.md",
+        "bytes": 16285,
+        "sha256": "a23e2bed6cdb9fdc133df9708cbbcd94f97671850639b1f6c46174f3cb3af2e5",
+        "git_blob_sha1": "31e1f31e98fa4ee49140f4d2cd39f62a9219d405",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems/zapier/DESIGN.md",
+        "bytes": 18743,
+        "sha256": "fd57a70c4558610be86df56ba11499c6245b384c91ecac0f2858e90f39602a8c",
+        "git_blob_sha1": "12c15296597f868df30038217cf28e03a0704959",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/design-systems-catalog.md",
+        "bytes": 7774,
+        "sha256": "36cb621b679c260ce328515476e4d8377c944943a25ac6a8d128405930fa78f4",
+        "git_blob_sha1": "fba4845de4223e940a48ee4a78600939ee2d8435",
+        "git_tree_match": true,
+        "scan_categories": [
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/divergence-playbook.md",
+        "bytes": 5164,
+        "sha256": "4a4d0e4ab79d549fe15f19938493c0e9b6468aa27a0f6ae72d518dda36f746ff",
+        "git_blob_sha1": "5955a0db472427c86402a939eae9035be46a9498",
+        "git_tree_match": true,
+        "scan_categories": [
+          "instruction_override"
+        ]
+      },
+      {
+        "path": "references/engineering-checklist.md",
+        "bytes": 5279,
+        "sha256": "530e233cc8a2ccc93cf20e575f9343120e62c1badc1ccf491c85df586e9edc8d",
+        "git_blob_sha1": "9d4676ad0d4e3428466874a69d09c6ce8ac988e9",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/evolution/candidates.jsonl",
+        "bytes": 1816,
+        "sha256": "8b43fd65b4b7bd8657209db1f36534ef5d4f492af52bb68424299092446164a0",
+        "git_blob_sha1": "af0ca7a69aa69e98015c236fccef95c201aa3957",
+        "git_tree_match": true,
+        "scan_categories": [
+          "instruction_override"
+        ]
+      },
+      {
+        "path": "references/evolution/decisions.jsonl",
+        "bytes": 1261,
+        "sha256": "743e889246e16319c32b8f2cd0ccb33721b1017464ff7d9fee6cdc37900d48a0",
+        "git_blob_sha1": "c669d43d855b170e13ea6165b4f7faefc2b49c5b",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/evolution/events.jsonl",
+        "bytes": 2500,
+        "sha256": "1aa3abaa4a663bdd026d0c91a7175fb63b1f834f1b6d250c3cee3689c2ccd485",
+        "git_blob_sha1": "e02cb56a271f2aa286c0f29199c3db7e62df48fe",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "instruction_override",
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/evolution-protocol.md",
+        "bytes": 4035,
+        "sha256": "b30df472e019a6bd1b8a97a2e6185f5b6e47fb40c8fe8529d62b4daed7b683cc",
+        "git_blob_sha1": "1c4cd56194a59a55d8f4fc8bd81fe168e57176d4",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "process_or_file"
+        ]
+      },
+      {
+        "path": "references/motion-craft.md",
+        "bytes": 9078,
+        "sha256": "aac1f7c670141a005e89e40fac62e9535f5aa12b13293ea36ae7dedd728fdeed",
+        "git_blob_sha1": "954839d9cc4e7581815993c9f1c35605700ab46c",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/motion-review.md",
+        "bytes": 4708,
+        "sha256": "7377f54a5acab9cad96c62a0742b3128b70d6bfd9930b928f74939bfddd9de07",
+        "git_blob_sha1": "d1289ee884b342126cd0eae610e6c08d3aa0db3f",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "references/preflight.md",
+        "bytes": 17040,
+        "sha256": "c5ce15e2cb96a31f101ee19a52cf539adee8191192c61d2fb7670282753dd676",
+        "git_blob_sha1": "c64e822ede2de6caa59b444166ead1820118ef5a",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "instruction_override",
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "references/style-preview.md",
+        "bytes": 20531,
+        "sha256": "b19068d87dcd988681a0df63d708987689ecdb6a98fb58e4194053f819c45d3b",
+        "git_blob_sha1": "a35ccef0411583fca608bceda0a76bb439961d40",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "network_or_install",
+          "process_or_file"
+        ]
+      },
+      {
+        "path": "references/user-preferences.md",
+        "bytes": 26456,
+        "sha256": "0db8283db565fda90371f915f5c1ef0323a9878fd8789a2bc5e013daca2625b3",
+        "git_blob_sha1": "27e9668adb02517714788c2a0c21ea81588aaf01",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "instruction_override",
+          "network_or_install",
+          "process_or_file"
+        ]
+      },
+      {
+        "path": "reports/creation-handoff.md",
+        "bytes": 3524,
+        "sha256": "3d3226a717fa7ace7113989efb08c7fa8e1c941f06644d0cd684008ef860d09e",
+        "git_blob_sha1": "655cbbd9bfa485bb953e052f80ef8f69c951d81a",
+        "git_tree_match": true,
+        "scan_categories": [
+          "instruction_override"
+        ]
+      },
+      {
+        "path": "reports/prior-art-research.md",
+        "bytes": 2762,
+        "sha256": "c47f4a4c92260831b7c6b7be3b6776c7dd4ef05ed5042276c6abe042ad217bc1",
+        "git_blob_sha1": "827a23645d20a6e7e8efef9961f1777540fe1546",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "reports/skill-ir.json",
+        "bytes": 13886,
+        "sha256": "ad6603911ee4de6c775fcb0ae75baa94916db6e610f44349bd2ab30f338508e9",
+        "git_blob_sha1": "8b328ccadc7b1dfe2b0e76cf101eb5735325f2a1",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "instruction_override",
+          "network_or_install"
+        ]
+      },
+      {
+        "path": "reports/trigger-eval.json",
+        "bytes": 5812,
+        "sha256": "c56bb2fb879d5d16b01646b09bb8800341fe90736fafc3710c36e2a5ac728568",
+        "git_blob_sha1": "251a930d169b5cbf6a4e35896e7f0c0c427af22a",
+        "git_tree_match": true,
+        "scan_categories": []
+      },
+      {
+        "path": "scripts/qiaomu-design-evolution.mjs",
+        "bytes": 12070,
+        "sha256": "84451ce500f739c12dd0b92d39d72bab7e3e6b4aa738e74cc020f6a8df5711ea",
+        "git_blob_sha1": "0480fcb0a21ce44a359aeacc3a932bacca1c2e97",
+        "git_tree_match": true,
+        "scan_categories": [
+          "process_or_file"
+        ]
+      },
+      {
+        "path": "scripts/qiaomu-design-preview-server.mjs",
+        "bytes": 24131,
+        "sha256": "2ad697bec513ce5a889fe986e6b3e73ebbb2548cdc4d1968b13b7f2efafdc498",
+        "git_blob_sha1": "fe4aabad2f99ba272eabe832e4715b9885e9ee01",
+        "git_tree_match": true,
+        "scan_categories": [
+          "network_or_install",
+          "process_or_file"
+        ]
+      },
+      {
+        "path": "scripts/qiaomu-design-watch-selection.mjs",
+        "bytes": 2598,
+        "sha256": "8ad6d8414c6a2f9b257d51fc05baf944a02f0a95a01e1128b50cd9660bdbea1a",
+        "git_blob_sha1": "ce9303412eeb479c447b275439b57eb03dda6292",
+        "git_tree_match": true,
+        "scan_categories": [
+          "process_or_file"
+        ]
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 10729,
+        "sha256": "da59db68437a50deafb8ed25d55678faf3d837bf3fd105964e84f16e1c1510e1",
+        "git_blob_sha1": "ebfcf70446bf4d5891a1cb2c24035fd716267371",
+        "git_tree_match": true,
+        "scan_categories": [
+          "chinese",
+          "instruction_override"
+        ]
+      },
+      {
+        "path": "tests/test_package.py",
+        "bytes": 2288,
+        "sha256": "75960c17d756aac08e990cd02a0c857ffe311e56e6ff576aaff9f110ff43a3cf",
+        "git_blob_sha1": "880e60173ab00efcb73ff2ceb1e8f40af3162558",
+        "git_tree_match": true,
+        "scan_categories": []
+      }
+    ],
+    "file_count": 96,
+    "reference_count": 81,
+    "brand_reference_count": 58,
+    "scan_patterns": {
+      "network_or_install": "https?://|\\b(?:curl|wget|npx|npm|pip|bun|yarn|git clone)\\s|fetch\\(|axios|script src",
+      "process_or_file": "exec\\(|eval\\(|spawn\\(|child_process|readFile|writeFile|appendFile|process\\.env|\\.agents|\\.codex|\\.claude|~/",
+      "credentials": "api[_ -]?key|credential|password|webhook",
+      "instruction_override": "ignore.{0,30}(?:instruction|previous)|system prompt|开发者指令|忽略.{0,15}指令|gpt-taste|K3|model.cli",
+      "chinese": "chinese|cjk|hanzi|zh-(?:CN|TW|HK|Hant|Hans)|noto[^\\n]{0,20}(?:SC|TC)|中文|简体|繁體|繁体|汉字|漢字"
+    },
+    "scan_hits": [
+      {
+        "file": "agents/interface.yaml",
+        "line": 4,
+        "category": "instruction_override",
+        "text": "  default_prompt: \"Use $qiaomu-design to diagnose this interface, state the design read, three dials and functional contract, then follow the correct path. For a new design or redesign, create four mutually distinct visual mockups and wait for my explicit selection before implementation. For polish work, inspect the real artifact first and make focused changes. Keep K3 and other external models explicit-only, preserve existing project work, and verify implementation in a real browser on desktop and mobile before claiming completion.\""
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 11,
+        "category": "instruction_override",
+        "text": "7. 执行者路由对齐最新用户偏好：默认当前 Codex 直接完成，只有用户在当前任务明确点名 K3 才调用；旧 P-40 / P-45 保留并标记为已废止。"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 19,
+        "category": "chinese",
+        "text": "2. **新增五份按需参考**：`carbon-foundations.md`、`carbon-components.md`、`carbon-patterns.md`、`carbon-data-visualization.md`、`carbon-source-map.md`，把 Carbon 的方法转化为中文、品牌中立的可执行规则。"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 107,
+        "category": "chinese",
+        "text": "  已收录 P-1 禁斜体、P-2 先看后选、P-3 禁滥用中文 webfont"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 118,
+        "category": "chinese",
+        "text": "2. **新增中文排版与配色规范** `references/chinese-typography.md`（联网调研"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 119,
+        "category": "chinese",
+        "text": "   W3C clreq / Ant Design / Apple HIG / 中文文案排版指北后整理）："
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 120,
+        "category": "chinese",
+        "text": "   - **第一硬规则：装饰性中文 webfont（ZCOOL 系列等）严禁滥用**——用户没装、"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 121,
+        "category": "chinese",
+        "text": "     CDN 加载 5-20MB 拖慢首屏；中文正文/UI 一律系统字体栈，个性靠西文展示"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 122,
+        "category": "chinese",
+        "text": "     字体/字重/排版实现；装饰中文字体仅限创意标题且必须 `text=` 子集化"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 123,
+        "category": "chinese",
+        "text": "   - 中文字重陷阱（多数字体只有 400/700、苹方无 Bold）"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 125,
+        "category": "chinese",
+        "text": "   - 暗色中文页对比度按 7:1 设防；数字 tabular-nums + 半角"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 126,
+        "category": "chinese",
+        "text": "   - preflight 新增中文页 D2 检查组"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 138,
+        "category": "instruction_override",
+        "text": "| 掷骰子反惰性选型、H1 ≤3 行铁律、gapless bento、meta-label 禁令 | leonxlnx/gpt-taste | 反套路规则 + divergence-playbook |"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 139,
+        "category": "instruction_override",
+        "text": "| 风格协议卡：方向挂载 minimalist/brutalist/gpt-taste 深度协议 | leonxlnx 风格分支 | divergence-playbook |"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 141,
+        "category": "credentials",
+        "text": "未吸收：sleekdotdesign/agent-skills（调用外部 Sleek API 的工具型 skill，需 API key，机制不可迁移）。"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 147,
+        "category": "chinese",
+        "text": "1. **斜体禁令**：界面排版全面禁用 `font-style: italic`（中文伪斜体渲染不和谐），"
+      },
+      {
+        "file": "CHANGELOG.md",
+        "line": 173,
+        "category": "chinese",
+        "text": "**[English](#english) | [中文](#中文)**"
+      },
+      {
+        "file": "manifest.json",
+        "line": 11,
+        "category": "network_or_install",
+        "text": "  \"upstream_inspiration\": \"https://github.com/VoltAgent/awesome-design-md\","
+      },
+      {
+        "file": "manifest.json",
+        "line": 14,
+        "category": "network_or_install",
+        "text": "    \"x\": \"https://x.com/vista8\","
+      },
+      {
+        "file": "manifest.json",
+        "line": 15,
+        "category": "network_or_install",
+        "text": "    \"github\": \"https://github.com/joeseesun/\""
+      },
+      {
+        "file": "README.md",
+        "line": 3,
+        "category": "chinese",
+        "text": "**中文** | [English](#english)"
+      },
+      {
+        "file": "README.md",
+        "line": 9,
+        "category": "network_or_install",
+        "text": "[![Release](https://img.shields.io/github/v/release/joeseesun/qiaomu-design?style=flat-square)](https://github.com/joeseesun/qiaomu-design/releases) [![Last commit](https://img.shields.io/github/last-commit/joeseesun/qiaomu-design?style=flat-square)](https://github.com/joeseesun/qiaomu-design/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [更新日志](CHANGELOG.md)"
+      },
+      {
+        "file": "README.md",
+        "line": 13,
+        "category": "network_or_install",
+        "text": "**完整横评：** [前端设计 Skill 横评实验室](https://designskill.qiaomu.ai/) 展示 8 个主流变体 × 10 个任务的 80 个真实生成页面，qiaomu-design 与 impeccable 均已补齐全部任务。"
+      },
+      {
+        "file": "README.md",
+        "line": 17,
+        "category": "instruction_override",
+        "text": "默认由当前执行代理直接完成，不因触发 skill 自动切换 K3 或其他外部模型。只有用户在当前任务明确点名 K3 时才调用；质量来自“发散 → 定义 → 选择 → 独立评审 → 删减 → 真实验收”的闭环，不来自模型名本身。"
+      },
+      {
+        "file": "README.md",
+        "line": 31,
+        "category": "network_or_install",
+        "text": "| <a href=\"https://designskill.qiaomu.ai/pages/qiaomu-design/landing.html\"><img src=\"docs/assets/cases/qiaomu-design-landing.jpg\" alt=\"qiaomu-design 生成的 AI 会议笔记落地页截图\" width=\"420\"></a> | <a href=\"https://designskill.qiaomu.ai/pages/qiaomu-design/dashboard.html\"><img src=\"docs/assets/cases/qiaomu-design-dashboard.jpg\" alt=\"qiaomu-design 生成的电商运营仪表盘截图\" width=\"420\"></a> |"
+      },
+      {
+        "file": "README.md",
+        "line": 35,
+        "category": "network_or_install",
+        "text": "| <a href=\"https://designskill.qiaomu.ai/pages/qiaomu-design/portfolio.html\"><img src=\"docs/assets/cases/qiaomu-design-portfolio.jpg\" alt=\"qiaomu-design 生成的独立设计师作品集截图\" width=\"420\"></a> | <a href=\"https://designskill.qiaomu.ai/pages/qiaomu-design/wizard.html\"><img src=\"docs/assets/cases/qiaomu-design-wizard.jpg\" alt=\"qiaomu-design 生成的机票预订交互向导截图\" width=\"420\"></a> |"
+      },
+      {
+        "file": "README.md",
+        "line": 39,
+        "category": "network_or_install",
+        "text": "| <a href=\"https://designskill.qiaomu.ai/pages/qiaomu-design/components.html\"><img src=\"docs/assets/cases/qiaomu-design-components.jpg\" alt=\"qiaomu-design 生成的设置中心组件面板截图\" width=\"420\"></a> | <a href=\"https://designskill.qiaomu.ai/pages/qiaomu-design/error404.html\"><img src=\"docs/assets/cases/qiaomu-design-error404.jpg\" alt=\"qiaomu-design 生成的创意 404 页面截图\" width=\"420\"></a> |"
+      },
+      {
+        "file": "README.md",
+        "line": 43,
+        "category": "network_or_install",
+        "text": "| <a href=\"https://designskill.qiaomu.ai/pages/qiaomu-design/diversity.html\"><img src=\"docs/assets/cases/qiaomu-design-diversity.jpg\" alt=\"qiaomu-design 生成的三向音乐播放器设计截图\" width=\"420\"></a> | <a href=\"https://designskill.qiaomu.ai/pages/qiaomu-design/detail.html\"><img src=\"docs/assets/cases/qiaomu-design-detail.jpg\" alt=\"qiaomu-design 生成的手冲咖啡器电商详情页截图\" width=\"420\"></a> |"
+      },
+      {
+        "file": "README.md",
+        "line": 47,
+        "category": "network_or_install",
+        "text": "| <a href=\"https://designskill.qiaomu.ai/pages/qiaomu-design/mobile.html\"><img src=\"docs/assets/cases/qiaomu-design-mobile.jpg\" alt=\"qiaomu-design 生成的冥想助眠移动端页面截图\" width=\"420\"></a> | <a href=\"https://designskill.qiaomu.ai/pages/qiaomu-design/story.html\"><img src=\"docs/assets/cases/qiaomu-design-story.jpg\" alt=\"qiaomu-design 生成的精品咖啡数据叙事页面截图\" width=\"420\"></a> |"
+      },
+      {
+        "file": "README.md",
+        "line": 55,
+        "category": "chinese",
+        "text": "大多数 AI 设计的问题不是画不好，而是：默认审美收敛、方向只有形容词、实现者自评产生偏差、不断做加法，以及最终过不了工程和中文排版验收。本 skill 为这些问题提供可执行、可检查的闭环。"
+      },
+      {
+        "file": "README.md",
+        "line": 61,
+        "category": "instruction_override",
+        "text": "| 执行者显式路由 | 默认当前 Codex 直接实现；只有用户在当前任务点名 K3 才调用，并保留隔离、diff 审查和独立验收 |"
+      },
+      {
+        "file": "README.md",
+        "line": 66,
+        "category": "chinese",
+        "text": "| 中文排版规范 | 系统字体栈优先、装饰中文字体子集化、盘古之白、行高/字重/标点纪律 |"
+      },
+      {
+        "file": "README.md",
+        "line": 78,
+        "category": "network_or_install",
+        "text": "npx skills add joeseesun/qiaomu-design"
+      },
+      {
+        "file": "README.md",
+        "line": 91,
+        "category": "network_or_install",
+        "text": "git clone https://github.com/joeseesun/qiaomu-design.git"
+      },
+      {
+        "file": "README.md",
+        "line": 92,
+        "category": "process_or_file",
+        "text": "cp -r qiaomu-design ~/.claude/skills/qiaomu-design"
+      },
+      {
+        "file": "README.md",
+        "line": 95,
+        "category": "network_or_install",
+        "text": "手动复制路径因客户端而异；优先使用上方 `npx skills add`。"
+      },
+      {
+        "file": "README.md",
+        "line": 101,
+        "category": "network_or_install",
+        "text": "- [ ] Node.js 与 `npx`：运行 `node --version && npx --version`"
+      },
+      {
+        "file": "README.md",
+        "line": 104,
+        "category": "instruction_override",
+        "text": "- [ ] 若用户明确要求 K3：另行安装并验证 `qiaomu-model-cli`；默认不需要"
+      },
+      {
+        "file": "README.md",
+        "line": 109,
+        "category": "network_or_install",
+        "text": "npx skills add joeseesun/qiaomu-design --list"
+      },
+      {
+        "file": "README.md",
+        "line": 110,
+        "category": "process_or_file",
+        "text": "test -f ~/.agents/skills/qiaomu-design/SKILL.md"
+      },
+      {
+        "file": "README.md",
+        "line": 111,
+        "category": "process_or_file",
+        "text": "python3 /path/to/qiaomu-meta-skill/scripts/validate_skill.py ~/.agents/skills/qiaomu-design"
+      },
+      {
+        "file": "README.md",
+        "line": 120,
+        "category": "instruction_override",
+        "text": "- “用 K3 实现我选中的 B 方向，并由当前代理独立验收。”（只有这类明确点名才调用 K3）"
+      },
+      {
+        "file": "README.md",
+        "line": 157,
+        "category": "chinese",
+        "text": "  chinese-typography.md        中文排版与配色（W3C clreq / Ant Design / Apple HIG）"
+      },
+      {
+        "file": "README.md",
+        "line": 166,
+        "category": "network_or_install",
+        "text": "后续复测扩展为 [8 个变体 × 10 个任务的公开横评](https://designskill.qiaomu.ai/)，覆盖电商详情、移动端与数据叙事等新场景。采用的机制与来源记录在对应 `references/` 及下方致谢中。"
+      },
+      {
+        "file": "README.md",
+        "line": 174,
+        "category": "credentials",
+        "text": "K3 或其他模型调用都需要当前任务的明确需求或授权。API key 只放本地受保护环境，不写入提示词、仓库或日志。"
+      },
+      {
+        "file": "README.md",
+        "line": 174,
+        "category": "instruction_override",
+        "text": "K3 或其他模型调用都需要当前任务的明确需求或授权。API key 只放本地受保护环境，不写入提示词、仓库或日志。"
+      },
+      {
+        "file": "README.md",
+        "line": 183,
+        "category": "network_or_install",
+        "text": "  对外页面如需署名，建议只放低干扰页脚 `Powered by 向阳乔木` 链接到 `https://qiaomu.ai/`"
+      },
+      {
+        "file": "README.md",
+        "line": 185,
+        "category": "chinese",
+        "text": "- 装饰性中文字体默认禁用（体积 5-20MB），只在创意标题场景子集化加载——这是特性不是缺陷"
+      },
+      {
+        "file": "README.md",
+        "line": 191,
+        "category": "network_or_install",
+        "text": "| `No valid skills found` | `SKILL.md` 未安装到客户端扫描路径或 frontmatter 损坏 | 先运行 `npx skills add ... --list`，再确认安装目录里存在根级 `SKILL.md` |"
+      },
+      {
+        "file": "README.md",
+        "line": 194,
+        "category": "chinese",
+        "text": "| 中文字体加载慢或排版跳动 | 引入了完整 CJK Webfont | 正文改用系统中文字体栈；装饰标题只请求实际字符子集 |"
+      },
+      {
+        "file": "README.md",
+        "line": 195,
+        "category": "instruction_override",
+        "text": "| 触发后意外调用外部模型 | 旧版偏好或本地规则仍要求 K3 | 更新到 v3.9.0；默认当前代理执行，只有当前任务明确点名 K3 才调用 |"
+      },
+      {
+        "file": "README.md",
+        "line": 199,
+        "category": "network_or_install",
+        "text": "MIT License。融合机制来源（详见 SKILL.md 血统说明）：[anthropics/skills](https://github.com/anthropics/skills) · [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) · [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · [emilkowalski/skills](https://github.com/emilkowalski/skills) · [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · [arvindrk/extract-design-system](https://github.com/arvindrk/extract-design-system) · [mattpocock/skills](https://github.com/mattpocock/skills) · [IBM Carbon Design System](https://carbondesignsystem.com/)（官方站点与 Apache-2.0 `carbon-website` 文档的重写摘要） · DESIGN.md 库基于 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（Google Stitch 格式）"
+      },
+      {
+        "file": "README.md",
+        "line": 206,
+        "category": "network_or_install",
+        "text": "- 个人网站: https://qiaomu.ai"
+      },
+      {
+        "file": "README.md",
+        "line": 207,
+        "category": "network_or_install",
+        "text": "- 博客: https://blog.qiaomu.ai"
+      },
+      {
+        "file": "README.md",
+        "line": 208,
+        "category": "network_or_install",
+        "text": "- X: https://x.com/vista8"
+      },
+      {
+        "file": "README.md",
+        "line": 209,
+        "category": "network_or_install",
+        "text": "- GitHub: https://github.com/joeseesun/"
+      },
+      {
+        "file": "README.md",
+        "line": 225,
+        "category": "network_or_install",
+        "text": "项目主页：[qiaomu.ai](https://qiaomu.ai/) · GitHub：[@joeseesun](https://github.com/joeseesun)"
+      },
+      {
+        "file": "README.md",
+        "line": 238,
+        "category": "network_or_install",
+        "text": "npx skills add joeseesun/qiaomu-design"
+      },
+      {
+        "file": "README.md",
+        "line": 245,
+        "category": "instruction_override",
+        "text": "- **Explicit executor routing**: the current agent implements by default. K3 or any other external model is used only when the user explicitly requests it in the current task."
+      },
+      {
+        "file": "README.md",
+        "line": 249,
+        "category": "chinese",
+        "text": "- **Chinese typography rules**: system font stack first, subset decorative CJK webfonts (5-20 MB otherwise), CJK spacing/punctuation/line-height discipline."
+      },
+      {
+        "file": "README.md",
+        "line": 258,
+        "category": "network_or_install",
+        "text": "The first controlled comparison covered 6 variants × 7 tasks × 42 generated pages; the public follow-up expands to [8 variants × 10 tasks × 80 generated pages](https://designskill.qiaomu.ai/). The screenshots above link to interactive case pages. This evidence applies to those cases and mechanisms; every future project still needs its own tests and visual verification."
+      },
+      {
+        "file": "README.md",
+        "line": 264,
+        "category": "network_or_install",
+        "text": "MIT © 向阳乔木 · [qiaomu.ai](https://qiaomu.ai/) · [@joeseesun](https://github.com/joeseesun)"
+      },
+      {
+        "file": "references/animation-vocabulary.md",
+        "line": 11,
+        "category": "chinese",
+        "text": "4. 写 brief 时优先用英文术语 + 中文解释，避免实现者误会。"
+      },
+      {
+        "file": "references/apple-fluid-interfaces.md",
+        "line": 159,
+        "category": "chinese",
+        "text": "- 大标题可用更紧的 line-height，但必须保证中文不断裂、不拥挤。"
+      },
+      {
+        "file": "references/assets-and-readability.md",
+        "line": 37,
+        "category": "chinese",
+        "text": "- **CTA 不换行**：主按钮文案 ≤ 3 词/6 个汉字，桌面端换行即失败"
+      },
+      {
+        "file": "references/assets-and-readability.md",
+        "line": 40,
+        "category": "chinese",
+        "text": "- **正文规格**：中文行高 ≥ 1.7（暗底建议 1.8）、每行 18-40 字、`max-width` 锁行长；"
+      },
+      {
+        "file": "references/carbon-components.md",
+        "line": 20,
+        "category": "network_or_install",
+        "text": "来源：[Button](https://carbondesignsystem.com/components/button/usage/) 与 [Link](https://carbondesignsystem.com/components/link/usage/)。"
+      },
+      {
+        "file": "references/carbon-components.md",
+        "line": 29,
+        "category": "network_or_install",
+        "text": "来源：[Menu](https://carbondesignsystem.com/components/menu/usage/)、[Overflow menu](https://carbondesignsystem.com/components/overflow-menu/usage/) 与 [Menu buttons](https://carbondesignsystem.com/components/menu-buttons/usage/)。"
+      },
+      {
+        "file": "references/carbon-components.md",
+        "line": 37,
+        "category": "network_or_install",
+        "text": "来源：[Breadcrumb](https://carbondesignsystem.com/components/breadcrumb/usage/)、[Tabs](https://carbondesignsystem.com/components/tabs/usage/)、[Content switcher](https://carbondesignsystem.com/components/content-switcher/usage/) 与 [Pagination](https://carbondesignsystem.com/components/pagination/usage/)。"
+      },
+      {
+        "file": "references/carbon-components.md",
+        "line": 48,
+        "category": "network_or_install",
+        "text": "来源：[Text input](https://carbondesignsystem.com/components/text-input/usage/)、[Number input](https://carbondesignsystem.com/components/number-input/usage/)、[Date picker](https://carbondesignsystem.com/components/date-picker/usage/) 与 [File uploader](https://carbondesignsystem.com/components/file-uploader/usage/)。"
+      },
+      {
+        "file": "references/carbon-components.md",
+        "line": 58,
+        "category": "network_or_install",
+        "text": "来源：[Checkbox](https://carbondesignsystem.com/components/checkbox/usage/)、[Radio button](https://carbondesignsystem.com/components/radio-button/usage/)、[Toggle](https://carbondesignsystem.com/components/toggle/usage/)、[Select](https://carbondesignsystem.com/components/select/usage/)、[Dropdown](https://carbondesignsystem.com/components/dropdown/usage/) 与 [Slider](https://carbondesignsystem.com/components/slider/usage/)。"
+      },
+      {
+        "file": "references/carbon-components.md",
+        "line": 69,
+        "category": "network_or_install",
+        "text": "来源：[List](https://carbondesignsystem.com/components/list/usage/)、[Structured list](https://carbondesignsystem.com/components/structured-list/usage/)、[Contained list](https://carbondesignsystem.com/components/contained-list/usage/) 与 [Data table](https://carbondesignsystem.com/components/data-table/usage/)。"
+      },
+      {
+        "file": "references/carbon-components.md",
+        "line": 78,
+        "category": "network_or_install",
+        "text": "来源：[Tile](https://carbondesignsystem.com/components/tile/usage/)、[Accordion](https://carbondesignsystem.com/components/accordion/usage/) 与 [Tree view](https://carbondesignsystem.com/components/tree-view/usage/)。"
+      },
+      {
+        "file": "references/carbon-components.md",
+        "line": 87,
+        "category": "network_or_install",
+        "text": "来源：[Tooltip](https://carbondesignsystem.com/components/tooltip/usage/)、[Toggletip](https://carbondesignsystem.com/components/toggletip/usage/)、[Popover](https://carbondesignsystem.com/components/popover/usage/) 与 [Modal](https://carbondesignsystem.com/components/modal/usage/)。"
+      },
+      {
+        "file": "references/carbon-components.md",
+        "line": 96,
+        "category": "network_or_install",
+        "text": "来源：[Notification](https://carbondesignsystem.com/components/notification/usage/)、[Loading](https://carbondesignsystem.com/components/loading/usage/)、[Inline loading](https://carbondesignsystem.com/components/inline-loading/usage/)、[Progress bar](https://carbondesignsystem.com/components/progress-bar/usage/) 与 [Progress indicator](https://carbondesignsystem.com/components/progress-indicator/usage/)。"
+      },
+      {
+        "file": "references/carbon-data-visualization.md",
+        "line": 8,
+        "category": "network_or_install",
+        "text": "来源：[Chart types](https://carbondesignsystem.com/data-visualization/chart-types/)。"
+      },
+      {
+        "file": "references/carbon-data-visualization.md",
+        "line": 23,
+        "category": "network_or_install",
+        "text": "来源：[Axes and labels](https://carbondesignsystem.com/data-visualization/axes-and-labels/)。"
+      },
+      {
+        "file": "references/carbon-data-visualization.md",
+        "line": 33,
+        "category": "network_or_install",
+        "text": "来源：[Color palettes](https://carbondesignsystem.com/data-visualization/color-palettes/)。"
+      },
+      {
+        "file": "references/carbon-data-visualization.md",
+        "line": 43,
+        "category": "network_or_install",
+        "text": "来源：[Legends](https://carbondesignsystem.com/data-visualization/legends/)。"
+      },
+      {
+        "file": "references/carbon-data-visualization.md",
+        "line": 52,
+        "category": "network_or_install",
+        "text": "来源：[Dashboards](https://carbondesignsystem.com/data-visualization/dashboards/)。"
+      },
+      {
+        "file": "references/carbon-data-visualization.md",
+        "line": 62,
+        "category": "network_or_install",
+        "text": "来源：[Flow charts](https://carbondesignsystem.com/data-visualization/flow-charts/)、[Spatial charts](https://carbondesignsystem.com/data-visualization/spatial-charts/) 与 [Gantt charts](https://carbondesignsystem.com/data-visualization/gantt-charts/)。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 3,
+        "category": "network_or_install",
+        "text": "> 本文是对 [Carbon Design System](https://carbondesignsystem.com/) 公开文档的中文转化与场景化摘要，不是 Carbon 视觉风格复制手册。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 3,
+        "category": "chinese",
+        "text": "> 本文是对 [Carbon Design System](https://carbondesignsystem.com/) 公开文档的中文转化与场景化摘要，不是 Carbon 视觉风格复制手册。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 16,
+        "category": "chinese",
+        "text": "**乔木适配原则：**保留项目现有品牌、中文排版、圆角与动效语言；吸收 Carbon 的选型、状态、语义、容错与验收方法。除非项目明确使用 Carbon，不强制复制其尺寸、颜色、断点或组件 API。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 20,
+        "category": "network_or_install",
+        "text": "来源：[2x Grid overview](https://carbondesignsystem.com/elements/2x-grid/overview/) 与 [2x Grid usage](https://carbondesignsystem.com/elements/2x-grid/usage/)。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 31,
+        "category": "network_or_install",
+        "text": "来源：[Spacing](https://carbondesignsystem.com/elements/spacing/overview/)。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 40,
+        "category": "network_or_install",
+        "text": "来源：[Color overview](https://carbondesignsystem.com/elements/color/overview/)、[Color usage](https://carbondesignsystem.com/elements/color/usage/) 与 [Themes](https://carbondesignsystem.com/elements/themes/overview/)。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 51,
+        "category": "network_or_install",
+        "text": "来源：[Typography](https://carbondesignsystem.com/elements/typography/overview/) 与 [Type style strategies](https://carbondesignsystem.com/elements/typography/style-strategies/)。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 56,
+        "category": "chinese",
+        "text": "- 中文场景继续以 `chinese-typography.md` 为最高优先级，Carbon 的英文大小写与 Plex 指导不能直接套用。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 60,
+        "category": "network_or_install",
+        "text": "来源：[Motion overview](https://carbondesignsystem.com/elements/motion/overview/) 与 [Motion choreography](https://carbondesignsystem.com/elements/motion/choreography/)。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 70,
+        "category": "network_or_install",
+        "text": "来源：[Icons](https://carbondesignsystem.com/elements/icons/usage/) 与 [Pictograms](https://carbondesignsystem.com/elements/pictograms/usage/)。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 79,
+        "category": "network_or_install",
+        "text": "来源：[Content overview](https://carbondesignsystem.com/guidelines/content/overview/) 与 [Writing style](https://carbondesignsystem.com/guidelines/content/writing-style/)。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 89,
+        "category": "network_or_install",
+        "text": "来源：[Accessibility overview](https://carbondesignsystem.com/guidelines/accessibility/overview/)、[Keyboard](https://carbondesignsystem.com/guidelines/accessibility/keyboard/) 与 [Developers](https://carbondesignsystem.com/guidelines/accessibility/developers/)。"
+      },
+      {
+        "file": "references/carbon-foundations.md",
+        "line": 101,
+        "category": "network_or_install",
+        "text": "来源：[Carbon for AI](https://carbondesignsystem.com/guidelines/carbon-for-ai/) 与 [AI label](https://carbondesignsystem.com/components/ai-label/usage/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 8,
+        "category": "network_or_install",
+        "text": "来源：[Patterns overview](https://carbondesignsystem.com/patterns/overview/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 22,
+        "category": "network_or_install",
+        "text": "来源：[Disclosures](https://carbondesignsystem.com/patterns/disclosures-pattern/) 与 [Overflow content](https://carbondesignsystem.com/patterns/overflow-content/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 32,
+        "category": "network_or_install",
+        "text": "来源：[Empty states](https://carbondesignsystem.com/patterns/empty-states-pattern/)、[Loading](https://carbondesignsystem.com/patterns/loading-pattern/) 与 [Notifications](https://carbondesignsystem.com/patterns/notification-pattern/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 54,
+        "category": "network_or_install",
+        "text": "来源：[Forms pattern](https://carbondesignsystem.com/patterns/forms-pattern/) 与 [Fluid styles](https://carbondesignsystem.com/patterns/fluid-styles/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 65,
+        "category": "network_or_install",
+        "text": "来源：[Dialog pattern](https://carbondesignsystem.com/patterns/dialog-pattern/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 75,
+        "category": "network_or_install",
+        "text": "来源：[Disabled states](https://carbondesignsystem.com/patterns/disabled-states/) 与 [Read-only states](https://carbondesignsystem.com/patterns/read-only-states-pattern/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 83,
+        "category": "network_or_install",
+        "text": "来源：[Filtering](https://carbondesignsystem.com/patterns/filtering/) 与 [Search pattern](https://carbondesignsystem.com/patterns/search-pattern/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 92,
+        "category": "network_or_install",
+        "text": "来源：[Common actions](https://carbondesignsystem.com/patterns/common-actions/) 与 [Remove pattern](https://carbondesignsystem.com/community/patterns/remove-pattern/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 99,
+        "category": "credentials",
+        "text": "## 九、创建、编辑、导入、导出和 API Key"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 101,
+        "category": "network_or_install",
+        "text": "来源：[Create flows](https://carbondesignsystem.com/community/patterns/create-flows/)、[Edit](https://carbondesignsystem.com/community/patterns/edit-pattern/)、[Import](https://carbondesignsystem.com/community/patterns/import-pattern/)、[Export](https://carbondesignsystem.com/community/patterns/export-pattern/) 与 [Generate an API key](https://carbondesignsystem.com/community/patterns/generate-an-api-key/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 101,
+        "category": "credentials",
+        "text": "来源：[Create flows](https://carbondesignsystem.com/community/patterns/create-flows/)、[Edit](https://carbondesignsystem.com/community/patterns/edit-pattern/)、[Import](https://carbondesignsystem.com/community/patterns/import-pattern/)、[Export](https://carbondesignsystem.com/community/patterns/export-pattern/) 与 [Generate an API key](https://carbondesignsystem.com/community/patterns/generate-an-api-key/)。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 107,
+        "category": "credentials",
+        "text": "- API key 在创建时明确范围、权限、到期与只显示一次的风险；创建后给复制、安全保存与轮换/撤销路径。"
+      },
+      {
+        "file": "references/carbon-patterns.md",
+        "line": 111,
+        "category": "network_or_install",
+        "text": "来源：[Global header](https://carbondesignsystem.com/patterns/global-header/) 与 [Chatbot](https://carbondesignsystem.com/community/patterns/chatbot/overview/)。"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 6,
+        "category": "network_or_install",
+        "text": "- 站点索引：`https://carbondesignsystem.com/sitemap-0.xml`"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 8,
+        "category": "network_or_install",
+        "text": "- 官方源仓库：[carbon-design-system/carbon-website](https://github.com/carbon-design-system/carbon-website)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 29,
+        "category": "credentials",
+        "text": "| Community | 14 | `carbon-patterns.md` 的 CRUD / import / export / API key / chatbot |"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 39,
+        "category": "network_or_install",
+        "text": "- [2x Grid](https://carbondesignsystem.com/elements/2x-grid/overview/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 40,
+        "category": "network_or_install",
+        "text": "- [Color](https://carbondesignsystem.com/elements/color/overview/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 41,
+        "category": "network_or_install",
+        "text": "- [Icons](https://carbondesignsystem.com/elements/icons/usage/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 42,
+        "category": "network_or_install",
+        "text": "- [Pictograms](https://carbondesignsystem.com/elements/pictograms/usage/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 43,
+        "category": "network_or_install",
+        "text": "- [Motion](https://carbondesignsystem.com/elements/motion/overview/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 44,
+        "category": "network_or_install",
+        "text": "- [Spacing](https://carbondesignsystem.com/elements/spacing/overview/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 45,
+        "category": "network_or_install",
+        "text": "- [Themes](https://carbondesignsystem.com/elements/themes/overview/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 46,
+        "category": "network_or_install",
+        "text": "- [Typography](https://carbondesignsystem.com/elements/typography/overview/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 47,
+        "category": "network_or_install",
+        "text": "- [Accessibility](https://carbondesignsystem.com/guidelines/accessibility/overview/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 48,
+        "category": "network_or_install",
+        "text": "- [Content](https://carbondesignsystem.com/guidelines/content/overview/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 49,
+        "category": "network_or_install",
+        "text": "- [Carbon for AI](https://carbondesignsystem.com/guidelines/carbon-for-ai/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 63,
+        "category": "network_or_install",
+        "text": "详细入口：[Components overview](https://carbondesignsystem.com/components/overview/components/)。"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 69,
+        "category": "network_or_install",
+        "text": "- [Common actions](https://carbondesignsystem.com/patterns/common-actions/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 70,
+        "category": "network_or_install",
+        "text": "- [Dialogs](https://carbondesignsystem.com/patterns/dialog-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 71,
+        "category": "network_or_install",
+        "text": "- [Disabled states](https://carbondesignsystem.com/patterns/disabled-states/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 72,
+        "category": "network_or_install",
+        "text": "- [Disclosures](https://carbondesignsystem.com/patterns/disclosures-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 73,
+        "category": "network_or_install",
+        "text": "- [Empty states](https://carbondesignsystem.com/patterns/empty-states-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 74,
+        "category": "network_or_install",
+        "text": "- [Filtering](https://carbondesignsystem.com/patterns/filtering/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 75,
+        "category": "network_or_install",
+        "text": "- [Fluid styles](https://carbondesignsystem.com/patterns/fluid-styles/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 76,
+        "category": "network_or_install",
+        "text": "- [Forms](https://carbondesignsystem.com/patterns/forms-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 77,
+        "category": "network_or_install",
+        "text": "- [Global header](https://carbondesignsystem.com/patterns/global-header/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 78,
+        "category": "network_or_install",
+        "text": "- [Loading](https://carbondesignsystem.com/patterns/loading-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 79,
+        "category": "network_or_install",
+        "text": "- [Login](https://carbondesignsystem.com/patterns/login-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 80,
+        "category": "network_or_install",
+        "text": "- [Notifications](https://carbondesignsystem.com/patterns/notification-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 81,
+        "category": "network_or_install",
+        "text": "- [Overflow content](https://carbondesignsystem.com/patterns/overflow-content/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 82,
+        "category": "network_or_install",
+        "text": "- [Read-only states](https://carbondesignsystem.com/patterns/read-only-states-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 83,
+        "category": "network_or_install",
+        "text": "- [Search](https://carbondesignsystem.com/patterns/search-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 84,
+        "category": "network_or_install",
+        "text": "- [Status indicators](https://carbondesignsystem.com/patterns/status-indicator-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 85,
+        "category": "network_or_install",
+        "text": "- [Text toolbar](https://carbondesignsystem.com/patterns/text-toolbar-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 89,
+        "category": "network_or_install",
+        "text": "- [Chatbot](https://carbondesignsystem.com/community/patterns/chatbot/overview/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 90,
+        "category": "network_or_install",
+        "text": "- [Create flows](https://carbondesignsystem.com/community/patterns/create-flows/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 91,
+        "category": "network_or_install",
+        "text": "- [Edit](https://carbondesignsystem.com/community/patterns/edit-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 92,
+        "category": "network_or_install",
+        "text": "- [Export](https://carbondesignsystem.com/community/patterns/export-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 93,
+        "category": "network_or_install",
+        "text": "- [Generate an API key](https://carbondesignsystem.com/community/patterns/generate-an-api-key/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 93,
+        "category": "credentials",
+        "text": "- [Generate an API key](https://carbondesignsystem.com/community/patterns/generate-an-api-key/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 94,
+        "category": "network_or_install",
+        "text": "- [Import](https://carbondesignsystem.com/community/patterns/import-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 95,
+        "category": "network_or_install",
+        "text": "- [Remove](https://carbondesignsystem.com/community/patterns/remove-pattern/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 99,
+        "category": "network_or_install",
+        "text": "- [Chart anatomy](https://carbondesignsystem.com/data-visualization/chart-anatomy/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 100,
+        "category": "network_or_install",
+        "text": "- [Chart types](https://carbondesignsystem.com/data-visualization/chart-types/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 101,
+        "category": "network_or_install",
+        "text": "- [Axes and labels](https://carbondesignsystem.com/data-visualization/axes-and-labels/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 102,
+        "category": "network_or_install",
+        "text": "- [Color palettes](https://carbondesignsystem.com/data-visualization/color-palettes/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 103,
+        "category": "network_or_install",
+        "text": "- [Legends](https://carbondesignsystem.com/data-visualization/legends/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 104,
+        "category": "network_or_install",
+        "text": "- [Dashboards](https://carbondesignsystem.com/data-visualization/dashboards/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 105,
+        "category": "network_or_install",
+        "text": "- [Simple charts](https://carbondesignsystem.com/data-visualization/simple-charts/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 106,
+        "category": "network_or_install",
+        "text": "- [Spatial charts](https://carbondesignsystem.com/data-visualization/spatial-charts/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 107,
+        "category": "network_or_install",
+        "text": "- [Flow charts](https://carbondesignsystem.com/data-visualization/flow-charts/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 108,
+        "category": "network_or_install",
+        "text": "- [Gantt charts](https://carbondesignsystem.com/data-visualization/gantt-charts/)"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 115,
+        "category": "network_or_install",
+        "text": "curl -fsSL https://carbondesignsystem.com/sitemap-0.xml -o /tmp/carbon-sitemap.xml"
+      },
+      {
+        "file": "references/carbon-source-map.md",
+        "line": 116,
+        "category": "network_or_install",
+        "text": "git clone --depth=1 https://github.com/carbon-design-system/carbon-website.git /tmp/carbon-website"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 1,
+        "category": "chinese",
+        "text": "# 中文排版与配色规范（Chinese Typography）"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 3,
+        "category": "chinese",
+        "text": "> 来源：W3C 中文排版需求（clreq）、Ant Design 字体/色彩规范、Apple HIG 中文版、"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 4,
+        "category": "chinese",
+        "text": "> 中文文案排版指北，2026-07 联网调研整理。中文排版不是英文规则的直译——"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 5,
+        "category": "chinese",
+        "text": "> 凡界面含中文，本文件优先级高于通用字体规则。"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 9,
+        "category": "chinese",
+        "text": "**装饰性中文 webfont 严禁滥用。** 中文字体单文件 5-20 MB，用户机器大概率没装"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 12,
+        "category": "chinese",
+        "text": "- **默认：中文一律用系统字体栈**（零体积、渲染最佳）："
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 16,
+        "category": "chinese",
+        "text": "  \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", sans-serif;"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 19,
+        "category": "chinese",
+        "text": "- **中文界面的\"个性\"不靠堆中文 webfont**，靠这四样实现："
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 20,
+        "category": "chinese",
+        "text": "  西文/数字展示字体（体积小可随意换）、中文字重与字号对比、排版结构、色彩"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 21,
+        "category": "chinese",
+        "text": "- **例外（仅此两种场景可用装饰中文字体）**："
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 28,
+        "category": "network_or_install",
+        "text": "<link href=\"https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&text=每场会议都值得铭记&display=swap\" rel=\"stylesheet\">"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 31,
+        "category": "chinese",
+        "text": "- 思源黑体/宋体（Noto Sans/Serif SC）全量引入也算违规——同样是几 MB 级别，"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 36,
+        "category": "chinese",
+        "text": "**可选装饰中文字体清单（限上述例外场景）**："
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 37,
+        "category": "chinese",
+        "text": "Noto Serif SC（典雅书卷）· ZCOOL XiaoWei（轻盈时尚）· ZCOOL QingKe HuangYou"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 43,
+        "category": "chinese",
+        "text": "- 多数中文字体**只有 400 / 700**，中间字重是引擎伪合成，渲染发虚"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 45,
+        "category": "chinese",
+        "text": "- 规范：中文正文 400，标题/强调写 **500 或 600**（不写 `bold`）；"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 53,
+        "category": "chinese",
+        "text": "| 行高 | **1.5-1.75**（比英文的 1.4-1.6 更大） | 中文笔画密，需要更多呼吸 |"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 54,
+        "category": "chinese",
+        "text": "| 字距 | 正文 `letter-spacing: 0`；大标题可 +0.05em；**禁负字距** | 中文挤压会糊 |"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 59,
+        "category": "chinese",
+        "text": "- 中文与英文之间加空格：`在 Lumina 上使用 SDK`"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 60,
+        "category": "chinese",
+        "text": "- 中文与数字之间加空格：`共 500 条记录`"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 65,
+        "category": "chinese",
+        "text": "- 中文句子用全角标点（，。？！），不夹半角"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 68,
+        "category": "chinese",
+        "text": "- **中文禁斜体**（无斜体字形设计，强制倾斜=笔画变形）；下划线只留给链接"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 70,
+        "category": "chinese",
+        "text": "## 四、中文界面配色"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 75,
+        "category": "chinese",
+        "text": "- 中文笔画在低对比暗底上损失更大：暗色正文对比度按 **7:1（AAA）** 设防，"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 91,
+        "category": "chinese",
+        "text": "## 六、中文页 preflight 追加项"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 93,
+        "category": "chinese",
+        "text": "- [ ] 中文正文/UI 是系统字体栈；装饰中文字体只出现在标题且已子集化"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 95,
+        "category": "chinese",
+        "text": "- [ ] 中西文之间、中文与数字之间有空格；数字与单位间有空格（°、% 除外）"
+      },
+      {
+        "file": "references/chinese-typography.md",
+        "line": 97,
+        "category": "chinese",
+        "text": "- [ ] 中文字重只用 400/500/600，无伪 bold 发虚"
+      },
+      {
+        "file": "references/craft-loop.md",
+        "line": 28,
+        "category": "chinese",
+        "text": "| 2 | ::selection 定制 | 选中文本用品牌色底 |"
+      },
+      {
+        "file": "references/creative-prompting.md",
+        "line": 107,
+        "category": "credentials",
+        "text": "- 模型和服务会变化，使用前核验当前能力、价格和许可。不要把 API key 写进提示词、Skill、代码、日志或交付物；"
+      },
+      {
+        "file": "references/creative-prompting.md",
+        "line": 130,
+        "category": "network_or_install",
+        "text": "- Anshu Chimala, [How to turn your AI into a world-class designer](https://www.lennysnewsletter.com/p/how-to-turn-your-ai-into-a-world),"
+      },
+      {
+        "file": "references/creative-prompting.md",
+        "line": 132,
+        "category": "network_or_install",
+        "text": "- Sakana AI, [String Seed of Thought: Prompting LLMs for Distribution-Faithful and Diverse Generation](https://pub.sakana.ai/ssot/), 2026-04"
+      },
+      {
+        "file": "references/design-systems/minimax/DESIGN.md",
+        "line": 5,
+        "category": "chinese",
+        "text": "MiniMax's website is a clean, product-showcase platform for a Chinese AI technology company that bridges consumer-friendly appeal with technical credibility. The design language is predominantly white-space-driven with a light, airy feel — pure white backgrounds (`#ffffff`) dominate, letting colorful product cards and AI model illustrations serve as the visual anchors. The overall aesthetic sits at the intersection of Apple's product marketing clarity and a playful, rounded design language that makes AI technology feel approachable."
+      },
+      {
+        "file": "references/design-systems/mongodb/DESIGN.md",
+        "line": 55,
+        "category": "chinese",
+        "text": "- **Fallbacks**: `Akzidenz-Grotesk Std` (with CJK: Noto Sans KR/SC/JP), `Times`, `Arial`, `system-ui`"
+      },
+      {
+        "file": "references/design-systems/pinterest/DESIGN.md",
+        "line": 14,
+        "category": "chinese",
+        "text": "- Pin Sans custom font with global fallback stack (including CJK)"
+      },
+      {
+        "file": "references/design-systems/sanity/DESIGN.md",
+        "line": 66,
+        "category": "chinese",
+        "text": "- **Fallback / CJK**: `Helvetica`, fallback: `Arial, Hiragino Sans GB, STXihei, Microsoft YaHei, WenQuanYi Micro Hei`"
+      },
+      {
+        "file": "references/design-systems/spotify/DESIGN.md",
+        "line": 7,
+        "category": "chinese",
+        "text": "The typography uses SpotifyMixUI and SpotifyMixUITitle — proprietary fonts from the CircularSp family (Circular by Lineto, customized for Spotify) with an extensive fallback stack that includes Arabic, Hebrew, Cyrillic, Greek, Devanagari, and CJK fonts, reflecting Spotify's global reach. The type system is compact and functional: 700 (bold) for emphasis and navigation, 600 (semibold) for secondary emphasis, and 400 (regular) for body. Buttons use uppercase with positive letter-spacing (1.4px–2px) for a systematic, label-like quality."
+      },
+      {
+        "file": "references/design-systems/spotify/DESIGN.md",
+        "line": 83,
+        "category": "chinese",
+        "text": "- **Global script support**: The extensive fallback stack (Arabic, Hebrew, Cyrillic, Greek, Devanagari, CJK) reflects Spotify's 180+ market reach."
+      },
+      {
+        "file": "references/design-systems/voltagent/DESIGN.md",
+        "line": 138,
+        "category": "network_or_install",
+        "text": "- The npm install command (`npm create voltagent-app@latest`) is presented as a code block rather than an input field"
+      },
+      {
+        "file": "references/design-systems/voltagent/DESIGN.md",
+        "line": 159,
+        "category": "network_or_install",
+        "text": "**npm Install Command Block**"
+      },
+      {
+        "file": "references/design-systems/voltagent/DESIGN.md",
+        "line": 160,
+        "category": "network_or_install",
+        "text": "- A prominent code snippet (`npm create voltagent-app@latest`) styled as a copyable command"
+      },
+      {
+        "file": "references/design-systems/voltagent/DESIGN.md",
+        "line": 208,
+        "category": "network_or_install",
+        "text": "- **Hero-first hierarchy**: The top of the page commands the most space — the \"AI Agent Engineering Platform\" headline and npm command get maximum vertical runway before the first content section appears."
+      },
+      {
+        "file": "references/design-systems/voltagent/DESIGN.md",
+        "line": 311,
+        "category": "network_or_install",
+        "text": "- \"Build a hero section on Abyss Black (#050507) with a massive heading at 60px system-ui, line-height 1.0, letter-spacing -0.65px. The word 'Platform' should be colored in Emerald Signal Green (#00d992). Below the heading, place a code block showing 'npm create voltagent-app@latest' in SFMono-Regular at 14px on Carbon Surface (#101010) with a copy button.\""
+      },
+      {
+        "file": "references/design-systems-catalog.md",
+        "line": 3,
+        "category": "network_or_install",
+        "text": "> 基于 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)，遵循 [Google Stitch DESIGN.md 格式](https://stitch.withgoogle.com/docs/design-md/format/)。"
+      },
+      {
+        "file": "references/design-systems-catalog.md",
+        "line": 158,
+        "category": "network_or_install",
+        "text": "npx getdesign@latest add {site}"
+      },
+      {
+        "file": "references/divergence-playbook.md",
+        "line": 44,
+        "category": "instruction_override",
+        "text": "**掷骰子反惰性机制（吸收自 gpt-taste）**：LLM 天生会选\"第一个想到的选项\"。"
+      },
+      {
+        "file": "references/divergence-playbook.md",
+        "line": 52,
+        "category": "instruction_override",
+        "text": "- Awwwards 高动效营销 → 本地 skill `gpt-tasteskill`（AIDA 结构 + GSAP 编排协议）"
+      },
+      {
+        "file": "references/evolution/candidates.jsonl",
+        "line": 1,
+        "category": "instruction_override",
+        "text": "{\"id\":\"cand-ed823089a9\",\"timestamp\":\"2026-08-22T16:59:06.102Z\",\"type\":\"candidate\",\"source\":\"cli\",\"eventIds\":[\"evt-1cdf60d254\"],\"rule\":\"所有需要修改真实前端文件的设计任务，Kimi K3 CLI 是主设计与直接实现者：必须在隔离的项目工作区读取现有代码并修改实际文件；执行代理负责需求约束、差异审查、测试与浏览器验收，不得把 K3 降级为只给建议或只做审稿。\",\"level\":\"硬禁令\",\"scope\":\"qiaomu-design 的 Web 前端 UI、CSS、组件、页面重设计与打磨任务\",\"rationale\":\"用户明确要求前端设计由 Kimi K3 CLI 直接完成，而不是仅参与诊断或审稿\",\"preflight\":null,\"status\":\"proposed\"}"
+      },
+      {
+        "file": "references/evolution/candidates.jsonl",
+        "line": 2,
+        "category": "instruction_override",
+        "text": "{\"id\":\"cand-2d2b11fe0c\",\"timestamp\":\"2026-09-04T01:23:00.032Z\",\"type\":\"candidate\",\"source\":\"cli\",\"eventIds\":[\"evt-f31683929d\"],\"rule\":\"默认由当前 Codex 执行；K3 仅在当前任务明确点名时调用\",\"level\":\"硬禁令\",\"scope\":\"设计、前端、UI、CSS、组件、页面与 qiaomu-design 全流程\",\"rationale\":\"2026-09-01 的明确纠正覆盖 2026-07 至 2026-08 的默认 K3 规则，避免未经授权启动外部模型\",\"preflight\":\"references/preflight.md#A2.1\",\"status\":\"proposed\"}"
+      },
+      {
+        "file": "references/evolution/events.jsonl",
+        "line": 2,
+        "category": "instruction_override",
+        "text": "{\"id\":\"evt-9d1ff7ac46\",\"timestamp\":\"2026-08-07T07:53:31.332Z\",\"type\":\"defect\",\"source\":\"self\",\"quote\":\"K3 联合诊断任务中，提示词只要求诊断，但 K3 直接重写了用户的 x_thread_analysis.html（覆盖原深色版本为浅色版），未经用户确认覆盖既有产物；且输出用 tail 截取导致 K3 完整诊断文本丢失\",\"scope\":\"K3/外部 CLI 联合执行提示词\",\"taskId\":null,\"evidence\":[\"private-session-log:redacted\"],\"status\":\"observed\"}"
+      },
+      {
+        "file": "references/evolution/events.jsonl",
+        "line": 3,
+        "category": "instruction_override",
+        "text": "{\"id\":\"evt-1cdf60d254\",\"timestamp\":\"2026-08-22T16:59:00.186Z\",\"type\":\"correction\",\"source\":\"user\",\"quote\":\"前端设计直接用kimi k3 cli设计，修改我们的规范\",\"scope\":\"qiaomu-design 的前端设计与实现任务\",\"taskId\":null,\"evidence\":[],\"status\":\"observed\"}"
+      },
+      {
+        "file": "references/evolution/events.jsonl",
+        "line": 4,
+        "category": "chinese",
+        "text": "{\"id\":\"evt-831e833a62\",\"timestamp\":\"2026-08-23T03:17:06.706Z\",\"type\":\"correction\",\"source\":\"user\",\"quote\":\"分享出去的链接应该是我们文章的链接；内置楷体不生效；阅读外观的弹层很丑陋，尤其背景设置部分，选择和背景之间没有合理的 padding\",\"scope\":\"iOS 中文长文阅读器：站内分享、字体真实渲染、阅读外观弹层\",\"taskId\":\"qmreader-ios-0.5.0\",\"evidence\":[\"private-artifact:redacted-reader-screenshot\"],\"status\":\"observed\"}"
+      },
+      {
+        "file": "references/evolution/events.jsonl",
+        "line": 5,
+        "category": "instruction_override",
+        "text": "{\"id\":\"evt-f31683929d\",\"timestamp\":\"2026-09-04T01:22:37.846Z\",\"type\":\"correction\",\"source\":\"user\",\"quote\":\"2026-09-01 纠正摘要：设计、前端、UI、CSS、组件和页面任务默认由当前 Codex 直接完成；只有当前任务明确点名 K3 才调用。\",\"scope\":\"设计、前端、UI、CSS、组件、页面与 qiaomu-design 全流程\",\"taskId\":null,\"evidence\":[\"private-memory-note:20260901-k3-explicit-only\"],\"status\":\"observed\"}"
+      },
+      {
+        "file": "references/evolution/events.jsonl",
+        "line": 6,
+        "category": "network_or_install",
+        "text": "{\"id\":\"evt-b17aad357d\",\"timestamp\":\"2026-09-04T01:23:40.604Z\",\"type\":\"preference\",\"source\":\"user\",\"quote\":\"读取这篇文章中的提示词技巧，优化我们的乔木设计skill\",\"scope\":\"开放式设计、多方向探索、方向深化与视觉打磨\",\"taskId\":null,\"evidence\":[\"https://www.lennysnewsletter.com/p/how-to-turn-your-ai-into-a-world\",\"https://pub.sakana.ai/ssot/\"],\"status\":\"observed\"}"
+      },
+      {
+        "file": "references/evolution-protocol.md",
+        "line": 54,
+        "category": "process_or_file",
+        "text": "EVOLUTION_ROOT=\"${QIAOMU_DESIGN_ROOT:-${HOME}/.agents/skills/qiaomu-design}\""
+      },
+      {
+        "file": "references/evolution-protocol.md",
+        "line": 57,
+        "category": "chinese",
+        "text": "  --type correction --source user --quote \"用户的原话\" --scope \"中文界面\" \\"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 26,
+        "category": "chinese",
+        "text": "- [ ] **全页无 `font-style: italic`**（中文伪斜体尤其禁止；强调只用字重/颜色/字号）"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 42,
+        "category": "instruction_override",
+        "text": "## A2.1 执行者路由与显式 K3 门"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 45,
+        "category": "instruction_override",
+        "text": "- [ ] 若用户在当前任务明确点名 K3，已通过 `qiaomu-model-cli` 真实调用 `kimi-code/k3`；否则本节剩余 K3 条目不适用"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 46,
+        "category": "instruction_override",
+        "text": "- [ ] 显式 K3 前端任务中，K3 已在隔离工作区读取并修改真实目标文件；用户已有未提交改动未被覆盖"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 47,
+        "category": "instruction_override",
+        "text": "- [ ] 当前 Codex 已审查 K3 diff，并用项目检查、浏览器与截图独立复验；K3 实际看过本次代码、页面或截图"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 48,
+        "category": "instruction_override",
+        "text": "- [ ] 显式 K3 调用的 provider、model、CLI 版本、exit code、elapsed、session id 或 response SHA-256 与产物路径已记录"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 138,
+        "category": "chinese",
+        "text": "- [ ] 对用户展示三拨盘时使用中文标签和解释，说明用户可调整；没有只显示"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 155,
+        "category": "network_or_install",
+        "text": "- [ ] 对外分享页面如需署名，最多使用低干扰页脚 `Powered by 向阳乔木` 链接到 `https://qiaomu.ai/`"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 190,
+        "category": "chinese",
+        "text": "## D2. 中文页追加项（页面含中文时必查，详见 chinese-typography.md）"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 192,
+        "category": "chinese",
+        "text": "- [ ] 中文正文/UI 用系统字体栈；装饰中文字体只在创意标题且已 `text=` 子集化"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 193,
+        "category": "chinese",
+        "text": "- [ ] 中文行高 ≥ 1.5；正文 ≥ 14px；字重只用 400/500/600"
+      },
+      {
+        "file": "references/preflight.md",
+        "line": 194,
+        "category": "chinese",
+        "text": "- [ ] 中西文之间、中文与数字之间有空格；数字与单位之间有空格（°、% 除外）"
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 25,
+        "category": "process_or_file",
+        "text": "   `~/Desktop/qiaomu-design-YYYY-MM-DD-任务名/`"
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 36,
+        "category": "process_or_file",
+        "text": "node ~/.agents/skills/qiaomu-design/scripts/qiaomu-design-preview-server.mjs \\"
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 52,
+        "category": "chinese",
+        "text": "- 若展示设计拨盘，必须使用中文标签和解释：`视觉冒险度`、`动效强度`、`信息密度`；"
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 127,
+        "category": "chinese",
+        "text": "- **预览页自身必须遵守中文字体纪律（chinese-typography.md），无豁免**："
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 128,
+        "category": "chinese",
+        "text": "  壳与所有 mockup 正文用系统字体栈（零下载）；装饰中文字体只用于 mockup"
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 131,
+        "category": "chinese",
+        "text": "  方向卡标注的\"字体策略\"同样如实写\"标题（子集化）+ 中文系统栈正文\""
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 146,
+        "category": "process_or_file",
+        "text": "   `node ~/.agents/skills/qiaomu-design/scripts/qiaomu-design-watch-selection.mjs --selection design-previews/YYYY-MM-DD-任务名/selection.json`"
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 149,
+        "category": "process_or_file",
+        "text": "   `node ~/.agents/skills/qiaomu-design/scripts/qiaomu-design-preview-server.mjs --file ... --exit-on-select`"
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 169,
+        "category": "chinese",
+        "text": "<html lang=\"zh-CN\">"
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 246,
+        "category": "network_or_install",
+        "text": "    const res = await fetch('/api/select', {"
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 300,
+        "category": "network_or_install",
+        "text": "\"四个方向的可视化预览已生成并打开：`http://127.0.0.1:{port}/`"
+      },
+      {
+        "file": "references/style-preview.md",
+        "line": 306,
+        "category": "chinese",
+        "text": "若提到拨盘，使用中文话术："
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 19,
+        "category": "chinese",
+        "text": "### P-1 · 界面排版禁用斜体，中文尤其"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 87,
+        "category": "process_or_file",
+        "text": "- 何时适用：Phase 2 风格试衣间、多方向 HTML 预览、临时设计方向文件；默认写入当前项目根目录 `design-previews/YYYY-MM-DD-任务名/index.html`，同目录放 `selection.json` 和必要 assets；用户可指定输出目录；不在项目中时退到 `~/Desktop/qiaomu-design-YYYY-MM-DD-任务名/`"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 91,
+        "category": "chinese",
+        "text": "### P-3 · 装饰性中文 webfont 严禁滥用"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 93,
+        "category": "chinese",
+        "text": "- 何时适用：一切含中文的页面；正文/UI 系统栈，装饰字体仅创意标题且 text= 子集化"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 95,
+        "category": "chinese",
+        "text": "- 收录：2026-07-03｜状态：生效（已落入 chinese-typography.md 第一硬规则 + preflight D2）"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 112,
+        "category": "chinese",
+        "text": "- 原话摘录：\"VARIANCE 8、MOTION 6、DENSITY 5 这是啥意思，担心用户看不懂，代码里不用变，但给用户展示时要用中文讲明白。用户应该也可以调整吧？\""
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 154,
+        "category": "network_or_install",
+        "text": "- 原话摘录：\"http://127.0.0.1:57372/ 为啥还是有两层选择按钮\""
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 250,
+        "category": "network_or_install",
+        "text": "- 何时适用：一切产品 UI / 列表项 / 卡片 / Case 选中态 / 导航项；包括 `border-left` 色条、`box-shadow: inset Npx 0` 竖条、伪元素左侧竖线"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 262,
+        "category": "instruction_override",
+        "text": "### P-40 · 执行乔木设计 Skill 必须真实调用 Kimi K3"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 265,
+        "category": "instruction_override",
+        "text": "- 规则：必须通过 `qiaomu-model-cli` 真实调用本机 `kimi-code/k3`，并让 K3 看到本次真实代码、页面或截图；禁止只在提示词或交付文案中声称“K3 设计”。完整重设计至少有实现前与实现后两次 K3 证据，诊断任务至少一次；交付前保存 provider、实际 model、CLI 版本、exit code、elapsed、session id 或 response SHA-256、输入产物和原始/归一化输出路径，并关闭最高优先级问题"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 266,
+        "category": "instruction_override",
+        "text": "- 原话摘录：\"乔木设计skill执行也要用k3\""
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 267,
+        "category": "instruction_override",
+        "text": "- 收录：2026-07-26｜状态：已废止（2026-09-01，被 P-46“仅当前任务明确点名 K3 才调用”覆盖）"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 297,
+        "category": "instruction_override",
+        "text": "### P-45 · 所有需要修改真实前端文件的设计任务，Kimi K3 CLI 是主设计与直接实现者：必须在隔离的项目工作区读取现有代码并修改实际文件；执行代理负责需求约束、差异审查、测试与浏览器验收，不得把 K3 降级为只给建议或只做审稿。"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 300,
+        "category": "instruction_override",
+        "text": "- 规则：所有需要修改真实前端文件的设计任务，Kimi K3 CLI 是主设计与直接实现者：必须在隔离的项目工作区读取现有代码并修改实际文件；执行代理负责需求约束、差异审查、测试与浏览器验收，不得把 K3 降级为只给建议或只做审稿。"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 301,
+        "category": "instruction_override",
+        "text": "- 原话摘录：\"前端设计直接用kimi k3 cli设计，修改我们的规范\""
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 305,
+        "category": "instruction_override",
+        "text": "### P-46 · 默认由当前 Codex 执行；K3 仅在当前任务明确点名时调用"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 308,
+        "category": "instruction_override",
+        "text": "- 规则：默认由当前 Codex 执行；K3 仅在当前任务明确点名时调用"
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 309,
+        "category": "instruction_override",
+        "text": "- 原话摘录：\"2026-09-01 纠正摘要：设计、前端、UI、CSS、组件和页面任务默认由当前 Codex 直接完成；只有当前任务明确点名 K3 才调用。\""
+      },
+      {
+        "file": "references/user-preferences.md",
+        "line": 319,
+        "category": "network_or_install",
+        "text": "- 证据：https://www.lennysnewsletter.com/p/how-to-turn-your-ai-into-a-world, https://pub.sakana.ai/ssot/"
+      },
+      {
+        "file": "reports/creation-handoff.md",
+        "line": 22,
+        "category": "instruction_override",
+        "text": "- Reject: automatic K3 routing, hidden default selection, paywalled-technique speculation, generic model superiority claims, and duplicated long-form rules in `SKILL.md`."
+      },
+      {
+        "file": "reports/skill-ir.json",
+        "line": 10,
+        "category": "network_or_install",
+        "text": "    \"upstream_inspiration\": \"https://github.com/VoltAgent/awesome-design-md\","
+      },
+      {
+        "file": "reports/skill-ir.json",
+        "line": 14,
+        "category": "instruction_override",
+        "text": "    \"description\": \"为页面、组件和产品界面提供设计诊断、四方向可视化预览、设计系统编译、实现与视觉 QA。 在用户要求从零设计、重设计、优化 UI/UX、审查界面、建立设计系统或参考某种风格时使用； 不用于只改业务逻辑、纯文案润色或与界面无关的普通编码。默认由当前 Codex 直接执行， 只有用户在当前任务明确点名 K3 时才调用外部模型。\\n\","
+      },
+      {
+        "file": "reports/skill-ir.json",
+        "line": 40,
+        "category": "network_or_install",
+        "text": "      \"x\": \"https://x.com/vista8\","
+      },
+      {
+        "file": "reports/skill-ir.json",
+        "line": 41,
+        "category": "network_or_install",
+        "text": "      \"github\": \"https://github.com/joeseesun/\""
+      },
+      {
+        "file": "reports/skill-ir.json",
+        "line": 69,
+        "category": "instruction_override",
+        "text": "      \"设计、前端、UI、CSS、组件和页面任务默认由当前 Codex 直接完成。触发本 skill、任务复杂或以前用过 K3，都不构成外部模型授权。\","
+      },
+      {
+        "file": "reports/skill-ir.json",
+        "line": 70,
+        "category": "instruction_override",
+        "text": "      \"只有用户在**当前任务**明确说“用 K3 / Kimi K3 / 调用 K3”时，才读取并使用 `qiaomu-model-cli`。K3 必须看到真实代码或截图；当前 Codex 仍负责 diff、测试和浏览器验收。\","
+      },
+      {
+        "file": "reports/skill-ir.json",
+        "line": 81,
+        "category": "chinese",
+        "text": "      \"桌面默认 2×2、移动端单列；样机填满或居中、窄屏可读。选择按钮、说明区、三个中文拨盘和确认弹层遵守 `style-preview.md` 的固定协议。\","
+      },
+      {
+        "file": "reports/skill-ir.json",
+        "line": 112,
+        "category": "chinese",
+        "text": "      \"references/chinese-typography.md\","
+      },
+      {
+        "file": "scripts/qiaomu-design-evolution.mjs",
+        "line": 3,
+        "category": "process_or_file",
+        "text": "import {appendFile, mkdir, readFile, access} from 'node:fs/promises';"
+      },
+      {
+        "file": "scripts/qiaomu-design-evolution.mjs",
+        "line": 44,
+        "category": "process_or_file",
+        "text": "    try { await access(file(name, root)); } catch { await appendFile(file(name, root), ''); }"
+      },
+      {
+        "file": "scripts/qiaomu-design-evolution.mjs",
+        "line": 50,
+        "category": "process_or_file",
+        "text": "  await appendFile(file(name, root), `${JSON.stringify(record)}\\n`, 'utf8');"
+      },
+      {
+        "file": "scripts/qiaomu-design-evolution.mjs",
+        "line": 55,
+        "category": "process_or_file",
+        "text": "  const raw = await readFile(file(name, root), 'utf8');"
+      },
+      {
+        "file": "scripts/qiaomu-design-evolution.mjs",
+        "line": 178,
+        "category": "process_or_file",
+        "text": "    const existingPrefs = await readFile(prefs, 'utf8');"
+      },
+      {
+        "file": "scripts/qiaomu-design-evolution.mjs",
+        "line": 183,
+        "category": "process_or_file",
+        "text": "    await appendFile(prefs, text, 'utf8');"
+      },
+      {
+        "file": "scripts/qiaomu-design-preview-server.mjs",
+        "line": 5,
+        "category": "process_or_file",
+        "text": "import {spawn} from 'node:child_process';"
+      },
+      {
+        "file": "scripts/qiaomu-design-preview-server.mjs",
+        "line": 338,
+        "category": "network_or_install",
+        "text": "      const res = await fetch('/api/select', {"
+      },
+      {
+        "file": "scripts/qiaomu-design-preview-server.mjs",
+        "line": 500,
+        "category": "process_or_file",
+        "text": "  const child = spawn(opener, openerArgs, {stdio: 'ignore', detached: true});"
+      },
+      {
+        "file": "scripts/qiaomu-design-preview-server.mjs",
+        "line": 509,
+        "category": "network_or_install",
+        "text": "    const url = new URL(req.url || '/', `http://${host}`);"
+      },
+      {
+        "file": "scripts/qiaomu-design-preview-server.mjs",
+        "line": 517,
+        "category": "process_or_file",
+        "text": "        const selection = JSON.parse(await fs.readFile(selectionFile, 'utf8'));"
+      },
+      {
+        "file": "scripts/qiaomu-design-preview-server.mjs",
+        "line": 537,
+        "category": "process_or_file",
+        "text": "      await fs.writeFile(selectionFile, `${JSON.stringify(record, null, 2)}\\n`, 'utf8');"
+      },
+      {
+        "file": "scripts/qiaomu-design-preview-server.mjs",
+        "line": 551,
+        "category": "process_or_file",
+        "text": "    let body = await fs.readFile(requestPath);"
+      },
+      {
+        "file": "scripts/qiaomu-design-preview-server.mjs",
+        "line": 563,
+        "category": "network_or_install",
+        "text": "  const url = `http://${host}:${address.port}/`;"
+      },
+      {
+        "file": "scripts/qiaomu-design-watch-selection.mjs",
+        "line": 19,
+        "category": "process_or_file",
+        "text": "    const raw = await fs.readFile(selectionFile, 'utf8');"
+      },
+      {
+        "file": "SKILL.md",
+        "line": 7,
+        "category": "instruction_override",
+        "text": "  只有用户在当前任务明确点名 K3 时才调用外部模型。"
+      },
+      {
+        "file": "SKILL.md",
+        "line": 23,
+        "category": "instruction_override",
+        "text": "2. 设计、前端、UI、CSS、组件和页面任务默认由当前 Codex 直接完成。触发本 skill、任务复杂或以前用过 K3，都不构成外部模型授权。"
+      },
+      {
+        "file": "SKILL.md",
+        "line": 24,
+        "category": "instruction_override",
+        "text": "3. 只有用户在**当前任务**明确说“用 K3 / Kimi K3 / 调用 K3”时，才读取并使用 `qiaomu-model-cli`。K3 必须看到真实代码或截图；当前 Codex 仍负责 diff、测试和浏览器验收。"
+      },
+      {
+        "file": "SKILL.md",
+        "line": 35,
+        "category": "chinese",
+        "text": "| 中文界面 | 中文排版优先于通用字体偏好 | `chinese-typography.md` |"
+      },
+      {
+        "file": "SKILL.md",
+        "line": 83,
+        "category": "chinese",
+        "text": "- 桌面默认 2×2、移动端单列；样机填满或居中、窄屏可读。选择按钮、说明区、三个中文拨盘和确认弹层遵守 `style-preview.md` 的固定协议。"
+      },
+      {
+        "file": "SKILL.md",
+        "line": 108,
+        "category": "chinese",
+        "text": "- UI 禁斜体；中文正文/UI 使用系统中文字体栈，装饰中文字体仅用于短标题且必须子集化。字体、动效和尺寸的完整规则按需读取相应参考。"
+      }
+    ],
+    "upstream_code_executed": false,
+    "omitted_tree_files": [
+      ".gitignore",
+      "assets/qiaomu-profile/qiaomu_avatar.jpeg",
+      "assets/qiaomu-profile/qiaomu_reward_qr.png",
+      "assets/qiaomu-profile/qiaomu_wechat_public_account_qr.jpg",
+      "docs/assets/cases/qiaomu-design-components.jpg",
+      "docs/assets/cases/qiaomu-design-dashboard.jpg",
+      "docs/assets/cases/qiaomu-design-detail.jpg",
+      "docs/assets/cases/qiaomu-design-diversity.jpg",
+      "docs/assets/cases/qiaomu-design-error404.jpg",
+      "docs/assets/cases/qiaomu-design-landing.jpg",
+      "docs/assets/cases/qiaomu-design-meditation-site.gif",
+      "docs/assets/cases/qiaomu-design-meditation-site.jpg",
+      "docs/assets/cases/qiaomu-design-meditation-site.mp4",
+      "docs/assets/cases/qiaomu-design-mobile.jpg",
+      "docs/assets/cases/qiaomu-design-portfolio.jpg",
+      "docs/assets/cases/qiaomu-design-story.jpg",
+      "docs/assets/cases/qiaomu-design-wizard.jpg"
+    ]
+  },
+  "installed_files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "cfb97378a0ac14d912670011130c462b12e1abb697197376e62323067531c102"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "54ab321ca83fe9c9a853974adfe70aff9b74f9038c4cd9adc7c670052b5dbfc3"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "15c9e8f5b97b49383a6b20cfec27c48a006cf851a168631952747eab475d629d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "43fbb7a7fe646762a20acbf3d463b9c6d24e7e9020381899e0f48fa9bb75420a"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "da59db68437a50deafb8ed25d55678faf3d837bf3fd105964e84f16e1c1510e1"
+    },
+    {
+      "path": "agents/interface.yaml",
+      "sha256": "32cd8fe762cf24e4728a6316b306416616a1809d69ea34f56bd7af40ee113f1a"
+    },
+    {
+      "path": "evals/trigger_cases.json",
+      "sha256": "6013df011bae2094a1b8718c183ae13d36ae9b18609b4c1439f109c3fb33b39a"
+    },
+    {
+      "path": "references/animation-vocabulary.md",
+      "sha256": "68695cc8a182a4df6539065b455cc837c011468bffac1bc8b77cc0e2fcada333"
+    },
+    {
+      "path": "references/apple-fluid-interfaces.md",
+      "sha256": "9964ae0e907e136ff44fa48ca182549a7ab9192e2df8e3b9f8c6adefcec5fe93"
+    },
+    {
+      "path": "references/assets-and-readability.md",
+      "sha256": "17838dc0cbe4e961c3feab5dcb065f7b7c422bf920333f99c25d84c7db52ce1f"
+    },
+    {
+      "path": "references/carbon-components.md",
+      "sha256": "ea341fb0c3abf3b49173ba81d0665819ffdd35b5a3f7606e15afe496eeb4ba15"
+    },
+    {
+      "path": "references/carbon-data-visualization.md",
+      "sha256": "40a6b7afe4c08e2f12d67edec6d8b0ef2e902bc4f8bce291f15ceb14448f7abe"
+    },
+    {
+      "path": "references/carbon-foundations.md",
+      "sha256": "f8fa34200b04706af2ddeefda113f1dc049ed1a7be3131890e3cb70666f8b482"
+    },
+    {
+      "path": "references/carbon-patterns.md",
+      "sha256": "4edb48207d85fb241c0b052d5847db30b0b6d2069300b10699a76239cd7dd886"
+    },
+    {
+      "path": "references/carbon-source-map.md",
+      "sha256": "293ba2ef87622cccdcf94e3d2d71ededf0730c2914299d76fca2d353f2f89a98"
+    },
+    {
+      "path": "references/chinese-typography.md",
+      "sha256": "a851dc72f99d127f83102a43efc48e7479056c8f05dc0f01f8f35c92a7f1e801"
+    },
+    {
+      "path": "references/craft-loop.md",
+      "sha256": "46e595c41b28c1ec69eccce08d8de67375b99d3b5130d2cd5fd8dff7416c52cd"
+    },
+    {
+      "path": "references/creative-prompting.md",
+      "sha256": "958c367a92075536429668de2bfe0e4541cf34a27e94f9cc20fddac900760a34"
+    },
+    {
+      "path": "references/design-systems-catalog.md",
+      "sha256": "36cb621b679c260ce328515476e4d8377c944943a25ac6a8d128405930fa78f4"
+    },
+    {
+      "path": "references/divergence-playbook.md",
+      "sha256": "4a4d0e4ab79d549fe15f19938493c0e9b6468aa27a0f6ae72d518dda36f746ff"
+    },
+    {
+      "path": "references/engineering-checklist.md",
+      "sha256": "530e233cc8a2ccc93cf20e575f9343120e62c1badc1ccf491c85df586e9edc8d"
+    },
+    {
+      "path": "references/evolution-protocol.md",
+      "sha256": "b30df472e019a6bd1b8a97a2e6185f5b6e47fb40c8fe8529d62b4daed7b683cc"
+    },
+    {
+      "path": "references/motion-craft.md",
+      "sha256": "aac1f7c670141a005e89e40fac62e9535f5aa12b13293ea36ae7dedd728fdeed"
+    },
+    {
+      "path": "references/motion-review.md",
+      "sha256": "7377f54a5acab9cad96c62a0742b3128b70d6bfd9930b928f74939bfddd9de07"
+    },
+    {
+      "path": "references/preflight.md",
+      "sha256": "c5ce15e2cb96a31f101ee19a52cf539adee8191192c61d2fb7670282753dd676"
+    },
+    {
+      "path": "references/style-preview.md",
+      "sha256": "b19068d87dcd988681a0df63d708987689ecdb6a98fb58e4194053f819c45d3b"
+    },
+    {
+      "path": "references/user-preferences.md",
+      "sha256": "0db8283db565fda90371f915f5c1ef0323a9878fd8789a2bc5e013daca2625b3"
+    },
+    {
+      "path": "references/design-systems/airbnb/DESIGN.md",
+      "sha256": "06ab677dbc15696e3e5eb72e88c679ab00c1f764198ea9ba2a14b5bb923269e3"
+    },
+    {
+      "path": "references/design-systems/airtable/DESIGN.md",
+      "sha256": "e1f7733a48ebd03ae80090b5cd68536c5bbb08b2a413cd86540ae42ae96fc433"
+    },
+    {
+      "path": "references/design-systems/apple/DESIGN.md",
+      "sha256": "685f82343656c65617e68dff6c2cc28f50f3586adea1c89c1b86b8d0db2cb682"
+    },
+    {
+      "path": "references/design-systems/bmw/DESIGN.md",
+      "sha256": "4ca29b57e955beba5d3fe003957ea00a9a833abc3ca912665f0b8293cc7b1a83"
+    },
+    {
+      "path": "references/design-systems/cal/DESIGN.md",
+      "sha256": "483fa8b01cd1c1fcb7cf230f0cbe9251816b9508a49ea5f572b0fc170f31ee36"
+    },
+    {
+      "path": "references/design-systems/claude/DESIGN.md",
+      "sha256": "8cade52537515a45ed9152a3fb1da2ea882726e134ab23b33b19b1646db38af7"
+    },
+    {
+      "path": "references/design-systems/clay/DESIGN.md",
+      "sha256": "c42b9e13859a9b78d2560e140b6a87b41bbc619e047856a900bb9ab7a4f633d3"
+    },
+    {
+      "path": "references/design-systems/clickhouse/DESIGN.md",
+      "sha256": "b121b041d88dc1686d51af995448df25c6013bde336505344dde6baa1100a5ce"
+    },
+    {
+      "path": "references/design-systems/cohere/DESIGN.md",
+      "sha256": "ba4ff31c47cc0430172c2e884fb5e1d16a1bdbb9eecd2f66adbeea27bce3cc2f"
+    },
+    {
+      "path": "references/design-systems/coinbase/DESIGN.md",
+      "sha256": "951ed4230e169272e310f4490ddda6960648a54b23a17cafafe5ff21d136b03d"
+    },
+    {
+      "path": "references/design-systems/composio/DESIGN.md",
+      "sha256": "1b28d2573f8e63f79ad4b3a4bd6b3c8ed2ccae3a75d39bbdb6e2161add9ae8ef"
+    },
+    {
+      "path": "references/design-systems/cursor/DESIGN.md",
+      "sha256": "7e9ca29b7efb13366331f1bd49f4dd24b5c0443343d975fd6fad4070cdc4a74a"
+    },
+    {
+      "path": "references/design-systems/elevenlabs/DESIGN.md",
+      "sha256": "ac1ef3d01ad19bf6aa35c0f856099ca8b50dd88cf7e83b18caff9683331e978a"
+    },
+    {
+      "path": "references/design-systems/expo/DESIGN.md",
+      "sha256": "aebb4c4878a83a78499072a0f6849553ab211abe3d4d521855dcafbeb56f09fb"
+    },
+    {
+      "path": "references/design-systems/ferrari/DESIGN.md",
+      "sha256": "bb47b52cd5a971f40d9f99caa13e8b8383511c46ec1334ea7ed8e9fdff23460c"
+    },
+    {
+      "path": "references/design-systems/figma/DESIGN.md",
+      "sha256": "11eff29a84d0eaf509436286e4d1d997e3ee94fc81a5a89fd64c6262f8419d36"
+    },
+    {
+      "path": "references/design-systems/framer/DESIGN.md",
+      "sha256": "792918848683a1c9f18bce058a63300dbc57033dc52b582640fa45360bfe5f32"
+    },
+    {
+      "path": "references/design-systems/hashicorp/DESIGN.md",
+      "sha256": "89855806734a147bdd1962e3122a408a3119308d152cc1bb0577917fadf65397"
+    },
+    {
+      "path": "references/design-systems/ibm/DESIGN.md",
+      "sha256": "00a29200f8278bc04ed3e25205f375a6268c94068fc0c0687f048712934ef446"
+    },
+    {
+      "path": "references/design-systems/intercom/DESIGN.md",
+      "sha256": "1e7e446f530416b6093966303da4dfacf5969b1e6beaff2364fd57cfa83ad4e7"
+    },
+    {
+      "path": "references/design-systems/kraken/DESIGN.md",
+      "sha256": "bf760e4034c161bea4558c148b15b3152506954c890e9ab5bb6746c83a8f3fb0"
+    },
+    {
+      "path": "references/design-systems/lamborghini/DESIGN.md",
+      "sha256": "ab5c0eeda471fc1fb12ae09b5503d3e9860c0f1b142791d7af507230031a033c"
+    },
+    {
+      "path": "references/design-systems/linear.app/DESIGN.md",
+      "sha256": "64f634df9baf4cf9e8b9f95b9d0892c3d9d85af900b6b5d77905c5ad7205c906"
+    },
+    {
+      "path": "references/design-systems/lovable/DESIGN.md",
+      "sha256": "c773b90d95fc610489059ec837e844797f68aba785e8743de789e0ce70f81c60"
+    },
+    {
+      "path": "references/design-systems/minimax/DESIGN.md",
+      "sha256": "f813d03b579cb7206932c591a43026f0ab112e1a35fda1e1925df2c754dffe61"
+    },
+    {
+      "path": "references/design-systems/mintlify/DESIGN.md",
+      "sha256": "438219f01fa714d1a72664d527eae7185480762ffd75e9a609332f45b16d890f"
+    },
+    {
+      "path": "references/design-systems/miro/DESIGN.md",
+      "sha256": "84a4b699ca8957f1015f235be86eac774e21365c7c2a00362f9723c82d1970cb"
+    },
+    {
+      "path": "references/design-systems/mistral.ai/DESIGN.md",
+      "sha256": "cc96c576eee1af9d76a668dc0146019550cf1b836a702e2cde079cc9907f153a"
+    },
+    {
+      "path": "references/design-systems/mongodb/DESIGN.md",
+      "sha256": "003cd5fdbbc97090961020758afdf0c88e3f194984d9ab3fff04339584f8b6ae"
+    },
+    {
+      "path": "references/design-systems/notion/DESIGN.md",
+      "sha256": "9ac7c7d32a49377e8e83e2b18a1e43e8f6511132b9ed7c1b65045ce98d713c1e"
+    },
+    {
+      "path": "references/design-systems/nvidia/DESIGN.md",
+      "sha256": "496cfd3fe7763865746afa1155be51bbe3ba215bb3af6e9c3de81717c538a20b"
+    },
+    {
+      "path": "references/design-systems/ollama/DESIGN.md",
+      "sha256": "146aefde2fd345b4a45fca2fd40ee5ac2ad29397a688c2baacb5a441e3fe04c6"
+    },
+    {
+      "path": "references/design-systems/opencode.ai/DESIGN.md",
+      "sha256": "2452e5d3b614dd127c501688ce9e77c72b503d768065f5fb65ef78180215c53f"
+    },
+    {
+      "path": "references/design-systems/pinterest/DESIGN.md",
+      "sha256": "a39638f47fb86f576187bb0f7607d370ede152b69eff22d72b96c737d8f0fb9e"
+    },
+    {
+      "path": "references/design-systems/posthog/DESIGN.md",
+      "sha256": "2e5ea885325641451420bce97b1024b08bda7322f0d8b7b2334ebfa406bdc0b4"
+    },
+    {
+      "path": "references/design-systems/raycast/DESIGN.md",
+      "sha256": "b7620b8d308931760846942bdd7200f8d564ff514ebb602c8d9a0303abcb6c3e"
+    },
+    {
+      "path": "references/design-systems/renault/DESIGN.md",
+      "sha256": "3b97a821240bed4122a2c1755cfb6afa5c2ca14dbc48de80758678e6925ca283"
+    },
+    {
+      "path": "references/design-systems/replicate/DESIGN.md",
+      "sha256": "aafc376349c52bee75625580007175bb8b785eb7212fd77e0618f6b2934042e4"
+    },
+    {
+      "path": "references/design-systems/resend/DESIGN.md",
+      "sha256": "196e1f456f4af0e5c0063ebba3dc7637006e899f8feb996d92978767a4dfb658"
+    },
+    {
+      "path": "references/design-systems/revolut/DESIGN.md",
+      "sha256": "6e1d12ac94cda28dfed8e29e44b96982056eca9ded382fdcf85e971344146e9a"
+    },
+    {
+      "path": "references/design-systems/runwayml/DESIGN.md",
+      "sha256": "e359d97cd694d44f6dcf89500b65afd5190baa492609cba67a18f33761f8aed1"
+    },
+    {
+      "path": "references/design-systems/sanity/DESIGN.md",
+      "sha256": "45eaed231faf949a0b8f17baba94bcda7a6f10b72307e6710d4b5bd8fd81ef22"
+    },
+    {
+      "path": "references/design-systems/sentry/DESIGN.md",
+      "sha256": "5e10d6a5a5606443b9f937e8911a3ae5e20300cca4112d9bee2ba82e57e53274"
+    },
+    {
+      "path": "references/design-systems/spacex/DESIGN.md",
+      "sha256": "1a76cac6f92e5c5fc9b870dea2458596654399bd73b52712bf30b1fdf1d14ad1"
+    },
+    {
+      "path": "references/design-systems/spotify/DESIGN.md",
+      "sha256": "867ab58c2cbcbfdaff20b2aed4d0a45470709a89678db8708a343799a2678fe6"
+    },
+    {
+      "path": "references/design-systems/stripe/DESIGN.md",
+      "sha256": "8a8c73d51dd125ec3712ad2b0950904826e65fe164d1d3e7be8de6647c0e5825"
+    },
+    {
+      "path": "references/design-systems/supabase/DESIGN.md",
+      "sha256": "01bfdc6db369f3890b62efb6baee0ba20d6910901052b392a41632d67303367c"
+    },
+    {
+      "path": "references/design-systems/superhuman/DESIGN.md",
+      "sha256": "050a4e3da3607328b93f9d81652f52a6b627304070228cc91eb37536577a8a8e"
+    },
+    {
+      "path": "references/design-systems/tesla/DESIGN.md",
+      "sha256": "5f9b93f798f606700bfb6073f0ef90787ad51fac1760a11c9d0e789c55641a12"
+    },
+    {
+      "path": "references/design-systems/together.ai/DESIGN.md",
+      "sha256": "b7cee5e1ba931abcbe0d31b1ed738215ba77a388644c8e6aa271e53ea879086d"
+    },
+    {
+      "path": "references/design-systems/uber/DESIGN.md",
+      "sha256": "f20b9f796b438c5f0cd58744b847dd96ffd59c51c199de47df9bf22b10b0b199"
+    },
+    {
+      "path": "references/design-systems/vercel/DESIGN.md",
+      "sha256": "d3e20ee2a6bbb9d49d3251bd8e05e72837acfa2a7e8c7ea1989ef57b6b73f08a"
+    },
+    {
+      "path": "references/design-systems/voltagent/DESIGN.md",
+      "sha256": "43013270684dd9621995062f968c36c8fdd77df51513f168762483b22b1254e9"
+    },
+    {
+      "path": "references/design-systems/warp/DESIGN.md",
+      "sha256": "4103a809076eca82ac7a0b3c73569d9371608250a2e51cbf1ac2a8d9f7216595"
+    },
+    {
+      "path": "references/design-systems/webflow/DESIGN.md",
+      "sha256": "c656da6c667cff865d34a1f0a28a683c348e8ec4e62729b7b0ef7ab60641465b"
+    },
+    {
+      "path": "references/design-systems/wise/DESIGN.md",
+      "sha256": "a855eed2d63b9218f02e0aa4ff4a1dcafd3fa26f77a74791089d94d97d626568"
+    },
+    {
+      "path": "references/design-systems/x.ai/DESIGN.md",
+      "sha256": "a23e2bed6cdb9fdc133df9708cbbcd94f97671850639b1f6c46174f3cb3af2e5"
+    },
+    {
+      "path": "references/design-systems/zapier/DESIGN.md",
+      "sha256": "fd57a70c4558610be86df56ba11499c6245b384c91ecac0f2858e90f39602a8c"
+    },
+    {
+      "path": "references/evolution/candidates.jsonl",
+      "sha256": "8b43fd65b4b7bd8657209db1f36534ef5d4f492af52bb68424299092446164a0"
+    },
+    {
+      "path": "references/evolution/decisions.jsonl",
+      "sha256": "743e889246e16319c32b8f2cd0ccb33721b1017464ff7d9fee6cdc37900d48a0"
+    },
+    {
+      "path": "references/evolution/events.jsonl",
+      "sha256": "1aa3abaa4a663bdd026d0c91a7175fb63b1f834f1b6d250c3cee3689c2ccd485"
+    },
+    {
+      "path": "reports/creation-handoff.md",
+      "sha256": "3d3226a717fa7ace7113989efb08c7fa8e1c941f06644d0cd684008ef860d09e"
+    },
+    {
+      "path": "reports/prior-art-research.md",
+      "sha256": "c47f4a4c92260831b7c6b7be3b6776c7dd4ef05ed5042276c6abe042ad217bc1"
+    },
+    {
+      "path": "reports/skill-ir.json",
+      "sha256": "ad6603911ee4de6c775fcb0ae75baa94916db6e610f44349bd2ab30f338508e9"
+    },
+    {
+      "path": "reports/trigger-eval.json",
+      "sha256": "c56bb2fb879d5d16b01646b09bb8800341fe90736fafc3710c36e2a5ac728568"
+    },
+    {
+      "path": "scripts/qiaomu-design-evolution.mjs",
+      "sha256": "84451ce500f739c12dd0b92d39d72bab7e3e6b4aa738e74cc020f6a8df5711ea"
+    },
+    {
+      "path": "scripts/qiaomu-design-preview-server.mjs",
+      "sha256": "2ad697bec513ce5a889fe986e6b3e73ebbb2548cdc4d1968b13b7f2efafdc498"
+    },
+    {
+      "path": "scripts/qiaomu-design-watch-selection.mjs",
+      "sha256": "8ad6d8414c6a2f9b257d51fc05baf944a02f0a95a01e1128b50cd9660bdbea1a"
+    },
+    {
+      "path": "tests/test_package.py",
+      "sha256": "75960c17d756aac08e990cd02a0c857ffe311e56e6ff576aaff9f110ff43a3cf"
+    }
+  ]
+}

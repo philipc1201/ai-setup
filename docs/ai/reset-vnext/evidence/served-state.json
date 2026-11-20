@@ -1,0 +1,15 @@
+{
+  "base_sha": "105c119d890d1b9bf6cbac489732a24961f99cdd",
+  "worktree": "C:\\Users\\phili\\AppData\\Local\\Temp\\ai-workflow-reset-vnext-20260919\\worktree",
+  "served_directory": "C:\\Users\\phili\\AppData\\Local\\Temp\\ai-workflow-reset-vnext-20260919\\worktree\\docs\\ai\\reset-vnext\\canary-web",
+  "url": "http://127.0.0.1:8765/",
+  "sha256": {
+    "app.mjs": "aeaf11b7dd0a37bcb28c643a7b02e2692a55ad9c2957a0d4d43578d90ea433a9",
+    "index.html": "0f0cd474367ef1e27aaa54e18df6dc66c0ae8a79c216168bc7612e6446e94bfd",
+    "posts.mjs": "d46757363496ac8b22ad70607f26bfbe09262a9b05311e20294741c44c50bcd3",
+    "posts.test.mjs": "ff74d8420e9b99367408928fed52a62c1e9a75f09aced4be42433c7bc306233c",
+    "styles.css": "162936bc19ba606f1d672b5f1845dd50ce5a60f1becd9b81feb326a080130936"
+  },
+  "git_state": "new uncommitted candidate files; hashes identify the exact served working tree",
+  "native_policy_state": "current installed policies; new global candidate not deployed"
+}

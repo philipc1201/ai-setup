@@ -1,0 +1,77 @@
+{
+  "status": "DOCUMENT_CHECKS_ONLY",
+  "checks": {
+    "utf8_all_text": true,
+    "only_known_template_placeholder": true,
+    "native_previews_no_unrendered_placeholder": true,
+    "codex_preview_matches_resolved_shared_source": true,
+    "claude_import_target_exists": true,
+    "claude_preview_references_shared_target": true,
+    "claude_old_daily_default_removed": true,
+    "important_effort_floor_preserved": true,
+    "explicit_user_picker_exception_preserved": true,
+    "model_and_billing_boundaries_present": true,
+    "cursor_auto_inherit_preserved": true,
+    "external_writer_and_sandbox_boundaries_present": true,
+    "source_and_runtime_baselines_unchanged": true,
+    "candidate_files_not_live_source": true,
+    "candidate_destination_absent": true,
+    "local_reference_targets_available": true
+  },
+  "links": [
+    {
+      "target": "source-templates/GLOBAL-AGENTS.md",
+      "available_or_generated_validation": true
+    },
+    {
+      "target": "source-templates/CLAUDE-ADDENDUM.md",
+      "available_or_generated_validation": true
+    },
+    {
+      "target": "source-templates/CURSOR-USER-RULE.txt",
+      "available_or_generated_validation": true
+    },
+    {
+      "target": "native-previews/codex-AGENTS.preview.md",
+      "available_or_generated_validation": true
+    },
+    {
+      "target": "native-previews/claude-CLAUDE.preview.md",
+      "available_or_generated_validation": true
+    },
+    {
+      "target": "CHANGES.diff",
+      "available_or_generated_validation": true
+    },
+    {
+      "target": "BASELINE.json",
+      "available_or_generated_validation": true
+    },
+    {
+      "target": "VALIDATION.json",
+      "available_or_generated_validation": true
+    },
+    {
+      "target": "../reset-vnext/SKILL-SCOPE-REVIEW.md",
+      "available_or_generated_validation": true
+    },
+    {
+      "target": "../reset-vnext/MEMORY-RESET-PROPOSAL.md",
+      "available_or_generated_validation": true
+    },
+    {
+      "target": "../SKILLS-DISCOVERY-2026-09-19.md",
+      "available_or_generated_validation": true
+    }
+  ],
+  "not_run": [
+    "installer migration",
+    "package attestation update",
+    "bootstrap apply",
+    "native platform loading",
+    "model behavior",
+    "agent routing",
+    "memory cleanup",
+    "GED acceptance"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2026-09-20",
+  "scope": "workflow source review; no deployment or skill performance comparison",
+  "reviewer": {
+    "requested_model": "claude-fable-5-1",
+    "requested_effort": "max",
+    "observed_message_models": [
+      "claude-fable-5-1"
+    ],
+    "effort_attestation": "CLI selected max; server effort not independently attested",
+    "elapsed_seconds": 678.0,
+    "exit_code": 0,
+    "timed_out": false,
+    "auth": {
+      "loggedIn": true,
+      "authMethod": "claude.ai",
+      "apiProvider": "firstParty",
+      "subscriptionType": "max"
+    },
+    "tool_counts": {
+      "Read": 59,
+      "Glob": 3,
+      "Grep": 8
+    },
+    "package_digest": "bfad304fca85959a96a1005c308c16ac64a939da0831c0eb99814f8782b9f8bb",
+    "files_unchanged": true
+  },
+  "review_scope_audit": {
+    "package_files": 68,
+    "out_of_scope_calls": [],
+    "tool_errors": 0,
+    "capabilities": [
+      "Read",
+      "Glob",
+      "Grep"
+    ],
+    "safe_mode": true,
+    "direct_reviewer_not_pw_reviewer": true,
+    "network_tools_enabled": false
+  },
+  "live_policy": {
+    "tracked_files": 331,
+    "drift": [],
+    "configuration_applied": false
+  },
+  "lead_validation": {
+    "catalog_count": 121,
+    "placements": {
+      "catalog / repo on demand": 110,
+      "prohibited": 4,
+      "global-method": 1,
+      "legacy-reference; port before reuse": 6
+    },
+    "source_status": {
+      "VERIFIED": 71,
+      "NOT_FETCHED": 34,
+      "NOT_APPLICABLE": 15,
+      "PROJECT_SOURCE": 1
+    },
+    "review_status": {
+      "REVIEWED": 63,
+      "NOT_REVIEWED": 50,
+      "PACKAGE_REVIEWED": 8
+    },
+    "catalog_records_with_actual_skill_body": 71,
+    "grilling_checked_catalog": "PASS",
+    "grilling_observed": {
+      "identity": "VERIFIED",
+      "scripts_review": "REVIEWED",
+      "license": "RECOGNIZED_UPSTREAM_FILE",
+      "repo": "https://github.com/mattpocock/skills",
+      "commit": "6654f6b60cd9d5be8b54c6fafe44346dabeb3b76",
+      "tree_hash": "ca128d6e661455cec6c9dc5109ccf477bf65561af1bf4addc97bcff39935c525"
+    },
+    "activation_dryrun": {
+      "status": "PASS",
+      "target": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2",
+      "operations": 7,
+      "applied": false,
+      "paths": [
+        "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\.agents\\skills\\grilling\\SKILL.md",
+        "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\.agents\\skills\\grilling\\agents\\openai.yaml",
+        "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\.agents\\skills\\grilling\\_UPSTREAM_LICENSES\\0-LICENSE",
+        "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\.claude\\skills\\grilling\\SKILL.md",
+        "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\.claude\\skills\\grilling\\agents\\openai.yaml",
+        "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\.claude\\skills\\grilling\\_UPSTREAM_LICENSES\\0-LICENSE",
+        "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\.ai\\skill-sources.json"
+      ]
+    },
+    "source_files_omitted_from_package": {
+      "native/__init__.py": true,
+      "PACKAGE-MANIFEST.json": true,
+      "config/registry.json": true
+    },
+    "tracked_policy_files": 331,
+    "changed_policy_files": []
+  },
+  "limitations": [
+    "No enabled-versus-disabled skill behavior comparison",
+    "Offline reviewer used lead-supplied primary-source notes; lead browsed primary pages",
+    "Review package catalog observed projection used incorrect field names; corrected by local catalog-state/native-catalog checks",
+    "Package intentionally omitted some maintenance runtime files; their absence in package is not absence in active repository",
+    "No Cursor/Antigravity native UI execution in this turn"
+  ],
+  "durable_evidence_root": "C:\\Users\\phili\\.ai-dev-workflow\\live-evidence\\workflow-rereview-20260920"
+}

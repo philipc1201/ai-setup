@@ -1,0 +1,61 @@
+{
+  "codex": {
+    "initialized": true,
+    "21st": [
+      {
+        "name": "21st",
+        "authStatus": "notLoggedIn",
+        "runtimeStatus": null,
+        "serverInfo": {
+          "name": "21st",
+          "title": null,
+          "version": "0.1.1",
+          "description": null,
+          "icons": null,
+          "websiteUrl": null
+        },
+        "tool_names": [
+          "get_component",
+          "get_bookmark_list",
+          "edit_theme",
+          "edit_component",
+          "search_picker",
+          "delete_template",
+          "get_generation_job",
+          "add_to_list",
+          "record_inspiration_feedback",
+          "list_bookmarks",
+          "search",
+          "delete_component",
+          "get_profile",
+          "list_bookmark_lists",
+          "resubmit_component",
+          "create_bookmark_list",
+          "search_logo",
+          "edit_template",
+          "remove_component_from_catalog",
+          "withdraw_component",
+          "list_teams",
+          "bookmark",
+          "get_take",
+          "delete_theme",
+          "edit_profile",
+          "get_generation",
+          "list_team_components",
+          "get_theme",
+          "list_team_libraries",
+          "get_inspiration",
+          "get_usage",
+          "list_team_lists",
+          "submit_component",
+          "upload_profile_media"
+        ]
+      }
+    ]
+  },
+  "claude": {
+    "exit_code": 0,
+    "output": "21st:\n  Scope: User config (available in all your projects)\n  Status: √ Connected\n  Type: http\n  URL: https://21st.dev/api/mcp\n  Headers:\n    x-api-key: ${API_KEY_21ST}\n\nTo remove this server, run: claude mcp remove 21st -s user\n",
+    "stderr": ""
+  }
+}

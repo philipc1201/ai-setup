@@ -1,0 +1,19 @@
+{
+  "repo": "https://github.com/A-Min-Z/analyze-skill",
+  "commit": "703f7eed21ebebf2ad9deb5c58bb4fc2374bcbfd",
+  "status": "PACKAGE_REVIEWED",
+  "scope": "Declared runtime, all referenced runtime files, scripts and license; excludes marketing screenshots/examples",
+  "reviewer": "main session",
+  "notes": [
+    "Full declared runtime SKILL/references and root alternate design-system plus README/MIT read. No executable scripts in runtime.",
+    "Explicit Noto Sans SC Chinese body, financial-editorial visual style for skill explanation; not general corporate website engine.",
+    "Root older design-system differs from referenced canonical references/design-system; preserved both. Google Fonts request on use; animations lack full reduced-motion guidance."
+  ],
+  "behavior": "NOT_EXECUTED",
+  "files": {
+    "design-system.md": "386032fab5776e82f5bb45df101ff3274182471b763d424cf615e9b17ac610e1",
+    "LICENSE": "97867ce72bcb5af62c95f368c8863775505cef533df508ae01aef76c462aa074",
+    "SKILL.md": "57daf77d2564939d605cf341f731e3b35e2ae48ed7cad7873297954c48c99933",
+    "references/design-system.md": "a906670517306a15da1a1bf936dc9d592d394c5d6aa85b14db0ba49668868e3b"
+  }
+}

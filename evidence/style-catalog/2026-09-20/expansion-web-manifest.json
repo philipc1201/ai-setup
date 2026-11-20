@@ -1,0 +1,731 @@
+[
+  {
+    "repository": "YYH211/Claude-meta-skill",
+    "path": "frontend-design/SKILL.md",
+    "bytes": 14509,
+    "sha256": "b187dcdfbbd90f5269ba12e1b1c549e987c79ee606e54e5822464d7f9f29e853",
+    "git_blob_sha1": "7497e3ffd624b75a2345948216ffeafdff8ee5b0",
+    "pinned_tree_sha1": "7497e3ffd624b75a2345948216ffeafdff8ee5b0",
+    "matches_pin": true
+  },
+  {
+    "repository": "YYH211/Claude-meta-skill",
+    "path": "LICENSE",
+    "bytes": 1063,
+    "sha256": "4f98f5923675ecb0ce58c2bf97d51bb82f16835ad01ca8891debbc697894723c",
+    "git_blob_sha1": "6624fef6ea4061588a3200afa55b28d7b379b226",
+    "pinned_tree_sha1": "6624fef6ea4061588a3200afa55b28d7b379b226",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": ".gitignore",
+    "bytes": 70,
+    "sha256": "0eaf8529ccad26cbe1e2bdf8aeac00ded924d70244240a001838b4b7f18594fe",
+    "git_blob_sha1": "11007250be0b07adf6a9b67b4613c38cd121fdea",
+    "pinned_tree_sha1": "11007250be0b07adf6a9b67b4613c38cd121fdea",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "AGENTS.md",
+    "bytes": 173,
+    "sha256": "29bda69769a00ac40e8345e36937fd726ae87e6149d92eb2b95cda6a228ef9a5",
+    "git_blob_sha1": "4baf95c3cb74a68778744363620dba594c5ae0d9",
+    "pinned_tree_sha1": "4baf95c3cb74a68778744363620dba594c5ae0d9",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "assets/animations.jsx",
+    "bytes": 5890,
+    "sha256": "9efb01d3668a440879e738f344ff9cf0a7709ce4a337134ec51444dfbace8b8d",
+    "git_blob_sha1": "5555bd820ce36f2fb5afcbaca303fff918bcfa00",
+    "pinned_tree_sha1": "5555bd820ce36f2fb5afcbaca303fff918bcfa00",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "assets/deck-stage.html",
+    "bytes": 5327,
+    "sha256": "50c32e1ac0a942b88a4d2b297ee91df060adedfe2b2d1d0ff856bae48c4f1468",
+    "git_blob_sha1": "655d109a8795d943fc8b7e9bd9bd70bcd5264465",
+    "pinned_tree_sha1": "655d109a8795d943fc8b7e9bd9bd70bcd5264465",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "assets/design-canvas.html",
+    "bytes": 2783,
+    "sha256": "20b6d7e7bd03e061b3efaa4d4ad03c0f17c25e9046777931cdd83e30f0027e69",
+    "git_blob_sha1": "265871aad75d1b4267d1d6751bbbe36aa8b9fb06",
+    "pinned_tree_sha1": "265871aad75d1b4267d1d6751bbbe36aa8b9fb06",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "assets/device-frames.md",
+    "bytes": 6522,
+    "sha256": "fd24fbea6f091600ea1a7e0d240fd4c20c37fec2a7aedf1b7ae4d7695b424952",
+    "git_blob_sha1": "03f05bbca296a101d330dc6b1fa285c801354235",
+    "pinned_tree_sha1": "03f05bbca296a101d330dc6b1fa285c801354235",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "assets/prototype-shell.html",
+    "bytes": 2153,
+    "sha256": "124bdac556b399b4ab8704c0c96a007da2830bd0eb4b8581bbbcf8ecce03fb0f",
+    "git_blob_sha1": "5680f1958fb1f76d9784b74637b0f91d81fb4616",
+    "pinned_tree_sha1": "5680f1958fb1f76d9784b74637b0f91d81fb4616",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "assets/tweaks-starter.html",
+    "bytes": 6223,
+    "sha256": "7adda1f5016f15711e9ac02d7f2636a1f92e558f595b528374c0667071b45910",
+    "git_blob_sha1": "dc99c37717ae2889b3c73364952932284bb7d29a",
+    "pinned_tree_sha1": "dc99c37717ae2889b3c73364952932284bb7d29a",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "CLAUDE.md",
+    "bytes": 174,
+    "sha256": "6caa983dd912a2fe5097d9ccb5f48b74be8d94c130d4e8f6953c56f979e7601c",
+    "git_blob_sha1": "15f3b3f20f9801087d9544c7ac24fcea20961f75",
+    "pinned_tree_sha1": "15f3b3f20f9801087d9544c7ac24fcea20961f75",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/demo-1-deck.html",
+    "bytes": 10204,
+    "sha256": "be336ef0e964a6ba5c88b27dd33d2bbeb8f52926f7b7bd48e20930e76945259d",
+    "git_blob_sha1": "bf0fea533a3a47496adbcd70f2c205397059d1e9",
+    "pinned_tree_sha1": "bf0fea533a3a47496adbcd70f2c205397059d1e9",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/demo-2-canvas.html",
+    "bytes": 9664,
+    "sha256": "7bbb363dae22280e384fa4aebffb6656b899157bcac29fac6d92e049284b0260",
+    "git_blob_sha1": "e9297842683bbbc15cafe8209c50d5947aed20dc",
+    "pinned_tree_sha1": "e9297842683bbbc15cafe8209c50d5947aed20dc",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/demo-3-prototype.html",
+    "bytes": 19119,
+    "sha256": "3f0cae0f6696a6e32f7c06dc9a9f3878d389984e89ac94aaed64076569900e1c",
+    "git_blob_sha1": "f591d3ff222462dcecba2f0265cd8140365e109b",
+    "pinned_tree_sha1": "f591d3ff222462dcecba2f0265cd8140365e109b",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/README.md",
+    "bytes": 3006,
+    "sha256": "94db00dcc1da03a9b29db45efa461879e1b13b4d9d2350fbfbdd23385d2cac7d",
+    "git_blob_sha1": "9c79944af3ea0ef6724662a57580c5e3b1abad2a",
+    "pinned_tree_sha1": "9c79944af3ea0ef6724662a57580c5e3b1abad2a",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/01-swiss-editorial.html",
+    "bytes": 9041,
+    "sha256": "9bc9001972e3fdf60ff667ec0c4a94a11d0db20386bd87917e58147b29d84f4b",
+    "git_blob_sha1": "255036344a1f83715184feed0d3583701616fa38",
+    "pinned_tree_sha1": "255036344a1f83715184feed0d3583701616fa38",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/02-bauhaus-geometric.html",
+    "bytes": 8585,
+    "sha256": "e13bc1177447195d3783f939077dc4e456760161c1aad4fd97f373d9fe206012",
+    "git_blob_sha1": "7747ed214fc31bc765f2c19fbca74f3efb2290ff",
+    "pinned_tree_sha1": "7747ed214fc31bc765f2c19fbca74f3efb2290ff",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/03-kenya-hara.html",
+    "bytes": 7329,
+    "sha256": "8e00ab212d93af63a948d2ce960abffb6efb0c82a8a572f1be50c928a8227a1e",
+    "git_blob_sha1": "5f07ade2363f48320d31a021ebec63bd32962f39",
+    "pinned_tree_sha1": "5f07ade2363f48320d31a021ebec63bd32962f39",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/04-dieter-rams.html",
+    "bytes": 11962,
+    "sha256": "a143993bde09bd5ebf4eee0e1810d03ed62470d680ade45f3df639873c4a42a4",
+    "git_blob_sha1": "1dc803e65457e49d84579f79b748e4ffb54edb04",
+    "pinned_tree_sha1": "1dc803e65457e49d84579f79b748e4ffb54edb04",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/05-magazine-editorial.html",
+    "bytes": 12394,
+    "sha256": "75ef060bfeabf01049cc95e396367cfeee63e002f73a6be5c6dca405e940838d",
+    "git_blob_sha1": "ba50b12b9572f822668a747db7e68fef73a2cd19",
+    "pinned_tree_sha1": "ba50b12b9572f822668a747db7e68fef73a2cd19",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/06-zine-risograph.html",
+    "bytes": 12513,
+    "sha256": "b99f5878fe992578d734a1e51d23e727c57af1990fc1f85d556367dd3d19661f",
+    "git_blob_sha1": "c3a9093aa1d76c7cba2dc29c865d5fe6f7d206a6",
+    "pinned_tree_sha1": "c3a9093aa1d76c7cba2dc29c865d5fe6f7d206a6",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/07-field-io.html",
+    "bytes": 13843,
+    "sha256": "256dc957460fa6bee17d67125b0e0838d804028de59d57b241878b6132113745",
+    "git_blob_sha1": "be0edb91efc076975b46c87ed11ef52186918518",
+    "pinned_tree_sha1": "be0edb91efc076975b46c87ed11ef52186918518",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/08-brutalist-web.html",
+    "bytes": 11186,
+    "sha256": "cf5de3e8c3770dbdc3b3c0045e5b721c2741242f36b70e588871d24d207f2a59",
+    "git_blob_sha1": "24efec9574761ff1e26d02be8be4fd40380bb68f",
+    "pinned_tree_sha1": "24efec9574761ff1e26d02be8be4fd40380bb68f",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/09-sagmeister.html",
+    "bytes": 12646,
+    "sha256": "b605f3f52bf7621d65437b1141db36dfd35e5dbed02fa66c6bf5c6e167959ea6",
+    "git_blob_sha1": "94b66f9afd749b02f00d2dc36d5cde70db575e94",
+    "pinned_tree_sha1": "94b66f9afd749b02f00d2dc36d5cde70db575e94",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/10-y2k-futurist.html",
+    "bytes": 14696,
+    "sha256": "473e473108c398aa4f32af0ffdbd0d9571f41e4291af1b8f69829caf424219de",
+    "git_blob_sha1": "508a0a76e4c82fa49b5d7fe9a7e7964bd9ce6a29",
+    "pinned_tree_sha1": "508a0a76e4c82fa49b5d7fe9a7e7964bd9ce6a29",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "demos/style-gallery/index.html",
+    "bytes": 15342,
+    "sha256": "fd2d777e64f5e035a9893900d0616c40f9c2f1bb6ee3a0e9726fe4a02f14581e",
+    "git_blob_sha1": "075825e8ddd660c5f7719fcea10ca232973ed2c5",
+    "pinned_tree_sha1": "075825e8ddd660c5f7719fcea10ca232973ed2c5",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "LICENSE",
+    "bytes": 1064,
+    "sha256": "d4c3afe9b57fa1854827210b501890d45018b90cfe6780cb843f1ea5de41ae41",
+    "git_blob_sha1": "33dca94901b8af585c49f03109e249690cea3a38",
+    "pinned_tree_sha1": "33dca94901b8af585c49f03109e249690cea3a38",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "README.md",
+    "bytes": 12264,
+    "sha256": "7ddeb157cbe302514d86cc74426ec5743f6d3b818d11770e6e4693fb2e6f42fe",
+    "git_blob_sha1": "192f1a0f151fe59322a9931b07ade0e999449e1a",
+    "pinned_tree_sha1": "192f1a0f151fe59322a9931b07ade0e999449e1a",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "README.zh.md",
+    "bytes": 11939,
+    "sha256": "8c2bfff9282ab52fb10b479a7165fc7af9dbbe53e9459275024abd4472c79800",
+    "git_blob_sha1": "cf963a9340511710e9beb70f9501ec59ac22c924",
+    "pinned_tree_sha1": "cf963a9340511710e9beb70f9501ec59ac22c924",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "references/brand-context.md",
+    "bytes": 13169,
+    "sha256": "43d9dd8c4482f94b02d2d2474e711936e925686485b6b0a0c0024a1fb185ecdd",
+    "git_blob_sha1": "674621a826a91f3b39f9926abff526ee9cc5a468",
+    "pinned_tree_sha1": "674621a826a91f3b39f9926abff526ee9cc5a468",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "references/design-principles.md",
+    "bytes": 9871,
+    "sha256": "f810b7841e886b1419f11bebe59d31d07007d58b2a10dea61a9d2ad2c038c2eb",
+    "git_blob_sha1": "00c1771abe136d225e486853a46011162eb5b2a5",
+    "pinned_tree_sha1": "00c1771abe136d225e486853a46011162eb5b2a5",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "references/design-styles.md",
+    "bytes": 13920,
+    "sha256": "af735467c210b4a10f2a2e74936191b9f126a35329d6b50ac728767237ff7151",
+    "git_blob_sha1": "8002923aef40189466854ee2513784390229fcb0",
+    "pinned_tree_sha1": "8002923aef40189466854ee2513784390229fcb0",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "references/fact-verification.md",
+    "bytes": 4897,
+    "sha256": "7246eaa10eca4da2626fbc36174de7da493d9f7382ea45760b2fb2a013e798d3",
+    "git_blob_sha1": "84bdfbd78c413dc46fb35e4d5be2d36c2c635a1a",
+    "pinned_tree_sha1": "84bdfbd78c413dc46fb35e4d5be2d36c2c635a1a",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "references/output-formats.md",
+    "bytes": 11182,
+    "sha256": "071ab2d8ec0074635fafefce8881af61e5b824ab9920fc214177ad2954b8de16",
+    "git_blob_sha1": "4335dfbb61e5e350e4549a5db28b474712451f94",
+    "pinned_tree_sha1": "4335dfbb61e5e350e4549a5db28b474712451f94",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "references/react-babel.md",
+    "bytes": 7380,
+    "sha256": "3083fa04ebee877445e4d689f8338f927c34a6518ec1a77f97b87f5f5fc9ed1a",
+    "git_blob_sha1": "e02649e39f47eccfe0b2a2ff31385e30e6926954",
+    "pinned_tree_sha1": "e02649e39f47eccfe0b2a2ff31385e30e6926954",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "references/variations-and-tweaks.md",
+    "bytes": 7484,
+    "sha256": "18da319a9d0fd6ba690c44492ebd7ab4e8200c1fe20434f066a8021345a6500e",
+    "git_blob_sha1": "e83e7118d857953458a51842a9a3b002d1a33313",
+    "pinned_tree_sha1": "e83e7118d857953458a51842a9a3b002d1a33313",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "references/verification.md",
+    "bytes": 5351,
+    "sha256": "3b9593c1c5a1b74946af6da6ad5948e09022781f496c0c9b6bc9c98153c23d14",
+    "git_blob_sha1": "dc102f6f5b1ec9f97ef49e863570da483ca79aea",
+    "pinned_tree_sha1": "dc102f6f5b1ec9f97ef49e863570da483ca79aea",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "references/workflow.md",
+    "bytes": 6123,
+    "sha256": "54d8d543f704915b98c4baa827eb9751bb94de02dcaecde6bb303de8c214f730",
+    "git_blob_sha1": "276a95f1820595c48ad3a9fc17feb9c9c424a053",
+    "pinned_tree_sha1": "276a95f1820595c48ad3a9fc17feb9c9c424a053",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "SKILL.md",
+    "bytes": 14491,
+    "sha256": "042463438be5b13448813c86605691c295055a2f99b79cc9f3c05985d7a04785",
+    "git_blob_sha1": "bb10ffb94c8b8a12d68ed4ccbadb6b326ed70851",
+    "pinned_tree_sha1": "bb10ffb94c8b8a12d68ed4ccbadb6b326ed70851",
+    "matches_pin": true
+  },
+  {
+    "repository": "jiji262/claude-design-skill",
+    "path": "test-prompts.json",
+    "bytes": 7605,
+    "sha256": "75770599c8d059206247f2145a27757cd806f6eb191113230698ed39e89b955a",
+    "git_blob_sha1": "d6d8956ec4f45069974b0154deb9454cf974fca1",
+    "pinned_tree_sha1": "d6d8956ec4f45069974b0154deb9454cf974fca1",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "LICENSE",
+    "bytes": 1056,
+    "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+    "git_blob_sha1": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+    "pinned_tree_sha1": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/manifest.json",
+    "bytes": 587,
+    "sha256": "38e2403beb5e3ebc54d0e9176a8fa4a083eedfea061d197ae7c42eb1286b36b4",
+    "git_blob_sha1": "b832cd1004acd6818ebdb9b4b7aaf7af3d7da046",
+    "pinned_tree_sha1": "b832cd1004acd6818ebdb9b4b7aaf7af3d7da046",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/README.md",
+    "bytes": 10362,
+    "sha256": "f217fe2b9226fb1d361f858ec22d4e7783d1a44d0599e2bdff4033c51c5d41eb",
+    "git_blob_sha1": "102d1eb51139353ce714d75d358fc07952e783e6",
+    "pinned_tree_sha1": "102d1eb51139353ce714d75d358fc07952e783e6",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/README.zh-CN.md",
+    "bytes": 10004,
+    "sha256": "31b170e5b959bdd4868011e8e2dbc95f5ca5b101c8fb1f14a57a8f102a8d0e54",
+    "git_blob_sha1": "cc94769f52a19bdb76da09311fda2230b33ce918",
+    "pinned_tree_sha1": "cc94769f52a19bdb76da09311fda2230b33ce918",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/advanced-patterns.md",
+    "bytes": 14722,
+    "sha256": "e25a37f18e9c578ce24c90ba7b95025eb28c2c75bb03df91b365af9fb8f304d8",
+    "git_blob_sha1": "43c775c1a962e544814edef83815ea672d26fd63",
+    "pinned_tree_sha1": "43c775c1a962e544814edef83815ea672d26fd63",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/critique-guide.md",
+    "bytes": 10446,
+    "sha256": "2f57cce5a9d65be8a24978080d9e99f6d0c7929279f142ca86bde0cca1c23dcb",
+    "git_blob_sha1": "88ec469a1830dfab2d517c94ffdcd7b31a677cb8",
+    "pinned_tree_sha1": "88ec469a1830dfab2d517c94ffdcd7b31a677cb8",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/design-directions.md",
+    "bytes": 14105,
+    "sha256": "6ca039cdb5452c3ecdf95b7f846cf949c601d4cb8ea20854d0ccf0cd7fcd94d4",
+    "git_blob_sha1": "9716885c837b24b4c184350272b4316142c74181",
+    "pinned_tree_sha1": "9716885c837b24b4c184350272b4316142c74181",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/active-theory.md",
+    "bytes": 2581,
+    "sha256": "3bca2379cbe0fcf1be9f84de5b0291f1a6d4aeede42fe97e4b682cb29371d170",
+    "git_blob_sha1": "26d7250f8cbb6708f99103f7a769570e1241afaa",
+    "pinned_tree_sha1": "26d7250f8cbb6708f99103f7a769570e1241afaa",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/aesop.md",
+    "bytes": 2796,
+    "sha256": "94a5d2f1d0613953d7390646322e907bf8139816dd7669916bb73f4ed532146d",
+    "git_blob_sha1": "557d9c89028f374ec188730afab28da97422e3f1",
+    "pinned_tree_sha1": "557d9c89028f374ec188730afab28da97422e3f1",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/apple-hig.md",
+    "bytes": 3076,
+    "sha256": "94f511fabd22f65591679b7dfa101b96973f3c2060516adbecdfbb1f4f7e36cc",
+    "git_blob_sha1": "eb8ba342bad97131888f711252040525a63b0ffa",
+    "pinned_tree_sha1": "eb8ba342bad97131888f711252040525a63b0ffa",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/are-na.md",
+    "bytes": 2230,
+    "sha256": "623804a342c853774bb824bb281e5df3d515dcef3cc9e77c7914ed5d6547ce94",
+    "git_blob_sha1": "860a74206b6242e80df6d44ca33f8ba5948cc327",
+    "pinned_tree_sha1": "860a74206b6242e80df6d44ca33f8ba5948cc327",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/balenciaga-post-2017.md",
+    "bytes": 2361,
+    "sha256": "21412888d7e6225e70bad89c8b0b2ed69da0730a7c560359f61490f293ee8b16",
+    "git_blob_sha1": "638b7e092fdf6b67a7c0f1cf21974eace7736673",
+    "pinned_tree_sha1": "638b7e092fdf6b67a7c0f1cf21974eace7736673",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/bloomberg-businessweek-turley.md",
+    "bytes": 2585,
+    "sha256": "42d3beaf6892e2299e73190e2645b14e25acd8bc89b35e9403194151c854fb37",
+    "git_blob_sha1": "480976acfe170e57fffe09b919b41783a0743b2b",
+    "pinned_tree_sha1": "480976acfe170e57fffe09b919b41783a0743b2b",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/bloomberg-terminal.md",
+    "bytes": 2772,
+    "sha256": "1ec2e502b3f1137ae0c85f24848f8387b95bed1428fcbbdaff1e77d5d1a84b9d",
+    "git_blob_sha1": "0405bf4c77129fb5b4a2b47e60a129f8ff44987f",
+    "pinned_tree_sha1": "0405bf4c77129fb5b4a2b47e60a129f8ff44987f",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/dieter-rams-braun.md",
+    "bytes": 2602,
+    "sha256": "ab2eb763c711877601c1c672b9e3c3a980fe3d0512197c83e05f942941f4cdd3",
+    "git_blob_sha1": "a79fc258f19cc4a7530831ef0112bd5e8eca4e58",
+    "pinned_tree_sha1": "a79fc258f19cc4a7530831ef0112bd5e8eca4e58",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/field-io.md",
+    "bytes": 2921,
+    "sha256": "c765ad82f53d440a8cda70df8dd0c8e799d194da4d6d2fd73e1839c49ccc357f",
+    "git_blob_sha1": "044f161dfb29c79918e17f76e0df6cadbbb6c677",
+    "pinned_tree_sha1": "044f161dfb29c79918e17f76e0df6cadbbb6c677",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/headspace-meditation.md",
+    "bytes": 2675,
+    "sha256": "4940e6ee8f132b7695b719b4eb894dbeef8369294e53c9434e12e49ad8197f4a",
+    "git_blob_sha1": "ee6e729ffbc7d9d60cf4f6b4a689e204a9f820ee",
+    "pinned_tree_sha1": "ee6e729ffbc7d9d60cf4f6b4a689e204a9f820ee",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/INDEX.md",
+    "bytes": 12177,
+    "sha256": "2eac072037914205fcf219228e68683d1882a525ff5776dcd4ecb52ce4b62435",
+    "git_blob_sha1": "4855831ccca4afc0a8a6cd30a21dd8ad8537bd13",
+    "pinned_tree_sha1": "4855831ccca4afc0a8a6cd30a21dd8ad8537bd13",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/linear.md",
+    "bytes": 3174,
+    "sha256": "06c554638918c6ebcc0ff2d9b0841fe6d6077bccbcc71051aef5ad1f7fa576be",
+    "git_blob_sha1": "879431599f1fb2fd83f0880007212d820fd4bb10",
+    "pinned_tree_sha1": "879431599f1fb2fd83f0880007212d820fd4bb10",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/mailchimp-freddie.md",
+    "bytes": 2540,
+    "sha256": "1b06325763809c4b0656527f3ce6c25f3160c001c6fd2ab94de6af300150e3e0",
+    "git_blob_sha1": "94c723f4930245d9ea1f7b6f13bb068d83e5bd12",
+    "pinned_tree_sha1": "94c723f4930245d9ea1f7b6f13bb068d83e5bd12",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/mid-century-modern.md",
+    "bytes": 2723,
+    "sha256": "281f5acfca37d69bd02cdc37f33e3b2f5dbf3390c57a2629fb24e4ba3db0a0c9",
+    "git_blob_sha1": "047af42785026a40ba06c915fa6b8aaeca5c57bf",
+    "pinned_tree_sha1": "047af42785026a40ba06c915fa6b8aaeca5c57bf",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/monocle-magazine.md",
+    "bytes": 2620,
+    "sha256": "df9c7c4713dd84725fe544fb8335377ef841e9371359d133efbdbef3bc4075b2",
+    "git_blob_sha1": "5df0cfa4c7864c32c64fb350d777ac34b8aea4ba",
+    "pinned_tree_sha1": "5df0cfa4c7864c32c64fb350d777ac34b8aea4ba",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/muji-kenya-hara.md",
+    "bytes": 2713,
+    "sha256": "a447bfbea3db9ec5bea0dc55c6aa3c4426fc4d4d018f1b1f893957a1701a8a1b",
+    "git_blob_sha1": "41b75cafd32dcbd296f75297b1924dca6cd153f1",
+    "pinned_tree_sha1": "41b75cafd32dcbd296f75297b1924dca6cd153f1",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/notion-pre-ai.md",
+    "bytes": 2867,
+    "sha256": "1b85ae5aa77ee1b0a523b3557045678c022e748f6bd427248f19052d00f8cbe1",
+    "git_blob_sha1": "806036679a6694e56e27b0514a6eeca1ced3fe41",
+    "pinned_tree_sha1": "806036679a6694e56e27b0514a6eeca1ced3fe41",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/nyt-the-daily.md",
+    "bytes": 2691,
+    "sha256": "d7a3b8a3969b62b19a917fc1e0e0602acdfeb6f16dfdb4c9d4d6a208261c300a",
+    "git_blob_sha1": "25e36eb714e29fc26b01531b3ea90fcc599ef518",
+    "pinned_tree_sha1": "25e36eb714e29fc26b01531b3ea90fcc599ef518",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/pentagram.md",
+    "bytes": 2835,
+    "sha256": "e42a40687b0b7f06ac23ecd747cfe0fa902c60e2d6b3b553ab2ab7996fa75a7f",
+    "git_blob_sha1": "2ba111c9d5acc8ec2eb92e1363d60169a59691a9",
+    "pinned_tree_sha1": "2ba111c9d5acc8ec2eb92e1363d60169a59691a9",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/raycast.md",
+    "bytes": 3238,
+    "sha256": "b22651b5b35a67b2ec06217d1554c193912177c2eb56406fe6dafc171f3304c6",
+    "git_blob_sha1": "3c10a9cddc2cd7831c10f107685187223f753a19",
+    "pinned_tree_sha1": "3c10a9cddc2cd7831c10f107685187223f753a19",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/resn-storytelling.md",
+    "bytes": 2441,
+    "sha256": "88602c9962d8630d0c06ac4e72b732bc4dbedd8e4ef9ed4fe9cac0dbfea0ac1e",
+    "git_blob_sha1": "546590c640cade5eeda5108bee5a04caa5bc638d",
+    "pinned_tree_sha1": "546590c640cade5eeda5108bee5a04caa5bc638d",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/stripe-press.md",
+    "bytes": 2880,
+    "sha256": "f5b3863bc4f8fcd7b803eedbb8884f8b97c76a2e082c2627d635605d779a5644",
+    "git_blob_sha1": "1c252631da1f524e1a4cf175fc2ea6552c09b1f4",
+    "pinned_tree_sha1": "1c252631da1f524e1a4cf175fc2ea6552c09b1f4",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/tufte-dataink.md",
+    "bytes": 2591,
+    "sha256": "28d0503016076db52508cb1d05406939f8c765e58fe13e57806f0417b9f9bcc9",
+    "git_blob_sha1": "5a8ca7c4e54dc6dc83fbb7ec87986d1edb5d4ba5",
+    "pinned_tree_sha1": "5a8ca7c4e54dc6dc83fbb7ec87986d1edb5d4ba5",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/vercel-mesh.md",
+    "bytes": 2975,
+    "sha256": "04b8710a6ffe26619ac53804f2c5fd59c2641727b9ed8e638cbb52d75b16be5d",
+    "git_blob_sha1": "368be9940a514ef02fdbffdbd26c4b246eed9a42",
+    "pinned_tree_sha1": "368be9940a514ef02fdbffdbd26c4b246eed9a42",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/vignelli-swiss-helvetica.md",
+    "bytes": 2517,
+    "sha256": "c249bc06c32d6fa8daeee4c9e51dfb587f0a88726d6afc6679767d8e9300e203",
+    "git_blob_sha1": "84a11fa0f9993d58fea545f1a3d44610da5728c9",
+    "pinned_tree_sha1": "84a11fa0f9993d58fea545f1a3d44610da5728c9",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/references/style-recipes/y2k-retrofuturism.md",
+    "bytes": 2750,
+    "sha256": "0f9495838f2477ade046e092bbbedf04c83f82f48ce89505ff514546ef69ef2b",
+    "git_blob_sha1": "7ef84a385a1ad82fc827e7af1a910ade86777a76",
+    "pinned_tree_sha1": "7ef84a385a1ad82fc827e7af1a910ade86777a76",
+    "matches_pin": true
+  },
+  {
+    "repository": "SimonZhangM/web-design-skill",
+    "path": "skills/web-design-engineer/SKILL.md",
+    "bytes": 33505,
+    "sha256": "1372a879fcf09647fa357af384291704f0e11e1a71830491aebbaddbbdcb3e91",
+    "git_blob_sha1": "b9285d7ab942d885d3a9c360da31c53f26364275",
+    "pinned_tree_sha1": "b9285d7ab942d885d3a9c360da31c53f26364275",
+    "matches_pin": true
+  },
+  {
+    "repository": "akseolabs-seo/cinematic-ui",
+    "path": "LICENSE",
+    "bytes": 1056,
+    "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+    "git_blob_sha1": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+    "pinned_tree_sha1": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+    "matches_pin": true
+  },
+  {
+    "repository": "akseolabs-seo/cinematic-ui",
+    "path": "README.zh-TW.md",
+    "bytes": 7265,
+    "sha256": "5ff9f751c361aa1c72505e42744b9d1f51209f8d4aaa9ce49a492ddef6823348",
+    "git_blob_sha1": "a60fe8a79a637922d9676a355a7d8c21b6f267e5",
+    "pinned_tree_sha1": "a60fe8a79a637922d9676a355a7d8c21b6f267e5",
+    "matches_pin": true
+  },
+  {
+    "repository": "akseolabs-seo/cinematic-ui",
+    "path": "references/data/font-moods.md",
+    "bytes": 24778,
+    "sha256": "8bd4facf91008bd12f0f905f14bc8389a9111609d3a33912d70fb8c610040496",
+    "git_blob_sha1": "c38d38f00bef75cdf2241c90c4faddd688beec2d",
+    "pinned_tree_sha1": "c38d38f00bef75cdf2241c90c4faddd688beec2d",
+    "matches_pin": true
+  },
+  {
+    "repository": "akseolabs-seo/cinematic-ui",
+    "path": "references/data/typography-cinema.md",
+    "bytes": 58508,
+    "sha256": "e8437a81758339e62cffe8e99ed87cc2eeae1031ecf08b9498c59fdf1dabe7d3",
+    "git_blob_sha1": "63f3b58fc7f5a87168673c38592d3d2e7a091b04",
+    "pinned_tree_sha1": "63f3b58fc7f5a87168673c38592d3d2e7a091b04",
+    "matches_pin": true
+  },
+  {
+    "repository": "akseolabs-seo/cinematic-ui",
+    "path": "references/implementation-guardrails.md",
+    "bytes": 3883,
+    "sha256": "fb4f6e0be13651b92db423de9dc20c77668ec6e8893b3cfc215f07e4dc67bf38",
+    "git_blob_sha1": "ee4baac3da72a96ec3f3a405f50cf516e53d7317",
+    "pinned_tree_sha1": "ee4baac3da72a96ec3f3a405f50cf516e53d7317",
+    "matches_pin": true
+  },
+  {
+    "repository": "akseolabs-seo/cinematic-ui",
+    "path": "skill.json",
+    "bytes": 1138,
+    "sha256": "a5d3b2907af54b18df74b2688095795b98eb9b4a66db57d2e4dd2445ac7c5eb5",
+    "git_blob_sha1": "7cf9040a3c3a62cc50a6743bb154e0a2adf4cfc1",
+    "pinned_tree_sha1": "7cf9040a3c3a62cc50a6743bb154e0a2adf4cfc1",
+    "matches_pin": true
+  },
+  {
+    "repository": "akseolabs-seo/cinematic-ui",
+    "path": "SKILL.md",
+    "bytes": 19370,
+    "sha256": "d14490c0cad019522ac3b087b0f2d509517285238a0df3233227b063324dd709",
+    "git_blob_sha1": "ff4b9e42d3a9512093b325d8c50e9dc45270e1aa",
+    "pinned_tree_sha1": "ff4b9e42d3a9512093b325d8c50e9dc45270e1aa",
+    "matches_pin": true
+  }
+]

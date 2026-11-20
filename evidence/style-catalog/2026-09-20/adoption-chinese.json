@@ -1,0 +1,497 @@
+{
+  "schema": "skill-adoption-audit-v1",
+  "checked_at_utc": "2026-09-20 04:36:57 UTC",
+  "policy": {
+    "PASS": "Stars > 0 plus independent installation/use evidence; evidence type and limitations stated. No minimum 100-star threshold.",
+    "HOLD": "Stars > 0 but independent installation/use not established.",
+    "SKIP": "Zero stars and no independent usage found.",
+    "non_evidence": [
+      "Repository author README/sample assertions",
+      "Stars alone",
+      "Forks alone",
+      "Directory listing or install command alone",
+      "Future integration plan",
+      "Non-substantive issue comment"
+    ]
+  },
+  "boundaries": {
+    "read_only": true,
+    "skill_application": false,
+    "upstream_code_execution": false,
+    "installation": false,
+    "catalog_mutation": false
+  },
+  "repositories": [
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "url": "https://github.com/FANzR-arch/Phil-design-skills",
+      "metadata_url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+      "checked_at_utc": "2026-09-20 04:36:57 UTC",
+      "stars": 79,
+      "forks": 4,
+      "updated_at": "2026-09-17T06:06:23Z",
+      "pushed_at": "2026-08-15T06:20:48Z",
+      "current_head": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "issue_pr_endpoint": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+      "observed_issue_pr_count": 5,
+      "issue_pr_authors": [
+        "FANzR-arch"
+      ],
+      "all_issue_pr_results_fit_first_page": true,
+      "search_scope": [
+        "GitHub repository metadata",
+        "All-state issue/PR collection, max 100; each collection had fewer than 100",
+        "Exact repository-string external GitHub issue search except gzh where direct use evidence sufficient",
+        "Bounded exact-name public web/registry search"
+      ],
+      "additional_sources": [
+        "https://skillsmp.com/ko/creators/fanzr-arch/phil-design-skills/cyber-terminal-schematic",
+        "https://kopass.app/it/tool/github/fanzr-arch/phil-design-skills",
+        "https://trendshift.io/repositories/107442"
+      ],
+      "status": "HOLD",
+      "basis": "Stars present; no independent usage evidence established. All five observed PRs are authored by repository owner. External directories show listings and star snapshots, not users/installs. Trendshift social mention is attributed to @Formulasearch, matching author profile, so not independent.",
+      "recommendation": "Skip activation/installation/demos under current adoption gate; keep dormant metadata only.",
+      "evidence": []
+    },
+    {
+      "repository": "cicia-night/manus-ui-style",
+      "url": "https://github.com/cicia-night/manus-ui-style",
+      "metadata_url": "https://api.github.com/repos/cicia-night/manus-ui-style",
+      "checked_at_utc": "2026-09-20 04:36:57 UTC",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-06-24T05:43:06Z",
+      "pushed_at": "2026-06-24T05:43:03Z",
+      "current_head": "aae881cbf423df0b8a40f240a9be3a1df2096cb0",
+      "issue_pr_endpoint": "https://api.github.com/repos/cicia-night/manus-ui-style/issues?state=all&per_page=100",
+      "observed_issue_pr_count": 0,
+      "issue_pr_authors": [],
+      "all_issue_pr_results_fit_first_page": true,
+      "search_scope": [
+        "GitHub repository metadata",
+        "All-state issue/PR collection, max 100; each collection had fewer than 100",
+        "Exact repository-string external GitHub issue search except gzh where direct use evidence sufficient",
+        "Bounded exact-name public web/registry search"
+      ],
+      "additional_sources": [],
+      "status": "SKIP",
+      "basis": "Zero stars, zero forks, no repository issues/PRs and no independent usage evidence found in bounded exact-name web/GitHub issue searches.",
+      "recommendation": "Skip under requested gate; no star threshold above zero was invented.",
+      "evidence": []
+    },
+    {
+      "repository": "isjiamu/gzh-design-skill",
+      "url": "https://github.com/isjiamu/gzh-design-skill",
+      "metadata_url": "https://api.github.com/repos/isjiamu/gzh-design-skill",
+      "checked_at_utc": "2026-09-20 04:36:57 UTC",
+      "stars": 3756,
+      "forks": 420,
+      "updated_at": "2026-09-20T02:22:07Z",
+      "pushed_at": "2026-07-08T13:32:08Z",
+      "current_head": "ba1f4175519b481cb3566616c9e5178705067904",
+      "issue_pr_endpoint": "https://api.github.com/repos/isjiamu/gzh-design-skill/issues?state=all&per_page=100",
+      "observed_issue_pr_count": 18,
+      "issue_pr_authors": [
+        "heyparsley",
+        "AvrilGui",
+        "FreeCodeCampXYG",
+        "zero-xxx",
+        "AileVolante",
+        "maple2133",
+        "crossoverJie",
+        "yan9651688",
+        "563964918",
+        "kanne-lu",
+        "lsy7800",
+        "jinzheio",
+        "kinhunt",
+        "Tony-gift",
+        "503496348-ops"
+      ],
+      "all_issue_pr_results_fit_first_page": true,
+      "search_scope": [
+        "GitHub repository metadata",
+        "All-state issue/PR collection, max 100; each collection had fewer than 100",
+        "Exact repository-string external GitHub issue search except gzh where direct use evidence sufficient",
+        "Bounded exact-name public web/registry search"
+      ],
+      "additional_sources": [
+        "https://github.com/isjiamu/gzh-design-skill/issues/12",
+        "https://github.com/isjiamu/gzh-design-skill/issues/14",
+        "https://github.com/isjiamu/gzh-design-skill/pull/15"
+      ],
+      "status": "PASS",
+      "basis": "Stars plus independent user reports with concrete runtime environments and reproducible defects.",
+      "recommendation": "Adoption gate passes for gzh-design; complete source/license/fit checks separately. It formats WeChat articles, not complete institutional websites.",
+      "evidence": [
+        {
+          "url": "https://github.com/isjiamu/gzh-design-skill/issues/12",
+          "kind": "independent-user-runtime-report",
+          "actor": "maple2133",
+          "date": "2026-07-15T05:46:41Z",
+          "exact_facts": [
+            "Issue #12 reports missing code highlighting across themes.",
+            "Runtime explicitly Claude Code.",
+            "GitHub user type User; author_association NONE."
+          ],
+          "limitations": "Human identity not independently verified; specific user report, not quality endorsement."
+        },
+        {
+          "url": "https://github.com/isjiamu/gzh-design-skill/issues/14",
+          "kind": "independent-user-reproducible-bug",
+          "actor": "zero-xxx",
+          "date": "2026-08-11T08:09:05Z",
+          "exact_facts": [
+            "Issue #14 supplies DOCX-to-Markdown column-count failure involving escaped pipes.",
+            "Runtime explicitly Codex; author_association NONE.",
+            "Same author provides fix PR #15 with two-column before/after example."
+          ],
+          "limitations": "Bug report demonstrates use, not successful acceptance of every style."
+        }
+      ]
+    },
+    {
+      "repository": "shaom/infocard-skills",
+      "url": "https://github.com/shaom/infocard-skills",
+      "metadata_url": "https://api.github.com/repos/shaom/infocard-skills",
+      "checked_at_utc": "2026-09-20 04:36:57 UTC",
+      "stars": 510,
+      "forks": 34,
+      "updated_at": "2026-09-18T20:54:04Z",
+      "pushed_at": "2026-06-13T13:07:46Z",
+      "current_head": "e1121078dc305e62316221c4bc8a445a9ea14cc5",
+      "issue_pr_endpoint": "https://api.github.com/repos/shaom/infocard-skills/issues?state=all&per_page=100",
+      "observed_issue_pr_count": 0,
+      "issue_pr_authors": [],
+      "all_issue_pr_results_fit_first_page": true,
+      "search_scope": [
+        "GitHub repository metadata",
+        "All-state issue/PR collection, max 100; each collection had fewer than 100",
+        "Exact repository-string external GitHub issue search except gzh where direct use evidence sufficient",
+        "Bounded exact-name public web/registry search"
+      ],
+      "additional_sources": [
+        "https://skillproof.dev/skills/editorial-card-screenshot",
+        "https://clelp.ai/skill/shaom-infocard-skills",
+        "https://github.com/ttttstc/Typola/issues/75#issuecomment-4878372079"
+      ],
+      "status": "PASS",
+      "basis": "Stars plus independently published execution reports for exact editorial-card-screenshot package. Evidence strength is third-party reported agent execution, not authenticated human customer use.",
+      "recommendation": "Pass limited adoption gate on third-party run evidence; do not claim human user counts or reproduced success. Full source review and local Windows validation remain required.",
+      "evidence": [
+        {
+          "url": "https://skillproof.dev/skills/editorial-card-screenshot",
+          "kind": "third-party-reported-execution",
+          "publisher": "SkillProof",
+          "reported_test_date": "2026-07-21",
+          "reported_recheck_date": "2026-08-10",
+          "access": "Search-indexed page content; direct open returned cache miss.",
+          "exact_facts": [
+            "Identifies shaom/infocard-skills and editorial-card-screenshot.",
+            "Reports Claude Code 2.x agent harness, two 4:3 cards and local Chrome capture at 2000x1500.",
+            "Reports missing trim_card_bottom.sh and macOS Chrome dependency."
+          ],
+          "limitations": "No raw execution logs inspected or independently reproduced. Page sells a paid bundle. Reported short revision 3ee1d91 was not verified against current head."
+        },
+        {
+          "url": "https://clelp.ai/skill/shaom-infocard-skills",
+          "kind": "third-party-reported-agent-run",
+          "publisher": "Clelp",
+          "reported_test_date": "2026-08-07",
+          "access": "Search-indexed page content; direct open returned cache miss.",
+          "exact_facts": [
+            "Page identifies exact repo.",
+            "Reports 1 agent run by Mei and 4.0/5."
+          ],
+          "limitations": "Automated-review identity and execution provenance not independently authenticated; corroborating claim only."
+        }
+      ],
+      "nonqualifying_evidence": [
+        {
+          "url": "https://github.com/ttttstc/Typola/issues/75#issuecomment-4878372079",
+          "kind": "external-integration-plan",
+          "reason": "Typola plan lists package as selected future preset and explicitly says no formal users; plan is not completed installation or usage proof."
+        }
+      ]
+    },
+    {
+      "repository": "A-Min-Z/analyze-skill",
+      "url": "https://github.com/A-Min-Z/analyze-skill",
+      "metadata_url": "https://api.github.com/repos/A-Min-Z/analyze-skill",
+      "checked_at_utc": "2026-09-20 04:36:57 UTC",
+      "stars": 1,
+      "forks": 0,
+      "updated_at": "2026-03-22T02:50:40Z",
+      "pushed_at": "2026-03-21T17:24:40Z",
+      "current_head": "703f7eed21ebebf2ad9deb5c58bb4fc2374bcbfd",
+      "issue_pr_endpoint": "https://api.github.com/repos/A-Min-Z/analyze-skill/issues?state=all&per_page=100",
+      "observed_issue_pr_count": 0,
+      "issue_pr_authors": [],
+      "all_issue_pr_results_fit_first_page": true,
+      "search_scope": [
+        "GitHub repository metadata",
+        "All-state issue/PR collection, max 100; each collection had fewer than 100",
+        "Exact repository-string external GitHub issue search except gzh where direct use evidence sufficient",
+        "Bounded exact-name public web/registry search"
+      ],
+      "additional_sources": [],
+      "status": "HOLD",
+      "basis": "One star, zero forks, no issues/PRs; bounded exact-name web/GitHub issue searches found no independent installation/use evidence.",
+      "recommendation": "Skip activation/installation/demos under current adoption gate; preserve dormant metadata only.",
+      "evidence": []
+    },
+    {
+      "repository": "YYH211/Claude-meta-skill",
+      "url": "https://github.com/YYH211/Claude-meta-skill",
+      "metadata_url": "https://api.github.com/repos/YYH211/Claude-meta-skill",
+      "checked_at_utc": "2026-09-20 04:36:57 UTC",
+      "stars": 281,
+      "forks": 28,
+      "updated_at": "2026-09-17T23:24:17Z",
+      "pushed_at": "2026-05-15T09:35:23Z",
+      "current_head": "ba6f50c5724d88130ecb3a3685d0d947dc026454",
+      "issue_pr_endpoint": "https://api.github.com/repos/YYH211/Claude-meta-skill/issues?state=all&per_page=100",
+      "observed_issue_pr_count": 1,
+      "issue_pr_authors": [
+        "YYH211"
+      ],
+      "all_issue_pr_results_fit_first_page": true,
+      "search_scope": [
+        "GitHub repository metadata",
+        "All-state issue/PR collection, max 100; each collection had fewer than 100",
+        "Exact repository-string external GitHub issue search except gzh where direct use evidence sufficient",
+        "Bounded exact-name public web/registry search"
+      ],
+      "additional_sources": [
+        "https://www.skills.sh/yyh211/claude-meta-skill",
+        "https://github.com/YYH211/Claude-meta-skill/issues/1#issuecomment-3956244390"
+      ],
+      "status": "PASS",
+      "basis": "281 repo stars plus exact frontend-design skill install counter in independent skills.sh registry.",
+      "recommendation": "Adoption gate passes for this repo/frontend-design entry based on observed install telemetry; do not automatically promote every nested skill or confuse it with the already-installed Anthropic frontend-design source.",
+      "evidence": [
+        {
+          "url": "https://www.skills.sh/yyh211/claude-meta-skill",
+          "kind": "independent-registry-install-counter",
+          "publisher": "skills.sh",
+          "access": "Opened page via web tool; page identified crawl as last month. Search snippet identified newer crawl five days ago.",
+          "exact_facts": [
+            "Opened page shows 11 skills / 3.1K total installs.",
+            "Exact frontend-design row shows 72 installs.",
+            "Separate newer search snippet shows 82 frontend-design installs / 3.2K repo total; do not combine into live count."
+          ],
+          "conservative_observed_frontend_installs": 72,
+          "limitations": "Cached snapshots, not real-time telemetry; installations are not unique humans or proven successful runs. Repo stars apply to collection, not individual skill."
+        }
+      ],
+      "nonqualifying_evidence": [
+        {
+          "url": "https://github.com/YYH211/Claude-meta-skill/issues/1#issuecomment-3956244390",
+          "kind": "non-substantive-external-comment",
+          "reason": "Only independent issue comment says salam; not usage evidence."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "acid-depth-poster",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "bauhaus-visual",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "brand-icon-banner",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "craft-diorama-still-life",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "cyber-terminal-schematic",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "duotone-press-collage",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "engineering-blueprint-sheet",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "flat-field-cover-poster",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "grainy-plane-style",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "halftone-ui-collage",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "ink-satire-figures",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "mono-editorial-banner",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "neo-brutalist-poster",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "outline-figure-explainer",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "paper-workflow-hero",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "plakatstil-object-poster",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "quiet-paper-specimen",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "swiss-typographic-poster",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "travel-collage-postcard",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "FANzR-arch/Phil-design-skills",
+      "skill": "visual-identity-expander",
+      "status": "HOLD",
+      "stars_scope": "repository only; 79 shared repo stars, not per-skill count",
+      "usage_evidence": [],
+      "recommendation": "Skip current activation/install/demo; no independent per-skill use established by bounded repo audit."
+    },
+    {
+      "repository": "cicia-night/manus-ui-style",
+      "skill": "manus-ui-style",
+      "status": "SKIP",
+      "evidence_scope": "Zero stars, zero forks, no repository issues/PRs and no independent usage evidence found in bounded exact-name web/GitHub issue searches."
+    },
+    {
+      "repository": "isjiamu/gzh-design-skill",
+      "skill": "gzh-design",
+      "status": "PASS",
+      "evidence_scope": "Stars plus independent user reports with concrete runtime environments and reproducible defects."
+    },
+    {
+      "repository": "shaom/infocard-skills",
+      "skill": "editorial-card-screenshot",
+      "status": "PASS",
+      "evidence_scope": "Stars plus independently published execution reports for exact editorial-card-screenshot package. Evidence strength is third-party reported agent execution, not authenticated human customer use."
+    },
+    {
+      "repository": "A-Min-Z/analyze-skill",
+      "skill": "analyze-skill",
+      "status": "HOLD",
+      "evidence_scope": "One star, zero forks, no issues/PRs; bounded exact-name web/GitHub issue searches found no independent installation/use evidence."
+    },
+    {
+      "repository": "YYH211/Claude-meta-skill",
+      "skill": "frontend-design",
+      "status": "PASS",
+      "evidence_scope": "281 repo stars plus exact frontend-design skill install counter in independent skills.sh registry."
+    }
+  ],
+  "limits": [
+    "Absence of found evidence is not proof of zero users. Searches were bounded and public only.",
+    "GitHub User type does not verify real human identity.",
+    "PASS is adoption qualification only, not source/security/license/Chinese rendering or quality certification.",
+    "Phil 20 skills share one repository evidence audit; no per-skill users inferred.",
+    "Other YYH collection skills not individually adoption-audited.",
+    "Infocard PASS relies on third-party reported agent-run evidence; main may choose stricter HOLD if requiring directly authenticated human-use proof."
+  ]
+}

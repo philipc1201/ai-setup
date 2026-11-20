@@ -1,0 +1,25 @@
+{
+  "repo": "https://github.com/shaom/infocard-skills",
+  "commit": "e1121078dc305e62316221c4bc8a445a9ea14cc5",
+  "status": "PACKAGE_REVIEWED",
+  "scope": "Declared runtime, all referenced runtime files, scripts and license; excludes marketing screenshots/examples",
+  "reviewer": "main session",
+  "notes": [
+    "Full 8-file runtime and MIT license read; no scripts run.",
+    "Chinese SC fonts and editorial reference explicit; Hybrid/Bold/Refined.",
+    "capture_card.sh is zsh with macOS Chrome default; not Windows tested. SKILL mentions missing optional trim_card_bottom.sh.",
+    "Template title line-height .92 conflicts with prose breathing-room guidance; render validation needed. Google Fonts external requests only if template rendered."
+  ],
+  "behavior": "NOT_EXECUTED",
+  "files": {
+    "LICENSE": "54304cc0a825cd4118d2eafe624533f7261a20f96c967db8c66529ed5a64142a",
+    "SKILL.md": "0ae39a886aaa27b271e47437126ee64e211e734d205e986e41e161be78268a68",
+    "agents/openai.yaml": "bf23b13db73f8cd849382490560720068020f88cfb3ce0792e815dbe2160690c",
+    "assets/card-template.html": "26edb8af392e1120b0ce50436fc224257f29a885b22a0475540813dbe8a8ac05",
+    "references/content-fit.md": "8669b1885dbfd0788546eb18343322300a8e8947161e174ee8d3abf60778e509",
+    "references/editorial-card-prompt.md": "f561fa0f5101e95764818024dc4ff15b00d1e7354c7623b792a7301bd606f586",
+    "references/ratios.md": "6cf725d22baca882425b195455bd58a8be6cf58088632f7899fec9253d98edc7",
+    "references/recommended-skeletons.md": "c600c1b45bb47bacc800a3e934d3ef6061e19ede0648eedad91f04433ec575d8",
+    "scripts/capture_card.sh": "44a319a93699589c4e81585c236cc2db0043076e80757fc77324f965606c8617"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS_WITH_ORIGIN_CORRECTION",
+  "server_returned_origin": "https://0.0.0.0:3000",
+  "tested_origin": "https://motionsites.dev",
+  "path": "/api/mcp/file",
+  "filename": "ConferenceEventHeaderTechconf.tsx",
+  "bytes": 50652,
+  "advertised_bytes": 50652,
+  "sha256": "e935328f3754bb4bd07180d41a721ff8b60122ea7d29794823801574b3d76123",
+  "executed": false,
+  "dependencies_installed": false
+}

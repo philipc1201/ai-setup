@@ -1,0 +1,770 @@
+{
+  "status": "CANDIDATE_NOT_DEPLOYED",
+  "date": "2026-09-19",
+  "authoritative_registry": "config/registry.json",
+  "registry_sha256": "91343bc0e1ad52b5df8756bd638402becfe091e04aebc20b7039a76a7c4876b3",
+  "keep_global": [
+    "brainstorming",
+    "dispatching-parallel-agents",
+    "grilling",
+    "receiving-code-review",
+    "requesting-code-review",
+    "systematic-debugging",
+    "test-driven-development",
+    "using-git-worktrees",
+    "verification-before-completion",
+    "writing-plans"
+  ],
+  "catalog_only": [
+    "capability-router",
+    "cross-platform-handoff",
+    "evidence-ledger",
+    "executing-plans",
+    "external-code-worker",
+    "finishing-a-development-branch",
+    "grill-me",
+    "project-kickoff",
+    "release-gate",
+    "subagent-driven-development",
+    "writing-skills"
+  ],
+  "records": [
+    {
+      "id": "brainstorming",
+      "proposed_scope": "global-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\brainstorming\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\brainstorming\\SKILL.md",
+          "sha256": "74edf03ea6d24ef53db48677b93558d14a979bdf052ca3f57ecdca0c66791608",
+          "bytes": 15456
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\brainstorming\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\brainstorming\\SKILL.md",
+          "sha256": "74edf03ea6d24ef53db48677b93558d14a979bdf052ca3f57ecdca0c66791608",
+          "bytes": 15456
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "跨項目決策方法；收窄 any creative work 觸發，沿用已批准 scope，唔逐個小步再問。",
+      "trigger": "有多個合理產品／架構方向，需要比較取捨。",
+      "non_trigger": "已同意方向內嘅小修正。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\brainstorming\\SKILL.md",
+        "sha256": "a32d2255354775aa124855aa7100cf276bea096fff4ebb3a0edf57be216e6c72",
+        "bytes": 17548,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation."
+      }
+    },
+    {
+      "id": "capability-router",
+      "proposed_scope": "catalog-on-demand",
+      "current_tier": "global-control",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\capability-router\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\capability-router\\SKILL.md",
+          "sha256": "c1be3290fdf856156a0aaae7d58b5a827c6848183f59efc7c90e303f3ccb0723",
+          "bytes": 1042
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\capability-router\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\capability-router\\SKILL.md",
+          "sha256": "c1be3290fdf856156a0aaae7d58b5a827c6848183f59efc7c90e303f3ccb0723",
+          "bytes": 1042
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "控制器留 catalog／ai-setup2；global 保留短索引入口。現有 kit 依賴未替換前不移除。",
+      "trigger": "新 workflow／項目需要揀能力組合或產生 kit bundle。",
+      "non_trigger": "每個小任務都重做模式選擇及新批准。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": []
+    },
+    {
+      "id": "cross-platform-handoff",
+      "proposed_scope": "catalog-on-demand",
+      "current_tier": "global-control",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\cross-platform-handoff\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\cross-platform-handoff\\SKILL.md",
+          "sha256": "0e6ce4fe6ab8969ca258b15bd386dceb89a4453b8b5208314b3bff07c85c4456",
+          "bytes": 1197
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\cross-platform-handoff\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\cross-platform-handoff\\SKILL.md",
+          "sha256": "0e6ce4fe6ab8969ca258b15bd386dceb89a4453b8b5208314b3bff07c85c4456",
+          "bytes": 1197
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "依需要選；保留已跑通嘅文件交接經驗，避免為用盡訂閱而交接。",
+      "trigger": "確實轉另一平台處理指定 phase 或 review。",
+      "non_trigger": "同一平台內直接完成或普通原生派工。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": []
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "proposed_scope": "global-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\dispatching-parallel-agents\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\dispatching-parallel-agents\\SKILL.md",
+          "sha256": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
+          "bytes": 6078
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\dispatching-parallel-agents\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\dispatching-parallel-agents\\SKILL.md",
+          "sha256": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
+          "bytes": 6078
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "對 Philip 常用單平台＋dispatch 有用；每份任務交代 owner、範圍、skills 路徑及回傳。",
+      "trigger": "已同意派工方法，有兩項以上可獨立處理工作。",
+      "non_trigger": "任務共用寫入位置或前一步未完成就無法開工。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\dispatching-parallel-agents\\SKILL.md",
+        "sha256": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
+        "bytes": 6078,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies"
+      }
+    },
+    {
+      "id": "evidence-ledger",
+      "proposed_scope": "catalog-to-repo",
+      "current_tier": "global-control",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\evidence-ledger\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\evidence-ledger\\SKILL.md",
+          "sha256": "753d7a1b390f2172b1bb104fa6a7bf9cf1d441f4c8d3963f239a3a4cfff01210",
+          "bytes": 807
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\evidence-ledger\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\evidence-ledger\\SKILL.md",
+          "sha256": "753d7a1b390f2172b1bb104fa6a7bf9cf1d441f4c8d3963f239a3a4cfff01210",
+          "bytes": 807
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "從 catalog 選到品牌／媒體／研究 repo；方法可重用，真實資料留該項目。",
+      "trigger": "品牌宣稱、素材權利、客戶要求需要追溯。",
+      "non_trigger": "每個普通程式改動都建立媒體權利清單。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": []
+    },
+    {
+      "id": "executing-plans",
+      "proposed_scope": "catalog-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\executing-plans\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\executing-plans\\SKILL.md",
+          "sha256": "c4c3d8b628c51114cd165fb8246fe02744cd8be180032328391252e653028d9b",
+          "bytes": 2305
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\executing-plans\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\executing-plans\\SKILL.md",
+          "sha256": "c4c3d8b628c51114cd165fb8246fe02744cd8be180032328391252e653028d9b",
+          "bytes": 2305
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "新舊同名版本差異很大；先比對整包及實測。每個 phase 只選一個執行方法。",
+      "trigger": "明確選用一套計劃執行方法時。",
+      "non_trigger": "普通 native 執行已能完成嘅短工作。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [
+        "finishing-a-development-branch",
+        "subagent-driven-development",
+        "using-git-worktrees"
+      ],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\executing-plans\\SKILL.md",
+        "sha256": "f38e8f2ddcf079f65493adc713c1fed78421dfaf5f4dbf6b3a6b2b1d95466e71",
+        "bytes": 20405,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available"
+      }
+    },
+    {
+      "id": "external-code-worker",
+      "proposed_scope": "catalog-on-demand",
+      "current_tier": "global-control",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\external-code-worker\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\external-code-worker\\SKILL.md",
+          "sha256": "20a696f36448f88d01818a884d6c58595439ac0cf803e06cf29535ef05085fe4",
+          "bytes": 848
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\external-code-worker\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\external-code-worker\\SKILL.md",
+          "sha256": "20a696f36448f88d01818a884d6c58595439ac0cf803e06cf29535ef05085fe4",
+          "bytes": 848
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "保留 isolated writer 合約；不能把 writer runner 當只讀 reviewer 入口。",
+      "trigger": "外部 Claude／Codex CLI 要做已批准嘅 bounded 修改。",
+      "non_trigger": "同平台原生 worker 或只讀 reviewer。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": []
+    },
+    {
+      "id": "finishing-a-development-branch",
+      "proposed_scope": "catalog-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\finishing-a-development-branch\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\finishing-a-development-branch\\SKILL.md",
+          "sha256": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
+          "bytes": 7781
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\finishing-a-development-branch\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\finishing-a-development-branch\\SKILL.md",
+          "sha256": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
+          "bytes": 7781
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "保留整合方法；commit／push／merge／清理必須跟當次授權，不由技能文字授權。",
+      "trigger": "確實準備整合／交付一條開發分支。",
+      "non_trigger": "每次回覆完結。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\finishing-a-development-branch\\SKILL.md",
+        "sha256": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
+        "bytes": 7781,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work"
+      }
+    },
+    {
+      "id": "grill-me",
+      "proposed_scope": "catalog-manual-alias",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\grill-me\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\grill-me\\SKILL.md",
+          "sha256": "19e660207b447acf6ee0d600471c02e549c7aca8fb3ab38fdc2c7056aa442fc8",
+          "bytes": 164
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\grill-me\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\grill-me\\SKILL.md",
+          "sha256": "19e660207b447acf6ee0d600471c02e549c7aca8fb3ab38fdc2c7056aa442fc8",
+          "bytes": 164
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "只係指向 grilling 嘅入口；保留可選 alias，唔另計獨立能力；各平台 invocation 要驗。",
+      "trigger": "Philip 明確使用手動捷徑。",
+      "non_trigger": "模型自行推薦為第二個訪談引擎。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": []
+    },
+    {
+      "id": "grilling",
+      "proposed_scope": "global-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\grilling\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\grilling\\SKILL.md",
+          "sha256": "d806733216b16e51adad834e724bfec5540a436d06395bfc75b843cda9f7404b",
+          "bytes": 2015
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\grilling\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\grilling\\SKILL.md",
+          "sha256": "d806733216b16e51adad834e724bfec5540a436d06395bfc75b843cda9f7404b",
+          "bytes": 2015
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "保留訪談方法；按 Philip 偏好一題一題，事實由 agent 自行查；唔自動開多輪訪談。",
+      "trigger": "需求或重要取捨未清，或 Philip 明確要求 grill。",
+      "non_trigger": "可由檔案／官方資料查到嘅事實，或已答過嘅決定。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": []
+    },
+    {
+      "id": "project-kickoff",
+      "proposed_scope": "catalog-on-demand",
+      "current_tier": "global-control",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\project-kickoff\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\project-kickoff\\SKILL.md",
+          "sha256": "cb330679fc8f9fdbe7c6198c961e3ac89aadb1fb65cec920bf7918654ed1eed2",
+          "bytes": 951
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\project-kickoff\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\project-kickoff\\SKILL.md",
+          "sha256": "cb330679fc8f9fdbe7c6198c961e3ac89aadb1fb65cec920bf7918654ed1eed2",
+          "bytes": 951
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "初始化屬低頻方法；放設定工具 repo／catalog，保留不覆寫已有 governance 嘅界線。",
+      "trigger": "新 repo 首次設定，或既有設定要有控制地合併。",
+      "non_trigger": "已初始化項目嘅每個 task。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": []
+    },
+    {
+      "id": "receiving-code-review",
+      "proposed_scope": "global-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\receiving-code-review\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\receiving-code-review\\SKILL.md",
+          "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+          "bytes": 6203
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\receiving-code-review\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\receiving-code-review\\SKILL.md",
+          "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+          "bytes": 6203
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "保留查證、反駁及修正方法；review 意見唔自行擴大修改授權。",
+      "trigger": "收到具體 review findings，要核實及處理。",
+      "non_trigger": "一般閒談或冇新 findings 嘅重複覆核。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\receiving-code-review\\SKILL.md",
+        "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+        "bytes": 6203,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation"
+      }
+    },
+    {
+      "id": "release-gate",
+      "proposed_scope": "catalog-to-repo",
+      "current_tier": "global-control",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\release-gate\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\release-gate\\SKILL.md",
+          "sha256": "fac3d74c6512927a73d31c67cf1fd4b5c8862dc9767ffbfd229f5811a0c0173a",
+          "bytes": 1020
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\release-gate\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\release-gate\\SKILL.md",
+          "sha256": "fac3d74c6512927a73d31c67cf1fd4b5c8862dc9767ffbfd229f5811a0c0173a",
+          "bytes": 1020
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "方法留 catalog，再按交付物選到 repo；通用誠實驗證仍留 global。",
+      "trigger": "網站／內容／影片到真正交付驗收階段。",
+      "non_trigger": "所有普通中途任務或僅解釋概念。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": []
+    },
+    {
+      "id": "requesting-code-review",
+      "proposed_scope": "global-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\requesting-code-review\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\requesting-code-review\\SKILL.md",
+          "sha256": "d71cc01ba56d2325cf8af5f7c11837819b63ecd57de0bfdb812f7f3ff7751df8",
+          "bytes": 2956
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\requesting-code-review\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\requesting-code-review\\SKILL.md",
+          "sha256": "d71cc01ba56d2325cf8af5f7c11837819b63ecd57de0bfdb812f7f3ff7751df8",
+          "bytes": 2956
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "保留 review 入口；指定 baseline／實際 diff 同 reviewer 範圍，避免固定 HEAD~1 漏改動。",
+      "trigger": "有重要改動、可獨立覆核嘅完成階段或使用者要求。",
+      "non_trigger": "每個細小修正都另外開 reviewer。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\requesting-code-review\\SKILL.md",
+        "sha256": "cfcee1b06774e7c0517f1e09be1a11f2d5680257072723e709ddbcf7e08b795a",
+        "bytes": 2977,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+      }
+    },
+    {
+      "id": "subagent-driven-development",
+      "proposed_scope": "catalog-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\subagent-driven-development\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\subagent-driven-development\\SKILL.md",
+          "sha256": "8dd1b8e698edec3700c6d89517dbe96febd3bacd3f6ea21c1a3569c62ea104b5",
+          "bytes": 32339
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\subagent-driven-development\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\subagent-driven-development\\SKILL.md",
+          "sha256": "8dd1b8e698edec3700c6d89517dbe96febd3bacd3f6ea21c1a3569c62ea104b5",
+          "bytes": 32339
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "成本同 review 輪數較高；按需要選，唔因有 subagent 工具就自動採用。",
+      "trigger": "已選逐 task worker＋review 嘅大型或可拆解計劃。",
+      "non_trigger": "普通單平台 inline，或只係兩項獨立研究。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [
+        "finishing-a-development-branch",
+        "requesting-code-review",
+        "using-git-worktrees"
+      ],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\subagent-driven-development\\SKILL.md",
+        "sha256": "8dde5589ee083fb4999106d116f01c8fdaf3116a8a9813fdedeb80329de49046",
+        "bytes": 32577,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when executing implementation plans with independent tasks in the current session"
+      }
+    },
+    {
+      "id": "systematic-debugging",
+      "proposed_scope": "global-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\systematic-debugging\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\systematic-debugging\\SKILL.md",
+          "sha256": "808fc5717aa88ad65efff312b11c186294d3e6ee301afb584e2f86599b137787",
+          "bytes": 9465
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\systematic-debugging\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\systematic-debugging\\SKILL.md",
+          "sha256": "808fc5717aa88ad65efff312b11c186294d3e6ee301afb584e2f86599b137787",
+          "bytes": 9465
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "跨開發項目重用根因調查；修正與實測範圍跟實際問題。",
+      "trigger": "可重現 bug、失敗測試或意外行為。",
+      "non_trigger": "純資料蒐集、正常輸出或改一段文案。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [
+        "test-driven-development",
+        "verification-before-completion"
+      ],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\systematic-debugging\\SKILL.md",
+        "sha256": "808fc5717aa88ad65efff312b11c186294d3e6ee301afb584e2f86599b137787",
+        "bytes": 9465,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+      }
+    },
+    {
+      "id": "test-driven-development",
+      "proposed_scope": "global-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\test-driven-development\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\test-driven-development\\SKILL.md",
+          "sha256": "bf1b8216e523851a411e91d429a7c1c2a173e79d88957bc78e348218d50edd54",
+          "bytes": 9015
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\test-driven-development\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\test-driven-development\\SKILL.md",
+          "sha256": "bf1b8216e523851a411e91d429a7c1c2a173e79d88957bc78e348218d50edd54",
+          "bytes": 9015
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "經常用於網站／工具；範圍限定行為代碼，依 repo 風險決定完整／focused regression。",
+      "trigger": "改變可測軟件行為嘅功能、bugfix 或重構。",
+      "non_trigger": "純文案、文件、無行為影響設定及圖像審美。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\test-driven-development\\SKILL.md",
+        "sha256": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
+        "bytes": 9578,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when implementing any feature or bugfix, before writing implementation code"
+      }
+    },
+    {
+      "id": "using-git-worktrees",
+      "proposed_scope": "global-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\using-git-worktrees\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\using-git-worktrees\\SKILL.md",
+          "sha256": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd",
+          "bytes": 6813
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\using-git-worktrees\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\using-git-worktrees\\SKILL.md",
+          "sha256": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd",
+          "bytes": 6813
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "保留工作隔離；優先 native 工具，唔重複建立；原文 commit 提示不能覆蓋具體授權要求。",
+      "trigger": "平行 writer、需要隔離嘅修改或既有 worktree 要確認。",
+      "non_trigger": "純讀取研究、細小原地修改，或已在合適 worktree。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\using-git-worktrees\\SKILL.md",
+        "sha256": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd",
+        "bytes": 6813,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback"
+      }
+    },
+    {
+      "id": "verification-before-completion",
+      "proposed_scope": "global-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\verification-before-completion\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\verification-before-completion\\SKILL.md",
+          "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+          "bytes": 3646
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\verification-before-completion\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\verification-before-completion\\SKILL.md",
+          "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+          "bytes": 3646
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "保留證據要求；證據類型跟交付物，文件用 parse／links，UI 要真實畫面。",
+      "trigger": "準備聲稱完成、修好或通過。",
+      "non_trigger": "把所有任務都變成同一套 full test suite。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\verification-before-completion\\SKILL.md",
+        "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+        "bytes": 3646,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always"
+      }
+    },
+    {
+      "id": "writing-plans",
+      "proposed_scope": "global-on-demand",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\writing-plans\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\writing-plans\\SKILL.md",
+          "sha256": "48508f44bbfd7d24b029fbf3a314f3cd14c9615599059366e922f47b8dc08cf2",
+          "bytes": 7053
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\writing-plans\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\writing-plans\\SKILL.md",
+          "sha256": "48508f44bbfd7d24b029fbf3a314f3cd14c9615599059366e922f47b8dc08cf2",
+          "bytes": 7053
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "保留可交接計劃；細緻度跟任務需要，唔強制每步寫完整程式或自動 commit。",
+      "trigger": "已定方向且有跨檔案、相依步驟或交接需要。",
+      "non_trigger": "單一小改動已清楚點做。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [
+        "executing-plans",
+        "subagent-driven-development",
+        "using-git-worktrees"
+      ],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\writing-plans\\SKILL.md",
+        "sha256": "0bc3d36590f7b2c323ed3ec18ff77e9f8ed57af42f5680a02b11a2d20de265cf",
+        "bytes": 9092,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when you have a spec or requirements for a multi-step task, before touching code"
+      }
+    },
+    {
+      "id": "writing-skills",
+      "proposed_scope": "catalog-to-repo",
+      "current_tier": "global-method",
+      "observed_sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\writing-skills\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\writing-skills\\SKILL.md",
+          "sha256": "d34db5c8aed6a4e0440132bd0613aace70a693ec7819d5637ad77481d8e10d1b",
+          "bytes": 26360
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\writing-skills\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\writing-skills\\SKILL.md",
+          "sha256": "d34db5c8aed6a4e0440132bd0613aace70a693ec7819d5637ad77481d8e10d1b",
+          "bytes": 26360
+        }
+      ],
+      "upstream_change": false,
+      "runtime_action_taken": "NONE",
+      "reason": "專用作者方法；兩條 runtime 相對引用缺檔，先處理來源完整性；與原生 skill-creator 擇適用者。",
+      "trigger": "維護／建立 skills 時，尤其 ai-setup2。",
+      "non_trigger": "用既有 skill 完成一般網站或內容工作。",
+      "trigger_status": "PROPOSED_NOT_APPLIED",
+      "behavior_validation": "NOT_RUN",
+      "provider_decision": "PENDING_PLATFORM_SOURCE_REVIEW",
+      "named_dependencies": [
+        "systematic-debugging",
+        "test-driven-development"
+      ],
+      "plugin_overlap": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\writing-skills\\SKILL.md",
+        "sha256": "bbdfe742f853562e643a3d40d64476359d47881e39cef80a189283fa26d11ab9",
+        "bytes": 26623,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment"
+      }
+    }
+  ],
+  "constraints": [
+    "Review proposal only; no installer consumes this file",
+    "Preserve upstream SKILL.md; proposed triggers belong to a future reviewed routing/activation change",
+    "Source registry pin, installed catalog status, platform discovery and behavioral checks are different evidence",
+    "Keep required controller runtime entries until an equivalent tested migration exists",
+    "activate-core installs 15 global-method IDs; bootstrap supplies 6 global-control IDs; both paths need migration handling",
+    "One intended provider per method per platform; do not delete Claude mirrors merely because Codex sees a plugin",
+    "Same SKILL.md bytes do not prove whole-package equality; changed versions require dependency/reference review",
+    "No fixed skill-count target and no claim of reduced tokens or improved task quality",
+    "No runtime, agents, memory, plugin enablement or upstream changes in this phase"
+  ],
+  "agents": {
+    "existing_adapters": 24,
+    "runtime_changes": 0,
+    "daily_roles": [
+      "writer-integrator",
+      "bounded-worker",
+      "read-only-reviewer"
+    ]
+  },
+  "schema": 2,
+  "proposal_version": "0.2",
+  "approval_scope": "PLACEMENT_REVIEW_DIRECTION_ONLY",
+  "count_policy": "No fixed cap; counts are the result of per-skill recommendations, not measured optimality.",
+  "supersedes": "v0.1 four-global proposal; never deployed",
+  "catalog_index_sha256": "b24f17b96613332f5c1a21d9b75b893376b91f52fefb5382270e59b1852d32fc",
+  "observed_at": "2026-09-19T11:33:42.704162+00:00"
+}

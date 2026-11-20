@@ -1,0 +1,1688 @@
+{
+  "schema": "ged-style-adoption-roster-v1",
+  "observed_date": "2026-09-20",
+  "record_count": 52,
+  "scope": "38 expansion records + 9 existing repo engines + design-taste + emil-design-eng/hallmark/impeccable/brandkit. Complete review of this defined roster, not exhaustive internet coverage.",
+  "policy": "Stars plus reported independent use or accepted public installation-event proxy. No arbitrary star minimum; author demonstrations/forks/listings alone insufficient.",
+  "summary": {
+    "PASS": 18,
+    "HOLD": 28,
+    "BLOCKED_LICENSE": 2,
+    "SKIP": 2,
+    "WORKFLOW_ONLY": 1,
+    "BLOCKED_REVIEW": 1
+  },
+  "source_evidence_files": [
+    "main-meta.json",
+    "main-issues.json",
+    "chinese.json",
+    "web.json",
+    "adjacent.json"
+  ],
+  "limits": [
+    "PASS係採用度與今輪示範名單判定，唔等於來源安全、授權完備、已安裝或成品驗收。",
+    "Repo星數可能屬技能集合；只用指定技能安裝記錄／具體使用證據，不冒充每個內含style都有用戶。",
+    "有界搜尋未見使用證據唔代表冇用戶；GitHub帳戶真人身份及安裝事件去重未驗證。",
+    "新demo由主線整合／瀏覽器檢查；本表不聲稱完成。",
+    "本表整理審查證據，未套用任何額外技能或執行upstream。"
+  ],
+  "records": [
+    {
+      "id": "editorial-card-screenshot",
+      "repo": "https://github.com/shaom/infocard-skills",
+      "stars": 510,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 stars；第三方報告曾執行指定技能，屬代理執行報告，並非已核實真人客戶數或本機重現。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/shaom/infocard-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://skillproof.dev/skills/editorial-card-screenshot",
+          "kind": "third-party-reported-execution",
+          "note": "Identifies shaom/infocard-skills and editorial-card-screenshot.；Reports Claude Code 2.x agent harness, two 4:3 cards and local Chrome capture at 2000x1500.；Reports missing trim_card_bottom.sh and macOS Chrome dependency. 限制：No raw execution logs inspected or independently reproduced. Page sells a paid bundle. Reported short revision 3ee1d91 was not verified against current head."
+        },
+        {
+          "url": "https://clelp.ai/skill/shaom-infocard-skills",
+          "kind": "third-party-reported-agent-run",
+          "note": "Page identifies exact repo.；Reports 1 agent run by Mei and 4.0/5. 限制：Automated-review identity and execution provenance not independently authenticated; corroborating claim only."
+        }
+      ],
+      "medium": "圖文卡／HTML 截圖",
+      "slug": "editorial-card",
+      "source_license_gate": {
+        "status": "REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "先前完整来源已審，採用度另行判定。",
+        "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-main\\editorial-card-screenshot-review.json"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LEAD_DEMO_INTEGRATION_PENDING",
+      "chinese_support_evidence": "Chinese SC fonts and editorial reference explicit; Hybrid/Bold/Refined."
+    },
+    {
+      "id": "analyze-skill",
+      "repo": "https://github.com/A-Min-Z/analyze-skill",
+      "stars": 1,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "有1粒 star；未找到第三方安裝或使用證據，保留但暫緩。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/A-Min-Z/analyze-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/A-Min-Z/analyze-skill/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "技能解說／財經編輯式圖文",
+      "slug": null,
+      "source_license_gate": {
+        "status": "REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "先前完整来源已審，採用度另行判定。",
+        "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-main\\analyze-skill-review.json"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "Explicit Noto Sans SC Chinese body, financial-editorial visual style for skill explanation; not general corporate website engine."
+    },
+    {
+      "id": "gzh-design",
+      "repo": "https://github.com/isjiamu/gzh-design-skill",
+      "stars": 3756,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 stars；非作者用戶提供 Claude Code／Codex 排版錯誤及重現內容，通過採用度。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/isjiamu/gzh-design-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/isjiamu/gzh-design-skill/issues/12",
+          "kind": "independent-user-runtime-report",
+          "note": "Issue #12 reports missing code highlighting across themes.；Runtime explicitly Claude Code.；GitHub user type User; author_association NONE. 限制：Human identity not independently verified; specific user report, not quality endorsement."
+        },
+        {
+          "url": "https://github.com/isjiamu/gzh-design-skill/issues/14",
+          "kind": "independent-user-reproducible-bug",
+          "note": "Issue #14 supplies DOCX-to-Markdown column-count failure involving escaped pipes.；Runtime explicitly Codex; author_association NONE.；Same author provides fix PR #15 with two-column before/after example. 限制：Bug report demonstrates use, not successful acceptance of every style."
+        }
+      ],
+      "medium": "微信文章排版",
+      "slug": "gzh-design",
+      "source_license_gate": {
+        "status": "REVIEWED_PACKAGE",
+        "license": "AGPL-3.0-or-later",
+        "note": "先前完整来源已審，採用度另行判定。",
+        "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-manus\\gzh-design-REVIEW.json"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LEAD_DEMO_INTEGRATION_PENDING",
+      "chinese_support_evidence": "Explicit Chinese text/layout/font instructions; six registered themes; source-reviewed only, Traditional Chinese and bilingual rendering not validated."
+    },
+    {
+      "id": "yyh211-frontend-design",
+      "repo": "https://github.com/YYH211/Claude-meta-skill",
+      "stars": 281,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 stars；skills.sh 指定 frontend-design 條目觀察到 72 次安裝（較新搜尋快照為82），不混成即時數據。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/YYH211/Claude-meta-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/yyh211/claude-meta-skill",
+          "kind": "independent-registry-install-counter",
+          "note": "Opened page shows 11 skills / 3.1K total installs.；Exact frontend-design row shows 72 installs.；Separate newer search snippet shows 82 frontend-design installs / 3.2K repo total; do not combine into live count. 限制：Cached snapshots, not real-time telemetry; installations are not unique humans or proven successful runs. Repo stars apply to collection, not individual skill."
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "yyh",
+      "source_license_gate": {
+        "status": "REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "先前完整来源已審，採用度另行判定。",
+        "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-main\\yyh211-frontend-design-review.json"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LEAD_DEMO_INTEGRATION_PENDING",
+      "chinese_support_evidence": "CHINESE_INSTRUCTIONS_ONLY_LAYOUT_UNVERIFIED; No Chinese/CJK font stack, script-specific line breaking, punctuation, or bilingual layout rules found. Latin-font examples are not evidence of Chinese typography support. No browser Chinese demo tested."
+    },
+    {
+      "id": "design-md",
+      "repo": "https://github.com/arumwu/design-md-skill",
+      "stars": 10,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "有 stars；未找到獨立使用證據，亦唔借用外部樣式資料庫嘅人氣。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/arumwu/design-md-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/arumwu/design-md-skill/issues",
+          "kind": "bounded-negative-search",
+          "note": "指定來源搜尋未找到具體独立使用報告；範圍詳見 web.json。"
+        }
+      ],
+      "medium": "網站品牌樣式索引",
+      "slug": null,
+      "source_license_gate": {
+        "status": "NOT_FULLY_REVIEWED",
+        "license": "MIT",
+        "note": "採用度唔豁免來源、references、scripts 及授權審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "Traditional Chinese quickstart only; entrypoint lacks Chinese typography; external voltagent/awesome-design-md dependency not reviewed."
+    },
+    {
+      "id": "printable-docs",
+      "repo": "https://github.com/sam33339999/printable-docs-skill",
+      "stars": 1,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "有1粒 star；未找到使用證據；skills.sh 冇顯示計數唔代表零安裝。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/sam33339999/printable-docs-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/sam33339999/printable-docs-skill/printable-docs",
+          "kind": "platform-install-counter",
+          "note": "頁面未顯示計數，不解讀為零安裝。"
+        }
+      ],
+      "medium": "A4 印刷文件",
+      "slug": null,
+      "source_license_gate": {
+        "status": "NOT_FULLY_REVIEWED",
+        "license": null,
+        "note": "採用度唔豁免來源、references、scripts 及授權審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "Explicit TC embedded font fallback in SKILL; full package not reviewed; no root license or GitHub license identified."
+    },
+    {
+      "id": "stem-illustration",
+      "repo": "https://github.com/liangdabiao/stem-illustration-skill",
+      "stars": 115,
+      "status": "BLOCKED_LICENSE",
+      "adoption_status": "PASS",
+      "reason": "有115 stars及3次平台安裝記錄，但授權只寫「參考父項目」，父來源及條款未明，今輪不啟用。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/liangdabiao/stem-illustration-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/liangdabiao/stem-illustration-skill/stem-illustration",
+          "kind": "platform-install-counter",
+          "note": "觀察到 3 次安裝事件。"
+        }
+      ],
+      "medium": "STEM 插圖",
+      "slug": null,
+      "source_license_gate": {
+        "status": "BLOCKED_LICENSE",
+        "license": "AMBIGUOUS_PARENT_LICENSE",
+        "note": "有115 stars及3次平台安裝記錄，但授權只寫「參考父項目」，父來源及條款未明，今輪不啟用。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "Explicit SC fonts and bilingual typography; scripts/API dependency not audited/executed; no root license identified."
+    },
+    {
+      "id": "ppt-design-dna",
+      "repo": "https://github.com/dakjdakd/PPT-Design-DNA",
+      "stars": 31,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 stars、平台安裝記錄及非作者 PR #2 實際 HTML 簡報作品；來源與 Apache-2.0 已審。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/dakjdakd/PPT-Design-DNA",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/dakjdakd/ppt-design-dna/ppt-design-dna",
+          "kind": "platform-install-counter",
+          "note": "觀察到 1 次安裝事件。"
+        },
+        {
+          "url": "https://github.com/dakjdakd/PPT-Design-DNA/pull/2",
+          "kind": "public-nonowner-artifact",
+          "note": "非作者帳戶提交實際 HTML/CSS/JS 簡報作品；未重現其品質聲稱，真人身份未驗證。"
+        }
+      ],
+      "medium": "HTML 簡報",
+      "slug": "ppt-dna",
+      "source_license_gate": {
+        "status": "REVIEWED_PACKAGE",
+        "license": "Apache-2.0",
+        "note": "Pinned package來源審閱已完成；安裝/native發現/行為及整合驗收另計。",
+        "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\ppt-dna\\REVIEW.json"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LEAD_DEMO_INTEGRATION_PENDING",
+      "chinese_support_evidence": "Explicit CJK title leading/zero tracking/semantic line breaks in SKILL; Apache-2.0 identified; full scripts/references pending."
+    },
+    {
+      "id": "open-design-style-library",
+      "repo": "https://github.com/nexu-io/open-design",
+      "stars": 97127,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "整個應用有實際使用報告，但不能推論每個內含 style 都有人用；集合記錄暫緩。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/nexu-io/open-design",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/nexu-io/open-design/issues/8282",
+          "kind": "public-nonowner-report",
+          "note": "Reports repeatedly running design tasks on packaged 0.22.2 with machine, OS and logs; observed crash symptoms are a usage report, not independently reproduced here."
+        },
+        {
+          "url": "https://github.com/nexu-io/open-design/issues/8284",
+          "kind": "public-nonowner-report",
+          "note": "Related report describes concrete task previews and packaged app cache behavior."
+        }
+      ],
+      "medium": "設計工作台／範本集合",
+      "slug": null,
+      "source_license_gate": {
+        "status": "NOT_FULLY_REVIEWED",
+        "license": "Apache-2.0",
+        "note": "採用度唔豁免來源、references、scripts 及授權審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "Traditional Chinese documentation; skill/template tree enumerated; individual Chinese typography support and full dependency review pending."
+    },
+    {
+      "id": "manus-ui-style",
+      "repo": "https://github.com/cicia-night/manus-ui-style",
+      "stars": 0,
+      "status": "SKIP",
+      "adoption_status": "SKIP",
+      "reason": "0 stars，亦未找到獨立使用證據；來源另缺明確授權檔。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/cicia-night/manus-ui-style",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/cicia-night/manus-ui-style/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "SKILL font table explicitly names Noto Serif / Noto Sans for Asian scripts; conflicts with strict only Libre Baskerville/DM Sans rule. Source intent only, no rendered proof."
+    },
+    {
+      "id": "acid-depth-poster",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "bauhaus-visual",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "brand-icon-banner",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "craft-diorama-still-life",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "cyber-terminal-schematic",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "duotone-press-collage",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "engineering-blueprint-sheet",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "flat-field-cover-poster",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "grainy-plane-style",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "CHINESE_RELATED_TEXT_FREE_VISUAL_NOT_TYPOGRAPHY_VALIDATION"
+    },
+    {
+      "id": "halftone-ui-collage",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "ink-satire-figures",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "CHINESE_RELATED_TEXT_FREE_VISUAL_NOT_TYPOGRAPHY_VALIDATION"
+    },
+    {
+      "id": "mono-editorial-banner",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "neo-brutalist-poster",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "outline-figure-explainer",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "paper-workflow-hero",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "plakatstil-object-poster",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "quiet-paper-specimen",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "swiss-typographic-poster",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "travel-collage-postcard",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "visual-identity-expander",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "stars": 79,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "同一 repo 有79 stars，但所見5個 PR 都係作者本人；目錄／作者社交提及唔等於第三方使用，20個技能逐項保留。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://api.github.com/repos/FANzR-arch/Phil-design-skills/issues?state=all&per_page=100",
+          "kind": "bounded-negative-search",
+          "note": "有界搜尋未建立獨立使用；唔代表冇任何私人用戶。"
+        }
+      ],
+      "medium": "圖像提示詞／海報",
+      "slug": null,
+      "source_license_gate": {
+        "status": "MISSING_EXPLICIT_LICENSE",
+        "license": null,
+        "note": "完整明確授權條款未找到；亦未完成整包安裝審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "SHARED_CHINESE_GUIDE_AND_USER_LANGUAGE_TEXT_RENDER_UNVERIFIED"
+    },
+    {
+      "id": "jiji262-claude-design",
+      "repo": "https://github.com/jiji262/claude-design-skill",
+      "stars": 199,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 stars；兩個非作者帳戶報告安裝後載入錯誤，證明採用嘗試，唔代表成功出圖。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/jiji262/claude-design-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/jiji262/claude-design-skill/issues/1",
+          "kind": "public-nonowner-report",
+          "note": "Reports actual skill installation/loading validation failure due to description length."
+        },
+        {
+          "url": "https://github.com/jiji262/claude-design-skill/issues/1#issuecomment-4327875955",
+          "kind": "public-nonowner-report",
+          "note": "Clarifies failure persists after installation when Codex loads it; supplies local Codex/macOS/Node environment."
+        },
+        {
+          "url": "https://github.com/jiji262/claude-design-skill/issues/1#issuecomment-4553188776",
+          "kind": "public-nonowner-report",
+          "note": "Independent corroboration of the same error."
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "jiji",
+      "source_license_gate": {
+        "status": "REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "Pinned package來源審閱已完成；安裝/native發現/行為及整合驗收另計。",
+        "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\packages\\jiji262-source-review.json"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LEAD_DEMO_INTEGRATION_PENDING",
+      "chinese_support_evidence": {
+        "classification": "CHINESE_README_ONLY_LAYOUT_UNVERIFIED",
+        "evidence": "README.zh.md exists; its line 53 explicitly describes bilingual README files that the agent does not read.",
+        "limitations": "No Chinese font, CJK or Chinese mixing/layout rule located in the full downloaded-text keyword scan; reviewed style references mostly specify Latin or Japanese fonts. No bilingual rendered acceptance."
+      }
+    },
+    {
+      "id": "simonzhangm-web-design-engineer",
+      "repo": "https://github.com/SimonZhangM/web-design-skill",
+      "stars": 0,
+      "status": "SKIP",
+      "adoption_status": "SKIP",
+      "reason": "此指定 fork 為0 stars，未找到使用證據；唔借用母 repo 嘅 stars 或用戶。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/SimonZhangM/web-design-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/SimonZhangM/web-design-skill/issues",
+          "kind": "bounded-negative-search",
+          "note": "指定來源搜尋未找到具體独立使用報告；範圍詳見 web.json。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": null,
+      "source_license_gate": {
+        "status": "NOT_FULLY_REVIEWED",
+        "license": "MIT",
+        "note": "採用度唔豁免來源、references、scripts 及授權審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": {
+        "classification": "CHINESE_README_ONLY_LAYOUT_UNVERIFIED",
+        "evidence": "README.zh-CN.md is present. Readme typography comparison mentions Noto Serif SC as the BEFORE example. MUJI recipe line 18 names Noto Sans CJK JP explicitly for Japanese-bilingual deployments.",
+        "limitations": "A Chinese font in a rejected before-example and a Japanese font recipe do not establish Chinese support. No Chinese font fallback or Chinese layout guidance located in all 33 package files by keyword search; references not all fully read."
+      }
+    },
+    {
+      "id": "cinematic-ui",
+      "repo": "https://github.com/akseolabs-seo/cinematic-ui",
+      "stars": 65,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "有 stars；現有 issue 係推廣合作邀請，未找到實際獨立安裝或使用報告。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/akseolabs-seo/cinematic-ui",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/akseolabs-seo/cinematic-ui/issues",
+          "kind": "bounded-negative-search",
+          "note": "指定來源搜尋未找到具體独立使用報告；範圍詳見 web.json。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": null,
+      "source_license_gate": {
+        "status": "NOT_FULLY_REVIEWED",
+        "license": "MIT",
+        "note": "採用度唔豁免來源、references、scripts 及授權審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": {
+        "classification": "EXPLICIT_CHINESE_PROMPT_SUPPORT_LAYOUT_UNVERIFIED",
+        "evidence": "SKILL.md description explicitly includes requests phrased in Chinese; Start requires mirroring the user's language in questions and deliverables. Repository has both README.zh-TW.md and README.zh-CN.md.",
+        "limitations": "Selected typography files name general Noto Sans/Serif and Japanese Noto Sans JP but no SC/TC font policy. Whole library not reviewed, so Chinese layout support remains unverified. No bilingual rendered acceptance."
+      }
+    },
+    {
+      "id": "diagram-design",
+      "repo": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 41375,
+      "status": "BLOCKED_REVIEW",
+      "adoption_status": "PASS",
+      "reason": "有 stars 同具體使用報告；採用度通過。自動批准審查認為 hybrid source review 未足以啟用，今輪只保留來源及待審流程試作，不列正式合資格 skill。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/cathrynlavery/diagram-design",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/cathrynlavery/diagram-design/issues/185",
+          "kind": "public-nonowner-report",
+          "note": "Reports repackaging for claude.ai and an installed plugin version 2.6.12; identifies missing referenced assets."
+        },
+        {
+          "url": "https://github.com/cathrynlavery/diagram-design/issues/195",
+          "kind": "public-nonowner-report",
+          "note": "Reports actual installed-copy Traditional Chinese/Korean SVG font export mismatch at 2.6.15 with reproduction detail."
+        }
+      ],
+      "medium": "HTML／SVG 圖解",
+      "slug": "diagram",
+      "source_license_gate": {
+        "status": "REVIEWED_WITH_EXPLICIT_HYBRID_LIMITS",
+        "license": "MIT",
+        "note": "Diagram：18 core files及39 code sections人工全文審，其餘template/prose機器掃描；唔聲稱238檔全部人工全文審。",
+        "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\packages\\diagram-design-source-review-v2.json",
+        "activation": "BLOCKED_BY_AUTO_REVIEW"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LOCAL_DRAFT_NOT_ACTIVATED",
+      "chinese_support_evidence": "Explicit Noto Sans TC and Noto Serif TC link and Traditional Chinese reference in entrypoint; references/scripts not fully reviewed."
+    },
+    {
+      "id": "qiaomu-epub-book-generator",
+      "repo": "https://github.com/joeseesun/qiaomu-epub-book-generator",
+      "stars": 132,
+      "status": "BLOCKED_LICENSE",
+      "adoption_status": "PASS",
+      "reason": "有132 stars及111次平台安裝記錄；README 有 MIT 聲明，但完整授權 notice 缺失，runtime 審閱亦未完成，今輪暫不啟用。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/joeseesun/qiaomu-epub-book-generator",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/joeseesun/qiaomu-epub-book-generator/qiaomu-epub-book-generator",
+          "kind": "platform-install-counter",
+          "note": "觀察到 111 次安裝事件。"
+        }
+      ],
+      "medium": "EPUB 電子書／封面",
+      "slug": null,
+      "source_license_gate": {
+        "status": "BLOCKED_LICENSE",
+        "license": "MIT_DECLARED_NOTICE_INCOMPLETE",
+        "note": "有132 stars及111次平台安裝記錄；README 有 MIT 聲明，但完整授權 notice 缺失，runtime 審閱亦未完成，今輪暫不啟用。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "Explicit Chinese font optimization claim; runtime scripts unreviewed; not a website engine."
+    },
+    {
+      "id": "qiaomu-ppt",
+      "repo": "https://github.com/joeseesun/qiaomu-ppt",
+      "stars": 35,
+      "status": "WORKFLOW_ONLY",
+      "adoption_status": "PASS",
+      "reason": "有 stars及27次平台安裝記錄，但屬生產路由流程，唔係獨立 style engine，唔充作 GED style 示範。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/joeseesun/qiaomu-ppt",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/joeseesun/qiaomu-ppt/qiaomu-ppt",
+          "kind": "platform-install-counter",
+          "note": "觀察到 27 次安裝事件。"
+        }
+      ],
+      "medium": "簡報生產路由流程",
+      "slug": null,
+      "source_license_gate": {
+        "status": "NOT_FULLY_REVIEWED",
+        "license": "AGPL-3.0-only declared in entrypoint",
+        "note": "採用度唔豁免來源、references、scripts 及授權審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "Chinese-first PPT/PPTX guidance verified on public entrypoint; full package and pin pending."
+    },
+    {
+      "id": "codex-comic",
+      "repo": "https://github.com/SyMind/codex-comic",
+      "stars": 19,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "有19粒 stars；未找到使用證據；目錄頁冇計數唔等於零使用。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/SyMind/codex-comic",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/symind/codex-comic/codex-comic",
+          "kind": "platform-install-counter",
+          "note": "頁面未顯示計數，不解讀為零安裝。"
+        }
+      ],
+      "medium": "漫畫",
+      "slug": null,
+      "source_license_gate": {
+        "status": "NOT_FULLY_REVIEWED",
+        "license": null,
+        "note": "採用度唔豁免來源、references、scripts 及授權審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "Chinese hand-drawn comic intent in primary repository description; full package, pin and rendering unverified."
+    },
+    {
+      "id": "nuyoah-xiezhen-prompt",
+      "repo": "https://github.com/nuyoah-ai-works/nuyoah-xiezhen-prompt",
+      "stars": 734,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 stars及543次平台安裝記錄；MIT 完整來源已審，示範媒介為中文攝影提示詞。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/nuyoah-ai-works/nuyoah-xiezhen-prompt",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/nuyoah-ai-works/nuyoah-xiezhen-prompt/nuyoah-xiezhen-prompt",
+          "kind": "platform-install-counter",
+          "note": "觀察到 543 次安裝事件。"
+        }
+      ],
+      "medium": "中文人像攝影提示詞",
+      "slug": "nuyoah",
+      "source_license_gate": {
+        "status": "REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "Pinned package來源審閱已完成；安裝/native發現/行為及整合驗收另計。",
+        "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\nuyoah\\REVIEW.json"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LEAD_DEMO_INTEGRATION_PENDING",
+      "chinese_support_evidence": "Chinese prompt authoring only; no Chinese lettering/layout proof; full package and pin unverified."
+    },
+    {
+      "id": "frontend-design",
+      "repo": "https://github.com/anthropics/skills",
+      "stars": 177194,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 repo stars，指定技能有 901.5K 次平台安裝記錄；數字只作採用代理，唔代表独立真人或成功設計。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/anthropics/skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+          "kind": "platform-install-counter-lead-verified",
+          "note": "901.5K 次顯示安裝事件；主線於2026-09-20核實公開／快取快照，非獨立人數或成功使用數。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": null,
+      "source_license_gate": {
+        "status": "EXISTING_REVIEWED_PACKAGE",
+        "license": "Apache-2.0",
+        "note": "現有 source lock／catalog 已審來源；本表冇重新安裝或執行。"
+      },
+      "existing_demo_urls": [
+        "/",
+        "/zh-hant/"
+      ],
+      "demo_status": "EXISTING_BASELINE",
+      "chinese_support_evidence": "通用設計 skill；已於 GED 中英雙語版本實作。唔冒稱上游本身有專用中文規範。"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 129115,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 repo stars，指定技能有 362.1K 次平台安裝記錄；數字只作採用代理，唔代表独立真人或成功設計。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+          "kind": "platform-install-counter-lead-verified",
+          "note": "362.1K 次顯示安裝事件；主線於2026-09-20核實公開／快取快照，非獨立人數或成功使用數。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "uipro",
+      "source_license_gate": {
+        "status": "EXISTING_REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "現有 source lock／catalog 已審來源；本表冇重新安裝或執行。"
+      },
+      "existing_demo_urls": [
+        "/style-lab/uipro/",
+        "/style-lab/uipro/zh-hant/"
+      ],
+      "demo_status": "EXISTING_DEMO",
+      "chinese_support_evidence": "來源有明確中文排版／字體規則；簡中亦符合收錄條件。GED demo 使用繁中，逐頁驗證。"
+    },
+    {
+      "id": "minimalist-ui",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "stars": 88532,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 repo stars，指定技能有 335.7K 次平台安裝記錄；數字只作採用代理，唔代表独立真人或成功設計。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/Leonxlnx/taste-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/minimalist-ui",
+          "kind": "platform-install-counter-lead-verified",
+          "note": "335.7K 次顯示安裝事件；主線於2026-09-20核實公開／快取快照，非獨立人數或成功使用數。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "minimalist",
+      "source_license_gate": {
+        "status": "EXISTING_REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "現有 source lock／catalog 已審來源；本表冇重新安裝或執行。"
+      },
+      "existing_demo_urls": [
+        "/style-lab/minimalist/",
+        "/style-lab/minimalist/zh-hant/"
+      ],
+      "demo_status": "EXISTING_DEMO",
+      "chinese_support_evidence": "通用設計 skill；已於 GED 中英雙語版本實作。唔冒稱上游本身有專用中文規範。"
+    },
+    {
+      "id": "high-end-visual-design",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "stars": 88532,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 repo stars，指定技能有 364.8K 次平台安裝記錄；數字只作採用代理，唔代表独立真人或成功設計。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/Leonxlnx/taste-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/high-end-visual-design",
+          "kind": "platform-install-counter-lead-verified",
+          "note": "364.8K 次顯示安裝事件；主線於2026-09-20核實公開／快取快照，非獨立人數或成功使用數。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "high-end",
+      "source_license_gate": {
+        "status": "EXISTING_REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "現有 source lock／catalog 已審來源；本表冇重新安裝或執行。"
+      },
+      "existing_demo_urls": [
+        "/style-lab/high-end/",
+        "/style-lab/high-end/zh-hant/"
+      ],
+      "demo_status": "EXISTING_DEMO",
+      "chinese_support_evidence": "通用設計 skill；已於 GED 中英雙語版本實作。唔冒稱上游本身有專用中文規範。"
+    },
+    {
+      "id": "industrial-brutalist-ui",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "stars": 88532,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 repo stars，指定技能有 313.6K 次平台安裝記錄；數字只作採用代理，唔代表独立真人或成功設計。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/Leonxlnx/taste-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/industrial-brutalist-ui",
+          "kind": "platform-install-counter-lead-verified",
+          "note": "313.6K 次顯示安裝事件；主線於2026-09-20核實公開／快取快照，非獨立人數或成功使用數。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "industrial",
+      "source_license_gate": {
+        "status": "EXISTING_REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "現有 source lock／catalog 已審來源；本表冇重新安裝或執行。"
+      },
+      "existing_demo_urls": [
+        "/style-lab/industrial/",
+        "/style-lab/industrial/zh-hant/"
+      ],
+      "demo_status": "EXISTING_DEMO",
+      "chinese_support_evidence": "通用設計 skill；已於 GED 中英雙語版本實作。唔冒稱上游本身有專用中文規範。"
+    },
+    {
+      "id": "apple-design",
+      "repo": "https://github.com/emilkowalski/skills",
+      "stars": 38900,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 repo stars，指定技能有 149.5K 次平台安裝記錄；數字只作採用代理，唔代表独立真人或成功設計。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/emilkowalski/skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/emilkowalski/skills/apple-design",
+          "kind": "platform-install-counter-lead-verified",
+          "note": "149.5K 次顯示安裝事件；主線於2026-09-20核實公開／快取快照，非獨立人數或成功使用數。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "apple",
+      "source_license_gate": {
+        "status": "EXISTING_REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "現有 source lock／catalog 已審來源；本表冇重新安裝或執行。"
+      },
+      "existing_demo_urls": [
+        "/style-lab/apple/",
+        "/style-lab/apple/zh-hant/"
+      ],
+      "demo_status": "EXISTING_DEMO",
+      "chinese_support_evidence": "通用設計 skill；已於 GED 中英雙語版本實作。唔冒稱上游本身有專用中文規範。"
+    },
+    {
+      "id": "design-style",
+      "repo": "https://github.com/xdx888999/xdx-lab-design-skill",
+      "stars": 31,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "有31 stars，但未找到獨立使用證據；先前 demo 保留為歷史比較，唔當今輪採用度通過。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/xdx888999/xdx-lab-design-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/xdx888999/xdx-lab-design-skill/issues",
+          "kind": "bounded-negative-search",
+          "note": "main-issues.json 觀察到空 issue/PR 結果；未找到獨立採用。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": null,
+      "source_license_gate": {
+        "status": "EXISTING_REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "現有 source lock／catalog 已審來源；本表冇重新安裝或執行。"
+      },
+      "existing_demo_urls": [
+        "/style-lab/institutional/",
+        "/style-lab/institutional/zh-hant/",
+        "/style-lab/ink/",
+        "/style-lab/ink/zh-hant/",
+        "/style-lab/deco/",
+        "/style-lab/deco/zh-hant/"
+      ],
+      "demo_status": "EXISTING_DEMO_ADOPTION_HOLD",
+      "chinese_support_evidence": "來源有明確中文排版／字體規則；簡中亦符合收錄條件。GED demo 使用繁中，逐頁驗證。"
+    },
+    {
+      "id": "web-design",
+      "repo": "https://github.com/xiaopu-ai/web-design",
+      "stars": 774,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 stars；非作者 PR #5 修正 demo 對比／配色，PR #4 修訂重複規則，具體參與證據。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/xiaopu-ai/web-design",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/xiaopu-ai/web-design/pull/5",
+          "kind": "public-nonowner-contribution",
+          "note": "Appiie 提交具體排版／規則修正。"
+        },
+        {
+          "url": "https://github.com/xiaopu-ai/web-design/pull/4",
+          "kind": "public-nonowner-contribution",
+          "note": "khomiakov01 提交具體排版／規則修正。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "web-design",
+      "source_license_gate": {
+        "status": "EXISTING_REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "現有 source lock／catalog 已審來源；本表冇重新安裝或執行。"
+      },
+      "existing_demo_urls": [
+        "/style-lab/web-design/",
+        "/style-lab/web-design/zh-hant/"
+      ],
+      "demo_status": "EXISTING_DEMO",
+      "chinese_support_evidence": "來源有明確中文排版／字體規則；簡中亦符合收錄條件。GED demo 使用繁中，逐頁驗證。"
+    },
+    {
+      "id": "qiaomu-design",
+      "repo": "https://github.com/joeseesun/qiaomu-design",
+      "stars": 560,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 stars；非作者 nardinmarcus 回報安裝後缺少 references/scripts，屬實際安裝證據。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/joeseesun/qiaomu-design",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/issues/14",
+          "kind": "public-nonowner-installation-report",
+          "note": "nardinmarcus 提供具體安裝後缺檔問題。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "qiaomu",
+      "source_license_gate": {
+        "status": "EXISTING_REVIEWED_PACKAGE",
+        "license": "MIT",
+        "note": "現有 source lock／catalog 已審來源；本表冇重新安裝或執行。"
+      },
+      "existing_demo_urls": [
+        "/style-lab/qiaomu/",
+        "/style-lab/qiaomu/zh-hant/"
+      ],
+      "demo_status": "EXISTING_DEMO",
+      "chinese_support_evidence": "來源有明確中文排版／字體規則；簡中亦符合收錄條件。GED demo 使用繁中，逐頁驗證。"
+    },
+    {
+      "id": "design-taste",
+      "repo": "https://github.com/madebymustafa/design-taste",
+      "stars": 1,
+      "status": "HOLD",
+      "adoption_status": "HOLD",
+      "reason": "有1粒 star；作者展示同自動目錄唔等於第三方使用，中文排版亦未核實。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/madebymustafa/design-taste",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/madebymustafa/design-taste/issues",
+          "kind": "bounded-negative-search",
+          "note": "指定來源搜尋未找到具體独立使用報告；範圍詳見 web.json。"
+        }
+      ],
+      "medium": "網站樣式集合",
+      "slug": null,
+      "source_license_gate": {
+        "status": "NOT_FULLY_REVIEWED",
+        "license": null,
+        "note": "採用度唔豁免來源、references、scripts 及授權審閱。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "NOT_CREATED_UNDER_CURRENT_GATE",
+      "chinese_support_evidence": "完整來源文字搜尋未見明確中文／CJK規範；中文能力待實作核實，唔當作不支援。"
+    },
+    {
+      "id": "emil-design-eng",
+      "repo": "https://github.com/emilkowalski/skills",
+      "stars": 38900,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 repo stars，指定技能有 282K 次平台安裝記錄；數字只作採用代理，唔代表独立真人或成功設計。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/emilkowalski/skills",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/emilkowalski/skills/emil-design-eng",
+          "kind": "platform-install-counter-lead-verified",
+          "note": "282K 次顯示安裝事件；主線於2026-09-20核實公開／快取快照，非獨立人數或成功使用數。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "emil",
+      "source_license_gate": {
+        "status": "LEAD_INTEGRATION_REVIEW_PENDING_SNAPSHOT",
+        "license": "MIT",
+        "note": "採用度由主線確認；完整來源審閱與實際整合由主線另行記錄，唔由此表推定已安裝。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LEAD_DEMO_INTEGRATION_PENDING",
+      "chinese_support_evidence": "來源／實際中文示範由主線另驗；本採用度表唔認證字形、換行或雙語品質。"
+    },
+    {
+      "id": "hallmark",
+      "repo": "https://github.com/Nutlope/hallmark",
+      "stars": 28919,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 repo stars，指定技能有 55K 次平台安裝記錄；數字只作採用代理，唔代表独立真人或成功設計。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/Nutlope/hallmark",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/nutlope/hallmark/hallmark",
+          "kind": "platform-install-counter-lead-verified",
+          "note": "55K 次顯示安裝事件；主線於2026-09-20核實公開／快取快照，非獨立人數或成功使用數。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "hallmark",
+      "source_license_gate": {
+        "status": "LEAD_INTEGRATION_REVIEW_PENDING_SNAPSHOT",
+        "license": "MIT",
+        "note": "採用度由主線確認；完整來源審閱與實際整合由主線另行記錄，唔由此表推定已安裝。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LEAD_DEMO_INTEGRATION_PENDING",
+      "chinese_support_evidence": "來源／實際中文示範由主線另驗；本採用度表唔認證字形、換行或雙語品質。"
+    },
+    {
+      "id": "impeccable",
+      "repo": "https://github.com/pbakaus/impeccable",
+      "stars": 69202,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 stars；非作者回報工作區與 Tailwind spinner 檢查問題，具體使用證據。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/pbakaus/impeccable",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/issues/841",
+          "kind": "public-nonowner-use-report",
+          "note": "工作區／Tailwind spinner 實際檢查情境；未重現 bug 或驗證真人身份。"
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/issues/837",
+          "kind": "public-nonowner-use-report",
+          "note": "工作區／Tailwind spinner 實際檢查情境；未重現 bug 或驗證真人身份。"
+        }
+      ],
+      "medium": "網站／介面",
+      "slug": "impeccable",
+      "source_license_gate": {
+        "status": "LEAD_INTEGRATION_REVIEW_PENDING_SNAPSHOT",
+        "license": "Apache-2.0",
+        "note": "採用度由主線確認；完整來源審閱與實際整合由主線另行記錄，唔由此表推定已安裝。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LEAD_DEMO_INTEGRATION_PENDING",
+      "chinese_support_evidence": "來源／實際中文示範由主線另驗；本採用度表唔認證字形、換行或雙語品質。"
+    },
+    {
+      "id": "brandkit",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "stars": 88532,
+      "status": "PASS",
+      "adoption_status": "PASS",
+      "reason": "有 repo stars，指定技能有 303.2K 次平台安裝記錄；數字只作採用代理，唔代表独立真人或成功設計。",
+      "evidence": [
+        {
+          "url": "https://api.github.com/repos/Leonxlnx/taste-skill",
+          "kind": "repository-metadata",
+          "note": "2026-09-20 公開快照；repo stars 並非此技能嘅獨立用戶數。"
+        },
+        {
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/brandkit",
+          "kind": "platform-install-counter-lead-verified",
+          "note": "303.2K 次顯示安裝事件；主線於2026-09-20核實公開／快取快照，非獨立人數或成功使用數。"
+        }
+      ],
+      "medium": "品牌系統／網站",
+      "slug": "brandkit",
+      "source_license_gate": {
+        "status": "LEAD_INTEGRATION_REVIEW_PENDING_SNAPSHOT",
+        "license": "MIT",
+        "note": "採用度由主線確認；完整來源審閱與實際整合由主線另行記錄，唔由此表推定已安裝。"
+      },
+      "existing_demo_urls": [],
+      "demo_status": "LEAD_DEMO_INTEGRATION_PENDING",
+      "chinese_support_evidence": "來源／實際中文示範由主線另驗；本採用度表唔認證字形、換行或雙語品質。"
+    }
+  ]
+}

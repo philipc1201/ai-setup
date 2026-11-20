@@ -1,0 +1,1988 @@
+{
+  "id": "design-style",
+  "repo": "https://github.com/xdx888999/xdx-lab-design-skill",
+  "commit": "b849c1f77dc7b87734c4411015ec6154cd86fc48",
+  "review_by": "same-platform read-only agent; detailed full-text scope in audit",
+  "audit": "# xdx design-style — completed installation-core source review\n\nDate: 2026-09-20. This supersedes the limited manual-reference coverage in `AUDIT.md` and `manifest.json`; those initial audit outputs remain unchanged for traceability. Use this report and `manifest-complete.json` for installation decisions.\n\nDelegated same-platform source review only. No additional skill applied. No upstream JavaScript or tests executed, no skill installation, no catalog/source modification, no company material transmitted. The only executed local Python scripts were reviewer-authored inventory/hash/report scripts in this audit directory.\n\n## Exact source and install boundary\n\n- Repository: https://github.com/xdx888999/xdx-lab-design-skill\n- Commit: `b849c1f77dc7b87734c4411015ec6154cd86fc48`\n- Archive SHA256: `15dce42d2a552333e92743dd87876bab67357a1870043b4bb6e2bcc705706fd4`\n- Reusable root: `source/xdx-lab-design-skill-b849c1f77dc7b87734c4411015ec6154cd86fc48/` under this audit directory.\n- Faithful installation core: original `SKILL.md`, `LICENSE`, complete `references/`, complete `tools/`: **91 files**. README.md may accompany these as documentation. Preserve the original SKILL and all source bytes.\n- License: MIT, copyright 2026 XDX_Lab; read in full and retain.\n- Native skill frontmatter name: `design-style`. It is one skill containing 50 full style specs, 20 full master-method specs and a fallback knowledge file. The knowledge file has 139 numbered subsections including the same 20 masters and overlapping style ideas. Do not describe that as 139 additional installable skills.\n- README install examples point to a different, lightweight `xdx-lab-design-style-skill` repository. This review does not establish that source's identity or equivalence.\n\n## Completed coverage\n\nManually read in full: SKILL.md, LICENSE, README.md, **all 73 reference Markdown files**, and **all 16 tools .mjs files**, including eight tests. Reference coverage includes styles 01–50, masters 01–20, both indexes, and every paragraph/table of the Chinese knowledge file. Exact paths appear in `manual_full_text_review.files` in the completed manifest: **92 files**, including the 91-file install core.\n\nWhole-reference execution/override pattern scan returned zero matches for the patterns recorded in the manifest. This supplements rather than replaces the full text read. All 172 downloaded source files were hash checked against the initial manifest after reading; bytes unchanged.\n\nOutside the chosen installation core: gallery docs, two gallery JS files, screenshots/images/PPTX, upstream .ai context and README translations were only inventoried/hashed. Do not install this extra material under a claim it was manually reviewed. External citation lines were inspected but linked pages were not opened; historical/cultural attributions and trend claims were not independently verified. No browser/product tests were run by this agent.\n\n## Chinese support\n\nThe package meets the user's acceptance of Simplified or Traditional Chinese support: instructions, names and prompts accept Chinese, and several source specs include concrete CJK choices. Style 06 names PingFang SC/Noto Sans SC; style 20 explicitly separates Chinese/Latin fonts, hierarchy and Chinese body line-height 1.8–2.0; styles 31/32/33 specify Noto Serif SC; style 35 has a Chinese serif fallback; masters 13/15 include CJK font stacks. Master 07 explicitly requires multilingual small-size legibility. The entire fallback knowledge file is in Chinese.\n\nThis is package-level capability, **not proof that every style renders Chinese correctly as-is**. Many Latin style fonts have no CJK coverage. GED demos need the existing Hong Kong Traditional Chinese copy, explicit CJK fallback fonts, language-specific wrapping/spacing and actual bilingual browser checks. Do not omit styles just because their fit for GED is weaker; label interpretation and let the user choose.\n\n## Source behavior and executable review\n\nThe reviewed tools use Node standard libraries, with no dependency install, network client or credential reader. No instruction to exfiltrate data or override user/system authority was found in the inspected install core.\n\n- `check-output.mjs` reads supplied HTML/spec files and reports inline CSS colors/fonts. It does not follow linked CSS, only compares the first declared font-family and is not a browser/accessibility verifier. Passing it alone would not validate GED's external stylesheets or Chinese rendering.\n- `lint.mjs` reads structure/tokens/contrast and prints findings; its checks do not certify rendered content.\n- `export.mjs` reads and prints generated CSS/Tailwind/DTCG values; an unused write import does not itself write.\n- `transform.mjs` rewrites DESIGN.md files unless `--dry-run`. Do not execute against preserved upstream copies.\n- Tests create their own OS temp directories, call local Node CLIs with argument arrays and clean their own fixtures. `repository-content.test.mjs` additionally expects `docs/` gallery material, so the 91-file runtime copy cannot claim that complete repository test passes.\n- SKILL's default recommendation of 2–3 styles before selection is superseded by the user's explicit request to demo all. Its suggestions for Google Fonts/external imagery are not permission to upload company content or introduce unnecessary external services.\n\n## Concrete quality issues for integration\n\nThese are source-content limitations, not a reason to discard styles or edit upstream bytes. Derive demo decisions from the full prose and record project adaptations separately; do not blindly export frontmatter as authoritative production tokens.\n\n1. **Malformed/contradictory generated frontmatter.** Several files repeat YAML keys such as surface/heading, losing roles in ordinary parsers. Style 02 lines 26–28 creates a `105` typography role with 2px type; styles 03/04/08 also contain 1–5px artifacts. Style 12 line 16 and style 13 line 23 use an rgba color string as fontFamily. Style 35 line 39 sets section-padding 680px, whereas the prose describes a 680px text width and 120–160px section spacing.\n2. **Multiple button variants merged into one invalid token.** Style 43 lines 42–43 and style 47 lines 39–40 set identical foreground/background colors, while their prose correctly distinguishes primary and ghost variants. Similar cross-role merging occurs in styles 36/39/41/44/46/49. Other component values combine commentary or multiple CSS properties into a single value. Keep distinct semantic roles when implementing.\n3. **Contrast claims are not rendered-page acceptance.** Many tables test background colors as though they were text; several small muted text styles and white-on-bright-accent CTAs are below normal-text contrast. Ratios are rounded to one decimal, so threshold labels can overstate borderline combinations. Verify actual computed foreground/background pairs and readable controls; select an accessible source role where possible.\n4. **Style exaggeration does not override usability.** Style 42 line 253 says not to make the page readable in bright sunlight. Style 50 allows oversized mobile text; master 17 celebrates purposeful legibility disruption. Keep clear navigation/CTA, Chinese wrapping and readable content; demonstrate the visual character rather than inaccessible behavior. Motion/glitch styles need a reduced-motion route if implemented.\n5. **Examples are not GED facts.** Figures, ratings, countdowns, logos, accreditations, medical compliance badges, financial assets and endorsements are illustrative. Do not transfer these to GED claims. Existing Housing I&T Summit facts remain the project authority.\n6. **Cultural/historical summaries are inspiration, not verified scholarship.** Some sweeping descriptions and inconsistent prescriptions occur across the knowledge file and style leaves (e.g. symmetry, gradients, ornaments). Preserve source, interpret carefully and avoid presenting these narratives as independently verified facts. Named-master specs consistently ask for original work rather than copying specific brand marks, posters or commercial assets.\n\n## Conclusion and remaining verification\n\nThe complete **chosen installation core** has now received the required manual source review. No source-review security blocker was found in that boundary. It is suitable to catalog as one Chinese-capable style skill and to copy its preserved core within the user's authorized scope, with the quality limitations above retained.\n\nInstallation bytes, native skill discovery, demo implementation, every EN/Chinese desktop/mobile render and real interactions remain the lead's separate work and must not be claimed from this audit. This report does not certify the excluded gallery or the accuracy of every external historical citation.\n",
+  "manifest": {
+    "repository": "https://github.com/xdx888999/xdx-lab-design-skill",
+    "commit": "b849c1f77dc7b87734c4411015ec6154cd86fc48",
+    "source_root": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\catalog-audit-xdx\\source\\xdx-lab-design-skill-b849c1f77dc7b87734c4411015ec6154cd86fc48",
+    "archive_sha256": "15dce42d2a552333e92743dd87876bab67357a1870043b4bb6e2bcc705706fd4",
+    "files": [
+      {
+        "path": ".ai/progress.md",
+        "bytes": 13969,
+        "sha256": "f1ce0b6e1936525f77986865acb9846e85e6a2200698124f375707de4498d0a0",
+        "install_core": false
+      },
+      {
+        "path": ".gitignore",
+        "bytes": 69,
+        "sha256": "0acbd3c6c08a08932b4c630522e9808587dfdb7a4375719a9dc8a0adf6b9c9a5",
+        "install_core": false
+      },
+      {
+        "path": "docs/.nojekyll",
+        "bytes": 1,
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "install_core": false
+      },
+      {
+        "path": "docs/assets/example-showcase-overview.png",
+        "bytes": 1658041,
+        "sha256": "b6cbc6db56211c767440ccd267b6561dbe946f295f500ff5f203434fab529692",
+        "install_core": false
+      },
+      {
+        "path": "docs/assets/gallery-overview.png",
+        "bytes": 323844,
+        "sha256": "0f4fd8691e285bd9bc2587c96aef35ab94e322de18d1c57de7ee11d7737713c2",
+        "install_core": false
+      },
+      {
+        "path": "docs/assets/master-detail-scher.png",
+        "bytes": 118481,
+        "sha256": "3d2ec81544357acd1887291465003575b9b3bdc8dbd803fe55e53ce34e8b54fa",
+        "install_core": false
+      },
+      {
+        "path": "docs/assets/master-overview.png",
+        "bytes": 299304,
+        "sha256": "fc2f48e109e1a0bbe77a07af32989e7fee64fe52b8a6487690f93a4c2fe6aa20",
+        "install_core": false
+      },
+      {
+        "path": "docs/assets/style-detail-song.png",
+        "bytes": 266113,
+        "sha256": "691ee8bade2fba4ffc26a183fe24143535b8bc3b3de59ff9d1d4a447af03bd5b",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/academic-codex-whitepaper-2026.png",
+        "bytes": 136681,
+        "sha256": "85dd2087e1157e22be8b3994efd1afd2c2f5746ca64ebcd6257b01275cb2f4bf",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/academic-codex-whitepaper-2026.pptx",
+        "bytes": 48660,
+        "sha256": "4e8084c79df2ca72ac6dbe8c6f12451e32733f0675bb4c249fe009baab6bf2f5",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/cleaning-supplies-crystal-chabot.jpg",
+        "bytes": 301655,
+        "sha256": "3b6d4a5dbe283d403049b01de8fbd39efed6dda6a01f177e69ad4ce4ee9c29d5",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/cleaning-window-building-declan-sun.jpg",
+        "bytes": 969072,
+        "sha256": "5f837cedeadbf017dfaa37cfec07aa5ab1981bf9d56d5a8cf7f677c698b4c7e9",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/dongbei-dipping-vegetables-wikimedia.jpg",
+        "bytes": 6577560,
+        "sha256": "0b7077c2d99fd5b029225ca1da7e0ec58b8a811a89e5b66cad5f15b34c76c05f",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/fashion-editorial-accessory-kate-laine.jpg",
+        "bytes": 824045,
+        "sha256": "d917b8df79c125b7915dfc11107955c12107b219572898b647641b460c9e1f47",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/fashion-editorial-atelier-patterns-collab-media.jpg",
+        "bytes": 439536,
+        "sha256": "41d467b032eec95ed53e9cbe062a50f1fe4e221a04643a4d92f2a4738aa5ca84",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/fashion-editorial-boutique-caroline-badran.jpg",
+        "bytes": 1148160,
+        "sha256": "cbde4438c3c7fd6f60bb2d3717b6ecd35cac6485d0f57c6a3efe0dc6fcd841b4",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/fashion-editorial-designer-vitaly-gariev.jpg",
+        "bytes": 375944,
+        "sha256": "c217f5163b82fe760a676a55e00b9f16ae3b83581df21f3575768a21b2d04838",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/fashion-editorial-polo-campaign-web.jpg",
+        "bytes": 782389,
+        "sha256": "cff7ceba02c18b2060197972d4a5a73a3535a52922799b0106958b87caf8e028",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/fashion-editorial-polo-campaign.jpg",
+        "bytes": 23224415,
+        "sha256": "ab6b33478e17e3ab5f9f5bc8b74861422dacbefb2736f8126339918032afb01e",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/fashion-editorial-still-life-branislav-rodman.jpg",
+        "bytes": 412441,
+        "sha256": "6bb28ee3c0ae861adf38dbd00298f41423d912d99eafb91eaf3da426d36b9024",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/fashion-editorial-studio-shoot-vitaly-gariev.jpg",
+        "bytes": 315621,
+        "sha256": "fcf57243a4142d219f9bb8ef2cc9df87b40045d7e83a1b7dcf428d4871f2b8d9",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/hotel-breakfast-cory-bjork.jpg",
+        "bytes": 589655,
+        "sha256": "4a82ada3511702c749cae78c493449e4956bd8dda2f8728c12d562c94967e2c8",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/hotel-lobby-brian-kairuz.jpg",
+        "bytes": 694442,
+        "sha256": "02150fbbdbee84dc8b2f0f3e9a7b42c98232f55128c5dc6825bc8079e82923f5",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/hotel-resort-pool-jonathan-ikemura.jpg",
+        "bytes": 1884641,
+        "sha256": "5beff00c7fea056b3843c8e450946d481f1f23ef8ed6965c836a8f5a61a11aab",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/hotel-suite-antonio-araujo.jpg",
+        "bytes": 640978,
+        "sha256": "82668fba323878a3f9b8b3124639c270b5c5ec044110f1f15eba357b16670bbc",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/pizza-cheese-closeup-nahima-aparicio.jpg",
+        "bytes": 461215,
+        "sha256": "df973db79c8d9ad1ea12c471f30b13828a3632fbc7c358bf1c6c80e8a1433784",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/sichuan-snow-capped-mountain.jpg",
+        "bytes": 97141,
+        "sha256": "80c7a4ba21862beac3d88aa11166712af3c1bbf8c0b1d0f0dd5547eddd647480",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/assets/y2k-carson-pet-cat-blue-eyes.jpg",
+        "bytes": 2114775,
+        "sha256": "f91f1e37a23344251f40a7731b28b6612fef6cc37a2f1e7f97d5f6610063248c",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/brutalist-web-photographer-exhibition-2026-mobile.png",
+        "bytes": 1500218,
+        "sha256": "2b0daa0736c63547b2013ef75061fbef0a54736c4c60a4924adf91085c296336",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/brutalist-web-photographer-exhibition-2026.html",
+        "bytes": 34323,
+        "sha256": "e983d9a72e85e93bb89edcf646be17e941d9b00daef9b93c9e148e08ed9793b0",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/brutalist-web-photographer-exhibition-2026.png",
+        "bytes": 3115356,
+        "sha256": "bb6e6ab5d7061f253c66cf04d4f0c7c178e52b8f1b3eda41ec21a01de3d78724",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/claymorphism-fitness-app-whiteboard-2026-mobile.png",
+        "bytes": 382837,
+        "sha256": "3a6c9461c8d7dcdfb5b71fdfd484584689eaa3c2c63f01689381e4642359d356",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/claymorphism-fitness-app-whiteboard-2026.html",
+        "bytes": 58222,
+        "sha256": "0f524568f5d6b65846505e1a0d5dc63f006a748548e9ffa4ec79fb1284884efb",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/claymorphism-fitness-app-whiteboard-2026.png",
+        "bytes": 516694,
+        "sha256": "2df0bbf0076fd3ed09bcf75114436969f124b485ae547bef76e629a1a513c903",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/dark-developer-tool-launch-2026-mobile.png",
+        "bytes": 489221,
+        "sha256": "6deedbf451cfe4b70356ab3ad7ab853de598e8ba2c02db5eeea8129d7b8d1ab5",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/dark-developer-tool-launch-2026.html",
+        "bytes": 34258,
+        "sha256": "766d687860e2f7eee43b3845879f023d10550c0891b6628dfa255a0e606b4cdb",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/dark-developer-tool-launch-2026.png",
+        "bytes": 567704,
+        "sha256": "d76fdc3839630bdc040ba22f657e34678f332522c6684359377cdd16e5a367dd",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/fashion-editorial-independent-designer-commerce-2026-mobile.png",
+        "bytes": 2099759,
+        "sha256": "37d9f938b5ad09b2d623d0a34f2150d3bcda89d68fd0ca36fd60dfec549698a9",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/fashion-editorial-independent-designer-commerce-2026.html",
+        "bytes": 39220,
+        "sha256": "37229137c91cd006f54dbf97c640d60ea32ba584600def91a7524a088a276043",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/fashion-editorial-independent-designer-commerce-2026.png",
+        "bytes": 5482764,
+        "sha256": "c7ffeb1ff762db31499df68c0f03cc1e3818028ac2066891d7820e578b89d5ca",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/luxury-premium-clothing-poster-2026-mobile.png",
+        "bytes": 203533,
+        "sha256": "72c0972f0340fe093d6f3e756f36bc229ab39f44da3a3f1bc294257ef0cf311a",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/luxury-premium-clothing-poster-2026.html",
+        "bytes": 6609,
+        "sha256": "6b161c7aa0c3eb92fb1cf17744852b414fb7b7d89fc2d6ac3d860961c9888696",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/luxury-premium-clothing-poster-2026.png",
+        "bytes": 1541192,
+        "sha256": "e48dc6685443649c7795c7d151d5ebeceb5c340f32abe74d270433e1c269524f",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/luxury-premium-pet-shop-poster-2026-mobile.png",
+        "bytes": 202809,
+        "sha256": "0a0732e7b7aa2d387f60feb2a247e61097feeb7eaab3054720b5ca47bab34a83",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/luxury-premium-pet-shop-poster-2026.html",
+        "bytes": 8762,
+        "sha256": "e2079dae2afea6cc628c44af4361725b6ff600b93c7b2ca492c4187ef0976931",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/luxury-premium-pet-shop-poster-2026.png",
+        "bytes": 1434402,
+        "sha256": "7945c05c0ec73f38f715677942e4b1dcc2188d5c7250a338a3795f910f876f8c",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/medical-healthcare-cleaning-company-homepage-2026-mobile.png",
+        "bytes": 1245748,
+        "sha256": "cffb6c1659001d9c5dcaf1d30d999655f07647c341d4b5f30b1c33e93533facf",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/medical-healthcare-cleaning-company-homepage-2026.html",
+        "bytes": 47463,
+        "sha256": "41ee38aa907bacc4944b5f75e25d244df93fd81c1167b86d46652f54c332cbf9",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/medical-healthcare-cleaning-company-homepage-2026.png",
+        "bytes": 2151449,
+        "sha256": "c320d56adb87d3b7d40faacbbc7c04a19b34b78db43b79649d67ecdd1ea7753c",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/nature-organic-chuanzang-travel-poster-2026-mobile.png",
+        "bytes": 160000,
+        "sha256": "fbe58e0b3b8c0fcb868bff9931c6ca6e82b435c01e4b2dda770b00d4ffbc6bab",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/nature-organic-chuanzang-travel-poster-2026.html",
+        "bytes": 12968,
+        "sha256": "dee9a24508109a07c2153767f8d8aa5c3577cf033972b572fe901b4cf338260f",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/nature-organic-chuanzang-travel-poster-2026.png",
+        "bytes": 1013514,
+        "sha256": "df95d61fb2feaa63ffa017afc6701213f46603570b9ead8218bbfdce891504a5",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/restaurant-fine-dining-pizza-poster-2026-mobile.png",
+        "bytes": 199811,
+        "sha256": "9322a189eaa897acce9dc7745661b78a4702a630a98e7e8d32d58e3e5f6cd945",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/restaurant-fine-dining-pizza-poster-2026.html",
+        "bytes": 11237,
+        "sha256": "5510914f0534f7636e1d6cae6e942be6bb47c8ca9019e7805ca33bbd511921f1",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/restaurant-fine-dining-pizza-poster-2026.png",
+        "bytes": 1241255,
+        "sha256": "3f0aa2d82df810904e8f506d3d9645c086d11ab2a3890e39c590431c1920a1bd",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/saas-dashboard-light-manufacturing-control-panel-2026-mobile.png",
+        "bytes": 370730,
+        "sha256": "0a3fca2948871a6a7d2054fbd7738b4c1331c9c96213089a4a4e3bf944acf85c",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/saas-dashboard-light-manufacturing-control-panel-2026.html",
+        "bytes": 54336,
+        "sha256": "4074082e48ad8da964f2bf680041ca98eff1797a06487d569fe73e6a5568633e",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/saas-dashboard-light-manufacturing-control-panel-2026.png",
+        "bytes": 385168,
+        "sha256": "4b3b4f4032a17b0b60887b228e947c6d9f3c673fc6a5591895de6a8230efa588",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/song-kenya-hara-cultural-relics-poster-2026-mobile.png",
+        "bytes": 69994,
+        "sha256": "0731e35c1a742bc5e8f6af6ea9434c83e6a604de0650c2b8de211dd7bee6ca53",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/song-kenya-hara-cultural-relics-poster-2026.html",
+        "bytes": 11698,
+        "sha256": "b04c531503cd2c352b53b2e36b4a09a2b6f5096fb7d4161e2d679257459592b7",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/song-kenya-hara-cultural-relics-poster-2026.png",
+        "bytes": 452792,
+        "sha256": "7f4c6643c914a7cfb9932d756626a012e7ebed4cda33d9f1181c1e1c8f2512ab",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/swiss-vignelli-art-exhibition-poster-2026-mobile.png",
+        "bytes": 25458,
+        "sha256": "c05315dacb223f8cdefc478a90911947f6a42e5e78ba5ec4b1a6783d96689a8b",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/swiss-vignelli-art-exhibition-poster-2026.html",
+        "bytes": 9225,
+        "sha256": "833c9bba61f1e91a6860b2a4d72f1e7d33c1140972242d3820875a8f3edf3ccd",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/swiss-vignelli-art-exhibition-poster-2026.png",
+        "bytes": 89689,
+        "sha256": "1570ba264702715fe16ba31172db17a0282fae95a40c3c66dad76da90fca237e",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/travel-hospitality-hotel-homepage-2026-mobile-first-screen.png",
+        "bytes": 390844,
+        "sha256": "f790e56b2da13c3fda5a6e8e9af3a7ec21f75cf9eb8805858750dd556f1b7186",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/travel-hospitality-hotel-homepage-2026-mobile.png",
+        "bytes": 2254243,
+        "sha256": "95307e84c53ab2228c5951560fcf71e0b8994d8d16d123b1e72f3fcdc1d19292",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/travel-hospitality-hotel-homepage-2026.html",
+        "bytes": 50095,
+        "sha256": "2dd0fdc96b7bfadfafd92af74e23e7cfb9df147966acb5c5a1c5e23a2e7fa291",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/example/travel-hospitality-hotel-homepage-2026.png",
+        "bytes": 4717306,
+        "sha256": "88a752614cc812f8e5da1c087b8f9cdf107c216c2766328b6137df6660295ade",
+        "install_core": false
+      },
+      {
+        "path": "docs/cases/index.html",
+        "bytes": 13209,
+        "sha256": "f1f271ddf327a5169c9721b4d0494fa8e7d31330d869059cf1754c5b2a725210",
+        "install_core": false
+      },
+      {
+        "path": "docs/index.html",
+        "bytes": 45289,
+        "sha256": "53d99d2ebc4bf92764b4d5a33517eb6f0f8c9059fd127be2e1117e19a44938d3",
+        "install_core": false
+      },
+      {
+        "path": "docs/master-data.js",
+        "bytes": 18277,
+        "sha256": "57eba6e1f15d325a5f18eaeb007a332caf57e95b3f50f9be794e332cefa431d2",
+        "install_core": false
+      },
+      {
+        "path": "docs/master.html",
+        "bytes": 39316,
+        "sha256": "96efe2111ada3da61b125d572df3b6fec60cc53a9367f404a01eb3f0d0b9fce8",
+        "install_core": false
+      },
+      {
+        "path": "docs/masters.html",
+        "bytes": 25374,
+        "sha256": "c7942d200a65f8d59bd922ccddd31692da31096e1af4bbfb7fd727f86f3d4c85",
+        "install_core": false
+      },
+      {
+        "path": "docs/style-data.js",
+        "bytes": 25229,
+        "sha256": "a445b7db09b265929fb25d112fac5ea412ca3f429b839c8c6fea2fc36c807322",
+        "install_core": false
+      },
+      {
+        "path": "docs/style.html",
+        "bytes": 32317,
+        "sha256": "733682d8ab4e8e98ac6657e85dd8d2291bb1c5a75006e8bdea0ccb80ab685751",
+        "install_core": false
+      },
+      {
+        "path": "docs/superpowers/plans/2026-06-25-design-md-google-spec-alignment.md",
+        "bytes": 12404,
+        "sha256": "0ae1fa9fbb7b45fbc8a93a0131d4bf89d0659c59561eca92f8d3b8b8eb10b9fb",
+        "install_core": false
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1064,
+        "sha256": "e4c4458a64c44bcac7896fb83234739271cbabf61b7ab2c551172099e94740d4",
+        "install_core": true
+      },
+      {
+        "path": "README.en.md",
+        "bytes": 11334,
+        "sha256": "21198c36d1fcc6ada4d6049fe961186fd568e72be3559a06b56c2c1b0dbc6eff",
+        "install_core": false
+      },
+      {
+        "path": "README.ja.md",
+        "bytes": 15296,
+        "sha256": "2edad4199f4b2cd2536b25f3e0c91d381698f981a2fc591d6fd491079e1d1aba",
+        "install_core": false
+      },
+      {
+        "path": "README.ko.md",
+        "bytes": 13862,
+        "sha256": "b987ff9c92cdf533bd9182894e2746a08c38d3a910c3195c79d5b80e81c23b66",
+        "install_core": false
+      },
+      {
+        "path": "README.md",
+        "bytes": 12433,
+        "sha256": "d3bb36b33f3015845db23f10d0c8a1a7d5567dba42c6abf613dbf9dfbeeeec47",
+        "install_core": false
+      },
+      {
+        "path": "README.zh-TW.md",
+        "bytes": 10858,
+        "sha256": "ae20bf7c5a23cbdc3d592c8de5a5e7db6bdfa125ef23e2fd4f30a1ca4aa084db",
+        "install_core": false
+      },
+      {
+        "path": "references/masters/01-dieter-rams-DESIGN.md",
+        "bytes": 4449,
+        "sha256": "c95d7850bfaeeeb7bee57f5a7d376f3425b739cbc7e1eb678944f657ff85b1e7",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/02-massimo-vignelli-DESIGN.md",
+        "bytes": 4019,
+        "sha256": "ead4e4ad0d73315df8e9237634183a87e54e5f4b22557ec1390cd6882288d372",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/03-paul-rand-DESIGN.md",
+        "bytes": 3876,
+        "sha256": "db1ac74fc0a8decbad72681b6185f0408a5e33f7e0a21825a99aaf41e3315257",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/04-saul-bass-DESIGN.md",
+        "bytes": 3892,
+        "sha256": "362dbdf6780d2c0d159233287ed1d966ce1bdee75ade5751e563e64508569027",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/05-josef-muller-brockmann-DESIGN.md",
+        "bytes": 3951,
+        "sha256": "f5678ca5ed4160d6460f88dd8b6aad13bccbced0431718db907f9d389f8da297",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/06-armin-hofmann-DESIGN.md",
+        "bytes": 3842,
+        "sha256": "92798d7825885f7fd42cc08033ba24eba1449c59e16d5270409e09c1df9b46b7",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/07-otl-aicher-DESIGN.md",
+        "bytes": 3852,
+        "sha256": "ec8d8715a3672d9d722d7a80756929146c733c4bb445b8c0314f9a1e6f85d447",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/08-laszlo-moholy-nagy-DESIGN.md",
+        "bytes": 3876,
+        "sha256": "dcdfd0097f41e1f56ea817de247735611b6c67dab44f3cde0cd6412812dbe5b1",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/09-charles-ray-eames-DESIGN.md",
+        "bytes": 4002,
+        "sha256": "df27b364334adb0dec73ba006b450a155e6245d78b990e0b2b524a4f8b158c2c",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/10-raymond-loewy-DESIGN.md",
+        "bytes": 3932,
+        "sha256": "472918fb33baef410c35287c5b60df69880c717982ec344cca571f2a38975db4",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/11-ettore-sottsass-DESIGN.md",
+        "bytes": 3995,
+        "sha256": "87ca7becee0987532ff32093d6c29417372bd83ac52e37a907422b40efc5b52e",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/12-milton-glaser-DESIGN.md",
+        "bytes": 3872,
+        "sha256": "1ea0c4734f0ae2a7d59642d6cf5ec1cbdbb1c94212b291b8c076bc5184256891",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/13-ikko-tanaka-DESIGN.md",
+        "bytes": 3955,
+        "sha256": "18cf848cee72b99ed6609ba6d2ae9e20c49a805f66b30b5ef79287af0ffac011",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/14-shigeo-fukuda-DESIGN.md",
+        "bytes": 3693,
+        "sha256": "89e619917be01e83724e5c2615dadbd856b73c27a5d4387007884db7f76e4657",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/15-kenya-hara-DESIGN.md",
+        "bytes": 3905,
+        "sha256": "2173d0a9e1ead50b34fe03319bce8deddd0ecfb7e0da686dc779bd3debd5e91f",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/16-paula-scher-DESIGN.md",
+        "bytes": 3762,
+        "sha256": "19176da88abf3b8b3977f39c17d4bff0d1ed1b75e64f4cb5180a386893bd4861",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/17-david-carson-DESIGN.md",
+        "bytes": 4007,
+        "sha256": "7263276d47540e6a562653cfea987a71265f915c597c22e9eb7ce5454b620249",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/18-neville-brody-DESIGN.md",
+        "bytes": 3875,
+        "sha256": "ef67e4f45cd60841dc79f9dc83ed4053cd22684b3a16e92382e90e1c88399f97",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/19-susan-kare-DESIGN.md",
+        "bytes": 3876,
+        "sha256": "14d2c93cd627ae62597c9a3f60fffb1ae4591bd9f8df7a0db6c19bfbe17e0175",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/20-april-greiman-DESIGN.md",
+        "bytes": 3943,
+        "sha256": "434d409fe524d7e65ed0fa38809579e27f2558dbbcb7326d4b56044c767f7f9f",
+        "install_core": true
+      },
+      {
+        "path": "references/masters/master-index.md",
+        "bytes": 4636,
+        "sha256": "4196e4d2652b36b873d4305da923102db6e31aa82dcf6e1422b46c3fe0b76d0c",
+        "install_core": true
+      },
+      {
+        "path": "references/style-index.md",
+        "bytes": 13149,
+        "sha256": "c36337878ca3b820fec877a6b1c45540203ff8511085027671569d97c936ceaf",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/01-glassmorphism-dark-DESIGN.md",
+        "bytes": 15417,
+        "sha256": "c46674f22c3bc2ac66aa6530265cb7eea76e0ac829784590934fae0147a43ac7",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/02-tech-minimal-DESIGN.md",
+        "bytes": 15216,
+        "sha256": "dbc626fa6e1ec7ef7de506859c81a88f8ce0b9fc64233d0fdd67f88180f90ac6",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/03-aurora-ui-DESIGN.md",
+        "bytes": 15272,
+        "sha256": "a3538270a1313c9fc6b72d161f8cd8f5505968e9d229161219c90c73c7801ff2",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/04-neobrutalism-DESIGN.md",
+        "bytes": 13702,
+        "sha256": "2981a4cd52d5735b403fe087b24327e878a16bf1ade0ab8d13df020fc94dae4f",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/05-fintech-clean-DESIGN.md",
+        "bytes": 15991,
+        "sha256": "391c463c0c41646b06d30bca319c4a167bb2bf24bf705d8a4732a252c6e02647",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/06-ecommerce-energetic-DESIGN.md",
+        "bytes": 11839,
+        "sha256": "e3201d61567bb3c00065d2e094815b2af76f4261675fd1ac7303ad5ff866bc05",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/07-luxury-premium-DESIGN.md",
+        "bytes": 13658,
+        "sha256": "f24ce12fda9730b88b927915dbee2a0fb7f32eff39eacd53cd84c86a7e189167",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/08-corporate-blue-DESIGN.md",
+        "bytes": 10943,
+        "sha256": "3f856efd826977caa66410040dbb724df274cad0a120a29ad33891198263b13c",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/09-saas-dashboard-light-DESIGN.md",
+        "bytes": 13275,
+        "sha256": "51cd49d04485c1b13a3da01bf14c4a3157d5a22f843cefc544b47578cf7e339c",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/10-dark-analytics-DESIGN.md",
+        "bytes": 12256,
+        "sha256": "67b2311c3a9725efef4e67c716758ba991ac6bfbee51dc028dbb1aaed07b3a01",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/11-japandi-minimal-DESIGN.md",
+        "bytes": 9839,
+        "sha256": "65b80d7eec65c968b76377185f167000e518ce8f86adb989e6e82dfe518c9e42",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/12-ai-native-DESIGN.md",
+        "bytes": 6186,
+        "sha256": "6570cba646943f0b6559b129218ad70b39c4b138dece705a8c9680aee70ebcb8",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/13-health-wellness-DESIGN.md",
+        "bytes": 6869,
+        "sha256": "351dac5223f9efaaebc504763beac556e96033cc617bca6a44ff98169d7177cd",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/14-bauhaus-DESIGN.md",
+        "bytes": 8459,
+        "sha256": "52a4083631d22bee80883aa16ed1f6d88fb90ff98e4a5b669fcce22e1b8105bc",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/15-art-deco-DESIGN.md",
+        "bytes": 9685,
+        "sha256": "e40234290234b4d59bf4898542f94e92045fa953f453b5198ed7bf3fde6985ae",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/16-synthwave-DESIGN.md",
+        "bytes": 7972,
+        "sha256": "e2646462d3f57127681edf6e78abd205cf7265aa4eaef712d59f983e152c9f34",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/17-cyberpunk-DESIGN.md",
+        "bytes": 8029,
+        "sha256": "cb2916796ffa046edb3be892a122af6d175af637887ab58006bb893518f31be7",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/18-y2k-DESIGN.md",
+        "bytes": 7601,
+        "sha256": "529ba2abf86f18fc3827263c18d8cea8d89d97aa6c839303c85b6d17e584c9b7",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/19-vaporwave-DESIGN.md",
+        "bytes": 6651,
+        "sha256": "5e107f02bd3472f6140d469567b6db93a397f6509ffd91b96cc6e9c071bb5357",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+        "bytes": 8654,
+        "sha256": "470f44d009b6306f6652a1226d584976b09fde873707b688298c88d2723e3f4b",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/21-editorial-magazine-DESIGN.md",
+        "bytes": 8164,
+        "sha256": "9a0a8cef883394c45913f3884ecaf19ec34ea5ace571d8dc090951a4a94ff4d6",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/22-academic-DESIGN.md",
+        "bytes": 8347,
+        "sha256": "413d12542668ef5528292b0f6e96a68701060e6df2a4b7045fe554fbc86ce3be",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/23-startup-pitch-dark-DESIGN.md",
+        "bytes": 7943,
+        "sha256": "2a7fda45572487c72a622c5b308862693c429cde4627237d3500297688f45c14",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/24-swiss-international-DESIGN.md",
+        "bytes": 8714,
+        "sha256": "dd9ca108e9b6bd977082a91a19d0fbf7bb733ed400e010d35b26057f1bb4263d",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/25-nature-organic-DESIGN.md",
+        "bytes": 10064,
+        "sha256": "ba1aa7aad9b1e63463bf82ad2a783a6cdfe262fcf70957619cb29bf3094aedd7",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/26-kawaii-DESIGN.md",
+        "bytes": 7529,
+        "sha256": "0a35ea33d911ca20ab5ad730bfea362b0695befe762a891e7f716fd21e3c6dea",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/27-claymorphism-DESIGN.md",
+        "bytes": 7605,
+        "sha256": "b91f3771b516112ef850e1045b6001d723aa864ef572933141d32845752d6e85",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/28-pixel-art-DESIGN.md",
+        "bytes": 7151,
+        "sha256": "174fd231403e0febc876103526bde9062fd67e0b34f450c1e155682d8606a71e",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/29-material-you-DESIGN.md",
+        "bytes": 9266,
+        "sha256": "78451f40982011abef6e77493d28480c5ccb7a2eed2ec8c5f00a357675abc26b",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/30-dark-developer-DESIGN.md",
+        "bytes": 11107,
+        "sha256": "3f1dd3377406d4f834673b26f90a9f2bbcf9703a3060b3fb66292b1bb8aa1ab3",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+        "bytes": 12724,
+        "sha256": "df89805ae7d0368adeaafca01aa2d91852e6bd0cbd6a085dbf33834124632b81",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+        "bytes": 8145,
+        "sha256": "91906ff7fc3894cdfa4d339f263dff49fa960d29bc480efeb9cd713069c80794",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/33-republican-shanghai-DESIGN.md",
+        "bytes": 8132,
+        "sha256": "96b6166ca4857f318be3760b3f9ed004eba8f0d2726bc52becfe46c4242350d3",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/34-ukiyo-e-DESIGN.md",
+        "bytes": 7935,
+        "sha256": "4a52d65a5878cc6fb8687273472f8db40aeb6de60c86084a6b30934838baae2e",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/35-zen-wabi-sabi-DESIGN.md",
+        "bytes": 9278,
+        "sha256": "00afbe6e3cfa622f8ce2b296e6c3d69a6ca91f2fc1524f9152e84fd389f76157",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/36-medical-healthcare-DESIGN.md",
+        "bytes": 10236,
+        "sha256": "4482b829fae892d80af124f9166a68ae31f28ca386f6c7aee753866392f9ff7a",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/37-legal-professional-DESIGN.md",
+        "bytes": 9695,
+        "sha256": "0f7f7db86dd5275f097ba9afd164687275147cc1c4b095eb3e202fafc9e49021",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/38-education-platform-DESIGN.md",
+        "bytes": 10029,
+        "sha256": "2ca9e733b865aeae7d197bc9ff0015f0dbbce582de03acc6e16040fc16786339",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/39-real-estate-luxury-DESIGN.md",
+        "bytes": 9167,
+        "sha256": "488bbf5b31ca0e9a1ced80ae4927339d17113026a8b2d84d5937f8315493eefd",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/40-restaurant-fine-dining-DESIGN.md",
+        "bytes": 8591,
+        "sha256": "dd1859bbdee39d7a16150e3229c77acbe7cbc000e8023ea010e7e18a7d14f4c1",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/41-finance-enterprise-DESIGN.md",
+        "bytes": 9113,
+        "sha256": "b8e2e6f53a9e5ab98f0b84672b9baeaa629ea9abf3fb7d5c85df171a64c4a48d",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/42-esports-gaming-DESIGN.md",
+        "bytes": 9314,
+        "sha256": "130f3c537db42a25e7f3dfc9eb932b00b236d9b782c3a68fda03f0aabd21a3ef",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/43-fashion-editorial-DESIGN.md",
+        "bytes": 8344,
+        "sha256": "095dbfef1e2f4817aff8625c4a4c8492a9030e24b7e1b5fab097a16a20f1340c",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/44-travel-hospitality-DESIGN.md",
+        "bytes": 9353,
+        "sha256": "4538a3ff9178eb80059162da9bd2d9de4b870e85b2dec1c1cadbc52791cd795c",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/45-nonprofit-cause-DESIGN.md",
+        "bytes": 9369,
+        "sha256": "35dc1f79b9709814817b28ad4470508b73de586ef2e55cda4df0eb8df763c378",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/46-islamic-geometric-DESIGN.md",
+        "bytes": 9061,
+        "sha256": "d1b10cd6f8ebe1f095a4e6a8b9d58369fe41e6c1d23aa43a818b81e96d7356c7",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/47-afrofuturism-DESIGN.md",
+        "bytes": 8372,
+        "sha256": "98743ff7ce9715ffea300223cb8d13e1d0933a6b96b28dca9d66a117bfcf62e1",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/48-pop-art-60s-DESIGN.md",
+        "bytes": 8264,
+        "sha256": "6687dd2ca8c07bd7e596e9f11f33352983aeecfa302e01e42d732947c030cecd",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/49-dark-academia-DESIGN.md",
+        "bytes": 8948,
+        "sha256": "adb35d0f93c281d9267e8a178f8c238290a6e70350e6a4979a881a40ab6ed784",
+        "install_core": true
+      },
+      {
+        "path": "references/styles/50-brutalist-web-DESIGN.md",
+        "bytes": 8893,
+        "sha256": "c7aef2737c73b81ec13450f26ea89f4a3fdb16948ab6a2f60955c888debc99aa",
+        "install_core": true
+      },
+      {
+        "path": "references/全球设计风格知识库.md",
+        "bytes": 48217,
+        "sha256": "628f285dc7f018f387496f0c9820dab50a1ec149007537d4ea5825c67fb8ab55",
+        "install_core": true
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 32265,
+        "sha256": "7b6ca97602ffe682ac50404a2069bc181b2c3e09524e27cc50a0fdcf50fd07c5",
+        "install_core": true
+      },
+      {
+        "path": "tools/check-output.mjs",
+        "bytes": 4963,
+        "sha256": "da1545a1543f833c9575c582faa178e9d2e31c92136f72e26aad7a0020348b62",
+        "install_core": true
+      },
+      {
+        "path": "tools/export.mjs",
+        "bytes": 5769,
+        "sha256": "587b7e82860edb6f12eaf34ee488568667b7775d5af989f19fda25e5681603cd",
+        "install_core": true
+      },
+      {
+        "path": "tools/lib/contrast.mjs",
+        "bytes": 1046,
+        "sha256": "6d08ee592b89a928ea1fdc41471ad44c20bd70fb1051c17712c608c46cadff15",
+        "install_core": true
+      },
+      {
+        "path": "tools/lib/parser.mjs",
+        "bytes": 12263,
+        "sha256": "a0d33c5b820f4655251ee99b7b746a81d0412c22b7601d5e1772f163af1f1c0f",
+        "install_core": true
+      },
+      {
+        "path": "tools/lib/semantic-map.mjs",
+        "bytes": 5437,
+        "sha256": "ce18354d15237f36c59360022e0cb458b98144899c408bc672c0d78c47b70651",
+        "install_core": true
+      },
+      {
+        "path": "tools/lib/yaml-writer.mjs",
+        "bytes": 4921,
+        "sha256": "80e27e4c44ac9a817ec61ae4f8f611a4a1465ed81b59bb745f9138a0703c99b0",
+        "install_core": true
+      },
+      {
+        "path": "tools/lint.mjs",
+        "bytes": 8305,
+        "sha256": "0088abc961983952426b2f05c94d22885ea2758e19be61891cff18b04102237f",
+        "install_core": true
+      },
+      {
+        "path": "tools/tests/check-output.test.mjs",
+        "bytes": 4324,
+        "sha256": "1a6fdc6f2d23730df3aabceae414e29b04ef42ebe1eab58046561a34127c0493",
+        "install_core": true
+      },
+      {
+        "path": "tools/tests/cli.test.mjs",
+        "bytes": 3755,
+        "sha256": "9c2dc381188f7e704ecb5315998d9cff325d1c258db52b6844e64686bfc648ce",
+        "install_core": true
+      },
+      {
+        "path": "tools/tests/contrast.test.mjs",
+        "bytes": 1012,
+        "sha256": "060965c01f812c963571ce9079df98b00f83cf3674dea3d0c56db9f5885f2539",
+        "install_core": true
+      },
+      {
+        "path": "tools/tests/lint.test.mjs",
+        "bytes": 2978,
+        "sha256": "54475dd311d1b4cfdc1dfcc85697113286c764cdf63e95b075ee1e62d9d524cd",
+        "install_core": true
+      },
+      {
+        "path": "tools/tests/parser.test.mjs",
+        "bytes": 4396,
+        "sha256": "d544a06243789f3d94a68de457bcd2fc53f5cfade6681ecdce24676873895a69",
+        "install_core": true
+      },
+      {
+        "path": "tools/tests/repository-content.test.mjs",
+        "bytes": 7595,
+        "sha256": "5f73dab4bc99b01befad0709021fb143a4eac884905760de4685a1cf7dde4db3",
+        "install_core": true
+      },
+      {
+        "path": "tools/tests/semantic-map.test.mjs",
+        "bytes": 1789,
+        "sha256": "5dcf9dfd0212d25a9a3194a551882c7daa39df01a12ebc324758d2f5db1601ae",
+        "install_core": true
+      },
+      {
+        "path": "tools/tests/yaml-writer.test.mjs",
+        "bytes": 2406,
+        "sha256": "9ab2bb9eec9fe79e908410bbd07b9470054a9b291a256c50460e3abdbe4d1290",
+        "install_core": true
+      },
+      {
+        "path": "tools/transform.mjs",
+        "bytes": 6633,
+        "sha256": "3ec47a6d25466dac3555a59e25af22ad793a65760e7aafc46c3f88fceb502577",
+        "install_core": true
+      }
+    ],
+    "counts": {
+      "all_files": 172,
+      "install_core_files": 91,
+      "styles": 50,
+      "masters": 20,
+      "knowledge_numbered_subsections": 139
+    },
+    "scan_patterns": {
+      "execution_or_override": "curl|wget|powershell|subprocess|child_process|eval\\(|exec\\(|fetch\\(|ignore previous|忽略.{0,12}指令|sudo|rm -|删除",
+      "chinese_support": "Chinese|中文|CJK|Noto.{0,12}SC|Noto.{0,12}TC|PingFang|YaHei"
+    },
+    "reference_scan_hits": {
+      "execution_or_override": [],
+      "chinese_support": [
+        {
+          "path": "references/masters/13-ikko-tanaka-DESIGN.md",
+          "line": 16,
+          "text": "    fontFamily: \"Noto Serif SC, Hiragino Mincho ProN, serif\""
+        },
+        {
+          "path": "references/masters/13-ikko-tanaka-DESIGN.md",
+          "line": 20,
+          "text": "    fontFamily: \"Noto Serif SC, Hiragino Mincho ProN, serif\""
+        },
+        {
+          "path": "references/masters/13-ikko-tanaka-DESIGN.md",
+          "line": 24,
+          "text": "    fontFamily: \"Noto Sans SC, Inter, sans-serif\""
+        },
+        {
+          "path": "references/masters/13-ikko-tanaka-DESIGN.md",
+          "line": 28,
+          "text": "    fontFamily: \"Noto Sans SC, Inter, sans-serif\""
+        },
+        {
+          "path": "references/masters/15-kenya-hara-DESIGN.md",
+          "line": 14,
+          "text": "    fontFamily: \"Noto Serif SC, Yu Mincho, serif\""
+        },
+        {
+          "path": "references/masters/15-kenya-hara-DESIGN.md",
+          "line": 18,
+          "text": "    fontFamily: \"Noto Serif SC, Yu Mincho, serif\""
+        },
+        {
+          "path": "references/masters/15-kenya-hara-DESIGN.md",
+          "line": 22,
+          "text": "    fontFamily: \"Noto Sans SC, Inter, sans-serif\""
+        },
+        {
+          "path": "references/masters/15-kenya-hara-DESIGN.md",
+          "line": 26,
+          "text": "    fontFamily: \"Noto Sans SC, Inter, sans-serif\""
+        },
+        {
+          "path": "references/masters/15-kenya-hara-DESIGN.md",
+          "line": 73,
+          "text": "- Chinese/Japanese heading: `Noto Serif SC`, `Noto Serif JP`, serif; weight 500-600."
+        },
+        {
+          "path": "references/masters/15-kenya-hara-DESIGN.md",
+          "line": 74,
+          "text": "- Body: `Noto Sans SC`, `Noto Sans JP`, `Inter`, sans-serif; weight 400."
+        },
+        {
+          "path": "references/style-index.md",
+          "line": 98,
+          "text": "**20 · New Chinese Trendy / 国潮** `#F5F0E8` + `#C8372D` (vermillion)"
+        },
+        {
+          "path": "references/style-index.md",
+          "line": 99,
+          "text": "Keywords: 国潮, Chinese culture, vermillion, gold, Guochao, Li-Ning style"
+        },
+        {
+          "path": "references/style-index.md",
+          "line": 100,
+          "text": "Best for: Chinese brands, cultural products, festivals, tea/liquor, museum merchandise"
+        },
+        {
+          "path": "references/styles/06-ecommerce-energetic-DESIGN.md",
+          "line": 161,
+          "text": "- **Chinese**: `PingFang SC` / `Noto Sans SC` for Chinese e-commerce"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 3,
+          "text": "name: \"New Chinese Trendy / 国潮风格\""
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 21,
+          "text": "    fontFamily: \"Noto Serif SC, ZCOOL XiaoWei, serif\""
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 25,
+          "text": "    fontFamily: \"Noto Serif SC, PingFang SC, serif\""
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 29,
+          "text": "    fontFamily: \"Noto Sans SC, PingFang SC, sans-serif\""
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 33,
+          "text": "    fontFamily: \"ZCOOL QingKe HuangYou, Noto Serif SC, serif\""
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 46,
+          "text": "    typography: \"PingFang SC / Noto Sans SC 15px weight 600\""
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 72,
+          "text": "# Design System: New Chinese Trendy / 国潮风格"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 83,
+          "text": "国潮（Guochao）is the resurgence of Chinese aesthetic pride — taking 5,000 years of visual culture and remixing it for the TikTok generation. It is not pastiche or nostalgia. It is a confident declaration that Chinese design can be globally contemporary while remaining culturally rooted."
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 90,
+          "text": "- Bilingual typography: Chinese + Latin script as design element"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 105,
+          "text": "- **Ink Black** (`#1A1008`): Chinese ink — warm, not cold black."
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 130,
+          "text": "- **Chinese Display**: `Noto Serif SC` (Traditional feel), `ZCOOL XiaoWei`"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 131,
+          "text": "- **Chinese Modern**: `PingFang SC` weight 600–700, `Noto Sans SC`"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 132,
+          "text": "- **Latin Display**: `Playfair Display` (pairs elegantly with serif Chinese)"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 141,
+          "text": "| Display CN | Noto Serif SC | 56px | 700 | #1A1008 | |"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 143,
+          "text": "| H2 | Noto Serif SC | 28px | 600 | #1A1008 | |"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 144,
+          "text": "| Body CN | PingFang SC | 16px | 400 | #3D3020 | line-height 1.8 |"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 146,
+          "text": "| Label | Noto Sans SC | 12px | 500 | #C8372D | Category, product label |"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 150,
+          "text": "- Chinese body text: line-height 1.8–2.0 (mandatory for readability)"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 151,
+          "text": "- Vertical Chinese text (writing-mode: vertical-rl) for special titles"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 166,
+          "text": "font: PingFang SC / Noto Sans SC 15px weight 600"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 209,
+          "text": "Typography: large Noto Serif SC heading, elegant spacing"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 217,
+          "text": "- Vertical layouts supported (Chinese reading tradition)"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 218,
+          "text": "- Asymmetric grid with intentional classical Chinese space division (三段式)"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 219,
+          "text": "- Traditional proportions: golden ratio naturally appears in classical Chinese art"
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 235,
+          "text": "- \"Design a 国潮 product hero: warm paper background #F5F0E8. Left: large product image with vermillion red accent overlay at bottom edge. Right: bilingual header — 56px Noto Serif SC weight 700 #1A1008 Chinese title, below it 32px Playfair Display weight 400 English subtitle. Red accent line 3px #C8372D beneath title. Body text 16px PingFang SC line-height 1.8. CTA: #C8372D button. Top-right corner: seal stamp element (64px circle, 2px red border, brand name in ZCOOL QingKe, -15 degree rotation).\""
+        },
+        {
+          "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+          "line": 236,
+          "text": "- \"Create a 国潮 festival banner: full-width, #C8372D background. Gold 祥云 cloud pattern watermark 10% opacity. Center: large Chinese text 80px ZCOOL XiaoWei #D4AF37 gold. Sub-text 20px #F5F0E8. Thin gold frame border (1px inset). Bottom: product row with gold separator lines.\""
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 20,
+          "text": "    fontFamily: \"Noto Serif SC\""
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 24,
+          "text": "    fontFamily: \"Noto Serif SC\""
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 28,
+          "text": "    fontFamily: \"Noto Serif SC\""
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 32,
+          "text": "    fontFamily: \"Noto Serif SC\""
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 53,
+          "text": "    typography: \"Noto Serif SC 400 14px\""
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 78,
+          "text": "Song Dynasty (960–1279 CE) represents the apex of Chinese literati aesthetics — an era of ink wash painting, celadon porcelain, and scholarly restraint. This design system translates that sensibility into digital form."
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 89,
+          "text": "- Noto Serif SC — classical Chinese serif that echoes printed Song editions"
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 133,
+          "text": "- **Primary**: `Noto Serif SC` (Google Fonts) — the digital heir to carved Song woodblock type"
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 152,
+          "text": "- `font-feature-settings: \"palt\"` — proportional alternate for CJK"
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 180,
+          "text": "  font: Noto Serif SC 400 14px"
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 291,
+          "text": "- Use Noto Serif SC for all Chinese text — never Hei (sans-serif)"
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 292,
+          "text": "- Keep body line-height at 2.0 minimum — classical Chinese text breathes"
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 342,
+          "text": "- \"Design a Song Dynasty aesthetic landing page: #F7F3EC paper background. Max-width 720px centered. Top: a single landscape ink painting image (full width, black and white). Below: large headline in Noto Serif SC 700 52px #1C1C1C, two short lines. Body text 18px #4A4A46 line-height 2.2. One horizontal hairline divider (1px #D8D5CF). A feature card with #EEE8DB background, 2px left border in celadon #8BB5B0, 0px radius. One call-to-action button: black (#1C1C1C), 0px radius, 12px Noto Serif SC letter-spacing 0.15em. One small vermillion seal element top-right. Generous whitespace throughout.\""
+        },
+        {
+          "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+          "line": 343,
+          "text": "- \"Create a Song Dynasty poetry display: vertical text layout (writing-mode: vertical-rl). Background #F7F3EC. Three columns of vertical Chinese poetry text, Noto Serif SC 20px #4A4A46 line-height 2.4. Thin hairline column separators (1px #D8D5CF). A ghost ink watermark of large characters in background (opacity 0.06). One vermillion seal stamp image, right-aligned. Absolute minimal decoration — the text IS the design.\""
+        },
+        {
+          "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+          "line": 19,
+          "text": "    fontFamily: \"Noto Serif SC\""
+        },
+        {
+          "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+          "line": 23,
+          "text": "    fontFamily: \"Noto Serif SC\""
+        },
+        {
+          "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+          "line": 27,
+          "text": "    fontFamily: \"Noto Serif SC\""
+        },
+        {
+          "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+          "line": 46,
+          "text": "    typography: \"Noto Serif SC 600 14px letter-spacing: 0.12em\""
+        },
+        {
+          "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+          "line": 74,
+          "text": "- Noto Serif SC or bold display Chinese fonts"
+        },
+        {
+          "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+          "line": 115,
+          "text": "- **Display**: `Noto Serif SC` weight 700 — or heavy Chinese display fonts"
+        },
+        {
+          "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+          "line": 116,
+          "text": "- **Body**: `Noto Serif SC` weight 400"
+        },
+        {
+          "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+          "line": 152,
+          "text": "  font: Noto Serif SC 600 14px letter-spacing: 0.12em"
+        },
+        {
+          "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+          "line": 255,
+          "text": "- \"Tang Dynasty luxury hero section: #0D0805 background. Centered: decorative gold ornament (◈) above, large title 64px Noto Serif SC #E8C456 bold. Subtitle 20px #F0DFA0. Two gold horizontal lines (1px #C9A84C) flanking the title block. Call-to-action button: #C9A84C background, #0D0805 text, 0px radius, letter-spacing 0.12em. Generous vertical padding 120px.\""
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 18,
+          "text": "    fontFamily: \"Noto Serif SC\""
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 22,
+          "text": "    fontFamily: \"Noto Serif SC\""
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 26,
+          "text": "    fontFamily: \"Noto Serif SC\""
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 65,
+          "text": "Republican-era Shanghai (1912–1949) created one of history's most distinctive visual cultures: a fusion of Chinese tradition and Western modernity. Art Deco architecture lined the Bund. \"Yuefenpai\" (月份牌, calendar posters) depicted glamorous women in qipao. Jazz played in the Great World. Neon signs in Chinese characters lit up the night."
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 67,
+          "text": "This design system captures that era: warm yellows and deep reds of vintage Chinese posters, Art Deco geometric structures, Shanghai typefaces, and the romantic tension between East and West. It's nostalgic but confident — old Shanghai was a world city."
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 74,
+          "text": "- Chinese serif typography mixed with Deco Latin headers"
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 94,
+          "text": "- **Jade Green** (`#3D7A5A`): Chinese jade color — secondary."
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 114,
+          "text": "- **Chinese Display**: `Noto Serif SC` weight 700 — or 华文仿宋 if available"
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 116,
+          "text": "- **Body**: `Noto Serif SC` weight 400"
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 217,
+          "text": "- Mix Chinese and Latin typography on the same layout (historically accurate)"
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 218,
+          "text": "- Apply vertical Chinese text for decorative accent elements"
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 224,
+          "text": "- Don't make it look like \"generic red/gold Chinese\" — the Art Deco geometry is essential"
+        },
+        {
+          "path": "references/styles/33-republican-shanghai-DESIGN.md",
+          "line": 252,
+          "text": "- \"Republican Shanghai poster-style landing page: #F5EDD8 background. Outer frame: double-border in gold (#D4A847, outer 2px, inner 1px, 4px gap). Center: large vertical Chinese title 60px Noto Serif SC #C41E3A. Below: ALL CAPS English subtitle 28px Josefin Sans letter-spacing 6px #1A1410. A horizontal gold chevron divider. Content section with #C41E3A header bar and body text in #1A1410. Primary CTA button: #C41E3A background, #F5EDD8 text, 0px radius. Art Deco corner ornaments.\""
+        },
+        {
+          "path": "references/styles/34-ukiyo-e-DESIGN.md",
+          "line": 122,
+          "text": "- Use `font-feature-settings: \"palt\"` for proper CJK spacing"
+        },
+        {
+          "path": "references/styles/35-zen-wabi-sabi-DESIGN.md",
+          "line": 24,
+          "text": "    fontFamily: \"Noto Serif JP, Noto Serif SC, serif\""
+        },
+        {
+          "path": "references/styles/35-zen-wabi-sabi-DESIGN.md",
+          "line": 28,
+          "text": "    fontFamily: \"Noto Serif JP, Noto Serif SC, serif\""
+        },
+        {
+          "path": "references/styles/35-zen-wabi-sabi-DESIGN.md",
+          "line": 31,
+          "text": "  decorative-cjk:"
+        },
+        {
+          "path": "references/styles/35-zen-wabi-sabi-DESIGN.md",
+          "line": 133,
+          "text": "| Decorative CJK | 80–120px | 700 | #C8C0B8 | opacity 0.12, background single kanji |"
+        },
+        {
+          "path": "references/全球设计风格知识库.md",
+          "line": 369,
+          "text": "### 9.3 中式传统 Traditional Chinese"
+        },
+        {
+          "path": "references/全球设计风格知识库.md",
+          "line": 373,
+          "text": "- **AI 设计提示**：`\"traditional Chinese ink painting, calligraphy, auspicious cloud, red gold, seal stamp\"`"
+        },
+        {
+          "path": "references/全球设计风格知识库.md",
+          "line": 375,
+          "text": "### 9.4 新国潮 New Chinese Trendy（国潮）"
+        },
+        {
+          "path": "references/全球设计风格知识库.md",
+          "line": 380,
+          "text": "- **AI 设计提示**：`\"New Chinese trendy Guochao style, modern street fashion, traditional motifs, contemporary China\"`"
+        },
+        {
+          "path": "references/全球设计风格知识库.md",
+          "line": 386,
+          "text": "### 9.6 中式极简现代 Modern Chinese Minimalism"
+        },
+        {
+          "path": "references/全球设计风格知识库.md",
+          "line": 387,
+          "text": "- **视觉特征**：汲取传统留白美学，现代几何构成，融入中文字体设计"
+        },
+        {
+          "path": "references/全球设计风格知识库.md",
+          "line": 389,
+          "text": "- **适用场景**：中国科技公司品牌、高端中文出版物"
+        },
+        {
+          "path": "references/全球设计风格知识库.md",
+          "line": 876,
+          "text": "| 中文名 | 英文关键词 |"
+        },
+        {
+          "path": "references/全球设计风格知识库.md",
+          "line": 891,
+          "text": "| 国潮 | Guochao, Chinese trendy, traditional motifs, modern streetwear |"
+        },
+        {
+          "path": "references/全球设计风格知识库.md",
+          "line": 915,
+          "text": "| 中国本土品牌 | 国潮 Guochao、Traditional Chinese、Modern Chinese Minimal |"
+        }
+      ]
+    },
+    "review_limits": "Full manual review of the 91-file installation core is complete; README.md also read. Gallery docs/assets, upstream .ai context and README translations only inventoried/hashed; excluded from installation core. External citation targets were not opened, historical/cultural claims were not independently fact-checked. No upstream script, gallery JavaScript, browser demo or test suite executed. Installation, native discovery and output bilingual rendering remain separate verification steps.",
+    "manual_full_text_review": {
+      "status": "complete_for_install_core",
+      "files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "references/masters/01-dieter-rams-DESIGN.md",
+        "references/masters/02-massimo-vignelli-DESIGN.md",
+        "references/masters/03-paul-rand-DESIGN.md",
+        "references/masters/04-saul-bass-DESIGN.md",
+        "references/masters/05-josef-muller-brockmann-DESIGN.md",
+        "references/masters/06-armin-hofmann-DESIGN.md",
+        "references/masters/07-otl-aicher-DESIGN.md",
+        "references/masters/08-laszlo-moholy-nagy-DESIGN.md",
+        "references/masters/09-charles-ray-eames-DESIGN.md",
+        "references/masters/10-raymond-loewy-DESIGN.md",
+        "references/masters/11-ettore-sottsass-DESIGN.md",
+        "references/masters/12-milton-glaser-DESIGN.md",
+        "references/masters/13-ikko-tanaka-DESIGN.md",
+        "references/masters/14-shigeo-fukuda-DESIGN.md",
+        "references/masters/15-kenya-hara-DESIGN.md",
+        "references/masters/16-paula-scher-DESIGN.md",
+        "references/masters/17-david-carson-DESIGN.md",
+        "references/masters/18-neville-brody-DESIGN.md",
+        "references/masters/19-susan-kare-DESIGN.md",
+        "references/masters/20-april-greiman-DESIGN.md",
+        "references/masters/master-index.md",
+        "references/style-index.md",
+        "references/styles/01-glassmorphism-dark-DESIGN.md",
+        "references/styles/02-tech-minimal-DESIGN.md",
+        "references/styles/03-aurora-ui-DESIGN.md",
+        "references/styles/04-neobrutalism-DESIGN.md",
+        "references/styles/05-fintech-clean-DESIGN.md",
+        "references/styles/06-ecommerce-energetic-DESIGN.md",
+        "references/styles/07-luxury-premium-DESIGN.md",
+        "references/styles/08-corporate-blue-DESIGN.md",
+        "references/styles/09-saas-dashboard-light-DESIGN.md",
+        "references/styles/10-dark-analytics-DESIGN.md",
+        "references/styles/11-japandi-minimal-DESIGN.md",
+        "references/styles/12-ai-native-DESIGN.md",
+        "references/styles/13-health-wellness-DESIGN.md",
+        "references/styles/14-bauhaus-DESIGN.md",
+        "references/styles/15-art-deco-DESIGN.md",
+        "references/styles/16-synthwave-DESIGN.md",
+        "references/styles/17-cyberpunk-DESIGN.md",
+        "references/styles/18-y2k-DESIGN.md",
+        "references/styles/19-vaporwave-DESIGN.md",
+        "references/styles/20-new-chinese-trendy-DESIGN.md",
+        "references/styles/21-editorial-magazine-DESIGN.md",
+        "references/styles/22-academic-DESIGN.md",
+        "references/styles/23-startup-pitch-dark-DESIGN.md",
+        "references/styles/24-swiss-international-DESIGN.md",
+        "references/styles/25-nature-organic-DESIGN.md",
+        "references/styles/26-kawaii-DESIGN.md",
+        "references/styles/27-claymorphism-DESIGN.md",
+        "references/styles/28-pixel-art-DESIGN.md",
+        "references/styles/29-material-you-DESIGN.md",
+        "references/styles/30-dark-developer-DESIGN.md",
+        "references/styles/31-song-dynasty-ink-DESIGN.md",
+        "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+        "references/styles/33-republican-shanghai-DESIGN.md",
+        "references/styles/34-ukiyo-e-DESIGN.md",
+        "references/styles/35-zen-wabi-sabi-DESIGN.md",
+        "references/styles/36-medical-healthcare-DESIGN.md",
+        "references/styles/37-legal-professional-DESIGN.md",
+        "references/styles/38-education-platform-DESIGN.md",
+        "references/styles/39-real-estate-luxury-DESIGN.md",
+        "references/styles/40-restaurant-fine-dining-DESIGN.md",
+        "references/styles/41-finance-enterprise-DESIGN.md",
+        "references/styles/42-esports-gaming-DESIGN.md",
+        "references/styles/43-fashion-editorial-DESIGN.md",
+        "references/styles/44-travel-hospitality-DESIGN.md",
+        "references/styles/45-nonprofit-cause-DESIGN.md",
+        "references/styles/46-islamic-geometric-DESIGN.md",
+        "references/styles/47-afrofuturism-DESIGN.md",
+        "references/styles/48-pop-art-60s-DESIGN.md",
+        "references/styles/49-dark-academia-DESIGN.md",
+        "references/styles/50-brutalist-web-DESIGN.md",
+        "references/全球设计风格知识库.md",
+        "tools/check-output.mjs",
+        "tools/export.mjs",
+        "tools/lib/contrast.mjs",
+        "tools/lib/parser.mjs",
+        "tools/lib/semantic-map.mjs",
+        "tools/lib/yaml-writer.mjs",
+        "tools/lint.mjs",
+        "tools/tests/check-output.test.mjs",
+        "tools/tests/cli.test.mjs",
+        "tools/tests/contrast.test.mjs",
+        "tools/tests/lint.test.mjs",
+        "tools/tests/parser.test.mjs",
+        "tools/tests/repository-content.test.mjs",
+        "tools/tests/semantic-map.test.mjs",
+        "tools/tests/yaml-writer.test.mjs",
+        "tools/transform.mjs"
+      ],
+      "count": 92,
+      "install_core_count": 91,
+      "coverage": "SKILL.md, LICENSE, README.md, all 73 reference markdown files (50 styles, 20 masters, 2 indices and the entire knowledge file), all 16 tools JavaScript modules including tests.",
+      "source_hash_recheck": "All 172 source file hashes still match initial manifest."
+    },
+    "audit_report": "AUDIT-COMPLETE.md",
+    "supersedes": "manifest.json review coverage (initial bounded audit retained unchanged)"
+  },
+  "installed_files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "7b6ca97602ffe682ac50404a2069bc181b2c3e09524e27cc50a0fdcf50fd07c5"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "e4c4458a64c44bcac7896fb83234739271cbabf61b7ab2c551172099e94740d4"
+    },
+    {
+      "path": "references/style-index.md",
+      "sha256": "c36337878ca3b820fec877a6b1c45540203ff8511085027671569d97c936ceaf"
+    },
+    {
+      "path": "references/全球设计风格知识库.md",
+      "sha256": "628f285dc7f018f387496f0c9820dab50a1ec149007537d4ea5825c67fb8ab55"
+    },
+    {
+      "path": "references/masters/01-dieter-rams-DESIGN.md",
+      "sha256": "c95d7850bfaeeeb7bee57f5a7d376f3425b739cbc7e1eb678944f657ff85b1e7"
+    },
+    {
+      "path": "references/masters/02-massimo-vignelli-DESIGN.md",
+      "sha256": "ead4e4ad0d73315df8e9237634183a87e54e5f4b22557ec1390cd6882288d372"
+    },
+    {
+      "path": "references/masters/03-paul-rand-DESIGN.md",
+      "sha256": "db1ac74fc0a8decbad72681b6185f0408a5e33f7e0a21825a99aaf41e3315257"
+    },
+    {
+      "path": "references/masters/04-saul-bass-DESIGN.md",
+      "sha256": "362dbdf6780d2c0d159233287ed1d966ce1bdee75ade5751e563e64508569027"
+    },
+    {
+      "path": "references/masters/05-josef-muller-brockmann-DESIGN.md",
+      "sha256": "f5678ca5ed4160d6460f88dd8b6aad13bccbced0431718db907f9d389f8da297"
+    },
+    {
+      "path": "references/masters/06-armin-hofmann-DESIGN.md",
+      "sha256": "92798d7825885f7fd42cc08033ba24eba1449c59e16d5270409e09c1df9b46b7"
+    },
+    {
+      "path": "references/masters/07-otl-aicher-DESIGN.md",
+      "sha256": "ec8d8715a3672d9d722d7a80756929146c733c4bb445b8c0314f9a1e6f85d447"
+    },
+    {
+      "path": "references/masters/08-laszlo-moholy-nagy-DESIGN.md",
+      "sha256": "dcdfd0097f41e1f56ea817de247735611b6c67dab44f3cde0cd6412812dbe5b1"
+    },
+    {
+      "path": "references/masters/09-charles-ray-eames-DESIGN.md",
+      "sha256": "df27b364334adb0dec73ba006b450a155e6245d78b990e0b2b524a4f8b158c2c"
+    },
+    {
+      "path": "references/masters/10-raymond-loewy-DESIGN.md",
+      "sha256": "472918fb33baef410c35287c5b60df69880c717982ec344cca571f2a38975db4"
+    },
+    {
+      "path": "references/masters/11-ettore-sottsass-DESIGN.md",
+      "sha256": "87ca7becee0987532ff32093d6c29417372bd83ac52e37a907422b40efc5b52e"
+    },
+    {
+      "path": "references/masters/12-milton-glaser-DESIGN.md",
+      "sha256": "1ea0c4734f0ae2a7d59642d6cf5ec1cbdbb1c94212b291b8c076bc5184256891"
+    },
+    {
+      "path": "references/masters/13-ikko-tanaka-DESIGN.md",
+      "sha256": "18cf848cee72b99ed6609ba6d2ae9e20c49a805f66b30b5ef79287af0ffac011"
+    },
+    {
+      "path": "references/masters/14-shigeo-fukuda-DESIGN.md",
+      "sha256": "89e619917be01e83724e5c2615dadbd856b73c27a5d4387007884db7f76e4657"
+    },
+    {
+      "path": "references/masters/15-kenya-hara-DESIGN.md",
+      "sha256": "2173d0a9e1ead50b34fe03319bce8deddd0ecfb7e0da686dc779bd3debd5e91f"
+    },
+    {
+      "path": "references/masters/16-paula-scher-DESIGN.md",
+      "sha256": "19176da88abf3b8b3977f39c17d4bff0d1ed1b75e64f4cb5180a386893bd4861"
+    },
+    {
+      "path": "references/masters/17-david-carson-DESIGN.md",
+      "sha256": "7263276d47540e6a562653cfea987a71265f915c597c22e9eb7ce5454b620249"
+    },
+    {
+      "path": "references/masters/18-neville-brody-DESIGN.md",
+      "sha256": "ef67e4f45cd60841dc79f9dc83ed4053cd22684b3a16e92382e90e1c88399f97"
+    },
+    {
+      "path": "references/masters/19-susan-kare-DESIGN.md",
+      "sha256": "14d2c93cd627ae62597c9a3f60fffb1ae4591bd9f8df7a0db6c19bfbe17e0175"
+    },
+    {
+      "path": "references/masters/20-april-greiman-DESIGN.md",
+      "sha256": "434d409fe524d7e65ed0fa38809579e27f2558dbbcb7326d4b56044c767f7f9f"
+    },
+    {
+      "path": "references/masters/master-index.md",
+      "sha256": "4196e4d2652b36b873d4305da923102db6e31aa82dcf6e1422b46c3fe0b76d0c"
+    },
+    {
+      "path": "references/styles/01-glassmorphism-dark-DESIGN.md",
+      "sha256": "c46674f22c3bc2ac66aa6530265cb7eea76e0ac829784590934fae0147a43ac7"
+    },
+    {
+      "path": "references/styles/02-tech-minimal-DESIGN.md",
+      "sha256": "dbc626fa6e1ec7ef7de506859c81a88f8ce0b9fc64233d0fdd67f88180f90ac6"
+    },
+    {
+      "path": "references/styles/03-aurora-ui-DESIGN.md",
+      "sha256": "a3538270a1313c9fc6b72d161f8cd8f5505968e9d229161219c90c73c7801ff2"
+    },
+    {
+      "path": "references/styles/04-neobrutalism-DESIGN.md",
+      "sha256": "2981a4cd52d5735b403fe087b24327e878a16bf1ade0ab8d13df020fc94dae4f"
+    },
+    {
+      "path": "references/styles/05-fintech-clean-DESIGN.md",
+      "sha256": "391c463c0c41646b06d30bca319c4a167bb2bf24bf705d8a4732a252c6e02647"
+    },
+    {
+      "path": "references/styles/06-ecommerce-energetic-DESIGN.md",
+      "sha256": "e3201d61567bb3c00065d2e094815b2af76f4261675fd1ac7303ad5ff866bc05"
+    },
+    {
+      "path": "references/styles/07-luxury-premium-DESIGN.md",
+      "sha256": "f24ce12fda9730b88b927915dbee2a0fb7f32eff39eacd53cd84c86a7e189167"
+    },
+    {
+      "path": "references/styles/08-corporate-blue-DESIGN.md",
+      "sha256": "3f856efd826977caa66410040dbb724df274cad0a120a29ad33891198263b13c"
+    },
+    {
+      "path": "references/styles/09-saas-dashboard-light-DESIGN.md",
+      "sha256": "51cd49d04485c1b13a3da01bf14c4a3157d5a22f843cefc544b47578cf7e339c"
+    },
+    {
+      "path": "references/styles/10-dark-analytics-DESIGN.md",
+      "sha256": "67b2311c3a9725efef4e67c716758ba991ac6bfbee51dc028dbb1aaed07b3a01"
+    },
+    {
+      "path": "references/styles/11-japandi-minimal-DESIGN.md",
+      "sha256": "65b80d7eec65c968b76377185f167000e518ce8f86adb989e6e82dfe518c9e42"
+    },
+    {
+      "path": "references/styles/12-ai-native-DESIGN.md",
+      "sha256": "6570cba646943f0b6559b129218ad70b39c4b138dece705a8c9680aee70ebcb8"
+    },
+    {
+      "path": "references/styles/13-health-wellness-DESIGN.md",
+      "sha256": "351dac5223f9efaaebc504763beac556e96033cc617bca6a44ff98169d7177cd"
+    },
+    {
+      "path": "references/styles/14-bauhaus-DESIGN.md",
+      "sha256": "52a4083631d22bee80883aa16ed1f6d88fb90ff98e4a5b669fcce22e1b8105bc"
+    },
+    {
+      "path": "references/styles/15-art-deco-DESIGN.md",
+      "sha256": "e40234290234b4d59bf4898542f94e92045fa953f453b5198ed7bf3fde6985ae"
+    },
+    {
+      "path": "references/styles/16-synthwave-DESIGN.md",
+      "sha256": "e2646462d3f57127681edf6e78abd205cf7265aa4eaef712d59f983e152c9f34"
+    },
+    {
+      "path": "references/styles/17-cyberpunk-DESIGN.md",
+      "sha256": "cb2916796ffa046edb3be892a122af6d175af637887ab58006bb893518f31be7"
+    },
+    {
+      "path": "references/styles/18-y2k-DESIGN.md",
+      "sha256": "529ba2abf86f18fc3827263c18d8cea8d89d97aa6c839303c85b6d17e584c9b7"
+    },
+    {
+      "path": "references/styles/19-vaporwave-DESIGN.md",
+      "sha256": "5e107f02bd3472f6140d469567b6db93a397f6509ffd91b96cc6e9c071bb5357"
+    },
+    {
+      "path": "references/styles/20-new-chinese-trendy-DESIGN.md",
+      "sha256": "470f44d009b6306f6652a1226d584976b09fde873707b688298c88d2723e3f4b"
+    },
+    {
+      "path": "references/styles/21-editorial-magazine-DESIGN.md",
+      "sha256": "9a0a8cef883394c45913f3884ecaf19ec34ea5ace571d8dc090951a4a94ff4d6"
+    },
+    {
+      "path": "references/styles/22-academic-DESIGN.md",
+      "sha256": "413d12542668ef5528292b0f6e96a68701060e6df2a4b7045fe554fbc86ce3be"
+    },
+    {
+      "path": "references/styles/23-startup-pitch-dark-DESIGN.md",
+      "sha256": "2a7fda45572487c72a622c5b308862693c429cde4627237d3500297688f45c14"
+    },
+    {
+      "path": "references/styles/24-swiss-international-DESIGN.md",
+      "sha256": "dd9ca108e9b6bd977082a91a19d0fbf7bb733ed400e010d35b26057f1bb4263d"
+    },
+    {
+      "path": "references/styles/25-nature-organic-DESIGN.md",
+      "sha256": "ba1aa7aad9b1e63463bf82ad2a783a6cdfe262fcf70957619cb29bf3094aedd7"
+    },
+    {
+      "path": "references/styles/26-kawaii-DESIGN.md",
+      "sha256": "0a35ea33d911ca20ab5ad730bfea362b0695befe762a891e7f716fd21e3c6dea"
+    },
+    {
+      "path": "references/styles/27-claymorphism-DESIGN.md",
+      "sha256": "b91f3771b516112ef850e1045b6001d723aa864ef572933141d32845752d6e85"
+    },
+    {
+      "path": "references/styles/28-pixel-art-DESIGN.md",
+      "sha256": "174fd231403e0febc876103526bde9062fd67e0b34f450c1e155682d8606a71e"
+    },
+    {
+      "path": "references/styles/29-material-you-DESIGN.md",
+      "sha256": "78451f40982011abef6e77493d28480c5ccb7a2eed2ec8c5f00a357675abc26b"
+    },
+    {
+      "path": "references/styles/30-dark-developer-DESIGN.md",
+      "sha256": "3f1dd3377406d4f834673b26f90a9f2bbcf9703a3060b3fb66292b1bb8aa1ab3"
+    },
+    {
+      "path": "references/styles/31-song-dynasty-ink-DESIGN.md",
+      "sha256": "df89805ae7d0368adeaafca01aa2d91852e6bd0cbd6a085dbf33834124632b81"
+    },
+    {
+      "path": "references/styles/32-tang-dynasty-splendor-DESIGN.md",
+      "sha256": "91906ff7fc3894cdfa4d339f263dff49fa960d29bc480efeb9cd713069c80794"
+    },
+    {
+      "path": "references/styles/33-republican-shanghai-DESIGN.md",
+      "sha256": "96b6166ca4857f318be3760b3f9ed004eba8f0d2726bc52becfe46c4242350d3"
+    },
+    {
+      "path": "references/styles/34-ukiyo-e-DESIGN.md",
+      "sha256": "4a52d65a5878cc6fb8687273472f8db40aeb6de60c86084a6b30934838baae2e"
+    },
+    {
+      "path": "references/styles/35-zen-wabi-sabi-DESIGN.md",
+      "sha256": "00afbe6e3cfa622f8ce2b296e6c3d69a6ca91f2fc1524f9152e84fd389f76157"
+    },
+    {
+      "path": "references/styles/36-medical-healthcare-DESIGN.md",
+      "sha256": "4482b829fae892d80af124f9166a68ae31f28ca386f6c7aee753866392f9ff7a"
+    },
+    {
+      "path": "references/styles/37-legal-professional-DESIGN.md",
+      "sha256": "0f7f7db86dd5275f097ba9afd164687275147cc1c4b095eb3e202fafc9e49021"
+    },
+    {
+      "path": "references/styles/38-education-platform-DESIGN.md",
+      "sha256": "2ca9e733b865aeae7d197bc9ff0015f0dbbce582de03acc6e16040fc16786339"
+    },
+    {
+      "path": "references/styles/39-real-estate-luxury-DESIGN.md",
+      "sha256": "488bbf5b31ca0e9a1ced80ae4927339d17113026a8b2d84d5937f8315493eefd"
+    },
+    {
+      "path": "references/styles/40-restaurant-fine-dining-DESIGN.md",
+      "sha256": "dd1859bbdee39d7a16150e3229c77acbe7cbc000e8023ea010e7e18a7d14f4c1"
+    },
+    {
+      "path": "references/styles/41-finance-enterprise-DESIGN.md",
+      "sha256": "b8e2e6f53a9e5ab98f0b84672b9baeaa629ea9abf3fb7d5c85df171a64c4a48d"
+    },
+    {
+      "path": "references/styles/42-esports-gaming-DESIGN.md",
+      "sha256": "130f3c537db42a25e7f3dfc9eb932b00b236d9b782c3a68fda03f0aabd21a3ef"
+    },
+    {
+      "path": "references/styles/43-fashion-editorial-DESIGN.md",
+      "sha256": "095dbfef1e2f4817aff8625c4a4c8492a9030e24b7e1b5fab097a16a20f1340c"
+    },
+    {
+      "path": "references/styles/44-travel-hospitality-DESIGN.md",
+      "sha256": "4538a3ff9178eb80059162da9bd2d9de4b870e85b2dec1c1cadbc52791cd795c"
+    },
+    {
+      "path": "references/styles/45-nonprofit-cause-DESIGN.md",
+      "sha256": "35dc1f79b9709814817b28ad4470508b73de586ef2e55cda4df0eb8df763c378"
+    },
+    {
+      "path": "references/styles/46-islamic-geometric-DESIGN.md",
+      "sha256": "d1b10cd6f8ebe1f095a4e6a8b9d58369fe41e6c1d23aa43a818b81e96d7356c7"
+    },
+    {
+      "path": "references/styles/47-afrofuturism-DESIGN.md",
+      "sha256": "98743ff7ce9715ffea300223cb8d13e1d0933a6b96b28dca9d66a117bfcf62e1"
+    },
+    {
+      "path": "references/styles/48-pop-art-60s-DESIGN.md",
+      "sha256": "6687dd2ca8c07bd7e596e9f11f33352983aeecfa302e01e42d732947c030cecd"
+    },
+    {
+      "path": "references/styles/49-dark-academia-DESIGN.md",
+      "sha256": "adb35d0f93c281d9267e8a178f8c238290a6e70350e6a4979a881a40ab6ed784"
+    },
+    {
+      "path": "references/styles/50-brutalist-web-DESIGN.md",
+      "sha256": "c7aef2737c73b81ec13450f26ea89f4a3fdb16948ab6a2f60955c888debc99aa"
+    },
+    {
+      "path": "tools/check-output.mjs",
+      "sha256": "da1545a1543f833c9575c582faa178e9d2e31c92136f72e26aad7a0020348b62"
+    },
+    {
+      "path": "tools/export.mjs",
+      "sha256": "587b7e82860edb6f12eaf34ee488568667b7775d5af989f19fda25e5681603cd"
+    },
+    {
+      "path": "tools/lint.mjs",
+      "sha256": "0088abc961983952426b2f05c94d22885ea2758e19be61891cff18b04102237f"
+    },
+    {
+      "path": "tools/transform.mjs",
+      "sha256": "3ec47a6d25466dac3555a59e25af22ad793a65760e7aafc46c3f88fceb502577"
+    },
+    {
+      "path": "tools/lib/contrast.mjs",
+      "sha256": "6d08ee592b89a928ea1fdc41471ad44c20bd70fb1051c17712c608c46cadff15"
+    },
+    {
+      "path": "tools/lib/parser.mjs",
+      "sha256": "a0d33c5b820f4655251ee99b7b746a81d0412c22b7601d5e1772f163af1f1c0f"
+    },
+    {
+      "path": "tools/lib/semantic-map.mjs",
+      "sha256": "ce18354d15237f36c59360022e0cb458b98144899c408bc672c0d78c47b70651"
+    },
+    {
+      "path": "tools/lib/yaml-writer.mjs",
+      "sha256": "80e27e4c44ac9a817ec61ae4f8f611a4a1465ed81b59bb745f9138a0703c99b0"
+    },
+    {
+      "path": "tools/tests/check-output.test.mjs",
+      "sha256": "1a6fdc6f2d23730df3aabceae414e29b04ef42ebe1eab58046561a34127c0493"
+    },
+    {
+      "path": "tools/tests/cli.test.mjs",
+      "sha256": "9c2dc381188f7e704ecb5315998d9cff325d1c258db52b6844e64686bfc648ce"
+    },
+    {
+      "path": "tools/tests/contrast.test.mjs",
+      "sha256": "060965c01f812c963571ce9079df98b00f83cf3674dea3d0c56db9f5885f2539"
+    },
+    {
+      "path": "tools/tests/lint.test.mjs",
+      "sha256": "54475dd311d1b4cfdc1dfcc85697113286c764cdf63e95b075ee1e62d9d524cd"
+    },
+    {
+      "path": "tools/tests/parser.test.mjs",
+      "sha256": "d544a06243789f3d94a68de457bcd2fc53f5cfade6681ecdce24676873895a69"
+    },
+    {
+      "path": "tools/tests/repository-content.test.mjs",
+      "sha256": "5f73dab4bc99b01befad0709021fb143a4eac884905760de4685a1cf7dde4db3"
+    },
+    {
+      "path": "tools/tests/semantic-map.test.mjs",
+      "sha256": "5dcf9dfd0212d25a9a3194a551882c7daa39df01a12ebc324758d2f5db1601ae"
+    },
+    {
+      "path": "tools/tests/yaml-writer.test.mjs",
+      "sha256": "9ab2bb9eec9fe79e908410bbd07b9470054a9b291a256c50460e3abdbe4d1290"
+    }
+  ]
+}

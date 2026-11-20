@@ -1,0 +1,75 @@
+{
+  "date": "2026-09-20",
+  "route": "Existing authorized signai HTTP MCP through local protocol client; current task tool list did not contain native signai tools.",
+  "server": "signai 0.1.0",
+  "category_counts_returned_by_service": {
+    "sections": 1094,
+    "sites": 557,
+    "apps": 41,
+    "backgrounds": 160,
+    "skill-mcp": 32
+  },
+  "counts_are_not_full_library_access_or_quality_verification": true,
+  "samples": [
+    {
+      "tool": "get_prompt",
+      "arguments": {
+        "slug": "alethia"
+      },
+      "unlocked": true,
+      "body_chars": 44995
+    },
+    {
+      "tool": "get_prompt",
+      "arguments": {
+        "slug": "growth-analytics"
+      },
+      "unlocked": true,
+      "body_chars": 13196
+    },
+    {
+      "tool": "get_prompt",
+      "arguments": {
+        "slug": "mcp-magic-21st"
+      },
+      "unlocked": true,
+      "body_chars": 318
+    },
+    {
+      "tool": "fetch_blocks",
+      "arguments": {
+        "slugs": [
+          "quell-hero-02-bg"
+        ]
+      },
+      "unlocked": true,
+      "files": [
+        {
+          "name": "QuellHero02Bg.tsx",
+          "bytes": 587
+        }
+      ]
+    },
+    {
+      "tool": "get_scaffold",
+      "arguments": {
+        "slug": "shipany-two"
+      },
+      "unlocked": true,
+      "repo_count": 1,
+      "password_returned": false
+    }
+  ],
+  "download_check": {
+    "slug": "quell-hero-02-bg",
+    "file": "QuellHero02Bg.tsx",
+    "bytes": 587,
+    "sha256": "7766de5784e8e3d9d6662643f7722703bd46a88c288cf815194fdab1b09b0816",
+    "same_service_origin_correction": true,
+    "executed": false
+  },
+  "source_observation": "QuellHero02Bg is a React video wrapper using an external MP4 hosted by r2.motionsites.dev, not a self-contained procedural background. Dependencies metadata is empty even though React and utility CSS conventions are assumed.",
+  "no_execution_or_install": true,
+  "auth_key_echoed": false,
+  "signed_urls_in_durable_evidence": false
+}

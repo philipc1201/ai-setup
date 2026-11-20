@@ -1,193 +1,80 @@
 {
-  "owner": "Philip",
-  "plans": {
-    "claude": "Max 20x",
-    "openai": "ChatGPT Pro 5x (one account, not five accounts)",
-    "cursor": "Pro+"
+  "schema": 4,
+  "declared_subscriptions": {
+    "codex": "ChatGPT Pro, one account; live quota controls actual allowance",
+    "claude": "Claude Max 20x",
+    "google": "Google AI Pro"
   },
-  "mythos": {
-    "enabled": false,
-    "reason": "user has no access; never prerequisite or fallback"
-  },
-  "billing": {
-    "default_auth": "subscription-login",
-    "api_keys_allowed": false,
-    "automatic_top_up": false,
-    "paid_api_fallback": false,
-    "external_headless_charge_status": "LIVE_VERIFY",
-    "do_not_compare_20x_and_5x_as_shared_units": true
-  },
-  "limits": {
-    "worker_concurrency": 2,
-    "frontier_concurrency": 1,
-    "self_repair_rounds": 2,
-    "default_timeout_seconds": 900
-  },
-  "models": {
-    "claude-sonnet-5": {
-      "provider": "anthropic",
-      "efforts": [
-        "low",
-        "medium",
-        "high"
-      ],
-      "tier": "daily",
-      "cursor_pool": "other-models",
-      "cursor_id": "claude-sonnet-5"
+  "billing": "Model-provider execution uses existing subscriptions only; no model API keys, credits, top-ups or paid fallback. External tool APIs require their own task-specific authorization.",
+  "lead": {
+    "codex": {
+      "selection": "Philip-selected GPT-6 Astra or GPT-6.1 Sol and effort",
+      "when_unspecified": "Astra/high for consequential work; GPT-6.1 Sol/medium for an ordinary project",
+      "personal_picker": "preserve high, max or another explicit supported choice; no automatic switch"
     },
-    "claude-opus-5": {
-      "provider": "anthropic",
-      "efforts": [
-        "low",
-        "medium",
-        "high"
-      ],
-      "tier": "complex",
-      "cursor_pool": "other-models",
-      "cursor_id": "claude-opus-5"
+    "claude": {
+      "selection": "Philip-selected Fable 5.1 or Opus 5.5 from the start; no quota prerequisite",
+      "when_unspecified": "Fable/high; Opus5.5/medium for ordinary work or high for consequential work; preserve explicit picker",
+      "reviewer": "inherit current parent model; high effort default; omit invocation model override",
+      "availability": "check availability when needed; no provider hopping after safety/policy/residency/auth refusal"
     },
-    "claude-fable-5-1": {
-      "provider": "anthropic",
-      "efforts": [
-        "low",
-        "medium",
-        "high"
-      ],
-      "tier": "frontier",
-      "cursor_pool": "other-models"
-    },
-    "gpt-5.6-luna": {
-      "provider": "openai",
-      "efforts": [
-        "low",
-        "medium",
-        "high"
-      ],
-      "tier": "mechanical",
-      "cursor_pool": "other-models",
-      "effort_note": "high added 2026-09-11 on Philip's statement (\"Luna 一定有 high\"); no codex:gpt-5.6-luna binding exists yet, so it stays undispatchable until probed"
-    },
-    "gpt-5.6-terra": {
-      "provider": "openai",
-      "efforts": [
-        "low",
-        "medium",
-        "high"
-      ],
-      "tier": "daily",
-      "cursor_pool": "other-models"
-    },
-    "gpt-5.6-sol": {
-      "provider": "openai",
-      "efforts": [
-        "low",
-        "medium",
-        "high",
-        "xhigh"
-      ],
-      "tier": "complex",
-      "cursor_pool": "other-models",
-      "cursor_id": "gpt-5.6-sol"
-    },
-    "gpt-6-astra": {
-      "provider": "openai",
-      "efforts": [
-        "low",
-        "medium",
-        "high",
-        "xhigh",
-        "max"
-      ],
-      "tier": "frontier"
-    },
-    "grok-4.6": {
-      "provider": "cursor",
-      "efforts": [
-        "low",
-        "medium",
-        "high",
-        "xhigh"
-      ],
-      "tier": "daily-cursor-native",
-      "cursor_pool": "cursor-models",
-      "cursor_id": "grok-4.6"
-    },
-    "composer-2.5": {
-      "provider": "cursor",
-      "efforts": [
-        "default"
-      ],
-      "tier": "daily-cursor-native",
-      "cursor_pool": "cursor-models",
-      "cursor_id": "composer-2.5"
-    },
-    "cursor-auto": {
-      "provider": "cursor",
-      "kind": "auto-selector",
-      "efforts": [
-        "default"
-      ],
-      "tier": "cursor-auto",
-      "note": "Cursor's Auto selector (Philip 2026-09-08): Cursor picks the backend per request and may hide or change it; billed at the routed model's list price inside included usage; not a fixed model id, never a Claude/Codex route; verified as a selector (record-binding --selector auto), never as a backend"
+    "antigravity": {
+      "selection": "user-selected available Gemini high route",
+      "latest_operator_report": "Gemini 3.8 Flash (High), 2026-09-20",
+      "provider_execution": "not independently attested",
+      "account": "not verified by this native check"
     }
   },
-  "route_strategy": {
-    "claude_primary": "claude-opus-5/high",
-    "architecture": "claude-opus-5/high",
-    "claude_frontier": "claude-fable-5-1/high",
-    "codex_primary": "gpt-6-astra/high",
-    "review": "gpt-6-astra/high",
-    "openai_frontier": "gpt-6-astra/high",
-    "cursor_auto": "cursor-auto/default",
-    "claude_preferred": "claude-fable-5-1/high"
+  "forbidden": [
+    "GPT-5.6 or other legacy Codex models for new dispatch",
+    "Mythos",
+    "provider hopping after safety/policy/residency/auth denial"
+  ],
+  "dispatch": {
+    "frontier_leads_at_once": 1,
+    "default": "native single platform",
+    "roles_source": "native-policy.json",
+    "important_work": "Philip-selected lead owns important decisions; never replace personal model/effort automatically",
+    "ordinary_worker_effort": "Codex Luna/high by default; GPT-6.1 Sol/medium for a more complex bounded task; Claude Sonnet5.5/medium",
+    "starting_platforms": {
+      "claude": {
+        "leads": [
+          "claude-fable-5-1",
+          "claude-opus-5-5"
+        ],
+        "preferred_arrangement": "Fable leads, plans, integrates, reviews and gatekeeps; lead chooses the worker per task (decided 2026-11-20)",
+        "native_worker": "claude-sonnet-5-5",
+        "main_native_worker": "claude-opus-5-5",
+        "optional_external_reviewer": "gpt-6-astra",
+        "optional_external_worker": "gpt-6-luna"
+      },
+      "codex": {
+        "leads": [
+          "gpt-6-astra",
+          "gpt-6.1-sol"
+        ],
+        "native_worker": "gpt-6-luna",
+        "complex_native_worker": "gpt-6.1-sol",
+        "optional_external_reviewer": "claude-fable-5-1",
+        "optional_external_worker": "claude-sonnet-5-5"
+      }
+    }
   },
-  "status": "strategic starting policy; all surface bindings require observed availability evidence (fixed routes: observed model; Cursor: a real Auto selector probe)",
-  "cursor_policy": {
-    "selection": "auto",
-    "selector_model": "cursor-auto",
-    "subagent_model_field": "inherit",
-    "picker_expectation": "the Cursor session picker on Auto; kit subagents inherit it",
-    "fixed_cursor_routes": "refused by the adapter preflight, the bundle gate and fallback proposals (gates.cursor_route_error)",
-    "blocked_models": {
-      "claude-fable-5-1": "the kit never pins Fable on Cursor (Codex R7-01: Cursor routes a Fable guardrail hit to Opus without stopping). Under Auto the platform may itself route to Fable; the kit cannot see or prevent that and records it as accepted by Philip on 2026-09-08 rather than as a verified guard"
-    },
-    "backend_observability": "platform-reported when visible (dashboard label / UI), otherwise unknown; a model self-description is never native evidence",
-    "supersedes": "cursor_routing two-line policy of 3.0.7-3.0.12 (line 1 grok-4.6 / composer-2.5, line 2 gpt-5.6-sol / claude-opus-5, Sonnet excluded, Fable blocked) by Philip decision of 2026-09-08; the fixed Cursor bindings recorded on 2026-09-08 (grok-4.6, gpt-5.6-sol, claude-opus-5) stay in availability history and are not Auto evidence",
-    "note": "Machine-readable Cursor policy shared by install.role_efforts, gates.validate and gates.fallback: every role uses the auto-selector entry; a fixed backend is not a Cursor route. Auto is not unlimited: no on-demand spending, no API key, no automatic top-up. A safety/permission/data-policy refusal stops the action; normal Auto routing variation is not a refusal and not a substitution."
+  "historical_availability": "v3 availability receipts are historical; re-observe native surface before dispatch",
+  "service_exceptions": {
+    "typesafe": {
+      "authorized": "2026-09-20 user supplied a key for TypeSafe use",
+      "tested": "read-only GET /v1/models; HTTP 200",
+      "credential_persistence": "not authorized; not saved",
+      "inference_or_billing_changes": "not performed"
+    }
   },
-  "codex_policy": {
-    "high_level_model": "gpt-6-astra",
-    "high_level_roles": [
-      "control-tower",
-      "architecture-advisor",
-      "design-director",
-      "independent-reviewer",
-      "release-verifier"
-    ],
-    "ordinary_models": [
-      "gpt-5.6-terra",
-      "gpt-5.6-luna"
-    ],
-    "blocked_models": [
-      "gpt-5.6-sol"
-    ],
-    "note": "Philip 2026-09-10: important work, including workers/research synthesis, uses work_class=high and Astra. Missing Astra stops that work; do not relabel it ordinary. Cursor Auto backend remains platform-controlled."
-  },
-  "claude_availability_note": "2026-09-10: Fable minimal read succeeded, subsequent focused review hit the Fable subscription limit. Preferred Fable retained; current primary/reviewer use the preapproved Opus route. No credits/API fallback. Re-observe before selecting Fable again.",
-  "effort_policy": {
-    "floor": "high",
-    "order": [
-      "minimal",
-      "low",
-      "medium",
-      "high",
-      "xhigh",
-      "max",
-      "ultra"
-    ],
-    "auto_selector_exempt": true,
-    "decided": "Philip 2026-09-11",
-    "note": "every fixed-model route, dispatched or self, on any platform runs at high or above; harder work may use xhigh/max where the model lists them; Cursor Auto has no effort control",
-    "override": "Philip's own explicit lower pick in a platform picker for his own session only; the kit never writes below the floor"
+  "retired_platforms": {
+    "cursor": {
+      "since": "2026-10-01",
+      "scope": "removed from managed workflow; application, subscription, MCP, projects and history preserved",
+      "last_declared_subscription": "Cursor Pro+",
+      "subscription_cancellation": "not requested or performed by this workflow change"
+    }
   }
 }

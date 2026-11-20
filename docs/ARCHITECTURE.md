@@ -1,3 +1,5 @@
+> Historical v3 record. For current native-first operation read [WORKFLOW-GUIDE.md](WORKFLOW-GUIDE.md) and [RESET-STATUS.md](RESET-STATUS.md). Do not execute old bootstrap/promotion procedures.
+
 # 架構與範圍
 
 這不是另一套大型autonomous agency。只保留6個global controllers +15個upstream process methods；2個custom domain skills及47項普通上游catalog保持dormant。94項registry另含平台能力、project profiles、L Concept presets及已拒絕候選，並非94項全部安裝進context。

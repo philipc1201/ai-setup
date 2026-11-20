@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="data:,">
+  <title>內容排程 — 示例工作區</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#content">跳至內容</a>
+  <header class="topbar"><span class="brand">日日有內容<span class="brand-dot" aria-hidden="true"> ●</span></span><span class="demo-label">示例工作區</span></header>
+  <main id="content">
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow">由想法，到下一篇。</p><h1 id="page-title">讓好內容，<br>有個好安排。</h1><p class="lead">把想做的內容放在一起，留多一點時間給創作。</p></div>
+      <a class="primary jump" href="#new-post">＋ 新增內容</a>
+    </section>
+    <section class="summary" aria-label="所有內容概況">
+      <div><span>全部內容</span><strong id="total-count">0</strong></div>
+      <div><span>準備發佈</span><strong id="ready-count">0</strong></div>
+      <div><span>已發佈</span><strong id="published-count">0</strong></div>
+    </section>
+    <div class="workspace">
+      <section class="planner" aria-labelledby="planner-title">
+        <div class="section-heading"><h2 id="planner-title">內容清單</h2><span id="result-count" role="status" aria-live="polite"></span></div>
+        <div class="filters">
+          <label>篩選平台<select id="platform-filter"><option value="all">所有平台</option><option>Instagram</option><option>Threads</option><option>YouTube</option></select></label>
+          <label>篩選狀態<select id="status-filter"><option value="all">所有狀態</option><option value="draft">構思中</option><option value="ready">準備發佈</option><option value="published">已發佈</option></select></label>
+          <button class="text-button" type="button" id="reset-filters">清除篩選</button>
+        </div>
+        <ul id="post-list" class="post-list"></ul>
+        <div id="empty-state" class="empty-state" hidden><h3>暫時沒有符合條件的內容</h3><p>試試另一個平台或狀態，或者清除篩選。</p></div>
+      </section>
+      <section class="new-post" id="new-post" aria-labelledby="form-title">
+        <p class="eyebrow">下一篇，開始了。</p><h2 id="form-title">新增內容</h2>
+        <form id="post-form" novalidate>
+          <label for="title">內容標題</label><textarea id="title" name="title" rows="3" maxlength="240" aria-describedby="title-help" required placeholder="例如：週末小店散步，發現一杯好咖啡"></textarea>
+          <p class="field-help" id="title-help">最多 120 字，中英文皆可。</p>
+          <label for="platform">發佈平台</label><select id="platform" name="platform"><option>Instagram</option><option>Threads</option><option>YouTube</option></select>
+          <div class="form-row"><div><label for="date">預定日期</label><input id="date" name="date" type="date" value="2026-09-24" required></div><div><label for="status">內容狀態</label><select id="status" name="status"><option value="draft">構思中</option><option value="ready">準備發佈</option><option value="published">已發佈</option></select></div></div>
+          <p id="form-error" class="error" role="alert" tabindex="-1" hidden></p>
+          <button class="primary submit" type="submit">加入內容清單 <span aria-hidden="true">↗</span></button>
+          <p id="form-success" role="status" class="success"></p>
+        </form>
+        <p class="local-note">只在此頁暫存。重新整理會還原示例，未連接任何社交平台。</p>
+      </section>
+    </div>
+    <footer>先整理想法，再好好創作。<span>所有內容均為示例。</span></footer>
+  </main>
+  <template id="post-template"><li class="post"><div class="post-meta"><span class="platform-label"></span><span class="status-label"></span></div><h3></h3><p class="post-date"></p></li></template>
+</body>
+</html>

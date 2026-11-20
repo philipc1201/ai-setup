@@ -1,3 +1,5 @@
+> Historical v3 record. For current native-first operation read [WORKFLOW-GUIDE.md](WORKFLOW-GUIDE.md) and [RESET-STATUS.md](RESET-STATUS.md). Do not execute old bootstrap/promotion procedures.
+
 # Acceptance：分層驗收，不合併成一個假PASS
 
 ## 本次包驗證

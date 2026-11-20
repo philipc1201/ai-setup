@@ -1,3 +1,5 @@
+> Historical v3 record. For current native-first operation read [WORKFLOW-GUIDE.md](WORKFLOW-GUIDE.md) and [RESET-STATUS.md](RESET-STATUS.md). Do not execute old bootstrap/promotion procedures.
+
 # Philip 現有訂閱分工（2026-09-10）
 
 Cursor 的 `cursor_policy` 仍由同一 account-plan 供 adapter／bundle／fallback 使用；不釘 backend。

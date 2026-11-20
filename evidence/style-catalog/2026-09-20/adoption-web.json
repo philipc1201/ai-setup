@@ -1,0 +1,345 @@
+{
+  "audit_date": "2026-09-20",
+  "scope": "Seven exact public source repositories only. Stars + independent installation/use evidence; no aesthetic or arbitrary minimum-star filter.",
+  "method": [
+    "Public GitHub get_repo/fetch metadata; search_issues; selected issue/comment retrieval; targeted web search for independent mentions.",
+    "No upstream execution, installation, catalog mutation, style skill application or recursive delegation."
+  ],
+  "limitations": [
+    "Stars and forks are mutable snapshots. Forks alone are a weak proxy and never sufficient.",
+    "No exhaustive all-history issue/PR census: search wrapper returned issue-shaped results even for is:pr qualifiers, so those queries were not treated as a verified PR census.",
+    "No independent real-world verification of account human identity or employment affiliation; evidence classified by non-owner account and concrete first-person installation/use content.",
+    "No source/runtime/Chinese acceptance upgrade follows from passing adoption alone."
+  ],
+  "records": [
+    {
+      "repository": "arumwu/design-md-skill",
+      "repository_url": "https://github.com/arumwu/design-md-skill",
+      "observed_at_utc": "2026-09-20T04:35:37Z",
+      "metadata_source": "GitHub connector fetch(repository URL), public GitHub repository JSON",
+      "stars": 10,
+      "forks": 0,
+      "is_fork": false,
+      "parent_repository": null,
+      "created_at": "2026-07-12T21:29:13Z",
+      "last_pushed_at": "2026-07-12T21:49:36Z",
+      "archived": false,
+      "maintenance_note": "last_pushed_at is repository push activity, not proof of a release, response quality or successful runtime.",
+      "issue_search": {
+        "query": "repo:arumwu/design-md-skill",
+        "returned_count": 0,
+        "result_limit": 20,
+        "urls": [],
+        "exhaustive": false
+      },
+      "recommendation": "HOLD",
+      "adoption_evidence": "NOT_FOUND",
+      "reason": "Stars exist, but bounded repository/cross-repository issue searches and web discovery located no independent installation or use report.",
+      "usage_evidence": [],
+      "rejected_evidence": [
+        "Owner-authored README install instructions are not independent use.",
+        "No stars borrowed from its voltagent/awesome-design-md dependency."
+      ],
+      "limits": [
+        "No evidence found is not proof of zero users.",
+        "Chinese layout and external dependency source review remain unverified."
+      ]
+    },
+    {
+      "repository": "jiji262/claude-design-skill",
+      "repository_url": "https://github.com/jiji262/claude-design-skill",
+      "observed_at_utc": "2026-09-20T04:35:37Z",
+      "metadata_source": "GitHub connector fetch(repository URL), public GitHub repository JSON",
+      "stars": 199,
+      "forks": 27,
+      "is_fork": false,
+      "parent_repository": null,
+      "created_at": "2026-04-20T13:52:39Z",
+      "last_pushed_at": "2026-07-15T13:29:03Z",
+      "archived": false,
+      "maintenance_note": "last_pushed_at is repository push activity, not proof of a release, response quality or successful runtime.",
+      "issue_search": {
+        "query": "repo:jiji262/claude-design-skill",
+        "returned_count": 2,
+        "result_limit": 20,
+        "urls": [
+          "https://github.com/jiji262/claude-design-skill/issues/2",
+          "https://github.com/jiji262/claude-design-skill/issues/1"
+        ],
+        "exhaustive": false
+      },
+      "recommendation": "PASS_ADOPTION_GATE_ONLY",
+      "adoption_evidence": "EXTERNAL_INSTALLATION_AND_LOADING_REPORT",
+      "reason": "Stars plus two non-owner accounts reporting the same installed-skill loading failure are direct adoption-attempt evidence. This does not prove successful output or runtime compatibility.",
+      "usage_evidence": [
+        {
+          "url": "https://github.com/jiji262/claude-design-skill/issues/1",
+          "author": "emoemperor",
+          "created_at": "2026-04-27T14:38:12Z",
+          "state": "open",
+          "summary": "Reports actual skill installation/loading validation failure due to description length."
+        },
+        {
+          "url": "https://github.com/jiji262/claude-design-skill/issues/1#issuecomment-4327875955",
+          "author": "emoemperor",
+          "summary": "Clarifies failure persists after installation when Codex loads it; supplies local Codex/macOS/Node environment."
+        },
+        {
+          "url": "https://github.com/jiji262/claude-design-skill/issues/1#issuecomment-4553188776",
+          "author": "PIGzyj233",
+          "summary": "Independent corroboration of the same error."
+        }
+      ],
+      "rejected_evidence": [
+        "Issue #2 is Socialistic promotional outreach, not independent successful-use evidence."
+      ],
+      "limits": [
+        "Reported installed use fails validation; successful design output is not established.",
+        "Non-owner account identity is visible; real-world human identity or all affiliations cannot be authenticated from GitHub alone.",
+        "Chinese layout still unverified; full root package audit incomplete; adoption pass does not authorize installation."
+      ]
+    },
+    {
+      "repository": "SimonZhangM/web-design-skill",
+      "repository_url": "https://github.com/SimonZhangM/web-design-skill",
+      "observed_at_utc": "2026-09-20T04:35:37Z",
+      "metadata_source": "GitHub connector fetch(repository URL), public GitHub repository JSON",
+      "stars": 0,
+      "forks": 0,
+      "is_fork": true,
+      "parent_repository": "ConardLi/garden-skills",
+      "created_at": "2026-04-25T08:22:22Z",
+      "last_pushed_at": "2026-05-24T14:54:08Z",
+      "archived": false,
+      "maintenance_note": "last_pushed_at is repository push activity, not proof of a release, response quality or successful runtime.",
+      "issue_search": {
+        "query": "repo:SimonZhangM/web-design-skill",
+        "returned_count": 0,
+        "result_limit": 20,
+        "urls": [],
+        "exhaustive": false
+      },
+      "recommendation": "SKIP",
+      "adoption_evidence": "NOT_FOUND",
+      "reason": "This exact fork has 0 stars and 0 forks, and no independent use evidence located.",
+      "usage_evidence": [],
+      "rejected_evidence": [
+        "ConardLi/garden-skills parent stars/usage cannot be attributed to this fork."
+      ],
+      "limits": [
+        "Fork parent confirmed by GitHub metadata.",
+        "Bounded negative result, not proof of zero private use."
+      ]
+    },
+    {
+      "repository": "akseolabs-seo/cinematic-ui",
+      "repository_url": "https://github.com/akseolabs-seo/cinematic-ui",
+      "observed_at_utc": "2026-09-20T04:35:37Z",
+      "metadata_source": "GitHub connector fetch(repository URL), public GitHub repository JSON",
+      "stars": 65,
+      "forks": 19,
+      "is_fork": false,
+      "parent_repository": null,
+      "created_at": "2026-04-03T19:50:54Z",
+      "last_pushed_at": "2026-04-08T07:24:23Z",
+      "archived": false,
+      "maintenance_note": "last_pushed_at is repository push activity, not proof of a release, response quality or successful runtime.",
+      "issue_search": {
+        "query": "repo:akseolabs-seo/cinematic-ui",
+        "returned_count": 1,
+        "result_limit": 20,
+        "urls": [
+          "https://github.com/akseolabs-seo/cinematic-ui/issues/1"
+        ],
+        "exhaustive": false
+      },
+      "recommendation": "HOLD",
+      "adoption_evidence": "PROMOTION_ONLY",
+      "reason": "Stars exist, but the only returned repository issue is promotional integration outreach; no independent installation or actual design-use report found.",
+      "usage_evidence": [],
+      "rejected_evidence": [
+        {
+          "url": "https://github.com/akseolabs-seo/cinematic-ui/issues/1",
+          "author": "shesl-tinkerland",
+          "created_at": "2026-05-02T20:06:22Z",
+          "summary": "Promotes a share-link service and possible revenue-sharing collaboration; no concrete independent user output or environment."
+        },
+        "Directory/marketplace listing is discovery evidence, not measured use."
+      ],
+      "limits": [
+        "Current connector GitHub metadata used instead of older search-index star figures.",
+        "Chinese prompt support exists but Chinese layout remains unverified; large source package remains incompletely reviewed."
+      ]
+    },
+    {
+      "repository": "nexu-io/open-design",
+      "repository_url": "https://github.com/nexu-io/open-design",
+      "observed_at_utc": "2026-09-20T04:35:37Z",
+      "metadata_source": "GitHub connector fetch(repository URL), public GitHub repository JSON",
+      "stars": 97127,
+      "forks": 11287,
+      "is_fork": false,
+      "parent_repository": null,
+      "created_at": "2026-04-28T04:25:20Z",
+      "last_pushed_at": "2026-09-20T04:32:15Z",
+      "archived": false,
+      "maintenance_note": "last_pushed_at is repository push activity, not proof of a release, response quality or successful runtime.",
+      "issue_search": {
+        "query": "repo:nexu-io/open-design",
+        "returned_count": 20,
+        "result_limit": 20,
+        "urls": [
+          "https://github.com/nexu-io/open-design/issues/8284",
+          "https://github.com/nexu-io/open-design/issues/8282",
+          "https://github.com/nexu-io/open-design/issues/8281",
+          "https://github.com/nexu-io/open-design/issues/8280",
+          "https://github.com/nexu-io/open-design/issues/8279",
+          "https://github.com/nexu-io/open-design/issues/8276",
+          "https://github.com/nexu-io/open-design/issues/8260",
+          "https://github.com/nexu-io/open-design/issues/8238",
+          "https://github.com/nexu-io/open-design/issues/8230",
+          "https://github.com/nexu-io/open-design/issues/8227",
+          "https://github.com/nexu-io/open-design/issues/8203",
+          "https://github.com/nexu-io/open-design/issues/8193",
+          "https://github.com/nexu-io/open-design/issues/8192",
+          "https://github.com/nexu-io/open-design/issues/8177",
+          "https://github.com/nexu-io/open-design/issues/8176",
+          "https://github.com/nexu-io/open-design/issues/8173",
+          "https://github.com/nexu-io/open-design/issues/8159",
+          "https://github.com/nexu-io/open-design/issues/8157",
+          "https://github.com/nexu-io/open-design/issues/8145",
+          "https://github.com/nexu-io/open-design/issues/8144"
+        ],
+        "exhaustive": false
+      },
+      "recommendation": "HOLD_INDIVIDUAL_STYLE_GATE",
+      "adoption_evidence": "PASS_REPOSITORY_APP_LEVEL_ONLY",
+      "reason": "Strong concrete external app-use reports plus stars. The record is an umbrella workbench/template library, so repository popularity cannot establish adoption of each style skill.",
+      "usage_evidence": [
+        {
+          "url": "https://github.com/nexu-io/open-design/issues/8282",
+          "author": "chenlei-github",
+          "created_at": "2026-09-19T02:51:13Z",
+          "state": "open",
+          "summary": "Reports repeatedly running design tasks on packaged 0.22.2 with machine, OS and logs; observed crash symptoms are a usage report, not independently reproduced here."
+        },
+        {
+          "url": "https://github.com/nexu-io/open-design/issues/8284",
+          "summary": "Related report describes concrete task previews and packaged app cache behavior."
+        }
+      ],
+      "rejected_evidence": [
+        "Repository stars are not 537 individual style-skill adoption counts.",
+        "A bug allegation is not an independently verified defect finding."
+      ],
+      "limits": [
+        "Whole application scope exceeds a simple GED repo style skill.",
+        "Independent account report is public; real-world affiliation not authenticated.",
+        "Individual library entries, Chinese layout and full dependencies remain unverified."
+      ]
+    },
+    {
+      "repository": "madebymustafa/design-taste",
+      "repository_url": "https://github.com/madebymustafa/design-taste",
+      "observed_at_utc": "2026-09-20T04:35:37Z",
+      "metadata_source": "GitHub connector fetch(repository URL), public GitHub repository JSON",
+      "stars": 1,
+      "forks": 0,
+      "is_fork": false,
+      "parent_repository": null,
+      "created_at": "2026-08-15T00:55:27Z",
+      "last_pushed_at": "2026-08-15T02:59:09Z",
+      "archived": false,
+      "maintenance_note": "last_pushed_at is repository push activity, not proof of a release, response quality or successful runtime.",
+      "issue_search": {
+        "query": "repo:madebymustafa/design-taste",
+        "returned_count": 0,
+        "result_limit": 20,
+        "urls": [],
+        "exhaustive": false
+      },
+      "recommendation": "HOLD",
+      "adoption_evidence": "NOT_FOUND",
+      "reason": "One star exists; no independent installation/use report located. Owner-supplied same-brief demos and catalog listings do not establish outside users.",
+      "usage_evidence": [],
+      "rejected_evidence": [
+        "Owner-authored example/gallery outputs are not independent users.",
+        "Third-party auto-catalog entries have no measured installation/use evidence."
+      ],
+      "limits": [
+        "No arbitrary star threshold used: HOLD is due to missing independent use evidence, not because one star is below a made-up minimum.",
+        "Chinese typography and full package source review remain unverified."
+      ]
+    },
+    {
+      "repository": "cathrynlavery/diagram-design",
+      "repository_url": "https://github.com/cathrynlavery/diagram-design",
+      "observed_at_utc": "2026-09-20T04:35:37Z",
+      "metadata_source": "GitHub connector fetch(repository URL), public GitHub repository JSON",
+      "stars": 41375,
+      "forks": 2652,
+      "is_fork": false,
+      "parent_repository": null,
+      "created_at": "2026-04-16T18:01:16Z",
+      "last_pushed_at": "2026-09-19T17:47:52Z",
+      "archived": false,
+      "maintenance_note": "last_pushed_at is repository push activity, not proof of a release, response quality or successful runtime.",
+      "issue_search": {
+        "query": "repo:cathrynlavery/diagram-design",
+        "returned_count": 20,
+        "result_limit": 20,
+        "urls": [
+          "https://github.com/cathrynlavery/diagram-design/issues/238",
+          "https://github.com/cathrynlavery/diagram-design/issues/237",
+          "https://github.com/cathrynlavery/diagram-design/issues/229",
+          "https://github.com/cathrynlavery/diagram-design/issues/227",
+          "https://github.com/cathrynlavery/diagram-design/issues/226",
+          "https://github.com/cathrynlavery/diagram-design/issues/220",
+          "https://github.com/cathrynlavery/diagram-design/issues/215",
+          "https://github.com/cathrynlavery/diagram-design/issues/214",
+          "https://github.com/cathrynlavery/diagram-design/issues/213",
+          "https://github.com/cathrynlavery/diagram-design/issues/211",
+          "https://github.com/cathrynlavery/diagram-design/issues/209",
+          "https://github.com/cathrynlavery/diagram-design/issues/208",
+          "https://github.com/cathrynlavery/diagram-design/issues/203",
+          "https://github.com/cathrynlavery/diagram-design/issues/202",
+          "https://github.com/cathrynlavery/diagram-design/issues/200",
+          "https://github.com/cathrynlavery/diagram-design/issues/195",
+          "https://github.com/cathrynlavery/diagram-design/issues/189",
+          "https://github.com/cathrynlavery/diagram-design/issues/188",
+          "https://github.com/cathrynlavery/diagram-design/issues/187",
+          "https://github.com/cathrynlavery/diagram-design/issues/185"
+        ],
+        "exhaustive": false
+      },
+      "recommendation": "PASS_ADOPTION_GATE_ONLY",
+      "adoption_evidence": "EXTERNAL_INSTALLED_USE_AND_CHINESE_EXPORT_REPORT",
+      "reason": "Stars plus concrete non-owner installed-plugin and CJK export reports provide direct adoption evidence.",
+      "usage_evidence": [
+        {
+          "url": "https://github.com/cathrynlavery/diagram-design/issues/185",
+          "author": "HunterKK1424",
+          "created_at": "2026-09-06T11:24:28Z",
+          "state": "closed",
+          "summary": "Reports repackaging for claude.ai and an installed plugin version 2.6.12; identifies missing referenced assets."
+        },
+        {
+          "url": "https://github.com/cathrynlavery/diagram-design/issues/195",
+          "author": "HunterKK1424",
+          "created_at": "2026-09-07T03:05:54Z",
+          "state": "closed",
+          "summary": "Reports actual installed-copy Traditional Chinese/Korean SVG font export mismatch at 2.6.15 with reproduction detail."
+        }
+      ],
+      "rejected_evidence": [
+        "Unrelated promotional issue #200 excluded.",
+        "Automated/AI-assisted feature-request text alone not used as adoption proof."
+      ],
+      "limits": [
+        "Diagram medium, not a general website style engine.",
+        "Closed reports do not by themselves prove all fixes or current behavior.",
+        "Full source audit, current runtime and GED bilingual render still unverified; account's real-world identity not authenticated."
+      ]
+    }
+  ]
+}

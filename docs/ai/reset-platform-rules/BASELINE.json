@@ -1,0 +1,64 @@
+{
+  "observed_date": "2026-09-19",
+  "status": "CANDIDATE_NOT_DEPLOYED",
+  "kit": {
+    "source_root": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2",
+    "version": "3.2.3",
+    "interpreter": "C:\\Users\\phili\\.ai-dev-workflow\\venv\\Scripts\\python.exe"
+  },
+  "native_cursor_user_rules": "NOT_OBSERVED",
+  "runtime_writes": 0,
+  "memory_writes": 0,
+  "skill_installs": 0,
+  "files": [
+    {
+      "source": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\templates\\GLOBAL-AGENTS.md",
+      "source_kind": "source_template",
+      "before_sha256": "4144663F06D3E5AB4AC35EFEE73E2513C5438127F8CCAE24F9FB6FB30F00F3C6",
+      "candidate": "source-templates/GLOBAL-AGENTS.md",
+      "candidate_sha256": "FFF7BF5B303D3B1D31A44D9096419104DEC21CBCE686B0A6B3193D2BF2FC8539"
+    },
+    {
+      "source": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\templates\\CLAUDE-ADDENDUM.md",
+      "source_kind": "source_template",
+      "before_sha256": "89074402B6FBC3DD680BC3E2F7C20927990EC9606A2E480438D954609A1594E4",
+      "candidate": "source-templates/CLAUDE-ADDENDUM.md",
+      "candidate_sha256": "1B97DE31D141D16819916F0FD89F82ED4D1033DB1B59DF3908EC192EEFA6C1A8"
+    },
+    {
+      "source": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\templates\\CURSOR-USER-RULE.txt",
+      "source_kind": "source_template",
+      "before_sha256": "794B84F5D2649B50D9B0CECF279D0BC4F8C550E10732CFF54E4E9B4042619D3F",
+      "candidate": "source-templates/CURSOR-USER-RULE.txt",
+      "candidate_sha256": "F3876896CAF9D3FEFDDB2F0D880D157FA288151470F33580363588318F0B1143"
+    },
+    {
+      "source": "C:\\Users\\phili\\.codex\\AGENTS.md",
+      "source_kind": "runtime_file",
+      "before_sha256": "E15C6FC03A912A4DD3F29E93719C4DD3F6233D3A4DCB705606C5A40C7E95A0B1",
+      "candidate": "native-previews/codex-AGENTS.preview.md",
+      "candidate_sha256": "0EE83A421F0BCC36BB8752D6CAF68CF1A1CAAC6A3EF0C126E0FE207A91144834"
+    },
+    {
+      "source": "C:\\Users\\phili\\.ai-dev-workflow\\global\\AGENTS.md",
+      "source_kind": "runtime_shared_file",
+      "before_sha256": "E15C6FC03A912A4DD3F29E93719C4DD3F6233D3A4DCB705606C5A40C7E95A0B1",
+      "candidate": "native-previews/codex-AGENTS.preview.md",
+      "candidate_sha256": "0EE83A421F0BCC36BB8752D6CAF68CF1A1CAAC6A3EF0C126E0FE207A91144834"
+    },
+    {
+      "source": "C:\\Users\\phili\\.claude\\CLAUDE.md",
+      "source_kind": "runtime_import_file",
+      "before_sha256": "A27A8149384F5C7D55E3C5F9B05EE112E977766E37A62BF8F642536E1B0171BA",
+      "candidate": "native-previews/claude-CLAUDE.preview.md",
+      "candidate_sha256": "DAB19094F757622580755670BC3C173B4C3AA02BC6403CCBACEB8AEF6F4FDD55"
+    },
+    {
+      "source": "C:\\Users\\phili\\.ai-dev-workflow\\CURSOR-USER-RULE.txt",
+      "source_kind": "staged_text_NOT_native_Cursor_setting",
+      "before_sha256": "794B84F5D2649B50D9B0CECF279D0BC4F8C550E10732CFF54E4E9B4042619D3F",
+      "candidate": "source-templates/CURSOR-USER-RULE.txt",
+      "candidate_sha256": "F3876896CAF9D3FEFDDB2F0D880D157FA288151470F33580363588318F0B1143"
+    }
+  ]
+}

@@ -1,0 +1,2001 @@
+{
+  "repository": "cathrynlavery/diagram-design",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "pinned_commit": "dc1ace47b99a419e42d01a03cb6ace5346efa8ae",
+  "checked_at_utc": "2026-09-20T04:48:13.094406+00:00",
+  "stage": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\packages\\diagram-design",
+  "install_root": "skills/diagram-design",
+  "source_review": "PACKAGE_REVIEWED_HYBRID_WITH_LIMITATIONS",
+  "review_scope": "All 238 staged files (complete 236-file install subtree plus root README/LICENSE) scanned in full for links, executable/resource-bearing HTML and Markdown, code fences, operation/injection indicators and Python AST. 18 named core/license/Python files manually read in full. All 39 deduplicated extracted code/command/data sections manually read; includes both actual HTML JavaScript implementations. Remaining template/reference prose and SVG path geometry machine-scanned, not individually manually read or visually reviewed. This is a complete package inventory with explicitly bounded manual review, not a claim of 238 human-full-text reads.",
+  "license": {
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "copyright": "2025 Cathryn Lavery"
+  },
+  "chinese_status": "EXPLICIT_TC_SC_TYPOGRAPHY_GUIDANCE_NOT_RENDER_VERIFIED",
+  "chinese_evidence": [
+    "SKILL.md links non-Latin Chinese typography and includes Noto Sans TC/Noto Serif TC Google Fonts families.",
+    "references/style-guide.md Traditional Chinese labels section specifies mixed Latin/Han sans/serif fallback families, wide/full-width character width including punctuation, minimum 12px Han, and replacing tiny uppercase tracked mono labels with 12px sans.",
+    "Simplified Chinese section specifies Noto Sans SC/PingFang SC/Microsoft YaHei; SC font is explicitly NOT shipped in the font link, so local fallback varies."
+  ],
+  "scope_fit": "Branded diagram/chart HTML/SVG/PNG generation and imports, not a full website UI style skill. Strong Chinese diagram relevance does not establish GED homepage suitability.",
+  "risks_and_limits": [
+    "MIT package license read. Five directly fetched brand icons remain explicitly license-unverified in upstream primitive-icons.md: hop (hop.apache.org, line 639), pentaho (cdn.worldvectorlogo.com, 648), dagster (cdn.prod.website-files.com, 657), sas (upload.wikimedia.org, 760), stata (icon.icepanel.io, 769). Preserve originals as source, do not use these icons in delivered products without separate permission verification.",
+    "Other icons carry upstream attribution to Tabler/Devicon/log-z (MIT) and Simple Icons (CC0). Those third-party license and trademark assertions were not independently audited; no brand icons are approved for GED use by this receipt.",
+    "All four bundled Python scripts manually read: standard-library local parsers/checker, no subprocess/eval/network calls observed. Extractors can write to caller-supplied --out paths; protect existing files. Draw.io geometry recursion/nonfinite data and broad regex/parser edge cases were not adversarially tested.",
+    "All 174 HTML files statically parsed: no external scripts, inline event attributes, form submissions or meta refresh found. Two actual JS implementations (canonical motion controller in 4 files, gallery controller in index) manually read. Gallery iframe resolves local example filenames from authored dataset values. No actual runtime executed.",
+    "HTML external stylesheet requests are Google Fonts /css2. Icon gallery has ordinary outbound Tabler/Simple Icons credit links. Google Fonts binaries/CSS are external services and were not fetched, reviewed or used.",
+    "Installed-skill internal Markdown references resolve. Ten missing links are root README documentation/screenshots/contribution files, outside install subtree. Repository-root validators, fixtures, plugin command wrappers and screenshot build dependencies are not staged or audited; doctor explicitly distinguishes maintainer mode. Do not run maintainer commands from this source-only package.",
+    "Profiles guidance supports writes to ~/.diagram-design/profiles and installed style-guide plus explicit deletion of a named profile. These are instructions only, not operations performed; current GED upstream preservation rules take precedence.",
+    "PNG export depends on separately available Playwright/Chromium; export snippet reads local HTML in a browser and may load its fonts. No dependency installed, export performed or company material sent.",
+    "Traditional Chinese/SC rules are verified as source instructions only; current shipped examples, typography, glyph coverage, accessibility and browser rendering remain unverified. SC font is not included in default webfont link.",
+    "Remaining reference prose/templates received full machine scans plus risk/dependency review, not manual full-text reading. Static inventories cannot prove absence of all injection, runtime defects or malicious behavior."
+  ],
+  "recommendation": "Ready for pinned source-only catalog preservation under the parent-approved hybrid audit, carrying these limitations. Third-party direct-fetch icons are not cleared for use. No automatic runtime execution, native discovery or end-to-end render approval. For the GED demo, use self-drawn geometry/local fonts without external icons, fonts or scripts as directed by the lead.",
+  "native_discovery": "NOT_TESTED",
+  "runtime": "NOT_EXECUTED",
+  "style_application": "NOT_APPLIED",
+  "file_count": 238,
+  "bytes": 3281524,
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1071,
+      "git_blob_sha1": "5270ecfc40942fc2da652a7a2f3e687fc6851ba3",
+      "sha256": "bb7e12e91fecef43024111123ff784cec6c485585561d8b552557c0173b3ed29"
+    },
+    {
+      "path": "README.md",
+      "bytes": 49113,
+      "git_blob_sha1": "7a12a615e11d9507cebfc6de621665183baa00c6",
+      "sha256": "a36aa0b061c53d34500c77fe8ecee959e1b1f5bde767d0b2cafaa4ee6ddd1a53"
+    },
+    {
+      "path": "skills/diagram-design/SKILL.md",
+      "bytes": 39506,
+      "git_blob_sha1": "2c9eb02bec987a59c5eda5a8fb795187560ea8f5",
+      "sha256": "e5972fbf409d6d676cfdfde321a4f526cbb0b587224b0df42ce484a328cef27e"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-architecture-dark.html",
+      "bytes": 12036,
+      "git_blob_sha1": "49f3f63a60dae124a3ebb12a137250ff12221d15",
+      "sha256": "3767f518519dc7b6fc98066cc76c70937446ea9e71e380cf7c6064dc6ed6f5ba"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-architecture-full.html",
+      "bytes": 14987,
+      "git_blob_sha1": "ba5d66351fa6016aa9847b3e04e0ffbe610deca8",
+      "sha256": "84425acb29b181a165e8c07fad268304f77223a92797a7f58679f51c3dd47502"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-architecture.html",
+      "bytes": 12089,
+      "git_blob_sha1": "4d0675fa50c197008b5a05ac6f551e504dfebc5f",
+      "sha256": "03716fdb0a4ad641c30a5267b14a4c573d699f0f31ab3d8a0ba4e2b74ad56177"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-bar-dark.html",
+      "bytes": 9122,
+      "git_blob_sha1": "0d9aa66b39499ddde9ee4f89113e3eb336e4913f",
+      "sha256": "fb96534eff0910a006dabca940d71aeb1019076abfbe9a020758747c2e2cbb0a"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-bar-full.html",
+      "bytes": 11254,
+      "git_blob_sha1": "04b7663cee1cbbeb1ce372ef56681f28dd02eda6",
+      "sha256": "0095ec6576fff513fee6a731d6eba7fbd9e4726a3e8f6ac183407c0b69a36f58"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-bar.html",
+      "bytes": 8919,
+      "git_blob_sha1": "3c440f05af0f2785307fb52c73a71383019e64aa",
+      "sha256": "1bbd708cdca419c137160056ed9862532a3402ba65d9335bae1be0aef90c7abb"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-beeswarm-dark.html",
+      "bytes": 32654,
+      "git_blob_sha1": "9746cf6b4db45a66f8c166abd8a446f895ca7617",
+      "sha256": "597cf05ad582eb0dbe8040949c6f164096ce84631e6d3ba85d5fbf778d2b1dc7"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-beeswarm-full.html",
+      "bytes": 36452,
+      "git_blob_sha1": "d7a47e64f8dbd84423a2d503b60150befc6b4dcb",
+      "sha256": "b9c6db9d3cbae523d16ac476d37e7996d034d00835218ce8888c373396f2e702"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-beeswarm.html",
+      "bytes": 32182,
+      "git_blob_sha1": "943b9bdd611f47d5e041e89b80af201618789623",
+      "sha256": "ddd5c2adc0a9aaf46673b4e3e3207619808d00b719090fe14353d5bf816ccd31"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-bubble-dark.html",
+      "bytes": 11428,
+      "git_blob_sha1": "626f6e4d92ed8d3e5268ed75a41838ae18ba38ee",
+      "sha256": "e5297625f2a81cebcd63250dcd7455f5c84160da501354f530dfcf59baf0ab9e"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-bubble-full.html",
+      "bytes": 15126,
+      "git_blob_sha1": "7a5200c8456638779df5d0eee09c0104dae39b78",
+      "sha256": "21c83751d106234c8ec450c97d0681a9d680f8e1bea3ab06473696dbd262c42b"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-bubble.html",
+      "bytes": 11337,
+      "git_blob_sha1": "f92ee3fbf0532dc6f95e62b6a019f24a3b3ceba7",
+      "sha256": "a507ae84a0a6d03c329e8a26cf5e9de9c77aa21c74d9ce25379af2019f7cd18a"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-bump-dark.html",
+      "bytes": 12916,
+      "git_blob_sha1": "bc58e94f82c7aa3b20faccc647e86fce6b1f92cf",
+      "sha256": "c6982966a1c775a0d3b176a21f1a86193453ca9550a7c8c00db6ca4f38d4e757"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-bump-full.html",
+      "bytes": 16625,
+      "git_blob_sha1": "6234a7815a3a726ea650be5c92288902126ba222",
+      "sha256": "80976313d11eb5c20148143ce2df4ec3fe2340c917965244d8ee959293e35d79"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-bump.html",
+      "bytes": 12797,
+      "git_blob_sha1": "0c2047d7beaf90e25fd027e5d796cb1d586f789d",
+      "sha256": "5c3b46f8d1d0db041cf524ea87a1147f37d1ff2f69ca3b9a4963ae4a8f514756"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-data-flow-dark.html",
+      "bytes": 12966,
+      "git_blob_sha1": "cd0ab3ebbaa75a31a87d5bf519a113e8237ad92f",
+      "sha256": "68144451031cc5c6d56dbb15b6532f24efc2bac4e3dfc9c5e9b8177d539777d8"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-data-flow-full.html",
+      "bytes": 15835,
+      "git_blob_sha1": "194dbf1ff531d9c3b0c5fe21ccd5b0fab7cfd7f5",
+      "sha256": "bf4db055606bd5f15e64e0da67c8f2023b8cbea6a27a4bca2be24dbe12f6245a"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-data-flow.html",
+      "bytes": 12803,
+      "git_blob_sha1": "1be90d486c4fa7462b2f921fd8ed46a8c9850afe",
+      "sha256": "511788f809b9d674e2f92568955e5fc0c5f5f7a3960eaa0049e136ec93957add"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-datalake-dark.html",
+      "bytes": 25137,
+      "git_blob_sha1": "efb017ab03de3c38504110ed92b7c874193b4067",
+      "sha256": "98ed93bddc4d2112c3bd886aa2aa469c4f592a034eb39d2d3056033dc75d810d"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-datalake-full.html",
+      "bytes": 28649,
+      "git_blob_sha1": "2bfd388d302a3e5950740e6ab90c72e92095a37a",
+      "sha256": "c84e13615eeb5d1cee261e485831a180752ef905f9a6252be3cf3b85415073cf"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-datalake.html",
+      "bytes": 26680,
+      "git_blob_sha1": "7f60989754b2a4b1f2f7fa9777bf76f197497ef8",
+      "sha256": "a6d9fbf97952ef55f41c531ef1d32d4ba46a6bdb1fc1664997e0b8f51926c9f9"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-db-schema-dark.html",
+      "bytes": 24716,
+      "git_blob_sha1": "b3d5a12a51fd7f6b7d99decc5586eb4ab37027a2",
+      "sha256": "40d12080e78a1ce39f5d6858f9e02562b8f4ec0bffe303ab8d4fc473db561024"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-db-schema-full.html",
+      "bytes": 27605,
+      "git_blob_sha1": "3bb51b0ade0148da3eb3cab72e145eda572ee095",
+      "sha256": "a69144b54b23e7e6046234ed31fcc26625147af8a9e0dfeff05f4553c3eba8f6"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-db-schema.html",
+      "bytes": 24501,
+      "git_blob_sha1": "0b6e20bd0c88bd22d3c950e221c9d5944ed31578",
+      "sha256": "58d473906c57670fecee29bc55377df5b433549445962204412ebd2c081b76db"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-dependency-dark.html",
+      "bytes": 17822,
+      "git_blob_sha1": "92a2d73a242f4e41fc997197c4e102ac0c005439",
+      "sha256": "7eb7c3d1e90d9dbb49a97f9490184ff1768930847fe86a112f0262513691c035"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-dependency-full.html",
+      "bytes": 21122,
+      "git_blob_sha1": "03f200d54e52900b8578f5541e7a1dce73dd0cd9",
+      "sha256": "5844a5bfa0eb30e5c7c8d5d23d4a3230ed5fe051e6ca84daf34a5ecb7185ef5b"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-dependency.html",
+      "bytes": 17607,
+      "git_blob_sha1": "a2c9ba0c6904d897c7c04365b57e9b52ed98d162",
+      "sha256": "973f7b5f5ac1746bb018e9ea8de9f6853b5f14ff41173e64abcf9855ea5f353b"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-deployment-dark.html",
+      "bytes": 13554,
+      "git_blob_sha1": "b9a0f55afc7c768936b832e7466a75e8693ba849",
+      "sha256": "7688eec54dde8950375d2bb724438bce6dce18714ed2f99a0a60ffaacb17190a"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-deployment-full.html",
+      "bytes": 16831,
+      "git_blob_sha1": "e57e188460c798c12e83ae4150b96dfd0110d68c",
+      "sha256": "6f6ae188e2c2874a7b6f28943575eff72773950a9ac15dac8b7b3209cfd88cc5"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-deployment.html",
+      "bytes": 13451,
+      "git_blob_sha1": "d43c63751921470c651e2bd189cfc156dd5da93e",
+      "sha256": "6e28f0eee98dd728bfa6b5210b1885caf2b39992fdd06a680e37bbc8863e89b2"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-dp-integration-dark.html",
+      "bytes": 14746,
+      "git_blob_sha1": "e6cf2b0e114e8e2e5b37d0f4f6043fa69211cc86",
+      "sha256": "8cb30572815bfe86e449bb22266768f6dd52d91725faebd276c7e9de24113749"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-dp-integration-full.html",
+      "bytes": 17263,
+      "git_blob_sha1": "50218f18118132f1adc0864d4b1a0f0341f2b3ec",
+      "sha256": "9fc9f12a662ed1bf3e837c11be1b05df03db7a845ea203846a47b247ab6edf99"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-dp-integration.html",
+      "bytes": 14715,
+      "git_blob_sha1": "62d2830e6f7a8273cbd7ab4b8bf85270f2f6bd36",
+      "sha256": "929b6aaefa9a362d4cd18fb1801a57f28d32aa8dd78ba577375a11926ee2cc94"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-dp-security-matrix-dark.html",
+      "bytes": 10279,
+      "git_blob_sha1": "670b4397e9b2809151ae65013b22b53b689d02c5",
+      "sha256": "ac5515d7fb1e850249aedf6d39deb848cd9edc02068c6944d37a04ca0fcc995e"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-dp-security-matrix-full.html",
+      "bytes": 12602,
+      "git_blob_sha1": "9b9abc208f1d6308daa38c7c6f3833cb99d9af60",
+      "sha256": "9cd7d120e069a9be73a0f98b94282e8e9906f802c49fb1c57e5553479d8033ee"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-dp-security-matrix.html",
+      "bytes": 10906,
+      "git_blob_sha1": "2b8033020cabb234d8c3256d04985828b91b37af",
+      "sha256": "88d7a3fb9788300082274924f1f95dfd0a5a8b3bfca3fcd91b424cc8caa50044"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-er-dark.html",
+      "bytes": 14198,
+      "git_blob_sha1": "a21c32e68cac11e37a31f1a1195fba79a49ea52c",
+      "sha256": "c007c14d88a48a8ea30b1144dd4ac392ee7891a2278262e2a6f6836b43aa7fdf"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-er-full.html",
+      "bytes": 17128,
+      "git_blob_sha1": "5c8ac9947cb5b5c883c97ce9b6311adf7d0d65c2",
+      "sha256": "9f43422370cbd751196fd5b8ab802a177d015f739b39064c58f5e7273f56e1c3"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-er.html",
+      "bytes": 14139,
+      "git_blob_sha1": "e802c37d419399e8887de080748414da83d17906",
+      "sha256": "aee470dcf37af317f14d21cd9420f6bcb1b65f0fb0047483a42b8afc0cab2774"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-fishbone-dark.html",
+      "bytes": 8675,
+      "git_blob_sha1": "46e6c2fca4e6c3f948540271c7b119647bdf0158",
+      "sha256": "f884b81b83f7ce40cf85b8aa6c3a55db99b7fb2d38502deff222aaff36d7db47"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-fishbone-full.html",
+      "bytes": 11411,
+      "git_blob_sha1": "4892975066778e69bcce670365268fbffc1d8879",
+      "sha256": "75bfad970d61909fedbf2ede67c3e88057ab46909d7ea7f2c16d3ad2a029aa2e"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-fishbone.html",
+      "bytes": 8652,
+      "git_blob_sha1": "1f762128e15ead1f83b30af82aa9eb04c9b96365",
+      "sha256": "cd7079857240a9f6228804d3492af0add2eb36343798c9e0ef90657f2a246d04"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-flowchart-dark.html",
+      "bytes": 9221,
+      "git_blob_sha1": "bd6fec0edf9f8636d1cc9d8cdf4c257465fe6c8a",
+      "sha256": "d61779e1d57f2d5b3b9c01d09f0677251f99acb449ee40e8cb5e3297adaf9de1"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-flowchart-full.html",
+      "bytes": 12199,
+      "git_blob_sha1": "4a6d02968b038c8b92af95d4438ed1f5c3aac9d1",
+      "sha256": "0386adeb8ef6327a5ae42f6f1f89f59aa1455fa500ef18b3c656a59f010b8192"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-flowchart.html",
+      "bytes": 9171,
+      "git_blob_sha1": "bcaa1725233a5069fe5a4ab5ff9bd8f2db5e5750",
+      "sha256": "ba0a39df57d5fd4beccebeb51d62028b420371b30793b2658d308df04d571ff3"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-gantt-dark.html",
+      "bytes": 10331,
+      "git_blob_sha1": "5e195f13fb04171f29b4aa391f3c40ac441e8ca4",
+      "sha256": "81016c2956b4cf51d0c2e2b0302ea53c535f3f59a21eae8d4b1a596c448ddb2b"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-gantt-full.html",
+      "bytes": 11897,
+      "git_blob_sha1": "50a019a409239fa3c61a6611f01183f6be8020ec",
+      "sha256": "aab29f4296a7500417c899a445bb7df5f6b785135960e66c5fdfbead27ca475f"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-gantt.html",
+      "bytes": 10074,
+      "git_blob_sha1": "71569e209354af80253f2f4420fe943c895d2401",
+      "sha256": "607745921006b312ab710c3166036aebeb31a2b7cd40df36713a850a28cb73f3"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-heatmap-dark.html",
+      "bytes": 18248,
+      "git_blob_sha1": "5e35f908f17a109557438e8d662ad2c819204927",
+      "sha256": "6ec2953db65dbabcdbd5abe3d43f7e001524317ddd3e1230398f9de927e547c0"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-heatmap-full.html",
+      "bytes": 22039,
+      "git_blob_sha1": "3aa0d1ac50159258ba187347e297b6f8e569505e",
+      "sha256": "4509527b8a5fe6e6bb74ba2f2f94d32e3b2f0ed8e6bf3ee1e91239aeba3560b2"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-heatmap.html",
+      "bytes": 18110,
+      "git_blob_sha1": "643516bada9191badebb5c3c024728a3a232e0cc",
+      "sha256": "1dd42f8cdfb73d1f0a139de52653c98da760ef4e1403990424f6a5da201cdb6b"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-high-level-dark.html",
+      "bytes": 24210,
+      "git_blob_sha1": "95c17050b27a55d1acd3afe9f37305c3f1425eb4",
+      "sha256": "49a52a62a30781de7d6ee051cddf9837884a84bb1ce1891eb4dadb4bb82348ae"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-high-level-full.html",
+      "bytes": 28494,
+      "git_blob_sha1": "b62d4e716e7030264113c9714249dca615fe039f",
+      "sha256": "d25bde14ab1ac1d9bf47b1613f864517ce3d88553043192abbc856f69bd0f7b6"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-high-level-vertical-dark.html",
+      "bytes": 24980,
+      "git_blob_sha1": "7b7e8c11bae22a445f6e55803f399dfa7773bbed",
+      "sha256": "492b0b9aebb037bfd10f65b16f2212592407a1731682d7469214225451a58fc6"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-high-level-vertical-full.html",
+      "bytes": 28749,
+      "git_blob_sha1": "e94366eb8be87a9e99e337c6335616eb1db9be16",
+      "sha256": "3f72c30a5be5a5bd9cde92e366ae1a97cae8473f1d8da2981ffc6d187b5c3dc3"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-high-level-vertical.html",
+      "bytes": 30457,
+      "git_blob_sha1": "3b23830722a29effb1911ec0021b406499a48316",
+      "sha256": "fac0ef026d59a5086880087db4162a3ee2e064a8685c0a093b218df737884c02"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-high-level.html",
+      "bytes": 26976,
+      "git_blob_sha1": "c140e6ec10e47a1d4dbf7912b0ad52e4953a8161",
+      "sha256": "33789942cb06be5228ffa6e450602d1f7c9344b7d263fa2674b7ba5e6dd7e788"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-import-drawio.html",
+      "bytes": 12082,
+      "git_blob_sha1": "ec80a9dba2e3c8dad4571f93542823cb07e6a7e2",
+      "sha256": "f6b4cc1e49c1a680dbc1914cc2efabe1f6be418f4473019d8358819a8fbf6d63"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-import-excalidraw.html",
+      "bytes": 7691,
+      "git_blob_sha1": "c5735e18067607a617ac9292a46027cae61b889b",
+      "sha256": "5c247643065004228e3e07061d4435608abc03c5fa4e2c404c6ef2a2d6b9da80"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-import-mermaid.html",
+      "bytes": 8107,
+      "git_blob_sha1": "8fd92e8ade7fac55f6069697f832158c83d84f6c",
+      "sha256": "10c5623a9f6daf9dccb85f15225a155b721e0ec3304d7769c4bb87290da2664a"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-it-state-dark.html",
+      "bytes": 11992,
+      "git_blob_sha1": "5b4000bfb31e0ad245c04186b76b92ae9aa217ee",
+      "sha256": "21363f1e08eadbf4c88940f845dd36f462a60e191064d4d9781dd68c9daad4b5"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-it-state-full.html",
+      "bytes": 14225,
+      "git_blob_sha1": "564596b8976d9a5d96271d8dc8e006994ddb2ebe",
+      "sha256": "ed7b2271c358c6046a49c03498384a86fdceda98a1632b235047ee9da9a7b1a0"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-it-state.html",
+      "bytes": 12500,
+      "git_blob_sha1": "daefd4863661acf4d95df738d5f7c6c95ac89b48",
+      "sha256": "59103bffa775b744828643e361b71f4b80e5ef8a0042abe9ce65c81e3d5dd21e"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-journey-dark.html",
+      "bytes": 9153,
+      "git_blob_sha1": "1111ff0d932aaec76087b8a9f2afdb520127e18d",
+      "sha256": "c1866ca355d8859d27f6e99d9e2415daf204c313ed4463ae9663ba9e930a9949"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-journey-full.html",
+      "bytes": 11727,
+      "git_blob_sha1": "58c6e2f99efdf79976e428fa13c33953aaf2c98d",
+      "sha256": "8a8263ed88d245376cc7dd0ec8068f02701b346a5d3127e9bb999406046af7cc"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-journey.html",
+      "bytes": 9115,
+      "git_blob_sha1": "c7aed440f5981b35988bd0ff86ef8b3bad9bf1d0",
+      "sha256": "b01e32ff87d63fddf6d1db47155906dd624acc13327856269114f760afc754f0"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-kanban-dark.html",
+      "bytes": 11036,
+      "git_blob_sha1": "bf6643cc76b514cdc81c649cd42f305de70422c3",
+      "sha256": "30809cae8600a1852131362df275d9ab1c6aeedc65d3855caed264d48e19f5dc"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-kanban-full.html",
+      "bytes": 13901,
+      "git_blob_sha1": "11e75c6194067a9797c3eb08687c9c3ecbbec05d",
+      "sha256": "a297c9d5da1ea46c6c3c69ffa49525965208cf2ffebb8031a577075d85a390d1"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-kanban.html",
+      "bytes": 10947,
+      "git_blob_sha1": "fbd4a5ca5690e0b2b157f5dc129cb26d499bcaa5",
+      "sha256": "3b19fb185019e0e341496de095bb1d92bd1fe4705c1502562ef47cb88329b2bb"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-layers-dark.html",
+      "bytes": 6913,
+      "git_blob_sha1": "c03f897714fd75a8e116ac0c4e016d3c73e9bf01",
+      "sha256": "412df7b0710cf14cd95c1e806e708241bda6b3bc8e1f142107adf857ed6aa7d1"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-layers-full.html",
+      "bytes": 10024,
+      "git_blob_sha1": "4e1753b71fabe903d3907884b825b52234b378bc",
+      "sha256": "0719489be758a08ad66f2de27d120103c41a51982408e78faffac6b9409c9fbc"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-layers.html",
+      "bytes": 6876,
+      "git_blob_sha1": "5212a1ca8c8cf1ce80eef0ca5111e2991bc351cb",
+      "sha256": "196f3cd9866d64da9e04323f258534b1a51d1116140c0db2c8e330adb516a809"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-line-dark.html",
+      "bytes": 7608,
+      "git_blob_sha1": "87294a6c22dafb8f1d76136b84705326e35114c8",
+      "sha256": "552abdcac08788dac5ee7fa419ab854c5e09451b69822eb48935712880382a9d"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-line-full.html",
+      "bytes": 10052,
+      "git_blob_sha1": "9c50242fe8d2d06c6e06f0ab989fbada685c3919",
+      "sha256": "f3757327ce4d465a58b8aaf7428a1c4b3472f7422e782b32164f765b82dcdf96"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-line.html",
+      "bytes": 7441,
+      "git_blob_sha1": "e5efa6dbdede549d3742d7e11245195fba91e568",
+      "sha256": "83f5e305d6ce509b25371db6f6e73fa6f3982b7a8dbe09451091c0a15f3b1d90"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-loop-dark.html",
+      "bytes": 6821,
+      "git_blob_sha1": "42e7ecfea53283a7abc703b3ec5a44c36daacdda",
+      "sha256": "cab1f56390bd59c6b13317854c0fe32497967ab4e822c004d30eedc3324d27c0"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-loop-full.html",
+      "bytes": 9965,
+      "git_blob_sha1": "98701a48664ab2ba49ed02cbba41b4c8e9ee9fc6",
+      "sha256": "c2effa4d65d8713420c2a9261e7eea4f5273f3f87e7e09398bcc6310655bdb4e"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-loop-terminal.html",
+      "bytes": 9993,
+      "git_blob_sha1": "2e22273acb3910760c78b646c004678a4a9254a0",
+      "sha256": "93a2f86cca043537bf472973c6c1d51de54d85208ec54cd448c40e3f09aa73e8"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-loop.html",
+      "bytes": 6790,
+      "git_blob_sha1": "060b73bb66315e037e597936e633499ae956cc0b",
+      "sha256": "b5d0e37b14614ba95d95cdbc5ecdfb84c6c03d7cf664124e029cecb97af340bc"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-marimekko-dark.html",
+      "bytes": 13604,
+      "git_blob_sha1": "5134a660a789907a84bcccd33aa71a4eb969d808",
+      "sha256": "91371c8c9915cd5a9fa5d04ddd425d2a17df8b495e2c1a195de8e73130bb3f44"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-marimekko-full.html",
+      "bytes": 17042,
+      "git_blob_sha1": "410ab50fde883ad981b20aecd569d04b98c96af8",
+      "sha256": "df9d831fd30cb1e42239a3246c45eb95a728ac2c4def9300e1aa101c46ff0ba7"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-marimekko.html",
+      "bytes": 13498,
+      "git_blob_sha1": "fac3a983b972f34c2126a6c3a1fe333f6bd79c80",
+      "sha256": "aefe70d1e699919a5bfacf2222c686d236d4c70a6236afb249fd73670dce6d35"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-medallion-dark.html",
+      "bytes": 13052,
+      "git_blob_sha1": "01b56b2302ffe5cec9f8ad2d4bba631a1628213f",
+      "sha256": "65740eb4e2b1286636fc749bdb528dbab7e03948d104c368667ab1ccf85a46f2"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-medallion-full.html",
+      "bytes": 15897,
+      "git_blob_sha1": "c1b9388625c04b27c94af1bbcd08a21b696db149",
+      "sha256": "f6ceacd25be82850f65689b07d52b4c9b0e633604e909b13e77ad6468895a688"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-medallion.html",
+      "bytes": 12864,
+      "git_blob_sha1": "6ba495e0385182509d30fe5daa98e7c973af2953",
+      "sha256": "e88a5b1f1f67a7bf6ad83c5144a7f79973a732f68972ba648ec81968579032eb"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-nested-dark.html",
+      "bytes": 6720,
+      "git_blob_sha1": "1334842cfc4fc51240c4f591ba64669a28914054",
+      "sha256": "1ff6c0e0dc7f9b321607a4de691a0ac1f5a99cef5b9d2dc0c6e9a75a13473f37"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-nested-full.html",
+      "bytes": 9824,
+      "git_blob_sha1": "3e0081edcbf294d33953441f243c4f656ccec9b6",
+      "sha256": "0efbb94f914d4edde8107df357f0869de0047011562dfc96856c3537c4e1648b"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-nested.html",
+      "bytes": 6840,
+      "git_blob_sha1": "2feb24a9442a001a3e7433a50e970e9eae265f1c",
+      "sha256": "17648e5a26604bf678d7cd256ec0d84a54f7f2c6920fb56c030226e6ffc6557a"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-org-chart-dark.html",
+      "bytes": 11599,
+      "git_blob_sha1": "a2adff57e911ac92d4947aa7f5a346ea8a25126a",
+      "sha256": "fd0233be926462fd539b3a953a8abc012fb1f6248b71b658a0a3d194fd4f45e6"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-org-chart-full.html",
+      "bytes": 12052,
+      "git_blob_sha1": "5845b71b986d30f32e5773b231e9adddf06f2c97",
+      "sha256": "a1b5d313f47e6cb26240edd5d696e4dc944b6996bbe92f0be7c0b90836d2631f"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-org-chart.html",
+      "bytes": 11530,
+      "git_blob_sha1": "247db26e36132ce7d110e39055d7bea55bc6ee36",
+      "sha256": "8c4e95ee52d597f28743673ea11f01ecfcf1a230d6f3dfb6d5ad641b770af46c"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-paved-road-animated.html",
+      "bytes": 28277,
+      "git_blob_sha1": "b5e668eb3a4955e8c004dc6074e8cf52b7f277d7",
+      "sha256": "edc92180b5dc86cdec954ba50a81e50ccea4a994b58619819bfdf26ff5651689"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-polar-dark.html",
+      "bytes": 10447,
+      "git_blob_sha1": "fcb1944f856779a42b65d3aa37d20c300e55cc05",
+      "sha256": "7c284696cfed61e832dd4dde814840901967cca64bd54a4cddfff7cbeaddb04e"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-polar-full.html",
+      "bytes": 12653,
+      "git_blob_sha1": "5c016a6f68c6bd25171e917f216010defe7730b2",
+      "sha256": "bfd2ec50116c00a9312efe7bfa5dadfe2512de7c27873e15bdecaa044c932bf3"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-polar.html",
+      "bytes": 10385,
+      "git_blob_sha1": "6e0799aa48b07e510cb920dfb059ddf950e754b1",
+      "sha256": "596e2042f18044ef1fa2c2eb849f39fa5c7767b2a17e272617ebd27e10bc86b1"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-policy-trace-animated.html",
+      "bytes": 25468,
+      "git_blob_sha1": "b30671dd1fb13139e528d7b1a59772f984c186b1",
+      "sha256": "a754efcb4d5d780798d3f386c0a5d68f36b0b12e142bc44603c2d39065daa1e3"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-process-dark.html",
+      "bytes": 15034,
+      "git_blob_sha1": "c2a12b20c2ba055502268926c682080c3bd23d7f",
+      "sha256": "5e6ac1365d2e473568ba736975495b9c3509004fb6fca571dedefa8e6cdc5c8e"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-process-full.html",
+      "bytes": 17471,
+      "git_blob_sha1": "c72c22c73267f2b80f142699c0f5193aa077bcaf",
+      "sha256": "d0c0e6df7ae42fa92a1015421fa1cef211847c4037026de2c70d77a5e164a4cc"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-process.html",
+      "bytes": 15001,
+      "git_blob_sha1": "fda8f0656267f043494c90aaa58c2f1a45ee2bc4",
+      "sha256": "50ca0b9e6a3e9f5ba8102ff3c6fb87b6a66b1d59f272777b72a97639d4fe2375"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-pyramid-dark.html",
+      "bytes": 6682,
+      "git_blob_sha1": "b86fb668b43e469b3645c1303337c5329baf1629",
+      "sha256": "831bc6531d0b3b0eba1b348722a0b3e4d5548f287f5380ddb7e26d3f5edcb80c"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-pyramid-full.html",
+      "bytes": 9733,
+      "git_blob_sha1": "d83098ee8266569059d14161b798418bea90513e",
+      "sha256": "15306216ab2647d81038cafbb32139fd8e33cff6c1f2407fabbfb9dceb2c2c6e"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-pyramid.html",
+      "bytes": 6578,
+      "git_blob_sha1": "fbf74eb9cf991ce155c15f95352f598a7a1499cb",
+      "sha256": "d12cf7c4c921f3bbd66026af9ed947ff23acdcf414a4309b59c173377d9bdd80"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-quadrant-consultant.html",
+      "bytes": 11884,
+      "git_blob_sha1": "a69ec30b8f169d9f02f25bb671d1a3ab16d5da60",
+      "sha256": "421142d6be52e56315a4b7d02f94a940fe2d7e4d8b506795392b8086c900926c"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-quadrant-dark.html",
+      "bytes": 6606,
+      "git_blob_sha1": "0d600cfa52a827e82db1bf2c9e89cf767a89bd7e",
+      "sha256": "ac1edf5d9c1251a51a93eb82db17fc1820811f1934ec59c1272ea7f89c501465"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-quadrant-full.html",
+      "bytes": 9621,
+      "git_blob_sha1": "41737e9125b8f3f139a82bf9c136cc9cdf44cd30",
+      "sha256": "11208b7d6353a4feed795e2c1539153843dcf2c057da414c73958b68e08b439e"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-quadrant.html",
+      "bytes": 6574,
+      "git_blob_sha1": "28a68b714cebdba2bf4d043daa58b0499dfa7588",
+      "sha256": "a147cc85f78958da824d53d226067bff687f3e35a64601394c3075f55c675648"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-queue-animated.html",
+      "bytes": 29875,
+      "git_blob_sha1": "002ec26c65402379695dbaa4c54b0cf019c89069",
+      "sha256": "f42628ce17ae487d0b1ebf2cf29a216a70775f8f305a243e38cb0c44d2efbe0a"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-radar-dark.html",
+      "bytes": 7687,
+      "git_blob_sha1": "9ad78d503b8dd9423d990bb6d8f67537d13248e9",
+      "sha256": "e24eabbc722e67b83ac498407247e1c09d162ff19e047944a323d44594a68258"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-radar-full.html",
+      "bytes": 10431,
+      "git_blob_sha1": "8a3bbce17e336328249b384c90ec8b5792ee500b",
+      "sha256": "18203b78130ef1200e78afd8e5a574029f560f4064730e2f2661b6d33ff9e1e6"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-radar.html",
+      "bytes": 7865,
+      "git_blob_sha1": "fc18261203d2e76dc5ce0e00488f299064e5d0e4",
+      "sha256": "767b6a52116665a75b5895c1bde6d96a6a3277449229ff7e21b33afff9b9fcdf"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-ridgeline-dark.html",
+      "bytes": 10354,
+      "git_blob_sha1": "ae9dab65626dcef0310faa9e193ad84b8b3ed2cc",
+      "sha256": "b430c4ec58ab69c044cba2eb39e20adbc8769cbd85fb5f41d8c3f75136d62f90"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-ridgeline-full.html",
+      "bytes": 14275,
+      "git_blob_sha1": "b40f84152c1577a1250c9429fd44aed1ff42f86e",
+      "sha256": "9c2631fdd7b5f9df360d18778400212c0fa689685ae1c46d0e65c7279b4a71e6"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-ridgeline.html",
+      "bytes": 10283,
+      "git_blob_sha1": "5ec0db9b57c3427cfa25489d782da68f355c3671",
+      "sha256": "0e6b87dfbbba5e8b246a195d28cdb49a52aeebd4912fb40ffabc4fb752b04821"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-sankey-dark.html",
+      "bytes": 8969,
+      "git_blob_sha1": "ee79097970665ded88500b6e16fc7f2ce03ed22a",
+      "sha256": "4c2a4ff17cfba1412aee8b6569e76c1d314d9ce64d6038c99e89505225b9baf1"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-sankey-full.html",
+      "bytes": 11817,
+      "git_blob_sha1": "5f10ba3e928d567bcdc8ba991a2af7c0b7f8b11d",
+      "sha256": "52949b4f1bcfba7bf89c49542ddf6937fda80be6c10c806366cd056d94732eeb"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-sankey.html",
+      "bytes": 8924,
+      "git_blob_sha1": "1f986e2bc5ed914f431c4a75828f8f634d13184a",
+      "sha256": "f9196488b04763405fe56a56ed201630ce63aa86c96dcf8ba652d3927093707c"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-scatter-dark.html",
+      "bytes": 9666,
+      "git_blob_sha1": "46c395c3fa9a24a0b7cb95637525023e11d77f53",
+      "sha256": "d1e48f5da1c729879834b797d871eeeff1222fa270ae6a051d02ec40dda42744"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-scatter-full.html",
+      "bytes": 11579,
+      "git_blob_sha1": "5a887955cb8d14a8f54df3edfb31e1485367cbc7",
+      "sha256": "83e8cb8e6d2e788071b3a843c5746ed980675507e41d99b9a3b11beb07b8e6a6"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-scatter.html",
+      "bytes": 9425,
+      "git_blob_sha1": "12082369f051590d48ca3de5f4c095931c8b92f3",
+      "sha256": "576e0061f65b1885cf5fccb794c2827b19fbea66cc14e8284f3fa075ef755d06"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-sequence-dark.html",
+      "bytes": 13794,
+      "git_blob_sha1": "9c3b7da4a87cb99663b947eb7b0fa3375aacdead",
+      "sha256": "667d448a51a817fb334d3fae0c6f2ed2ab8a2219e42bb29d97c9e012c2d96a8a"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-sequence-full.html",
+      "bytes": 18217,
+      "git_blob_sha1": "89702afd86829c55e31abadf2956c6ff70dad05a",
+      "sha256": "e165d6e2fe2fa56538820ab6efa56a7ea79f29d75775bac47ee865483d512c1c"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-sequence-oauth-dark.html",
+      "bytes": 12113,
+      "git_blob_sha1": "bfa32cab087c9e4cb3c575030fe190e568f4249b",
+      "sha256": "8237be551f450082823ba237958d62cf54c9ca1f98ea5e4f1c1eeed68e6613d0"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-sequence-oauth-full.html",
+      "bytes": 16586,
+      "git_blob_sha1": "1a48250cad4a347ac2b90590db7768923bce17da",
+      "sha256": "c5e5f5d947c7f99474e4390a4ca2536285ca03e57aa7eae7bcb580c4c955fc2f"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-sequence-oauth.html",
+      "bytes": 14366,
+      "git_blob_sha1": "bd0b2356207317c0cc3ca9244f6d99e747edfd5b",
+      "sha256": "700ff6d8a06aa0b04b67520e4def6388f1a334c1a63d9df9edc5f697eeee4a40"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-sequence.html",
+      "bytes": 13727,
+      "git_blob_sha1": "9fa3f3f6aa8e1f684e6871f016c75395a56d5656",
+      "sha256": "12dcedc98c28d15f7a455f1266c8d8bd93bebe1ed8f352d89bc20703eaa00fad"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-slopegraph-dark.html",
+      "bytes": 10421,
+      "git_blob_sha1": "fb955f69714f288eaff33d4762527d26e4d957a9",
+      "sha256": "fb1fcd70a4d7e63cb57d39ddedfb54f4840118ec6e9905111a4d263ccc7c62b4"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-slopegraph-full.html",
+      "bytes": 13961,
+      "git_blob_sha1": "b7cf685e559c5456b427a7098a09d39bd429923c",
+      "sha256": "262b5db6e1c27327e9ff204ec359821fa92700e5883926ac0217d67a6c13c237"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-slopegraph.html",
+      "bytes": 10339,
+      "git_blob_sha1": "ecd5fc841177c1e29349a824be22c74a00095468",
+      "sha256": "1d0d0d6835e38c1e84e6a8b7cf2a3f0f3c59f70025941b994b844a6048f53af5"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-state-dark.html",
+      "bytes": 8698,
+      "git_blob_sha1": "3f9b0236d62c14cafede9980f0b9ea7c8f185982",
+      "sha256": "d5a29f22ee80fef6fe6f857e767fb0bf4afca8bc8f8cbb478f33286d76f88706"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-state-full.html",
+      "bytes": 11625,
+      "git_blob_sha1": "8c589bd009e12d0b82e8960a4f722e3db3fcab94",
+      "sha256": "bdcd07a2f12fb3ae0afe34b8f3d9fc455a7fbe02f671b97a7163d35726894017"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-state-lifecycle-dark.html",
+      "bytes": 9633,
+      "git_blob_sha1": "b30555ad082facbfff0c882ea897a81b3c3c8150",
+      "sha256": "caf933ffcfffd7cc46e4354d5d3dd4d2c0ea8fc5c56e5fefb9b0ec63dc3358d9"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-state-lifecycle-full.html",
+      "bytes": 12625,
+      "git_blob_sha1": "d8b0dca361a10783939754e37de37a7bd9289fba",
+      "sha256": "fdfa99fd013a6703987ca573417821849833b844125773007bf90fdccb21bd1c"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-state-lifecycle.html",
+      "bytes": 10237,
+      "git_blob_sha1": "88a30353e7281fbb7f846e30b976279a8c4247e1",
+      "sha256": "a09228bc242faa5eb4e31bb28375eca99ddfc5af1edf23581851018b1b16d7eb"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-state.html",
+      "bytes": 8664,
+      "git_blob_sha1": "d00ddd57c45d3d28f7ea5eb7555a082b18c95785",
+      "sha256": "75521144ce5aaf477096f355e86ae2d3301eb136391a6bd0702a844a8fe7ce30"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-story-map-dark.html",
+      "bytes": 12247,
+      "git_blob_sha1": "2815f1b5dc8c12a621759b3a4873915558536f14",
+      "sha256": "0c288216307ff36b43b513445e0e63fa83ed5902695ead17fdd507a470acc6b7"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-story-map-full.html",
+      "bytes": 15485,
+      "git_blob_sha1": "05c18547d2ba2826c64347146bc4730ffd9db70a",
+      "sha256": "ba97bf483442959c35e8d64cd36d177d94fff76215ca3e3b44901b5e4f586443"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-story-map.html",
+      "bytes": 12188,
+      "git_blob_sha1": "cb8c810876499c5518264acedadf66a3471d9542",
+      "sha256": "40f737ca1c2a9f46cd8a3ad1a377faabc1adc546a410ff8395e6622b4e773da1"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-streamgraph-dark.html",
+      "bytes": 13002,
+      "git_blob_sha1": "1ae4ad39d908e795d30b10da43f7523443ad919a",
+      "sha256": "986d4485111c165a18f0eb86055aa326f932c618d26c32f90d6b9457f9189515"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-streamgraph-full.html",
+      "bytes": 16442,
+      "git_blob_sha1": "337c41345125f92deedcee8ae215414bce3c07b6",
+      "sha256": "122b4aaf9bb2bb90c4b13e9268c5017ac37c48f87e7350c322d303a970e49549"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-streamgraph.html",
+      "bytes": 12941,
+      "git_blob_sha1": "85368a9ade7726ede3c610bfd57ccf7562f23804",
+      "sha256": "513da4be5bb1e2e544ba79a7b3c88d704e367098b0faff7645ae5b922fe58d60"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-swimlane-dark.html",
+      "bytes": 10520,
+      "git_blob_sha1": "774fa8d2130f5650c10af53f50d3a6ea7f662693",
+      "sha256": "1b45aa776b6e9b71249cb244b0ae0ca9ccc341d316d324364a0fad3d51e60d00"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-swimlane-full.html",
+      "bytes": 13466,
+      "git_blob_sha1": "106383230b8370cf699be55a758109afed402ee5",
+      "sha256": "5c26540db8c18a1b33e32b90b1cf640d6482804b01d45fa87547c2a73a625852"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-swimlane.html",
+      "bytes": 10476,
+      "git_blob_sha1": "f9e144c76bac6016f242cee92d9fb327311a913a",
+      "sha256": "75fc463ad3282dd0faaa4328c6b07f7e853184eeb1edcff2add8f7ed1876ab3b"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-timeline-dark.html",
+      "bytes": 7390,
+      "git_blob_sha1": "66905f4f206faf0554b8b0247ff3b183d317f0ef",
+      "sha256": "64bcbb52a88e989b642dee6ef9ca2c47000407430b240760911a062a8e6735a7"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-timeline-full.html",
+      "bytes": 10391,
+      "git_blob_sha1": "18f29578d6039ddd26beb6b5e0da3ef489fe2f5f",
+      "sha256": "4e9195b6c3eb9d9ff4ee0bb9a19ac166c7098465d80ccf7148af73df4cdcd7f1"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-timeline.html",
+      "bytes": 7338,
+      "git_blob_sha1": "acad06f28e8b06b3a1647f58cfbdb1664ac82c9a",
+      "sha256": "1a58e3824eb2bb89ff6e57439b61c38d6e4c08b187143436f50108d8e60bfc45"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-tree-block-decomposition-dark.html",
+      "bytes": 8303,
+      "git_blob_sha1": "e90284d7e61e1ba73b6f6d1aa37adb12b8837f75",
+      "sha256": "1a862a84bb85391a850e6c6cc5d657dd019a1c2a4efe8e7d05f6045b876856df"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-tree-block-decomposition-full.html",
+      "bytes": 11641,
+      "git_blob_sha1": "d55464ef7f9b0b39fd0853097c40d8d3d6d5b96d",
+      "sha256": "d844788fe465a807a0091d99e431221fb1fc62b7a6214b8605721870f8b89149"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-tree-block-decomposition.html",
+      "bytes": 8226,
+      "git_blob_sha1": "15fd9772a7fdabc91d1d64895ed3b6ddebb8775a",
+      "sha256": "8fedc41a9e45f45eb13e33d1d4125b8e7f37a9ee6e97c69596c18dfaef628c44"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-tree-dark.html",
+      "bytes": 11029,
+      "git_blob_sha1": "6cdbedd831986d0f16bc068b595ddab7673c6605",
+      "sha256": "43aa056d0761d323cad0bd6205de3083fe7413af4e10639cad5e92c8ed41beac"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-tree-full.html",
+      "bytes": 13993,
+      "git_blob_sha1": "93bebded4b49b056a08bc675c7ae915122f6be3d",
+      "sha256": "988fda69a8fc3f043b263c254389adc282394d2a468163dde70fa8b56fc6392b"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-tree.html",
+      "bytes": 10916,
+      "git_blob_sha1": "c1ed447bdac6f63c3cfa7034ef543fd58b7a6c1a",
+      "sha256": "5de9151661ad9e1b21809d58494390472cdd82ca1ef1ddcde88b6f14e667afcd"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-treemap-dark.html",
+      "bytes": 7651,
+      "git_blob_sha1": "635ef35643989dffa6698a7a364d2732c0b217be",
+      "sha256": "43cbbb2ec7c30a71edf5f5436e51dd8369cedb1da80f6e6241b62278ea4e5698"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-treemap-full.html",
+      "bytes": 10739,
+      "git_blob_sha1": "0aa2328f67f71615f708bc5e14b6b9f6e1d6912c",
+      "sha256": "c0b0569090b69050b7b70592dd7d0d3ad01a41e84ea80d03433cf5c3b35e52a2"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-treemap.html",
+      "bytes": 7581,
+      "git_blob_sha1": "fd9666b6c3880a06f28c6cc209de0146807b6679",
+      "sha256": "95f0dd0e5072bbe327c7a85d1fa71a18cff3ade32240a917c4b672940d151008"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-uml-class-dark.html",
+      "bytes": 12400,
+      "git_blob_sha1": "481bae4a477af355d22df19d658d3ab611e87080",
+      "sha256": "eca2e26603714d4df494532a2a712101321a484cc2d1263f7629b8f0e214357d"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-uml-class-full.html",
+      "bytes": 15683,
+      "git_blob_sha1": "157669a8ee72280077606cff2f84f44d35a439b3",
+      "sha256": "9c9efff3c44878a9f7cf459ed7a1c7fcdd927cfbfb73ef35ac6b0c0c8d7a7671"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-uml-class.html",
+      "bytes": 12359,
+      "git_blob_sha1": "01bc2ea8b0d8293daab68b12b02d5469a6a5d7b1",
+      "sha256": "c6c353f4d53c476fc3530f20d09cdb9d4b47a2bd22d0f3c56c807732534a685d"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-venn-dark.html",
+      "bytes": 6699,
+      "git_blob_sha1": "142c914f08bce3029528889b3199876bb1c348d7",
+      "sha256": "85c6fd7c48e0c4989aebad24862e49d8783386f4cfa3efb27d1e86a724558077"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-venn-full.html",
+      "bytes": 9903,
+      "git_blob_sha1": "8174008e2bffdb266f62b161e2b1533ccea31738",
+      "sha256": "1dd7525e58092b6a4bf1463fdf0df2914d717e3abcfdbaf04ed0ba3dd814f310"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-venn.html",
+      "bytes": 5080,
+      "git_blob_sha1": "e1bde58639b9bb1c76157baae95bd5ca8a19caf4",
+      "sha256": "86d763a94bc20fb3038cb00b9ef0fedd1e00cd8009df50852eac77d92e3965da"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-wardley-dark.html",
+      "bytes": 8924,
+      "git_blob_sha1": "c7c2cfb82bc71ba4d4220afcbd14df4d5d7a69e6",
+      "sha256": "80aff4e268d3775541eca4cf1c1cac918f0895637cd79568d4895e84b9f2046b"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-wardley-full.html",
+      "bytes": 11346,
+      "git_blob_sha1": "7e90917a284285d5689baaf3efad5217b668c20f",
+      "sha256": "8a9d56c9e50b57bb990a172822b01361cd4cb57322675fdde40be364e890210b"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-wardley.html",
+      "bytes": 8883,
+      "git_blob_sha1": "c63d8f5f4b976a5ccf715c5fa4efbd473c48f7c0",
+      "sha256": "b0ffc8f5bde65a8d77d863f22cd6c0d0211490c059dbcb503798851d1413860a"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-waterfall-dark.html",
+      "bytes": 9844,
+      "git_blob_sha1": "2e7d0275061ccc2264bde342ac936a36fc095808",
+      "sha256": "ce4eb6038b09b87eca88b6981a7b43d19f603f480b6e91fb16d5d7c58a9103a6"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-waterfall-full.html",
+      "bytes": 11596,
+      "git_blob_sha1": "4cad064fa1d416f2951d387ad1a41d100d023395",
+      "sha256": "0fc4fdb8af3cdc49efb75d713303751c3d37c360ac3e27ea282945359ed67f9a"
+    },
+    {
+      "path": "skills/diagram-design/assets/example-waterfall.html",
+      "bytes": 9762,
+      "git_blob_sha1": "a864206b5e5435cbeb87b8b9eb8620de4239c89d",
+      "sha256": "10c4445b0582ddd6644ac734914c3549e9eb39075ee6e258ea78044a43c0ca3d"
+    },
+    {
+      "path": "skills/diagram-design/assets/icons.html",
+      "bytes": 108775,
+      "git_blob_sha1": "da96e064b97cf3f978a21a8521869ee80e62da05",
+      "sha256": "8e7f54214b31e9152020e012aff18cb97defdec47ac09cee2081499c0bb0eb4f"
+    },
+    {
+      "path": "skills/diagram-design/assets/index.html",
+      "bytes": 16997,
+      "git_blob_sha1": "a21496f7f231543d9ac24e7dcb4b89d86b5310f2",
+      "sha256": "b11b2625b17e2ce1885537dc96a40bcd02ffaecdcd4f3e778c7225371164c5a2"
+    },
+    {
+      "path": "skills/diagram-design/assets/template-dark.html",
+      "bytes": 3322,
+      "git_blob_sha1": "be75e5c94782b975991db1af8c63e205c22a9dfa",
+      "sha256": "95c77e10212507d8bf85092ceed09bde04628d31e73fb92bbd082bbf23ba92a5"
+    },
+    {
+      "path": "skills/diagram-design/assets/template-full.html",
+      "bytes": 22710,
+      "git_blob_sha1": "66b27d0c2b7f6048e2c511491d86d71705b1680e",
+      "sha256": "7967e0491c7e14b79bc38de7eea328822c697e313647802d18220c1354e31891"
+    },
+    {
+      "path": "skills/diagram-design/assets/template-motion.html",
+      "bytes": 20055,
+      "git_blob_sha1": "7a4646c83de5d9f621520bcc9c630fa925359d56",
+      "sha256": "e03e3384c86830b52e57e4b984b4517b682cf0a72b3d4147bb2b5341e962017e"
+    },
+    {
+      "path": "skills/diagram-design/assets/template-terminal.html",
+      "bytes": 4934,
+      "git_blob_sha1": "efc271df9e7d597a2464f73d042f58f3663b1b23",
+      "sha256": "6d000bd0308a737afeb1a11f453945d315abeea9d2a9f357fba534590ea391f9"
+    },
+    {
+      "path": "skills/diagram-design/assets/template.html",
+      "bytes": 3445,
+      "git_blob_sha1": "d617652eae3c803eaf1639619c9c4c072c20140e",
+      "sha256": "375997645efd975a059950c909abcef2494f79900ae164a00a5a0e774a85591c"
+    },
+    {
+      "path": "skills/diagram-design/references/animation.md",
+      "bytes": 11815,
+      "git_blob_sha1": "7e32927e3d5919b5ccf4ea18f03b65445e6d50d6",
+      "sha256": "24ce83341aee976680cb69d43b2afab40efcfa97edcd394e5b17183eb58fc94a"
+    },
+    {
+      "path": "skills/diagram-design/references/doctor.md",
+      "bytes": 5795,
+      "git_blob_sha1": "86e9e8e47c7d1089ed63ba6f722f3e1d5566feff",
+      "sha256": "d689c47c3673898dbd5b9efbd0099953289438a657a81ddceebf17b580ba7691"
+    },
+    {
+      "path": "skills/diagram-design/references/export-registry.md",
+      "bytes": 6319,
+      "git_blob_sha1": "b150f0fb8b0c7a5a0194c40530c7f48aad741596",
+      "sha256": "6d35bdccf32e7a2f28ebafac75d099451881a3ad9e268798c86acea2c2c66410"
+    },
+    {
+      "path": "skills/diagram-design/references/export.md",
+      "bytes": 9857,
+      "git_blob_sha1": "9cf535b7da3ce4f533354355d4f7bcabc0bb9029",
+      "sha256": "523a073b5fb8a9f1e80a6f4fa913befa8cdc48789d6a368a0b7a15060aa92bda"
+    },
+    {
+      "path": "skills/diagram-design/references/import-drawio.md",
+      "bytes": 13066,
+      "git_blob_sha1": "262af0d2e23cc9f8b90cc844f3a5efce7c1c2aef",
+      "sha256": "2615ba8efb300ecc498df72223a91c6c712411efb38892fc779b583ad8b7b4ce"
+    },
+    {
+      "path": "skills/diagram-design/references/import-excalidraw.md",
+      "bytes": 10878,
+      "git_blob_sha1": "9a776d9963cdea0addb787db3fb22fc862724d8b",
+      "sha256": "02168ea7793a0fab546e84c410f2c946336f1088fa3c9c301504aec81d34dad4"
+    },
+    {
+      "path": "skills/diagram-design/references/import-mermaid.md",
+      "bytes": 9017,
+      "git_blob_sha1": "56ae64b7b810a66d28c877aa3f615e5215d15d4d",
+      "sha256": "86d4229aeffb125d4db08bf2cc12bf031dbc73fdc6584fa880a20effb4cad262"
+    },
+    {
+      "path": "skills/diagram-design/references/onboarding.md",
+      "bytes": 15100,
+      "git_blob_sha1": "da4c0f7de296171ac59f4840b4cc8f1d65a7345c",
+      "sha256": "a8e1b9ae576b47acd0ff88b1379c51a29a8749591df957223c8f3a01de0c6f97"
+    },
+    {
+      "path": "skills/diagram-design/references/output-spec.md",
+      "bytes": 16301,
+      "git_blob_sha1": "4829df2815063be297a1afa21db81131f4ccd4cd",
+      "sha256": "303cb7d2db0b6b29f663d5d952a84d51c51ea589324c0b2e0e6b9aad76ffb5f2"
+    },
+    {
+      "path": "skills/diagram-design/references/primitive-annotation.md",
+      "bytes": 1708,
+      "git_blob_sha1": "67d7e9db09ef9abcf0a690feed0f6e1eb04a0533",
+      "sha256": "f78cac0af423ead9b74926fa669e9227efc21f15d0f51ea46bc93e79c55a121a"
+    },
+    {
+      "path": "skills/diagram-design/references/primitive-icons.md",
+      "bytes": 106768,
+      "git_blob_sha1": "88e762b663b661958bf82f3b1a5ee23ad372aa66",
+      "sha256": "bb4a97f27c1bff90107ce54429c89196eba971af982998a9bf4214a0c7570f06"
+    },
+    {
+      "path": "skills/diagram-design/references/primitive-sketchy.md",
+      "bytes": 1700,
+      "git_blob_sha1": "a279024571497ffb2549f54b0b8941e3fdf2aff7",
+      "sha256": "8859f0d70c10f46f59817cb348346e7fb9e1609b70a4a513d297b8c850c866a4"
+    },
+    {
+      "path": "skills/diagram-design/references/primitive-terminal.md",
+      "bytes": 3915,
+      "git_blob_sha1": "4d65ab32fe2206ad1e2c3c1cf3cf72df1d78301a",
+      "sha256": "7b52c2fb229c822a60b0061caa64ae6a68aacd4f1c22a1a98d1d0eaaa2333b55"
+    },
+    {
+      "path": "skills/diagram-design/references/profiles.md",
+      "bytes": 14221,
+      "git_blob_sha1": "90f72a48f71caf8dc0612be4b8509d1d519d0a73",
+      "sha256": "51f6d24e40eca1a13dc562b4b33aa76b56172c5c30fc94897e5bb369a34f9886"
+    },
+    {
+      "path": "skills/diagram-design/references/semantic-patterns.md",
+      "bytes": 16641,
+      "git_blob_sha1": "9130ebbdfe1eac744173469c8e3490d392f078f6",
+      "sha256": "211ecf32d1a4cc6c5528e3f9d6a8b9cbed14cc3a98f1c3bdb7c60f8490e3e788"
+    },
+    {
+      "path": "skills/diagram-design/references/style-guide.md",
+      "bytes": 17237,
+      "git_blob_sha1": "b60f49913a9b45490a99076a78a35218673497a9",
+      "sha256": "f667075e888bf27b981a3c8c51175b7be82a00bcad9d7c33ca9dfe59240a5a38"
+    },
+    {
+      "path": "skills/diagram-design/references/type-architecture.md",
+      "bytes": 5001,
+      "git_blob_sha1": "e33dc3f0e90f1e5ea08c2fd8f536bf212e7ddfd6",
+      "sha256": "cb5672b5c69cbe24a0b18d144f8b2e4507a124ebb0dbc0bc898ceafb27612caa"
+    },
+    {
+      "path": "skills/diagram-design/references/type-bar.md",
+      "bytes": 13576,
+      "git_blob_sha1": "bca091d7e38d0acf809b3faa1b6b40e216565211",
+      "sha256": "a6ab12ffe6fed07652f47924deefa14e9010f161db26daa90d918db16e353d9d"
+    },
+    {
+      "path": "skills/diagram-design/references/type-data-flow.md",
+      "bytes": 20858,
+      "git_blob_sha1": "dab7447ed6c64dd348350516f74a1a1ee8903096",
+      "sha256": "ad1cd8358c9360663200f5100a199e57e43a4e6702982752220ad423127941e8"
+    },
+    {
+      "path": "skills/diagram-design/references/type-db-schema.md",
+      "bytes": 4865,
+      "git_blob_sha1": "0f0a8150ad10e6f234cf04cdd17de0df4c9624a4",
+      "sha256": "433f2ede171453ccbc1e6e8d0be4846fa5fb88bb499e8ba7e6db02d066a06c46"
+    },
+    {
+      "path": "skills/diagram-design/references/type-dependency.md",
+      "bytes": 4187,
+      "git_blob_sha1": "249ec8f20d08d641f49a65d1b6999c7e837004ce",
+      "sha256": "b6262d5337b3184aeb83f503627a665a9108b62a42e5ef2d6549c4167220fa6c"
+    },
+    {
+      "path": "skills/diagram-design/references/type-deployment.md",
+      "bytes": 4184,
+      "git_blob_sha1": "8907ccba12207a26514e8866c1e805b4cd906e75",
+      "sha256": "d3d33ff53bb8bdb7b15bcc3b23d1009ee68b40638588dd054d0ab993fb480fd5"
+    },
+    {
+      "path": "skills/diagram-design/references/type-dp-integration.md",
+      "bytes": 21854,
+      "git_blob_sha1": "347de4832c526e764e83112f875c8b01ad7e00b9",
+      "sha256": "0b85e3b883e97e1a86e50d2e50eb73bc3fb4b70e2e3132e93356956ccc68a64f"
+    },
+    {
+      "path": "skills/diagram-design/references/type-dp-security-matrix.md",
+      "bytes": 19086,
+      "git_blob_sha1": "4b099ec3853544e8518644871e15fd8db532374b",
+      "sha256": "209f4870ec19d90eff1ab80ecfe0062f3a5075c3b666b1a3a900a27260ba8832"
+    },
+    {
+      "path": "skills/diagram-design/references/type-er.md",
+      "bytes": 1495,
+      "git_blob_sha1": "5def3a71fd785fabe2b0657496920fbeca4e85ee",
+      "sha256": "0f4a718b202edec593e4555e0353a4080d4be6d98328209db083898f2f01302c"
+    },
+    {
+      "path": "skills/diagram-design/references/type-fishbone.md",
+      "bytes": 5710,
+      "git_blob_sha1": "f4a0a4c61b4c0ede6d01d3ea2aa75395295b3694",
+      "sha256": "d2f1c043fd40f5a20305bcc8b835b852b77a26b77516c3bbd813abf70dfa4f20"
+    },
+    {
+      "path": "skills/diagram-design/references/type-flowchart.md",
+      "bytes": 1079,
+      "git_blob_sha1": "1042be73817e1196da5106b5ff41766c132ba817",
+      "sha256": "c2af5e2b849255ae4859125db7b101b74bfb9b201204725c1e83fac51a98ebab"
+    },
+    {
+      "path": "skills/diagram-design/references/type-gantt.md",
+      "bytes": 2468,
+      "git_blob_sha1": "1791220888d6cad176e2bc3883c9dbfef9008378",
+      "sha256": "83a84cdd4b2880debd9e602f1d27ffc54197a6c783eb46228711641956f858ee"
+    },
+    {
+      "path": "skills/diagram-design/references/type-heatmap.md",
+      "bytes": 6900,
+      "git_blob_sha1": "c345791014cb8e45d8052cf30fc6a39ce0cdbc83",
+      "sha256": "42573794d1c82c07fd644b3b14a1c1f94e76a80514b31ff0d83fa58264043876"
+    },
+    {
+      "path": "skills/diagram-design/references/type-high-level.md",
+      "bytes": 26685,
+      "git_blob_sha1": "5c483a050ae0e066dee7685d56ca0e4cf3d23dd8",
+      "sha256": "86e9e681189b013752edc512a8efb651e67aba52e9ddfbfe46d1fc117f1d5248"
+    },
+    {
+      "path": "skills/diagram-design/references/type-it-state.md",
+      "bytes": 29683,
+      "git_blob_sha1": "9d874520c56467b8ddf878e8e4602d8e47d19a77",
+      "sha256": "744e18db2ddf29e501af903ef79deafb1500f546611137d27cd14fe8ccbb77db"
+    },
+    {
+      "path": "skills/diagram-design/references/type-journey.md",
+      "bytes": 5075,
+      "git_blob_sha1": "a53101b1b9bc91089cc90d6de5092404bca4a07f",
+      "sha256": "135501cef58abd6c716746248a5bfd163e56b68d9f314516bb8f60d26a895256"
+    },
+    {
+      "path": "skills/diagram-design/references/type-kanban.md",
+      "bytes": 4302,
+      "git_blob_sha1": "400dafc5f65d31a1a9058c6fa3927d7758bc0929",
+      "sha256": "e64138a2629db2bf1de6aa4f4979088777a08c1426ef122c57f200aae20fc7eb"
+    },
+    {
+      "path": "skills/diagram-design/references/type-layers.md",
+      "bytes": 1535,
+      "git_blob_sha1": "98185b168335ad379ca27611232c8b8713bd1d0b",
+      "sha256": "393a65464f1189a2244c989a7448a8be5446d5932c907bbdba57d10997729534"
+    },
+    {
+      "path": "skills/diagram-design/references/type-line.md",
+      "bytes": 43052,
+      "git_blob_sha1": "810707c9ee65f88ae771f2827a8f8809091ad8e5",
+      "sha256": "b299244ac3b45df11ba77f1b64b6233295fd0712a25573976b258c04460aebf8"
+    },
+    {
+      "path": "skills/diagram-design/references/type-loop.md",
+      "bytes": 12609,
+      "git_blob_sha1": "aaf2bce0d906cf4d02472f28bb290c75e63d067d",
+      "sha256": "c7e98b8eda1e6d6904920f4d96310745deb0651920e9d531c8f40e54304ab60d"
+    },
+    {
+      "path": "skills/diagram-design/references/type-medallion.md",
+      "bytes": 22226,
+      "git_blob_sha1": "63afec9a4da3e509e7574d123a49f1fd9644bea2",
+      "sha256": "a1af03521adb53431766a559e05c984ee07871fd3cf495cf63146999f56f6f42"
+    },
+    {
+      "path": "skills/diagram-design/references/type-nested.md",
+      "bytes": 1392,
+      "git_blob_sha1": "e13134f2168c682db38f7797c0f5587ca401bad4",
+      "sha256": "e8c61323d96cd085e52750e90a989f9ad321600da6814b8926502b4484aced31"
+    },
+    {
+      "path": "skills/diagram-design/references/type-org-chart.md",
+      "bytes": 3082,
+      "git_blob_sha1": "03b0d18bf4f816b5734e9b9ce394feeace8568f4",
+      "sha256": "9905c67d6cf884f4537b9f86f893e6a90b4dc4134ff8bf8ce6187d151efbd6ab"
+    },
+    {
+      "path": "skills/diagram-design/references/type-polar.md",
+      "bytes": 7767,
+      "git_blob_sha1": "bed1d03e32d18c8e2498e6c238b0128fb98a783d",
+      "sha256": "51fd08897a65f4ae2fe0c28b5e3afdd4867633fb960e3107551e49f4f9d1e97c"
+    },
+    {
+      "path": "skills/diagram-design/references/type-process.md",
+      "bytes": 27820,
+      "git_blob_sha1": "8447d0652bcf5925f203bd1d4b0e1908718ef42c",
+      "sha256": "8b149deb5393d5b6eaefdd525ef65143caf763283f3b668ce301bd3b0b808815"
+    },
+    {
+      "path": "skills/diagram-design/references/type-pyramid.md",
+      "bytes": 1783,
+      "git_blob_sha1": "f3f98ef35267bd927a654c08f1e9b1cce5ecf978",
+      "sha256": "a07536682478832fbf552aaa066dc827eaa1a072c538766387c8b900ae7add38"
+    },
+    {
+      "path": "skills/diagram-design/references/type-quadrant.md",
+      "bytes": 6254,
+      "git_blob_sha1": "d7c04d4bddb70c7c1a280fb212a48cf7336c5262",
+      "sha256": "2346caba0370beaf8b33efd5d9a3e24f3d555b7160a3d523d9d07a37ce6c353a"
+    },
+    {
+      "path": "skills/diagram-design/references/type-radar.md",
+      "bytes": 5592,
+      "git_blob_sha1": "291664792feca1141b9c8b58208376ba84affb76",
+      "sha256": "8379b0313afbfdbb5a641c98f8ac6668419b4add6cea0749a646365fad02c1d3"
+    },
+    {
+      "path": "skills/diagram-design/references/type-sankey.md",
+      "bytes": 8952,
+      "git_blob_sha1": "f76c0b99604f7d014cf4e6339f4c5808fe84e3fb",
+      "sha256": "bcc39b963fa4f340c7654204fa0c6c0a248a0b42b1669ebeb2375381d8013a2c"
+    },
+    {
+      "path": "skills/diagram-design/references/type-scatter.md",
+      "bytes": 20245,
+      "git_blob_sha1": "a73d419848c23441a7ec33bdef21a4bf1a1b2cdc",
+      "sha256": "b89fc3d4777c5a09a82d889aaf1592ebf6fa7bc71877458c6b39c32778e690e6"
+    },
+    {
+      "path": "skills/diagram-design/references/type-sequence.md",
+      "bytes": 6686,
+      "git_blob_sha1": "782160577a797b038cbffed0c0d58bf0ae6ee596",
+      "sha256": "21c3ef9a491068e871aae99f035883d3c982255df97db1effaf0c3301f562865"
+    },
+    {
+      "path": "skills/diagram-design/references/type-state.md",
+      "bytes": 1931,
+      "git_blob_sha1": "7e8cbb227664255b12cf61c54c70e25775ef9f29",
+      "sha256": "f5cda20b18da2bb92f291d200ac37ffd8af13328768ae0acf42d688384aa0433"
+    },
+    {
+      "path": "skills/diagram-design/references/type-story-map.md",
+      "bytes": 4827,
+      "git_blob_sha1": "08fbccd9a6edde1827e078f4f7b1d5fc9c125f0c",
+      "sha256": "ee49c426397c3e5234fb544ea1394f7c8879610fea897da3b636891e3affb4c4"
+    },
+    {
+      "path": "skills/diagram-design/references/type-swimlane.md",
+      "bytes": 991,
+      "git_blob_sha1": "93f78e10d1a29cbed762de1693e22b62ed1bf670",
+      "sha256": "4b689b9dd72078dc76fd2fbb1eb6c0bf0304fee667ae7cd56fab5f19b535f250"
+    },
+    {
+      "path": "skills/diagram-design/references/type-timeline.md",
+      "bytes": 1065,
+      "git_blob_sha1": "29eb92fec07f133a6dfaa84c4937670cf6ab5c2a",
+      "sha256": "9102e61347b17b303eafad52d4f8941d507faf889d9316ed0325e5e0f0ba01ca"
+    },
+    {
+      "path": "skills/diagram-design/references/type-tree.md",
+      "bytes": 1510,
+      "git_blob_sha1": "e0fd644c4aa9ddae3020346b99c5b896bb632379",
+      "sha256": "e45c0bb3c4667f57eb8592b01325c7860859d2a9569a0441f62ead0bd7d70a0d"
+    },
+    {
+      "path": "skills/diagram-design/references/type-treemap.md",
+      "bytes": 17255,
+      "git_blob_sha1": "10c99f8c1bd2929332c3528a520b844ce3e71a9a",
+      "sha256": "973b108b165ee3481a747afc28086e5fc23e7fe043fde4c9a47a4b18fde93ac2"
+    },
+    {
+      "path": "skills/diagram-design/references/type-uml-class.md",
+      "bytes": 4857,
+      "git_blob_sha1": "d9c3bdb1eaaddd5b54ad533b30c1e72d850e4727",
+      "sha256": "8cc0bc8f77a38da58110287c1b112043be9751389ef45772fe607eae9aa77ecd"
+    },
+    {
+      "path": "skills/diagram-design/references/type-venn.md",
+      "bytes": 1654,
+      "git_blob_sha1": "0d3922887cd6736f92faac680ce38c951e80f30b",
+      "sha256": "f8d5d4f0506160e0502f932140306b12d25adea1d1f6f319fb38c2345b0c6b42"
+    },
+    {
+      "path": "skills/diagram-design/references/type-wardley.md",
+      "bytes": 5748,
+      "git_blob_sha1": "c0a44232492e22d389a0ab26453ddc7877b1a73c",
+      "sha256": "aa93eb728a022b85f38de69c1d287752f91c487b05c50396ee21e769162900a9"
+    },
+    {
+      "path": "skills/diagram-design/references/type-waterfall.md",
+      "bytes": 8718,
+      "git_blob_sha1": "76c69590fbbfcad8d7b28c6f4c487f6859169ec7",
+      "sha256": "1079c0915c7e651d8556369aebed180154afb05799192c7eebaf442f7c16f8e1"
+    },
+    {
+      "path": "skills/diagram-design/scripts/drawio_extract.py",
+      "bytes": 31412,
+      "git_blob_sha1": "cd0ca80a02b973b834bd26db6aad45335439c9c8",
+      "sha256": "5ebca512ea913f4e11d7a013715d832f62a016d3af05d0fa2c7ca9f1f14fb602"
+    },
+    {
+      "path": "skills/diagram-design/scripts/excalidraw_extract.py",
+      "bytes": 25933,
+      "git_blob_sha1": "3b71db18b1751f975fe4365b0ea17111c7b37baf",
+      "sha256": "fd895d16be7f75032ae3d77dd2f15e91c3631e7c7af8a2a1a65474c4c7781f2a"
+    },
+    {
+      "path": "skills/diagram-design/scripts/mermaid_extract.py",
+      "bytes": 48813,
+      "git_blob_sha1": "643ab2f33e0398b241f74ee3428dae172e96c358",
+      "sha256": "83294bfd3a7471ec272ef55005d889088823cedcb3cfbbae706acf944d2a362b"
+    },
+    {
+      "path": "skills/diagram-design/scripts/self_check.py",
+      "bytes": 18973,
+      "git_blob_sha1": "bf758a0c99ce6f59175bdf21ddc404f8c96508f3",
+      "sha256": "b5f798725d4a76693b6d1c2ff5ecfc0aa162c69ffe38cd63c32bb192f49afd13"
+    }
+  ],
+  "reviewed_text_files": [
+    "LICENSE",
+    "skills/diagram-design/SKILL.md",
+    "skills/diagram-design/references/style-guide.md",
+    "skills/diagram-design/references/onboarding.md",
+    "skills/diagram-design/references/profiles.md",
+    "skills/diagram-design/references/export.md",
+    "skills/diagram-design/references/output-spec.md",
+    "skills/diagram-design/references/animation.md",
+    "skills/diagram-design/references/doctor.md",
+    "skills/diagram-design/references/export-registry.md",
+    "skills/diagram-design/references/semantic-patterns.md",
+    "skills/diagram-design/references/import-drawio.md",
+    "skills/diagram-design/references/import-mermaid.md",
+    "skills/diagram-design/references/import-excalidraw.md",
+    "skills/diagram-design/scripts/drawio_extract.py",
+    "skills/diagram-design/scripts/excalidraw_extract.py",
+    "skills/diagram-design/scripts/mermaid_extract.py",
+    "skills/diagram-design/scripts/self_check.py"
+  ],
+  "actual_skill_use": "Source inspection only. Ran locally authored inventory/hash/AST audit helpers, not upstream tools; no style application, installation, catalog edit or product edit.",
+  "machine_scanned_all_files": [
+    "LICENSE",
+    "README.md",
+    "skills/diagram-design/assets/example-architecture-dark.html",
+    "skills/diagram-design/assets/example-architecture-full.html",
+    "skills/diagram-design/assets/example-architecture.html",
+    "skills/diagram-design/assets/example-bar-dark.html",
+    "skills/diagram-design/assets/example-bar-full.html",
+    "skills/diagram-design/assets/example-bar.html",
+    "skills/diagram-design/assets/example-beeswarm-dark.html",
+    "skills/diagram-design/assets/example-beeswarm-full.html",
+    "skills/diagram-design/assets/example-beeswarm.html",
+    "skills/diagram-design/assets/example-bubble-dark.html",
+    "skills/diagram-design/assets/example-bubble-full.html",
+    "skills/diagram-design/assets/example-bubble.html",
+    "skills/diagram-design/assets/example-bump-dark.html",
+    "skills/diagram-design/assets/example-bump-full.html",
+    "skills/diagram-design/assets/example-bump.html",
+    "skills/diagram-design/assets/example-data-flow-dark.html",
+    "skills/diagram-design/assets/example-data-flow-full.html",
+    "skills/diagram-design/assets/example-data-flow.html",
+    "skills/diagram-design/assets/example-datalake-dark.html",
+    "skills/diagram-design/assets/example-datalake-full.html",
+    "skills/diagram-design/assets/example-datalake.html",
+    "skills/diagram-design/assets/example-db-schema-dark.html",
+    "skills/diagram-design/assets/example-db-schema-full.html",
+    "skills/diagram-design/assets/example-db-schema.html",
+    "skills/diagram-design/assets/example-dependency-dark.html",
+    "skills/diagram-design/assets/example-dependency-full.html",
+    "skills/diagram-design/assets/example-dependency.html",
+    "skills/diagram-design/assets/example-deployment-dark.html",
+    "skills/diagram-design/assets/example-deployment-full.html",
+    "skills/diagram-design/assets/example-deployment.html",
+    "skills/diagram-design/assets/example-dp-integration-dark.html",
+    "skills/diagram-design/assets/example-dp-integration-full.html",
+    "skills/diagram-design/assets/example-dp-integration.html",
+    "skills/diagram-design/assets/example-dp-security-matrix-dark.html",
+    "skills/diagram-design/assets/example-dp-security-matrix-full.html",
+    "skills/diagram-design/assets/example-dp-security-matrix.html",
+    "skills/diagram-design/assets/example-er-dark.html",
+    "skills/diagram-design/assets/example-er-full.html",
+    "skills/diagram-design/assets/example-er.html",
+    "skills/diagram-design/assets/example-fishbone-dark.html",
+    "skills/diagram-design/assets/example-fishbone-full.html",
+    "skills/diagram-design/assets/example-fishbone.html",
+    "skills/diagram-design/assets/example-flowchart-dark.html",
+    "skills/diagram-design/assets/example-flowchart-full.html",
+    "skills/diagram-design/assets/example-flowchart.html",
+    "skills/diagram-design/assets/example-gantt-dark.html",
+    "skills/diagram-design/assets/example-gantt-full.html",
+    "skills/diagram-design/assets/example-gantt.html",
+    "skills/diagram-design/assets/example-heatmap-dark.html",
+    "skills/diagram-design/assets/example-heatmap-full.html",
+    "skills/diagram-design/assets/example-heatmap.html",
+    "skills/diagram-design/assets/example-high-level-dark.html",
+    "skills/diagram-design/assets/example-high-level-full.html",
+    "skills/diagram-design/assets/example-high-level-vertical-dark.html",
+    "skills/diagram-design/assets/example-high-level-vertical-full.html",
+    "skills/diagram-design/assets/example-high-level-vertical.html",
+    "skills/diagram-design/assets/example-high-level.html",
+    "skills/diagram-design/assets/example-import-drawio.html",
+    "skills/diagram-design/assets/example-import-excalidraw.html",
+    "skills/diagram-design/assets/example-import-mermaid.html",
+    "skills/diagram-design/assets/example-it-state-dark.html",
+    "skills/diagram-design/assets/example-it-state-full.html",
+    "skills/diagram-design/assets/example-it-state.html",
+    "skills/diagram-design/assets/example-journey-dark.html",
+    "skills/diagram-design/assets/example-journey-full.html",
+    "skills/diagram-design/assets/example-journey.html",
+    "skills/diagram-design/assets/example-kanban-dark.html",
+    "skills/diagram-design/assets/example-kanban-full.html",
+    "skills/diagram-design/assets/example-kanban.html",
+    "skills/diagram-design/assets/example-layers-dark.html",
+    "skills/diagram-design/assets/example-layers-full.html",
+    "skills/diagram-design/assets/example-layers.html",
+    "skills/diagram-design/assets/example-line-dark.html",
+    "skills/diagram-design/assets/example-line-full.html",
+    "skills/diagram-design/assets/example-line.html",
+    "skills/diagram-design/assets/example-loop-dark.html",
+    "skills/diagram-design/assets/example-loop-full.html",
+    "skills/diagram-design/assets/example-loop-terminal.html",
+    "skills/diagram-design/assets/example-loop.html",
+    "skills/diagram-design/assets/example-marimekko-dark.html",
+    "skills/diagram-design/assets/example-marimekko-full.html",
+    "skills/diagram-design/assets/example-marimekko.html",
+    "skills/diagram-design/assets/example-medallion-dark.html",
+    "skills/diagram-design/assets/example-medallion-full.html",
+    "skills/diagram-design/assets/example-medallion.html",
+    "skills/diagram-design/assets/example-nested-dark.html",
+    "skills/diagram-design/assets/example-nested-full.html",
+    "skills/diagram-design/assets/example-nested.html",
+    "skills/diagram-design/assets/example-org-chart-dark.html",
+    "skills/diagram-design/assets/example-org-chart-full.html",
+    "skills/diagram-design/assets/example-org-chart.html",
+    "skills/diagram-design/assets/example-paved-road-animated.html",
+    "skills/diagram-design/assets/example-polar-dark.html",
+    "skills/diagram-design/assets/example-polar-full.html",
+    "skills/diagram-design/assets/example-polar.html",
+    "skills/diagram-design/assets/example-policy-trace-animated.html",
+    "skills/diagram-design/assets/example-process-dark.html",
+    "skills/diagram-design/assets/example-process-full.html",
+    "skills/diagram-design/assets/example-process.html",
+    "skills/diagram-design/assets/example-pyramid-dark.html",
+    "skills/diagram-design/assets/example-pyramid-full.html",
+    "skills/diagram-design/assets/example-pyramid.html",
+    "skills/diagram-design/assets/example-quadrant-consultant.html",
+    "skills/diagram-design/assets/example-quadrant-dark.html",
+    "skills/diagram-design/assets/example-quadrant-full.html",
+    "skills/diagram-design/assets/example-quadrant.html",
+    "skills/diagram-design/assets/example-queue-animated.html",
+    "skills/diagram-design/assets/example-radar-dark.html",
+    "skills/diagram-design/assets/example-radar-full.html",
+    "skills/diagram-design/assets/example-radar.html",
+    "skills/diagram-design/assets/example-ridgeline-dark.html",
+    "skills/diagram-design/assets/example-ridgeline-full.html",
+    "skills/diagram-design/assets/example-ridgeline.html",
+    "skills/diagram-design/assets/example-sankey-dark.html",
+    "skills/diagram-design/assets/example-sankey-full.html",
+    "skills/diagram-design/assets/example-sankey.html",
+    "skills/diagram-design/assets/example-scatter-dark.html",
+    "skills/diagram-design/assets/example-scatter-full.html",
+    "skills/diagram-design/assets/example-scatter.html",
+    "skills/diagram-design/assets/example-sequence-dark.html",
+    "skills/diagram-design/assets/example-sequence-full.html",
+    "skills/diagram-design/assets/example-sequence-oauth-dark.html",
+    "skills/diagram-design/assets/example-sequence-oauth-full.html",
+    "skills/diagram-design/assets/example-sequence-oauth.html",
+    "skills/diagram-design/assets/example-sequence.html",
+    "skills/diagram-design/assets/example-slopegraph-dark.html",
+    "skills/diagram-design/assets/example-slopegraph-full.html",
+    "skills/diagram-design/assets/example-slopegraph.html",
+    "skills/diagram-design/assets/example-state-dark.html",
+    "skills/diagram-design/assets/example-state-full.html",
+    "skills/diagram-design/assets/example-state-lifecycle-dark.html",
+    "skills/diagram-design/assets/example-state-lifecycle-full.html",
+    "skills/diagram-design/assets/example-state-lifecycle.html",
+    "skills/diagram-design/assets/example-state.html",
+    "skills/diagram-design/assets/example-story-map-dark.html",
+    "skills/diagram-design/assets/example-story-map-full.html",
+    "skills/diagram-design/assets/example-story-map.html",
+    "skills/diagram-design/assets/example-streamgraph-dark.html",
+    "skills/diagram-design/assets/example-streamgraph-full.html",
+    "skills/diagram-design/assets/example-streamgraph.html",
+    "skills/diagram-design/assets/example-swimlane-dark.html",
+    "skills/diagram-design/assets/example-swimlane-full.html",
+    "skills/diagram-design/assets/example-swimlane.html",
+    "skills/diagram-design/assets/example-timeline-dark.html",
+    "skills/diagram-design/assets/example-timeline-full.html",
+    "skills/diagram-design/assets/example-timeline.html",
+    "skills/diagram-design/assets/example-tree-block-decomposition-dark.html",
+    "skills/diagram-design/assets/example-tree-block-decomposition-full.html",
+    "skills/diagram-design/assets/example-tree-block-decomposition.html",
+    "skills/diagram-design/assets/example-tree-dark.html",
+    "skills/diagram-design/assets/example-tree-full.html",
+    "skills/diagram-design/assets/example-tree.html",
+    "skills/diagram-design/assets/example-treemap-dark.html",
+    "skills/diagram-design/assets/example-treemap-full.html",
+    "skills/diagram-design/assets/example-treemap.html",
+    "skills/diagram-design/assets/example-uml-class-dark.html",
+    "skills/diagram-design/assets/example-uml-class-full.html",
+    "skills/diagram-design/assets/example-uml-class.html",
+    "skills/diagram-design/assets/example-venn-dark.html",
+    "skills/diagram-design/assets/example-venn-full.html",
+    "skills/diagram-design/assets/example-venn.html",
+    "skills/diagram-design/assets/example-wardley-dark.html",
+    "skills/diagram-design/assets/example-wardley-full.html",
+    "skills/diagram-design/assets/example-wardley.html",
+    "skills/diagram-design/assets/example-waterfall-dark.html",
+    "skills/diagram-design/assets/example-waterfall-full.html",
+    "skills/diagram-design/assets/example-waterfall.html",
+    "skills/diagram-design/assets/icons.html",
+    "skills/diagram-design/assets/index.html",
+    "skills/diagram-design/assets/template-dark.html",
+    "skills/diagram-design/assets/template-full.html",
+    "skills/diagram-design/assets/template-motion.html",
+    "skills/diagram-design/assets/template-terminal.html",
+    "skills/diagram-design/assets/template.html",
+    "skills/diagram-design/references/animation.md",
+    "skills/diagram-design/references/doctor.md",
+    "skills/diagram-design/references/export-registry.md",
+    "skills/diagram-design/references/export.md",
+    "skills/diagram-design/references/import-drawio.md",
+    "skills/diagram-design/references/import-excalidraw.md",
+    "skills/diagram-design/references/import-mermaid.md",
+    "skills/diagram-design/references/onboarding.md",
+    "skills/diagram-design/references/output-spec.md",
+    "skills/diagram-design/references/primitive-annotation.md",
+    "skills/diagram-design/references/primitive-icons.md",
+    "skills/diagram-design/references/primitive-sketchy.md",
+    "skills/diagram-design/references/primitive-terminal.md",
+    "skills/diagram-design/references/profiles.md",
+    "skills/diagram-design/references/semantic-patterns.md",
+    "skills/diagram-design/references/style-guide.md",
+    "skills/diagram-design/references/type-architecture.md",
+    "skills/diagram-design/references/type-bar.md",
+    "skills/diagram-design/references/type-data-flow.md",
+    "skills/diagram-design/references/type-db-schema.md",
+    "skills/diagram-design/references/type-dependency.md",
+    "skills/diagram-design/references/type-deployment.md",
+    "skills/diagram-design/references/type-dp-integration.md",
+    "skills/diagram-design/references/type-dp-security-matrix.md",
+    "skills/diagram-design/references/type-er.md",
+    "skills/diagram-design/references/type-fishbone.md",
+    "skills/diagram-design/references/type-flowchart.md",
+    "skills/diagram-design/references/type-gantt.md",
+    "skills/diagram-design/references/type-heatmap.md",
+    "skills/diagram-design/references/type-high-level.md",
+    "skills/diagram-design/references/type-it-state.md",
+    "skills/diagram-design/references/type-journey.md",
+    "skills/diagram-design/references/type-kanban.md",
+    "skills/diagram-design/references/type-layers.md",
+    "skills/diagram-design/references/type-line.md",
+    "skills/diagram-design/references/type-loop.md",
+    "skills/diagram-design/references/type-medallion.md",
+    "skills/diagram-design/references/type-nested.md",
+    "skills/diagram-design/references/type-org-chart.md",
+    "skills/diagram-design/references/type-polar.md",
+    "skills/diagram-design/references/type-process.md",
+    "skills/diagram-design/references/type-pyramid.md",
+    "skills/diagram-design/references/type-quadrant.md",
+    "skills/diagram-design/references/type-radar.md",
+    "skills/diagram-design/references/type-sankey.md",
+    "skills/diagram-design/references/type-scatter.md",
+    "skills/diagram-design/references/type-sequence.md",
+    "skills/diagram-design/references/type-state.md",
+    "skills/diagram-design/references/type-story-map.md",
+    "skills/diagram-design/references/type-swimlane.md",
+    "skills/diagram-design/references/type-timeline.md",
+    "skills/diagram-design/references/type-tree.md",
+    "skills/diagram-design/references/type-treemap.md",
+    "skills/diagram-design/references/type-uml-class.md",
+    "skills/diagram-design/references/type-venn.md",
+    "skills/diagram-design/references/type-wardley.md",
+    "skills/diagram-design/references/type-waterfall.md",
+    "skills/diagram-design/scripts/drawio_extract.py",
+    "skills/diagram-design/scripts/excalidraw_extract.py",
+    "skills/diagram-design/scripts/mermaid_extract.py",
+    "skills/diagram-design/scripts/self_check.py",
+    "skills/diagram-design/SKILL.md"
+  ],
+  "manual_not_full_text_files": [
+    "README.md",
+    "skills/diagram-design/assets/example-architecture-dark.html",
+    "skills/diagram-design/assets/example-architecture-full.html",
+    "skills/diagram-design/assets/example-architecture.html",
+    "skills/diagram-design/assets/example-bar-dark.html",
+    "skills/diagram-design/assets/example-bar-full.html",
+    "skills/diagram-design/assets/example-bar.html",
+    "skills/diagram-design/assets/example-beeswarm-dark.html",
+    "skills/diagram-design/assets/example-beeswarm-full.html",
+    "skills/diagram-design/assets/example-beeswarm.html",
+    "skills/diagram-design/assets/example-bubble-dark.html",
+    "skills/diagram-design/assets/example-bubble-full.html",
+    "skills/diagram-design/assets/example-bubble.html",
+    "skills/diagram-design/assets/example-bump-dark.html",
+    "skills/diagram-design/assets/example-bump-full.html",
+    "skills/diagram-design/assets/example-bump.html",
+    "skills/diagram-design/assets/example-data-flow-dark.html",
+    "skills/diagram-design/assets/example-data-flow-full.html",
+    "skills/diagram-design/assets/example-data-flow.html",
+    "skills/diagram-design/assets/example-datalake-dark.html",
+    "skills/diagram-design/assets/example-datalake-full.html",
+    "skills/diagram-design/assets/example-datalake.html",
+    "skills/diagram-design/assets/example-db-schema-dark.html",
+    "skills/diagram-design/assets/example-db-schema-full.html",
+    "skills/diagram-design/assets/example-db-schema.html",
+    "skills/diagram-design/assets/example-dependency-dark.html",
+    "skills/diagram-design/assets/example-dependency-full.html",
+    "skills/diagram-design/assets/example-dependency.html",
+    "skills/diagram-design/assets/example-deployment-dark.html",
+    "skills/diagram-design/assets/example-deployment-full.html",
+    "skills/diagram-design/assets/example-deployment.html",
+    "skills/diagram-design/assets/example-dp-integration-dark.html",
+    "skills/diagram-design/assets/example-dp-integration-full.html",
+    "skills/diagram-design/assets/example-dp-integration.html",
+    "skills/diagram-design/assets/example-dp-security-matrix-dark.html",
+    "skills/diagram-design/assets/example-dp-security-matrix-full.html",
+    "skills/diagram-design/assets/example-dp-security-matrix.html",
+    "skills/diagram-design/assets/example-er-dark.html",
+    "skills/diagram-design/assets/example-er-full.html",
+    "skills/diagram-design/assets/example-er.html",
+    "skills/diagram-design/assets/example-fishbone-dark.html",
+    "skills/diagram-design/assets/example-fishbone-full.html",
+    "skills/diagram-design/assets/example-fishbone.html",
+    "skills/diagram-design/assets/example-flowchart-dark.html",
+    "skills/diagram-design/assets/example-flowchart-full.html",
+    "skills/diagram-design/assets/example-flowchart.html",
+    "skills/diagram-design/assets/example-gantt-dark.html",
+    "skills/diagram-design/assets/example-gantt-full.html",
+    "skills/diagram-design/assets/example-gantt.html",
+    "skills/diagram-design/assets/example-heatmap-dark.html",
+    "skills/diagram-design/assets/example-heatmap-full.html",
+    "skills/diagram-design/assets/example-heatmap.html",
+    "skills/diagram-design/assets/example-high-level-dark.html",
+    "skills/diagram-design/assets/example-high-level-full.html",
+    "skills/diagram-design/assets/example-high-level-vertical-dark.html",
+    "skills/diagram-design/assets/example-high-level-vertical-full.html",
+    "skills/diagram-design/assets/example-high-level-vertical.html",
+    "skills/diagram-design/assets/example-high-level.html",
+    "skills/diagram-design/assets/example-import-drawio.html",
+    "skills/diagram-design/assets/example-import-excalidraw.html",
+    "skills/diagram-design/assets/example-import-mermaid.html",
+    "skills/diagram-design/assets/example-it-state-dark.html",
+    "skills/diagram-design/assets/example-it-state-full.html",
+    "skills/diagram-design/assets/example-it-state.html",
+    "skills/diagram-design/assets/example-journey-dark.html",
+    "skills/diagram-design/assets/example-journey-full.html",
+    "skills/diagram-design/assets/example-journey.html",
+    "skills/diagram-design/assets/example-kanban-dark.html",
+    "skills/diagram-design/assets/example-kanban-full.html",
+    "skills/diagram-design/assets/example-kanban.html",
+    "skills/diagram-design/assets/example-layers-dark.html",
+    "skills/diagram-design/assets/example-layers-full.html",
+    "skills/diagram-design/assets/example-layers.html",
+    "skills/diagram-design/assets/example-line-dark.html",
+    "skills/diagram-design/assets/example-line-full.html",
+    "skills/diagram-design/assets/example-line.html",
+    "skills/diagram-design/assets/example-loop-dark.html",
+    "skills/diagram-design/assets/example-loop-full.html",
+    "skills/diagram-design/assets/example-loop-terminal.html",
+    "skills/diagram-design/assets/example-loop.html",
+    "skills/diagram-design/assets/example-marimekko-dark.html",
+    "skills/diagram-design/assets/example-marimekko-full.html",
+    "skills/diagram-design/assets/example-marimekko.html",
+    "skills/diagram-design/assets/example-medallion-dark.html",
+    "skills/diagram-design/assets/example-medallion-full.html",
+    "skills/diagram-design/assets/example-medallion.html",
+    "skills/diagram-design/assets/example-nested-dark.html",
+    "skills/diagram-design/assets/example-nested-full.html",
+    "skills/diagram-design/assets/example-nested.html",
+    "skills/diagram-design/assets/example-org-chart-dark.html",
+    "skills/diagram-design/assets/example-org-chart-full.html",
+    "skills/diagram-design/assets/example-org-chart.html",
+    "skills/diagram-design/assets/example-paved-road-animated.html",
+    "skills/diagram-design/assets/example-polar-dark.html",
+    "skills/diagram-design/assets/example-polar-full.html",
+    "skills/diagram-design/assets/example-polar.html",
+    "skills/diagram-design/assets/example-policy-trace-animated.html",
+    "skills/diagram-design/assets/example-process-dark.html",
+    "skills/diagram-design/assets/example-process-full.html",
+    "skills/diagram-design/assets/example-process.html",
+    "skills/diagram-design/assets/example-pyramid-dark.html",
+    "skills/diagram-design/assets/example-pyramid-full.html",
+    "skills/diagram-design/assets/example-pyramid.html",
+    "skills/diagram-design/assets/example-quadrant-consultant.html",
+    "skills/diagram-design/assets/example-quadrant-dark.html",
+    "skills/diagram-design/assets/example-quadrant-full.html",
+    "skills/diagram-design/assets/example-quadrant.html",
+    "skills/diagram-design/assets/example-queue-animated.html",
+    "skills/diagram-design/assets/example-radar-dark.html",
+    "skills/diagram-design/assets/example-radar-full.html",
+    "skills/diagram-design/assets/example-radar.html",
+    "skills/diagram-design/assets/example-ridgeline-dark.html",
+    "skills/diagram-design/assets/example-ridgeline-full.html",
+    "skills/diagram-design/assets/example-ridgeline.html",
+    "skills/diagram-design/assets/example-sankey-dark.html",
+    "skills/diagram-design/assets/example-sankey-full.html",
+    "skills/diagram-design/assets/example-sankey.html",
+    "skills/diagram-design/assets/example-scatter-dark.html",
+    "skills/diagram-design/assets/example-scatter-full.html",
+    "skills/diagram-design/assets/example-scatter.html",
+    "skills/diagram-design/assets/example-sequence-dark.html",
+    "skills/diagram-design/assets/example-sequence-full.html",
+    "skills/diagram-design/assets/example-sequence-oauth-dark.html",
+    "skills/diagram-design/assets/example-sequence-oauth-full.html",
+    "skills/diagram-design/assets/example-sequence-oauth.html",
+    "skills/diagram-design/assets/example-sequence.html",
+    "skills/diagram-design/assets/example-slopegraph-dark.html",
+    "skills/diagram-design/assets/example-slopegraph-full.html",
+    "skills/diagram-design/assets/example-slopegraph.html",
+    "skills/diagram-design/assets/example-state-dark.html",
+    "skills/diagram-design/assets/example-state-full.html",
+    "skills/diagram-design/assets/example-state-lifecycle-dark.html",
+    "skills/diagram-design/assets/example-state-lifecycle-full.html",
+    "skills/diagram-design/assets/example-state-lifecycle.html",
+    "skills/diagram-design/assets/example-state.html",
+    "skills/diagram-design/assets/example-story-map-dark.html",
+    "skills/diagram-design/assets/example-story-map-full.html",
+    "skills/diagram-design/assets/example-story-map.html",
+    "skills/diagram-design/assets/example-streamgraph-dark.html",
+    "skills/diagram-design/assets/example-streamgraph-full.html",
+    "skills/diagram-design/assets/example-streamgraph.html",
+    "skills/diagram-design/assets/example-swimlane-dark.html",
+    "skills/diagram-design/assets/example-swimlane-full.html",
+    "skills/diagram-design/assets/example-swimlane.html",
+    "skills/diagram-design/assets/example-timeline-dark.html",
+    "skills/diagram-design/assets/example-timeline-full.html",
+    "skills/diagram-design/assets/example-timeline.html",
+    "skills/diagram-design/assets/example-tree-block-decomposition-dark.html",
+    "skills/diagram-design/assets/example-tree-block-decomposition-full.html",
+    "skills/diagram-design/assets/example-tree-block-decomposition.html",
+    "skills/diagram-design/assets/example-tree-dark.html",
+    "skills/diagram-design/assets/example-tree-full.html",
+    "skills/diagram-design/assets/example-tree.html",
+    "skills/diagram-design/assets/example-treemap-dark.html",
+    "skills/diagram-design/assets/example-treemap-full.html",
+    "skills/diagram-design/assets/example-treemap.html",
+    "skills/diagram-design/assets/example-uml-class-dark.html",
+    "skills/diagram-design/assets/example-uml-class-full.html",
+    "skills/diagram-design/assets/example-uml-class.html",
+    "skills/diagram-design/assets/example-venn-dark.html",
+    "skills/diagram-design/assets/example-venn-full.html",
+    "skills/diagram-design/assets/example-venn.html",
+    "skills/diagram-design/assets/example-wardley-dark.html",
+    "skills/diagram-design/assets/example-wardley-full.html",
+    "skills/diagram-design/assets/example-wardley.html",
+    "skills/diagram-design/assets/example-waterfall-dark.html",
+    "skills/diagram-design/assets/example-waterfall-full.html",
+    "skills/diagram-design/assets/example-waterfall.html",
+    "skills/diagram-design/assets/icons.html",
+    "skills/diagram-design/assets/index.html",
+    "skills/diagram-design/assets/template-dark.html",
+    "skills/diagram-design/assets/template-full.html",
+    "skills/diagram-design/assets/template-motion.html",
+    "skills/diagram-design/assets/template-terminal.html",
+    "skills/diagram-design/assets/template.html",
+    "skills/diagram-design/references/primitive-annotation.md",
+    "skills/diagram-design/references/primitive-icons.md",
+    "skills/diagram-design/references/primitive-sketchy.md",
+    "skills/diagram-design/references/primitive-terminal.md",
+    "skills/diagram-design/references/type-architecture.md",
+    "skills/diagram-design/references/type-bar.md",
+    "skills/diagram-design/references/type-data-flow.md",
+    "skills/diagram-design/references/type-db-schema.md",
+    "skills/diagram-design/references/type-dependency.md",
+    "skills/diagram-design/references/type-deployment.md",
+    "skills/diagram-design/references/type-dp-integration.md",
+    "skills/diagram-design/references/type-dp-security-matrix.md",
+    "skills/diagram-design/references/type-er.md",
+    "skills/diagram-design/references/type-fishbone.md",
+    "skills/diagram-design/references/type-flowchart.md",
+    "skills/diagram-design/references/type-gantt.md",
+    "skills/diagram-design/references/type-heatmap.md",
+    "skills/diagram-design/references/type-high-level.md",
+    "skills/diagram-design/references/type-it-state.md",
+    "skills/diagram-design/references/type-journey.md",
+    "skills/diagram-design/references/type-kanban.md",
+    "skills/diagram-design/references/type-layers.md",
+    "skills/diagram-design/references/type-line.md",
+    "skills/diagram-design/references/type-loop.md",
+    "skills/diagram-design/references/type-medallion.md",
+    "skills/diagram-design/references/type-nested.md",
+    "skills/diagram-design/references/type-org-chart.md",
+    "skills/diagram-design/references/type-polar.md",
+    "skills/diagram-design/references/type-process.md",
+    "skills/diagram-design/references/type-pyramid.md",
+    "skills/diagram-design/references/type-quadrant.md",
+    "skills/diagram-design/references/type-radar.md",
+    "skills/diagram-design/references/type-sankey.md",
+    "skills/diagram-design/references/type-scatter.md",
+    "skills/diagram-design/references/type-sequence.md",
+    "skills/diagram-design/references/type-state.md",
+    "skills/diagram-design/references/type-story-map.md",
+    "skills/diagram-design/references/type-swimlane.md",
+    "skills/diagram-design/references/type-timeline.md",
+    "skills/diagram-design/references/type-tree.md",
+    "skills/diagram-design/references/type-treemap.md",
+    "skills/diagram-design/references/type-uml-class.md",
+    "skills/diagram-design/references/type-venn.md",
+    "skills/diagram-design/references/type-wardley.md",
+    "skills/diagram-design/references/type-waterfall.md"
+  ],
+  "manually_read_deduplicated_sections_sha256": [
+    "3a0cf602c4093c8e0f0a1d4f1a6b860211fa47331c6561fd92ea4d33d6073b31",
+    "a684e305be2af3ee4c04e87fa4e50317f50ba13fae4c3c3d4ba79162301443c3",
+    "496fdd64ee4883d311a0886bceab6c49464e915abcf7d927c2e3240e07b8b888",
+    "fe990d01f5fa599e7ad14174eafb783c7367f6986f92700c82e6fe890b75ac7f",
+    "3ccafbd25051e9a662c390dd8b953b51995a19354d8952779b9cf160a7ea27b7",
+    "b2adaa5bc8db28715c0c62a814f70b4b9a3c44ad2be49970350764d882ba26f2",
+    "2da2aed516c806415e9602092a96ca7b4e6609aa7ef03874fbbdf55e22b8a787",
+    "138a8b158fc6b8d2ea7ef9f9f4b5e2a0001edc91afeaf3bceb93c513785e14df",
+    "578617f27812b92b1e32352a2aed8086ce964ef54ace83ecc207a78ffdf98a51",
+    "4b903d2dcf063ab8ea707252596efe0ca80a6b840724c74aab1b774599df3869",
+    "615057a7c71b67fe4e84b0dc35e42799606bd5dfa077359356975d9a3baa4fd5",
+    "3c92e4a36ce9a8dbc1429e7ee2afe5522876b294da0148db1684317b384827c2",
+    "74e357e79f03e151ec791ee038f164a8082ff6a2dbd78ccbcad1489f1b3a8027",
+    "7021eb4b47c578a85bd772804c12b03f72f4e1c8988377c26dd7e2722af11efd",
+    "22d1330ca56b01d843109140a0c77197356dc9eebd334f33b290bbbd414e9b53",
+    "f9aa71c31536bb3ae7a0e8c5d168eb3126a623baca6891cc2b8bb801f43178f3",
+    "3afff89efc41a9c9920c7de22f06c25b221e7b8ee0a5cf4035969690f2448403",
+    "a7158475dcc5f6f21c230eb110943d3b9f96f526f76eff9926dda39d28669011",
+    "ca1debcc1c7456db7cfa4a90f1635739b787bf466289f1c3dbf5bf08cf519925",
+    "5e13f7303d3721f58998cb705cf8ec89e4f94e8246e4960d85c6855ba72b743d",
+    "4ccd4e5f3e19aa2d98d63cafcf7cc305094b62731aaf9235b996eb80cc126142",
+    "50e1cd045600970645c73e068618bdcb5fa754b748f4caf1b9be3271dc751c8b",
+    "fbc51cdea0bfac665c8ed3fdf5f8e3535a2185871e4acbbaf4ddb5b25ba1a348",
+    "59dddba6a186a43788186f76d91ebdb84ae11e39e8c10e50365e78ed8c22b336",
+    "12d6f1ac3d20928f23b75fbd53015fdcb39ebc9d39899a98fc4acf3459e2d774",
+    "84cd2267da1a7ec3a3d4555ee75db77406b60397af6a62b1d21cfe1e8db8458d",
+    "e82039f23d1aeb6bdef94a2839d41e602861de8a665801dd8318e19a8199e2dd",
+    "02367c50665223c1652b1e046e1d2c402946057f3df116043f2a9af6d1593312",
+    "8cad97e6c75b27bae2c4c12302ab11604035bd6692da7b5390a0f2c03c4b3fa5",
+    "876684dd7f1780d1ed476d1c828561f285a5ce45f8fc0112c9f1a62a1c0fbd74",
+    "f6ed80028cc0e22243eb5f4f593c5283c25db338e7c635ac7585d55ab42e5580",
+    "2b0658ea10d6a78068dfc528f5f269f5dd672354113386ce8b301afbdec9d9bd",
+    "d071692e15d35e7b8d210fcefe2765f65cb477ad15ca4998aa13d74d1a850b04",
+    "bc2bbc61f010bd3e2bd69809f720cc2927cbcd17b48d2c441fcf250f67779f04",
+    "ca1774e7fcd082ae97bcfe79c5b1a4081f5ce410cb26ebe7d4ab2efcd5fbd44b",
+    "65c690c358c2f89d3e0eef7b936e5ea648b78192c146216f5e203eb2c00e2ea5",
+    "dc5bcb339daa0dea7451473f44eba92c9a2d151f84edf6d66730eddc4ff61047",
+    "ee82341f188ab56f6082fdc8a31e3911b0f89c6afdb2298eea1a968ad271a962",
+    "63afc091f8d0d1ca9e9a399296ebcf811f9fd0dc5e2cd2a8d6e450a41cf0eb87"
+  ],
+  "source_preservation_ready": true,
+  "unrestricted_asset_use_ready": false,
+  "scan_receipts": [
+    "diagram-static-inventory.json",
+    "diagram-static-summary.json",
+    "diagram-unique-executable.txt"
+  ]
+}

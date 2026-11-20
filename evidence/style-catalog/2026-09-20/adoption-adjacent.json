@@ -1,0 +1,501 @@
+{
+  "observed_at_utc": "2026-09-20T04:37:37.828Z",
+  "scope": "Seven adjacent Chinese style/content skills: adoption audit plus complete pinned source review and unchanged scratch staging for PPT-Design-DNA and nuyoah. No catalog/registry mutation, installation or upstream execution.",
+  "policy": {
+    "stars_required": true,
+    "arbitrary_minimum_stars": null,
+    "usage": "Stars/forks and author demos do not prove use. Non-owner concrete artifact/bug-report is stronger; public install telemetry is a separate limited adoption signal.",
+    "states": "PASS_PUBLIC_USAGE_ARTIFACT, PASS_PUBLIC_INSTALL_SIGNAL, HOLD_NO_USAGE_EVIDENCE. Anonymous installs do not establish distinct independent human users."
+  },
+  "repositories": [
+    {
+      "repo": "sam33339999/printable-docs-skill",
+      "url": "https://github.com/sam33339999/printable-docs-skill",
+      "metadata_url": "https://api.github.com/repos/sam33339999/printable-docs-skill",
+      "stars": 1,
+      "forks": 0,
+      "forks_interpretation": "Weak interest/reuse proxy only; not counted as usage.",
+      "created_at": "2026-06-11T17:27:36Z",
+      "pushed_at": "2026-06-15T18:11:40Z",
+      "archived": false,
+      "latest_default_branch_commit": {
+        "sha": "c28965369102d80758c35c1d4bb70e287b09b174",
+        "date": "2026-06-15T18:11:37Z",
+        "url": "https://github.com/sam33339999/printable-docs-skill/commit/c28965369102d80758c35c1d4bb70e287b09b174"
+      },
+      "maintenance": "Last five default-branch commits inspected (or all if fewer). All attributed to owner. updated_at excluded from maintenance interpretation because stars can update metadata.",
+      "issues_enabled": true,
+      "issues_query": "https://api.github.com/repos/sam33339999/printable-docs-skill/issues?state=all&per_page=100&page=1",
+      "issue_pr_count": 0,
+      "issue_pr_evidence": [],
+      "install_evidence": {
+        "url": "https://www.skills.sh/sam33339999/printable-docs-skill/printable-docs",
+        "public_install_counter": null,
+        "weekly_sparkline": null,
+        "method": "Read primary skills.sh HTML InstallAction JSON-LD userInteractionCount and displayed weekly installs aria-label; no JavaScript executed.",
+        "limits": "Page returned 200 but no counter or weekly sparkline found; not evidence of zero installs."
+      },
+      "independent_human_use": {
+        "status": "NO_ATTRIBUTABLE_THIRD_PARTY_USE_FOUND",
+        "limits": "No independent real-person use report found in checked issue/PR list and bounded exact-name web search; absence of found evidence is not proof of nonuse."
+      },
+      "adoption_recommendation": "HOLD_NO_USAGE_EVIDENCE",
+      "strict_independent_person_gate": "HOLD_IF_NAMED_INDEPENDENT_PERSON_REQUIRED",
+      "license_status": {
+        "github_spdx": null,
+        "verified_license_file": false,
+        "limit": "GitHub metadata only; null is no detected license, not proof none exists. Full license source not audited in this adoption task."
+      },
+      "source_completeness": "NOT_AUDITED; adoption never waives complete source/references/scripts/license review.",
+      "installation_recommendation": "HOLD_NO_USAGE_EVIDENCE; no source installation review undertaken. Stars alone insufficient."
+    },
+    {
+      "repo": "liangdabiao/stem-illustration-skill",
+      "url": "https://github.com/liangdabiao/stem-illustration-skill",
+      "metadata_url": "https://api.github.com/repos/liangdabiao/stem-illustration-skill",
+      "stars": 115,
+      "forks": 4,
+      "forks_interpretation": "Weak interest/reuse proxy only; not counted as usage.",
+      "created_at": "2026-07-20T02:43:36Z",
+      "pushed_at": "2026-07-20T05:00:36Z",
+      "archived": false,
+      "latest_default_branch_commit": {
+        "sha": "80bc2bb1919db51f3afe67cd5921ccdfc850e733",
+        "date": "2026-07-20T05:00:16Z",
+        "url": "https://github.com/liangdabiao/stem-illustration-skill/commit/80bc2bb1919db51f3afe67cd5921ccdfc850e733"
+      },
+      "maintenance": "Last five default-branch commits inspected (or all if fewer). All attributed to owner. updated_at excluded from maintenance interpretation because stars can update metadata.",
+      "issues_enabled": true,
+      "issues_query": "https://api.github.com/repos/liangdabiao/stem-illustration-skill/issues?state=all&per_page=100&page=1",
+      "issue_pr_count": 0,
+      "issue_pr_evidence": [],
+      "install_evidence": {
+        "url": "https://www.skills.sh/liangdabiao/stem-illustration-skill/stem-illustration",
+        "public_install_counter": 3,
+        "weekly_sparkline": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "method": "Read primary skills.sh HTML InstallAction JSON-LD userInteractionCount and displayed weekly installs aria-label; no JavaScript executed.",
+        "limits": "Installation events reported by platform; not unique people, independence, successful invocation or output-quality proof."
+      },
+      "independent_human_use": {
+        "status": "NO_ATTRIBUTABLE_THIRD_PARTY_USE_FOUND",
+        "limits": "No independent real-person use report found in checked issue/PR list and bounded exact-name web search; absence of found evidence is not proof of nonuse."
+      },
+      "adoption_recommendation": "PASS_PUBLIC_INSTALL_SIGNAL",
+      "strict_independent_person_gate": "HOLD_IF_NAMED_INDEPENDENT_PERSON_REQUIRED",
+      "license_status": {
+        "github_spdx": null,
+        "verified_license_file": false,
+        "tree_file_count": 40,
+        "tree_truncated": false,
+        "standalone_license_files": [],
+        "readme_url": "https://github.com/liangdabiao/stem-illustration-skill/blob/80bc2bb1919db51f3afe67cd5921ccdfc850e733/README.md",
+        "readme_license_statement": "参考父项目。",
+        "conclusion": "AMBIGUOUS_LICENSE: unnamed parent reference, no explicit license terms or identifiable parent in license section."
+      },
+      "source_completeness": "Complete tree inventory and README checked; runtime code/reference audit not completed because license gate unresolved.",
+      "installation_recommendation": "BLOCKED_SOURCE_LICENSE_AMBIGUOUS; retain discovery record, do not install in this round."
+    },
+    {
+      "repo": "dakjdakd/PPT-Design-DNA",
+      "url": "https://github.com/dakjdakd/PPT-Design-DNA",
+      "metadata_url": "https://api.github.com/repos/dakjdakd/PPT-Design-DNA",
+      "stars": 31,
+      "forks": 3,
+      "forks_interpretation": "Weak interest/reuse proxy only; not counted as usage.",
+      "created_at": "2026-06-05T20:37:16Z",
+      "pushed_at": "2026-06-10T18:20:22Z",
+      "archived": false,
+      "latest_default_branch_commit": {
+        "sha": "5d1d84cf952f16920d893b6c04bd7cb7cff9d155",
+        "date": "2026-06-10T18:19:33Z",
+        "url": "https://github.com/dakjdakd/PPT-Design-DNA/commit/5d1d84cf952f16920d893b6c04bd7cb7cff9d155"
+      },
+      "maintenance": "Last five default-branch commits inspected (or all if fewer). All attributed to owner. updated_at excluded from maintenance interpretation because stars can update metadata.",
+      "issues_enabled": true,
+      "issues_query": "https://api.github.com/repos/dakjdakd/PPT-Design-DNA/issues?state=all&per_page=100&page=1",
+      "issue_pr_count": 2,
+      "issue_pr_evidence": [
+        {
+          "url": "https://github.com/dakjdakd/PPT-Design-DNA/pull/3",
+          "author": "dafyy321-pixel",
+          "github_account_type": "User",
+          "association": "NONE",
+          "date": "2026-09-15T08:38:43Z",
+          "title": "Fix layout guard skipping nested text blocks",
+          "state": "open",
+          "comments": 0,
+          "evidence_type": "NONOWNER_CODEX_ASSISTED_FIX; possible local-session account, excluded as independent evidence"
+        },
+        {
+          "url": "https://github.com/dakjdakd/PPT-Design-DNA/pull/2",
+          "author": "1298737548iris-eng",
+          "github_account_type": "User",
+          "association": "NONE",
+          "date": "2026-07-09T18:35:23Z",
+          "title": "feat: Generate interactive HTML PPT from Design DNA",
+          "state": "open",
+          "comments": 0,
+          "evidence_type": "NONOWNER_PUBLIC_GENERATED_ARTIFACT"
+        }
+      ],
+      "install_evidence": {
+        "url": "https://www.skills.sh/dakjdakd/ppt-design-dna/ppt-design-dna",
+        "public_install_counter": 1,
+        "weekly_sparkline": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "method": "Read primary skills.sh HTML InstallAction JSON-LD userInteractionCount and displayed weekly installs aria-label; no JavaScript executed.",
+        "limits": "Installation events reported by platform; not unique people, independence, successful invocation or output-quality proof."
+      },
+      "independent_human_use": {
+        "status": "PUBLIC_NONOWNER_ACCOUNT_WITH_CONCRETE_OUTPUT",
+        "url": "https://github.com/dakjdakd/PPT-Design-DNA/pull/2",
+        "author": "1298737548iris-eng",
+        "date": "2026-07-09T18:35:23Z",
+        "artifact_commit": "8eba652ffaf7b219b0009a0ff26d0d5bedbbb40a",
+        "files": [
+          "README.md",
+          "index.html",
+          "script.js",
+          "styles.css"
+        ],
+        "pr_state": "open/unmerged",
+        "limits": "Account type User and association NONE; cannot verify real-world identity or exclude automation. PR states generated 9 slides; source artifact existence checked, runtime/test/quality assertions not reproduced."
+      },
+      "adoption_recommendation": "PASS_PUBLIC_USAGE_ARTIFACT",
+      "strict_independent_person_gate": "PUBLIC_NONOWNER_ARTIFACT_AVAILABLE",
+      "license_status": {
+        "github_spdx": "Apache-2.0",
+        "verified_license_file": true,
+        "url": "https://github.com/dakjdakd/PPT-Design-DNA/blob/5d1d84cf952f16920d893b6c04bd7cb7cff9d155/LICENSE",
+        "full_text_read": true
+      },
+      "source_completeness": "COMPLETE_RUNTIME_SOURCE_REVIEW: 18 runtime files/276005 bytes, entire 34-file tree inventoried; nonruntime marketing images/READMEs excluded.",
+      "installation_recommendation": "SOURCE_AND_ADOPTION_PASS; exact-byte scratch package ready for lead integration, not yet installed.",
+      "source_review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\ppt-dna\\REVIEW.json"
+    },
+    {
+      "repo": "joeseesun/qiaomu-epub-book-generator",
+      "url": "https://github.com/joeseesun/qiaomu-epub-book-generator",
+      "metadata_url": "https://api.github.com/repos/joeseesun/qiaomu-epub-book-generator",
+      "stars": 132,
+      "forks": 13,
+      "forks_interpretation": "Weak interest/reuse proxy only; not counted as usage.",
+      "created_at": "2026-04-06T05:40:32Z",
+      "pushed_at": "2026-04-08T01:58:42Z",
+      "archived": false,
+      "latest_default_branch_commit": {
+        "sha": "c558598bc41873f559ee61f0cfbd8473e89db856",
+        "date": "2026-04-08T01:57:56Z",
+        "url": "https://github.com/joeseesun/qiaomu-epub-book-generator/commit/c558598bc41873f559ee61f0cfbd8473e89db856"
+      },
+      "maintenance": "Last five default-branch commits inspected (or all if fewer). All attributed to owner. updated_at excluded from maintenance interpretation because stars can update metadata.",
+      "issues_enabled": true,
+      "issues_query": "https://api.github.com/repos/joeseesun/qiaomu-epub-book-generator/issues?state=all&per_page=100&page=1",
+      "issue_pr_count": 0,
+      "issue_pr_evidence": [],
+      "install_evidence": {
+        "url": "https://www.skills.sh/joeseesun/qiaomu-epub-book-generator/qiaomu-epub-book-generator",
+        "public_install_counter": 111,
+        "weekly_sparkline": [
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          0,
+          4
+        ],
+        "method": "Read primary skills.sh HTML InstallAction JSON-LD userInteractionCount and displayed weekly installs aria-label; no JavaScript executed.",
+        "limits": "Installation events reported by platform; not unique people, independence, successful invocation or output-quality proof."
+      },
+      "independent_human_use": {
+        "status": "NO_ATTRIBUTABLE_THIRD_PARTY_USE_FOUND",
+        "limits": "No independent real-person use report found in checked issue/PR list and bounded exact-name web search; absence of found evidence is not proof of nonuse."
+      },
+      "adoption_recommendation": "PASS_PUBLIC_INSTALL_SIGNAL",
+      "strict_independent_person_gate": "HOLD_IF_NAMED_INDEPENDENT_PERSON_REQUIRED",
+      "license_status": {
+        "github_spdx": null,
+        "verified_license_file": false,
+        "tree_file_count": 11,
+        "tree_truncated": false,
+        "standalone_license_files": [],
+        "readme_url": "https://github.com/joeseesun/qiaomu-epub-book-generator/blob/c558598bc41873f559ee61f0cfbd8473e89db856/README.md",
+        "readme_license_statement": "MIT License",
+        "conclusion": "MIT_DECLARED_NO_LICENSE_TEXT: README explicitly names MIT; no LICENSE/copyright/permission notice in tree. Do not misreport no licensing declaration."
+      },
+      "source_completeness": "Complete tree inventory and README checked; all runtime scripts/references not yet installation-reviewed.",
+      "installation_recommendation": "BLOCKED_SOURCE_REVIEW_PENDING_AND_LICENSE_NOTICE_INCOMPLETE; retain MIT declaration evidence. Lead to resolve notice requirements before installation."
+    },
+    {
+      "repo": "joeseesun/qiaomu-ppt",
+      "url": "https://github.com/joeseesun/qiaomu-ppt",
+      "metadata_url": "https://api.github.com/repos/joeseesun/qiaomu-ppt",
+      "stars": 35,
+      "forks": 5,
+      "forks_interpretation": "Weak interest/reuse proxy only; not counted as usage.",
+      "created_at": "2026-06-19T16:18:37Z",
+      "pushed_at": "2026-06-30T04:03:04Z",
+      "archived": false,
+      "latest_default_branch_commit": {
+        "sha": "b9b3c1729ba2eb3cc578b499fabafa9235e43045",
+        "date": "2026-06-30T04:02:59Z",
+        "url": "https://github.com/joeseesun/qiaomu-ppt/commit/b9b3c1729ba2eb3cc578b499fabafa9235e43045"
+      },
+      "maintenance": "Last five default-branch commits inspected (or all if fewer). All attributed to owner. updated_at excluded from maintenance interpretation because stars can update metadata.",
+      "issues_enabled": true,
+      "issues_query": "https://api.github.com/repos/joeseesun/qiaomu-ppt/issues?state=all&per_page=100&page=1",
+      "issue_pr_count": 6,
+      "issue_pr_evidence": [
+        {
+          "url": "https://github.com/joeseesun/qiaomu-ppt/pull/6",
+          "author": "joeseesun",
+          "github_account_type": "User",
+          "association": "OWNER",
+          "date": "2026-06-30T04:02:43Z",
+          "title": "Open-source qiaomu-ppt skill",
+          "state": "closed",
+          "comments": 0,
+          "evidence_type": "OWNER_ONLY"
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-ppt/pull/5",
+          "author": "joeseesun",
+          "github_account_type": "User",
+          "association": "OWNER",
+          "date": "2026-06-27T14:45:53Z",
+          "title": "Upgrade qiaomu-ppt workflow and quality gates",
+          "state": "closed",
+          "comments": 0,
+          "evidence_type": "OWNER_ONLY"
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-ppt/pull/4",
+          "author": "joeseesun",
+          "github_account_type": "User",
+          "association": "OWNER",
+          "date": "2026-06-24T00:25:56Z",
+          "title": "Upgrade qiaomu-ppt production skill",
+          "state": "closed",
+          "comments": 0,
+          "evidence_type": "OWNER_ONLY"
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-ppt/pull/3",
+          "author": "joeseesun",
+          "github_account_type": "User",
+          "association": "OWNER",
+          "date": "2026-06-19T17:02:10Z",
+          "title": "Keep generated backgrounds atmosphere-only",
+          "state": "closed",
+          "comments": 0,
+          "evidence_type": "OWNER_ONLY"
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-ppt/pull/2",
+          "author": "joeseesun",
+          "github_account_type": "User",
+          "association": "OWNER",
+          "date": "2026-06-19T16:45:52Z",
+          "title": "Tighten visual budgets and generated background guidance",
+          "state": "closed",
+          "comments": 0,
+          "evidence_type": "OWNER_ONLY"
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-ppt/pull/1",
+          "author": "joeseesun",
+          "github_account_type": "User",
+          "association": "OWNER",
+          "date": "2026-06-19T16:22:17Z",
+          "title": "Initial public release of qiaomu-ppt",
+          "state": "closed",
+          "comments": 0,
+          "evidence_type": "OWNER_ONLY"
+        }
+      ],
+      "install_evidence": {
+        "url": "https://www.skills.sh/joeseesun/qiaomu-ppt/qiaomu-ppt",
+        "public_install_counter": 27,
+        "weekly_sparkline": [
+          2,
+          3,
+          0,
+          3,
+          3,
+          2,
+          5,
+          0
+        ],
+        "method": "Read primary skills.sh HTML InstallAction JSON-LD userInteractionCount and displayed weekly installs aria-label; no JavaScript executed.",
+        "limits": "Installation events reported by platform; not unique people, independence, successful invocation or output-quality proof."
+      },
+      "independent_human_use": {
+        "status": "NO_ATTRIBUTABLE_THIRD_PARTY_USE_FOUND",
+        "limits": "No independent real-person use report found in checked issue/PR list and bounded exact-name web search; absence of found evidence is not proof of nonuse."
+      },
+      "adoption_recommendation": "PASS_PUBLIC_INSTALL_SIGNAL",
+      "strict_independent_person_gate": "HOLD_IF_NAMED_INDEPENDENT_PERSON_REQUIRED",
+      "license_status": {
+        "github_spdx": "AGPL-3.0",
+        "verified_license_file": false,
+        "limit": "GitHub metadata only; null is no detected license, not proof none exists. Full license source not audited in this adoption task."
+      },
+      "source_completeness": "This worker performed adoption metadata/issue/PR audit only; lead owns separate qiaomu-ppt classification and source review.",
+      "installation_recommendation": "NOT_AN_INDEPENDENT_STYLE_ENGINE: main lead reports production routing workflow, so not a GED style demo. Adoption proxy passes but does not prove each referenced engine/style. Source review remains separate."
+    },
+    {
+      "repo": "SyMind/codex-comic",
+      "url": "https://github.com/SyMind/codex-comic",
+      "metadata_url": "https://api.github.com/repos/SyMind/codex-comic",
+      "stars": 19,
+      "forks": 3,
+      "forks_interpretation": "Weak interest/reuse proxy only; not counted as usage.",
+      "created_at": "2026-06-01T07:41:29Z",
+      "pushed_at": "2026-06-07T01:11:04Z",
+      "archived": false,
+      "latest_default_branch_commit": {
+        "sha": "abe12711a3991401a4d23eb00c1c147af92f8871",
+        "date": "2026-06-07T01:10:48Z",
+        "url": "https://github.com/SyMind/codex-comic/commit/abe12711a3991401a4d23eb00c1c147af92f8871"
+      },
+      "maintenance": "Last five default-branch commits inspected (or all if fewer). All attributed to owner. updated_at excluded from maintenance interpretation because stars can update metadata.",
+      "issues_enabled": true,
+      "issues_query": "https://api.github.com/repos/SyMind/codex-comic/issues?state=all&per_page=100&page=1",
+      "issue_pr_count": 0,
+      "issue_pr_evidence": [],
+      "install_evidence": {
+        "url": "https://www.skills.sh/symind/codex-comic/codex-comic",
+        "public_install_counter": null,
+        "weekly_sparkline": null,
+        "method": "Read primary skills.sh HTML InstallAction JSON-LD userInteractionCount and displayed weekly installs aria-label; no JavaScript executed.",
+        "limits": "Page returned 200 but no counter or weekly sparkline found; not evidence of zero installs."
+      },
+      "independent_human_use": {
+        "status": "NO_ATTRIBUTABLE_THIRD_PARTY_USE_FOUND",
+        "limits": "No independent real-person use report found in checked issue/PR list and bounded exact-name web search; absence of found evidence is not proof of nonuse."
+      },
+      "adoption_recommendation": "HOLD_NO_USAGE_EVIDENCE",
+      "strict_independent_person_gate": "HOLD_IF_NAMED_INDEPENDENT_PERSON_REQUIRED",
+      "license_status": {
+        "github_spdx": "MIT",
+        "verified_license_file": false,
+        "limit": "GitHub metadata only; null is no detected license, not proof none exists. Full license source not audited in this adoption task."
+      },
+      "source_completeness": "NOT_AUDITED; adoption never waives complete source/references/scripts/license review.",
+      "installation_recommendation": "HOLD_NO_USAGE_EVIDENCE; no source installation review undertaken. Stars alone insufficient."
+    },
+    {
+      "repo": "nuyoah-ai-works/nuyoah-xiezhen-prompt",
+      "url": "https://github.com/nuyoah-ai-works/nuyoah-xiezhen-prompt",
+      "metadata_url": "https://api.github.com/repos/nuyoah-ai-works/nuyoah-xiezhen-prompt",
+      "stars": 734,
+      "forks": 82,
+      "forks_interpretation": "Weak interest/reuse proxy only; not counted as usage.",
+      "created_at": "2026-07-29T06:55:23Z",
+      "pushed_at": "2026-08-26T12:47:05Z",
+      "archived": false,
+      "latest_default_branch_commit": {
+        "sha": "7482a14074bcffb9fed8eb8fe2ddcdc4ac2e980b",
+        "date": "2026-08-26T12:46:57Z",
+        "url": "https://github.com/nuyoah-ai-works/nuyoah-xiezhen-prompt/commit/7482a14074bcffb9fed8eb8fe2ddcdc4ac2e980b"
+      },
+      "maintenance": "Last five default-branch commits inspected (or all if fewer). All attributed to owner. updated_at excluded from maintenance interpretation because stars can update metadata.",
+      "issues_enabled": false,
+      "issues_query": "https://api.github.com/repos/nuyoah-ai-works/nuyoah-xiezhen-prompt/issues?state=all&per_page=100&page=1",
+      "issue_pr_count": 0,
+      "issue_pr_evidence": [],
+      "install_evidence": {
+        "url": "https://www.skills.sh/nuyoah-ai-works/nuyoah-xiezhen-prompt/nuyoah-xiezhen-prompt",
+        "public_install_counter": 543,
+        "weekly_sparkline": [
+          0,
+          96,
+          30,
+          11,
+          83,
+          226,
+          43,
+          38
+        ],
+        "method": "Read primary skills.sh HTML InstallAction JSON-LD userInteractionCount and displayed weekly installs aria-label; no JavaScript executed.",
+        "limits": "Installation events reported by platform; not unique people, independence, successful invocation or output-quality proof."
+      },
+      "independent_human_use": {
+        "status": "NO_ATTRIBUTABLE_THIRD_PARTY_USE_FOUND",
+        "limits": "No independent real-person use report found in checked issue/PR list and bounded exact-name web search; absence of found evidence is not proof of nonuse."
+      },
+      "adoption_recommendation": "PASS_PUBLIC_INSTALL_SIGNAL",
+      "strict_independent_person_gate": "HOLD_IF_NAMED_INDEPENDENT_PERSON_REQUIRED",
+      "license_status": {
+        "github_spdx": "MIT",
+        "verified_license_file": true,
+        "url": "https://github.com/nuyoah-ai-works/nuyoah-xiezhen-prompt/blob/7482a14074bcffb9fed8eb8fe2ddcdc4ac2e980b/LICENSE",
+        "full_text_read": true
+      },
+      "source_completeness": "COMPLETE_SOURCE_REVIEW: all17 files/129181 bytes read fully; all16 upstream manifest entries byte/hash verified.",
+      "installation_recommendation": "SOURCE_AND_ADOPTION_PASS; exact-byte scratch package ready for lead integration, not yet installed.",
+      "source_review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\nuyoah\\REVIEW.json"
+    }
+  ],
+  "bounded_search": {
+    "queries": [
+      "\"printable-docs-skill\"",
+      "\"stem-illustration-skill\"",
+      "\"PPT-Design-DNA\"",
+      "\"qiaomu-epub-book-generator\"",
+      "\"qiaomu-ppt\"",
+      "\"codex-comic\"",
+      "\"nuyoah-xiezhen-prompt\""
+    ],
+    "additional_primary_queries": [
+      "site:skills.sh \"qiaomu-epub-book-generator\""
+    ],
+    "secondary_signals_not_promoted": [
+      {
+        "url": "https://skillselion.com/skills/joeseesun",
+        "claim": "105 EPUB installs in crawler excerpt",
+        "reason": "Replaced by direct primary skills.sh counter111; no secondary number used as current truth."
+      },
+      {
+        "url": "https://ai-academy.ink/post/ai-digest-2026-07-20/",
+        "claim": "STEM link in digest",
+        "reason": "Mention is not hands-on use."
+      }
+    ],
+    "limits": [
+      "Web skills.sh opener failed; direct public HTTP fetch succeeded.",
+      "No user-authenticated private usage, download telemetry, anonymous-user de-duplication, all-fork content review or exhaustive internet search.",
+      "No SKILL applied or upstream code run. No company material sent."
+    ]
+  },
+  "source_followup_at_utc": "2026-09-20T04:45:07.861294+00:00",
+  "audit_outputs": {
+    "ppt": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\ppt-dna\\catalog-spec-fragment.json",
+    "nuyoah": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\nuyoah\\catalog-spec-fragment.json",
+    "prior_report_backup": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\adjacent.before-source-followup.json",
+    "prior_report_sha256": "685c65899d5808db25bf08777bc39c4f394842984f4e32a0a68d3b713e7a5ee5"
+  },
+  "catalog_check": {
+    "path": "C:/Users/phili/.ai-dev-workflow/CATALOG-INDEX.md",
+    "result": "PPT and nuyoah already DISCOVERED/NOT_REVIEWED, neither prohibited. Prohibited records observed: gpt-taste, hk-tw-marketing, humanizer-zh, redesign-existing-projects. No prohibited source activated."
+  }
+}

@@ -1,0 +1,358 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "repo": "xdx888999/xdx-lab-design-skill",
+      "issues": []
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "repo": "xiaopu-ai/web-design",
+      "issues": [
+        {
+          "url": "https://github.com/xiaopu-ai/web-design/pull/5",
+          "user": "Appiie",
+          "association": "NONE",
+          "title": "Fix text contrast and enforce documented palette on demo cards",
+          "body": "## Summary\n- `--text-4` (used for eyebrow labels, step numbers, footer meta) was ~3.3:1 against the page background — fails WCAG AA (4.5:1) for normal-size text. Brightened it to pass.\n- Rolling Gallery and Dome Gallery card gradients used ~16 hardcoded hex colors unrelated to the site's own palette, contradicting `DESIGN.md`'s own rule against stacking more than the cool/warm/purple accent set (\"不要堆叠 4 个以上颜色\"). Replaced them with the documented `--accent-cool` / `--accent-warm` / `#c084fc` tokens already used elsewhere on the page.\n- Removed a dead `.marquee-track` reduced-motion rule with no matching markup in the current HTML.\n\n## Test plan\n- [ ] Visually check the hero eyebrow / step labels / footer for readability against the dark background\n- [ ] Scroll to \"What's Inside\" and \"Made With\" sections and confirm the card gradients still read as varied/lively while staying on-brand\n- [ ] Toggle `prefers-reduced-motion` and confirm nothing regresses",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/xiaopu-ai/web-design/pull/4",
+          "user": "khomiakov01",
+          "association": "NONE",
+          "title": "Remove duplicated 性能底线 section in SKILL.md",
+          "body": "## Summary\n- `SKILL.md` had two separate `**性能底线**：` (performance baseline) blocks under the L3 scroll-story section, with overlapping but not identical bullet points — looks like leftover from an edit.\n- Merged them into a single block that keeps every distinct point (WebGL/heavy-background limit, mobile degradation, cursor effects gating, `prefers-reduced-motion` fallback).\n\n## Test plan\n- Read-through of the merged section to confirm no guidance was dropped, only the duplicate heading and redundant bullets removed.",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/xiaopu-ai/web-design/issues/3",
+          "user": "kinhunt",
+          "association": "NONE",
+          "title": "README 里是否可以放一个一键体验链接？",
+          "body": "很喜欢这个 Skill 的「先 DESIGN.md，再出代码」思路，README 和 demo 也已经很直观。\n\n我在想，README 里也许可以加一个很轻的体验入口，给还没装 Claude Code skill 的用户先试一下：\n\n[在飞书或微信里试用 web-design](https://app.clawmama.run/install-skill?source=xiaopu-ai%2Fweb-design&skill=web-design&title=Web+Design+Skill&assistantName=Web+Design+Assistant&runtime=hermes&community=1)\n\n这个链接不会改变现在的安装流程，只是让用户可以直接基于这个 Skill 创建一个助手，在飞书或微信里体验一下工作流。\n\n先说明：我在做 ClawMama，所以这个建议可能带一点产品视角。如果你觉得 README 应该保持纯净，不加也完全没问题。",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/xiaopu-ai/web-design/issues/1",
+          "user": "tianyu0919",
+          "association": "NONE",
+          "title": "询问一些问题",
+          "body": "- 这个skill，可以上到 skills.sh 这个网站吗？\n- 你这个爬取的话，需要python，如果电脑没python是不是不能用了？\n- 可以直接像 skills.sh 里面的 frontend-design 这种一样去用吗？\n",
+          "pr": false
+        }
+      ]
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "repo": "joeseesun/qiaomu-design",
+      "issues": [
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/17",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "release: qiaomu-design v3.9.0",
+          "body": "Publish `qiaomu-design` v3.9.0 through the Qiaomu governed release flow.\n\n- package validation and secret scan run locally\n- no direct default-branch push\n- merge is followed by a versioned Release and clean installation check",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/16",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "feat: integrate Carbon design guidance",
+          "body": "## Summary\n- synthesize the official Carbon website sitemap and carbon-website MDX corpus into five on-demand references\n- add component selection, end-to-end pattern, data visualization, accessibility, content, and AI guidance\n- route functional UI work through the Carbon decision layer while preserving Qiaomu brand and existing component systems\n- extend preflight checks and public documentation\n\n## Research scope\n- 319 URLs from the official Carbon sitemap\n- 321 MDX pages from carbon-design-system/carbon-website at `17033640cf7680ee803690f2bd21c2a4bb307743`\n- 94 cited source links checked\n\n## Verification\n- `python3 .../skill-creator/scripts/quick_validate.py .`\n- internal reference path validation\n- `git diff --check`\n- all cited source links returned successfully (two transient TLS failures passed on serial retry)\n- staged secret-like assignment scan",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/15",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "Integrate Emil motion suite into qiaomu-design",
+          "body": "## Summary\n\n- integrate Emil Kowalski motion suite references into qiaomu-design\n- add motion-review, animation-vocabulary, and apple-fluid-interfaces reference files\n- strengthen motion preflight gates for high-frequency UI, origin-aware popovers, GPU-only properties, gesture velocity handoff, and reduced motion\n- publish existing qiaomu-design guardrails for four-direction previews and no left-side stripe decoration\n\n## Verification\n\n- git diff --cached --check\n- staged secret scan for high-risk token/key patterns\n- local skill structure/frontmatter check\n- gh repo view joeseesun/qiaomu-design\n",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/issues/14",
+          "user": "nardinmarcus",
+          "association": "NONE",
+          "title": "npx skills add 安装时只同步 SKILL.md，references/scripts 等子目录被丢弃",
+          "body": "你好 👋 感谢这个 skill 的出色设计。\n\n反馈一个 `npx skills add` 安装层面的问题（根因在 vercel-labs/skills 安装器，非本仓库 bug，但作者可通过调整仓库结构规避）。\n\n## 现象\n\n`npx skills add joeseesun/qiaomu-design` 只同步了 SKILL.md 单文件，`references/`、`scripts/` 等子目录全部被丢弃。\n\n## 复现\n\n```bash\nmkdir t && cd t && npm init -y\nnpx skills add joeseesun/qiaomu-design -y --copy\nfind . -path '*/qiaomu-design/*' -type f\n# 结果：每个 agent 目录只有 SKILL.md\n```\n\n## 影响\n\nSKILL.md 有约 19 处对 `references/`、`scripts/` 的引用（如\"详见 references/motion-craft.md\"、\"过一遍 references/preflight.md\"），文件缺失 → skill 触发时 58 站设计系统库、三拨盘、工艺规范、交付门禁全部失效。\n\n## 根因\n\nvercel-labs/skills（npm 包 `skills` v1.5.15）发现机制：仓库根目录有 SKILL.md 时，只复制 SKILL.md，不递归子目录。`--full-depth` 无效（只控制搜索更多嵌套 SKILL.md）。对比：`skills/<name>/SKILL.md` 嵌套布局的 monorepo skill 能完整安装。\n\n## 建议（任选其一）\n\n1. 改仓库布局为 `skills/qiaomu-design/SKILL.md` 嵌套结构，子目录会被完整同步\n2. 或 README 提醒用 `git clone` 安装\n3. 上游反馈：vercel-labs/skills\n\n环境：skills CLI 1.5.15 / macOS / Claude Code。感谢 🙏\n",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/13",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "Guard preview card descriptions",
+          "body": "## Summary\n- add a hard qiaomu-design preference for preview card descriptions above selection buttons\n- update the style preview spec, skeleton template, and preflight checklist to require full-width horizontal descriptions\n- add defensive preview-server CSS so direct card descriptions span the full card row and selection buttons stay on their own row\n\n## Verification\n- node --check scripts/qiaomu-design-preview-server.mjs\n- git diff --check\n- Playwright fixture: forced a card description into a 32px vertical column; preview service restored horizontal text, 240px description width, full-width button, no overlap, and no horizontal page scroll",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/12",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "Refine preview dials and layout",
+          "body": "## Summary\n- update preview bridge to keep dial output text in sync while sliders move\n- document desktop 2x2 / mobile single-column fitting-room layout\n- add P-35 preference and preflight gates for live dial values and two-column previews\n\n## Verification\n- node --check scripts/qiaomu-design-preview-server.mjs\n- git diff --check\n- HTML parser check for the GLM personal homepage preview: 4 options, 4 buttons, 3 dials, 3 outputs, 2-column CSS\n- Playwright + system Chrome against qiaomu-design-preview-server --exit-on-select: desktop grid columns 528px 528px, mobile column 358px with no horizontal overflow, slider text updates 8 -> 2, confirm modal shows the updated value, selection.json includes dials and adjustments",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/11",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "Handle native preview buttons by default",
+          "body": "## Summary\n- let unmarked page-provided .qmdp-pick-button elements be handled by the preview service\n- reserve data-qmdp-native-handler=true / data-qmdp-managed=page for pages that own their selection handler\n- add preference ledger and preflight coverage for this GLM-generated preview bug\n\n## Verification\n- node --check scripts/qiaomu-design-preview-server.mjs\n- git diff --check\n- Playwright smoke test against the GLM homepage preview: clicked native .qmdp-pick-button, confirm modal opened, dials + adjustments were written through --exit-on-select\n",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/10",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "Refine preview confirmation flow",
+          "body": "## Summary\n- embed the meditation site case as an inline GIF in the README\n- remove the 60s auto-advance flow and require manual confirmation before selection is written\n- add preview dials, adjustment notes, and a faster selection path via `--exit-on-select` plus 75ms watcher fallback\n\n## Verification\n- `node --check scripts/qiaomu-design-preview-server.mjs`\n- `node --check scripts/qiaomu-design-watch-selection.mjs`\n- `git diff --check`\n- local preview server smoke test: injected dials/confirm modal present, no auto-advance text, POST writes `dials` and `adjustments`, `--exit-on-select` emits `QIAOMU_DESIGN_SELECTION::` and exits\n",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/9",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "Add meditation site case to README",
+          "body": "## Summary\n- add a compressed meditation website MP4 case and README poster image\n- add a prominent model recommendation for GLM5.2 / GLM 5.2 or Claude\n- document that GPT models inside Codex performed poorly for this design workflow\n- replace README callback wording with tool-neutral current workflow language\n\n## Verification\n- ffprobe confirmed the demo video is 40.05s, 1280x966, 1.4MB\n- README local link/resource check returned no missing files\n- git diff --check",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/8",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "Improve design preview selection flow",
+          "body": "## Summary\n- reduce preview UI copy with an Occam-style rule and remove tool-specific callback wording\n- require mini mockups to fill or center within their preview stage\n- speed up selection detection with fs.watch plus 250ms polling fallback\n- update the skill ledger, style preview spec, and preflight checks\n\n## Verification\n- node --check scripts/qiaomu-design-preview-server.mjs\n- node --check scripts/qiaomu-design-watch-selection.mjs\n- git diff --check\n- watcher fixture observed selection in ~131ms\n- preview server fixture verified no tool-specific wording and no duplicate injected button for existing .qmdp-pick-button",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/7",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "Separate preview mockups from rationale",
+          "body": "## Summary\n- separate design mockup areas from rationale/explanation areas in Phase 2 previews\n- harden preview selection buttons so page-owned buttons are not double-handled by the local bridge\n- add mobile screenshot/readability gates for mini mockups and stale-port guidance\n\n## Verification\n- node --check scripts/qiaomu-design-preview-server.mjs\n- node --check scripts/qiaomu-design-watch-selection.mjs\n- git diff --check\n- static preview structure check: 4 cards, 4 buttons, 1 rationale section, no raw VARIANCE/MOTION/DENSITY labels\n- rendered DOM check through local preview service: 4 rendered pick buttons, 0 injected duplicates, 1 rationale section\n- Chrome headless desktop/mobile screenshots\n- real click test on page-owned button wrote one selection.json record",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/joeseesun/qiaomu-design/pull/6",
+          "user": "joeseesun",
+          "association": "OWNER",
+          "title": "Clarify direction previews and isolate variants",
+          "body": "## Summary\n- clarify that style-preview pages are design direction mockups, not final apps/pages\n- require multi-direction previews to use subagents or isolated briefs with scoped CSS/stages\n- harden the preview server so existing nested .qmdp-pick-button controls are not duplicated\n\n## Verification\n- node --check scripts/qiaomu-design-preview-server.mjs\n- node --check scripts/qiaomu-design-watch-selection.mjs\n- git diff --check\n- generated and verified /Users/joe/Documents/ui-skill-compare/design-previews/2026-07-05-player-subagent-directions/index.html via local preview server screenshots",
+          "pr": true
+        }
+      ]
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "repo": "Nutlope/hallmark",
+      "issues": [
+        {
+          "url": "https://github.com/Nutlope/hallmark/pull/75",
+          "user": "SocolaDaiCa",
+          "association": "NONE",
+          "title": "feat: add Claude plugin and marketplace configuration files",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/issues/74",
+          "user": "ktlesr",
+          "association": "NONE",
+          "title": "Measured: hallmark cuts pure black/white from 100% to 50% of pages — and four places it could do more",
+          "body": "I ran an ablation on hallmark: the same four landing-page tasks, once with the\nskill installed and once without it, with the output of both scored by\ndeterministic checks. No LLM judge — every check is one of the tells your own\n`references/anti-patterns.md` names, written as a pattern. 100 attempts in the\nmain round, one model, everything pinned; method and raw numbers are linked at\nthe end.\n\n**The short version: the skill measurably changes what gets built, and the\neffect holds up under the least favourable assumptions I could make.** The rest\nof this is where I think it could do more, with the evidence for each.\n\n## How the comparison was set up — and its one cost\n\nBoth arms get the same four briefs (a developer tool, a bakery, a design studio,\na one-day conference) and the same prompt. The only difference is whether the\nskill exists.\n\nEvery prompt starts **\"Use the hallmark skill.\"**, in both arms. I did that\nbecause on requests that only describe the work, the skill did not activate\n(section 5), so there would have been nothing to compare. The cost: in the arm\nwithout the skill, the prompt asks for a skill that is not installed. The\nrequest itself is identical, word for word; only whether the named skill exists\ndiffers. In 11 of 40 attempts that arm tried to load it, got `Unknown skill:\nhallmark`, and built the page anyway.\n\n## 1. The colour rule works — clearly\n\nShare of pages that use pure black or white (`#000`/`#fff`, opaque\n`rgb(0,0,0)`/`rgb(255,255,255)`, `bg-white` and friends):\n\n| | pages | 95% interval |\n| --- | --- | --- |\n| without hallmark | **40 / 40 (100%)** | 91–100% |\n| with hallmark | **14 / 28 (50%)** | 33–67% |\n\nThe intervals do not overlap. And because 12 of the 40 attempts with the skill\nbuilt no page (section 4), I also counted every one of those 12 as a page that\n*would* have used pure black or white — the least favourable assumption for the\nskill. It still holds: **26 / 40, 50–78%, against 91–100%.**\n\nEvery page without the skill had the tell; half the pages with it did not. That\nis a real, measurable change in output. The other literal checks were rare in both\narms already — 0–10% of pages (gradient headlines, emoji icons,\n`z-index: 9999`, `100vw`, italic headers, placeholder names) — so there was\nlittle room for them to show an effect.\n\n## 2. `transition: all` gets more common with the skill — using its own tokens\n\n| | pages with `transition: all` |\n| --- | --- |\n| without hallmark | 14 / 40 (35%, 22–50%) |\n| with hallmark | 1",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/issues/73",
+          "user": "Hamidrzash",
+          "association": "NONE",
+          "title": "Can i use this skill with claude design?",
+          "body": "I was wondering if it’s possible to use the Hallmark skill with Claude’s web-based **Design** feature at https://claude.ai/design.\n\nSpecifically, I’m wondering whether Hallmark can be used to influence or guide the UI/design generation in Claude Design, similar to how it works with Claude Code.\n\nIf it’s currently not supported, is there a recommended way to combine the two?\n",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/pull/72",
+          "user": "CJstate",
+          "association": "NONE",
+          "title": "docs(macrostructures): mark 06 Conversational FAQ as secondary-only",
+          "body": "## What\n\nTag Macrostructure 06 *Conversational FAQ* as **secondary-only** in `skills/hallmark/references/macrostructures.md`, and link to the pairing guidance in its detail file.\n\n## Why\n\nThe macrostructures index lists 06 Conversational FAQ as one of the 21 options a builder can pick, but `macrostructures/06-conversational-faq.md` itself says:\n\n> *Avoid as the primary page. FAQ usually pairs with another macrostructure that opens the page.*\n\nA literal follower only discovers the retraction after already picking it. Marking the index entry *secondary-only* makes the constraint visible at the selection step.\n\n## Scope\n\nSingle-line change to the index entry. The detail file already documents the pairing requirement; no other edits needed.\n\n## Related\n\nFixes #62 (item 6). Other items from #62 can be tackled in separate PRs.",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/issues/71",
+          "user": "ankiit15",
+          "association": "NONE",
+          "title": "1",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/issues/70",
+          "user": "williankeller",
+          "association": "NONE",
+          "title": "Invitation: get hallmark verified on Sigistry (free, open source)",
+          "body": "Hi! I run [Sigistry](https://sigistry.com), a free, open-source registry of verified plugins and skills for Claude Code. We just launched the first [skill-safety verification](https://sigistry.com/skill-verification): a published, open-source check for command shadowing, trigger scope, injection language, and script safety - because skills are injected straight into an agent's context and nobody was screening them.\n\nWe'd love to list **hallmark** as a verified skill. Consent-first: nothing gets listed without your yes, and you can request delisting anytime.\n\n**What you'd get:**\n- A \"Verified by Sigistry\" badge for your README, backed by machine-readable results\n- A listing on [sigistry.com/skills](https://sigistry.com/skills) - and in our public MCP server, so agents can discover it and fetch its portable source via `search_skills` / `get_skill`\n- Verification at a pinned commit - the badge vouches only for what we actually checked\n\n**What it costs:** nothing. We're non-commercial, the methodology is public ([sigistry.com/verification](https://sigistry.com/verification)), and CI re-runs every check on every change.\n\n**Pre-screen result for hallmark:** fully clean under the skill-safety patterns - zero findings. That was rare across the repos we screened, and worth bragging about.\n\nIf you're in, reply here or email hello@sigistry.com and we'll handle the rest.",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/issues/69",
+          "user": "omarfarooqiom",
+          "association": "NONE",
+          "title": "By using open source LLL models doe this work?",
+          "body": "Hello, I am trying to use Hallmark with opensource models Ollma + qwen3.5 with claude code. But every time it failed to  complete the tasks every time error different mostly API error. So want to know is that only works with Claude code its self or we can actually use with opensource models \n\nwill be great if you share the usage with opensource models please",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/pull/67",
+          "user": "alooshxl",
+          "association": "NONE",
+          "title": "fix(site): keep the theme label honest when T fires mid-hover",
+          "body": "## The problem\n\nHover a theme dot and press <kbd>T</kbd> (or <kbd>R</kbd>) within the 80 ms preview window, and the banner label desyncs from the page: it can read \"02 / 21 — Riso\" while the page actually renders Specimen — and the wrong name *sticks* after the pointer leaves.\n\n## The cause\n\n`mouseenter` on a dot arms an 80 ms timer that writes the hovered theme's name into `.banner__theme` as a preview. If the theme swaps inside that window, the timer fires *after* `applyTheme` and overwrites the freshly-written name. The `mouseleave` restore then skips, because it only restored when the current theme still equalled the snapshot it took on enter — which is exactly false in this scenario. So the stale preview name sticks until the next theme change.\n\nThe swap lands inside the window synchronously whenever View Transitions are unavailable or `prefers-reduced-motion` is set (`applyTheme` runs `apply()` directly); with a view transition it is a race with the snapshot phase.\n\n## The fix\n\nTwo lines in the hover-preview block:\n\n- the preview timer bails if the theme changed since the hover began, and\n- `mouseleave` restores the label from the live `root.dataset.theme` instead of the stale snapshot — the live theme is always the truth, so the restore no longer needs a guard.\n\n## Verified\n\n- Reproduced pre-fix in Chrome against the served site (reduced-motion emulation for the deterministic path): after `mouseenter` on the Riso dot + `T`, the state was `theme=specimen, label=Riso, ordinal=02 / 21`, and it survived `mouseleave`.\n- Ran `index.html` + `main.js` in a jsdom harness (no `startViewTransition` there, so it exercises the same synchronous path) against both versions: upstream fails (`theme=specimen label=Riso` after the timer and after leave), fixed passes; the plain hover preview still shows the hovered name after 80 ms and restores the current name on leave.\n- `node --check site/js/main.js` passes.\n\n## Deliberately left alone\n\n- The 80 ms delay and the preview behaviour itself — only the stale-write and the skipped restore are fixed.\n- The unknown-`?theme=` fallback is #40's territory; this PR doesn't touch how `root.dataset.theme` gets validated.",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/pull/66",
+          "user": "alooshxl",
+          "association": "NONE",
+          "title": "perf(site): drop three unused families from the Google Fonts import",
+          "body": "## The problem\n\n`site/css/base.css` opens with a render-blocking `@import` that fetches the theme faces from Google Fonts — but three of the fifteen families in that request are dead weight. **DM Serif Display**, **Bricolage Grotesque**, and **IBM Plex Sans** appear in zero `font-family` declarations across everything the landing page renders (`site/css/*`, `site/index.html` inline styles and SVGs, `site/js/main.js`). `base.css` is only linked by `site/index.html`, so nothing else inherits the import either. The example pages that do use Bricolage (wayfare, press-01, najm) load their own fonts through their own `<link>` tags and are unaffected.\n\n## The fix\n\nRemove the three families from the `@import` URL. One line.\n\n## What it saves\n\nFetched both URLs with a Chrome UA:\n\n- CSS response: 69,204 → 50,963 bytes uncompressed (−26%), 166 → 123 `@font-face` rules.\n- Over the wire (gzip) the delta is modest — 2,960 → 2,394 bytes — repetitive `@font-face` CSS compresses well. The real win is less dead CSS to parse in the critical path and a smaller font-matching table.\n- No change to which font files download: families that no rule references never got woff2 requests in the first place.\n\n## Verified\n\n- Searched every family name against `site/css/*.css`, `site/index.html` (including inline SVG `font-family` attributes) and `site/js/main.js`; the three removed families match nothing, and every family kept is referenced (Crimson Pro — Almanac body; Instrument Serif — Midnight/Aurora/Lumen serif; Plus Jakarta Sans — Hum; IBM Plex Mono — Salon mono, Terminal fallback…).\n- Curled the exact trimmed URL from the edited file: valid response, 12 families, all the kept ones present.\n\n## Deliberately left alone\n\n- **Cormorant Garamond** stays: it is referenced as Atelier's display/serif fallback behind Playfair Display, so it isn't dead — just rarely reached.\n- Seven families are loaded by both this `@import` and the `<link>` in `index.html` (with different axis ranges — e.g. upright Playfair 400..900 only exists here). Deduplicating those two requests is a real follow-up but needs per-theme weight auditing, so this PR doesn't touch it.\n- The stale family list comment above the `<link>` in `index.html` — different file, different request; left for its own change if wanted.",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/pull/65",
+          "user": "alooshxl",
+          "association": "NONE",
+          "title": "fix(site): give the theme-picker dots real option roles",
+          "body": "## The problem\n\nScreen readers announce the theme picker wrong. The trigger promises a listbox (`aria-haspopup=\"listbox\"`) and the dropdown is `role=\"listbox\"` — but its 21 dots are plain `<button>`s toggling `aria-pressed`. A listbox must own `role=\"option\"` children carrying `aria-selected`; `aria-pressed` is not valid inside one. As shipped, assistive tech sees an empty listbox wrapping twenty-one unrelated toggle buttons, and the \"current theme\" state is invisible as a selection.\n\n## The fix\n\n- `site/index.html` — the 21 dots gain `role=\"option\" aria-selected=\"false\"` (buttons can legitimately take the option role).\n- `site/js/main.js` — `setPressed` → `setSelected`; it now toggles `aria-selected` instead of `aria-pressed`. Same call sites, same behaviour otherwise.\n- `site/css/components.css` — the active-dot ring keys off `[aria-selected=\"true\"]` so the highlight doesn't silently break.\n\n## Verified\n\nServed `site/` locally and checked in Chrome: the dropdown exposes 21 `role=\"option\"` children with exactly one `aria-selected=\"true\"` matching the active theme; no `aria-pressed` remains on the landing page; the active dot still draws its ring (screenshot-checked); open/close and `aria-expanded` still behave; theme cycling still works — it runs through the same `applyTheme` → `setSelected` path exercised live. `node --check site/js/main.js` passes.\n\n## Deliberately left alone\n\n- Keyboard behaviour: the dots stay Tab-focusable. A full listbox pattern (roving tabindex + arrow keys + `aria-activedescendant`) is a larger change than this fix wants to be.\n- The example pages (`site/examples/*`) keep their `aria-pressed` — those are genuine toggle buttons in `role=\"group\"`, which is correct as-is.\n- No overlap with #42 — that PR fixes the example-card link roles, not the picker.",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/pull/64",
+          "user": "alooshxl",
+          "association": "NONE",
+          "title": "fix(site): update stale theme counts to 21 after Grid landed",
+          "body": "## What\n\nf5f4a2c (\"Add Grid, the twenty-first theme\", merged in #57) brought the catalog to 21 themes. The README and `site/_tests/all-themes.html` were updated to twenty-one, but the landing page still tells visitors **20** in a dozen user-visible places. This PR catches them all up. Copy-only — 18 lines, no logic touched.\n\n## Where users see it\n\n- **T-key onboarding tooltip** — \"Press T to see this page in **20 shapes**\" → 21. Every first-time visitor sees this one.\n- **Footer colophon, \"In the catalog\"** — \"**20** themes · 21 macrostructures · 57 slop-test gates\" → 21, on every theme.\n- **Banner ordinal placeholder** — `01 / 20` → `01 / 21` (JS overwrites it after init, so this only showed pre-hydration / no-JS).\n- **Eight COPY fixtures** in `main.js` — newsprint, garden, atelier, midnight, manifesto, sport, studio, carnival, lumen, hum still claim \"twenty themes\" in their ledes and/or big-stat heroes.\n\nTwo fixtures even contradict themselves today: carnival's lede says \"21 themes\" while its stat says \"20 THEMES. ZERO TEMPLATES.\", and lumen's letter body says \"twenty-one themes in the catalog\" while its stat hero says \"20\". Almanac's headline stat follows the same math: 420 (20 × 21) → **441** (21 × 21 theme × shape combinations).\n\n## Left alone on purpose\n\n- The theme-dropdown dot numbered `20` (Cobalt legitimately is 20 of 21).\n- All 57-gate / 50-archetype / 21-macrostructure claims — verified against the catalog, already correct.\n- The skill-side gate-count question — that's #37 territory.\n\n## Verified\n\n- `node --check site/js/main.js` passes.\n- Served `site/` locally and confirmed in-browser: banner renders \"01 / 21\", almanac hero renders 441, footer renders \"21 themes\", hum lede reads \"Twenty-one themes\". Console clean.",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/Nutlope/hallmark/pull/63",
+          "user": "Pavankalyan32",
+          "association": "NONE",
+          "title": "fix(skill): slop test reports 57 gates, not 58 (#37)",
+          "body": "Closes #37\n\n## Problem\n\nThe slop-test gate list contains exactly **57 gates** (numbered 1–57, no gaps, no duplicates — verified programmatically), but the skill docs told agents to report **58 / 58 ✓**. The target was unreachable: a clean run can only ever score 57/57. Agents either invented a gate or emitted a count contradicting the file they just read.\n\n## Changes\n\nCount references only — `oklch(58% ...)` colour values and the correct `50–57` gate-number ranges are untouched:\n\n- `skills/hallmark/SKILL.md` — 5 references, incl. `58 / 58 ✓` → `57 / 57 ✓` and `N / 58 — fails:` → `N / 57 — fails:`\n- `skills/hallmark/references/slop-test.md` — heading (`58 gates` → `57 gates`) + `fifty-eight-gate review` → `fifty-seven-gate review`\n- `skills/hallmark/references/preview-examples.md` — 4 sample preview blocks\n- `skills/hallmark/references/verbs/redesign.md` — 1 reference\n\n## Verification\n\n- Gate count: `re.findall(r'^\\s*(\\d+)[\\.\\)]?\\s', slop-test.md, re.M)` → 57 unique values, min 1, max 57, no gaps\n- `rg '58 / 58|N / 58|58-gate|58 gates|58 slop|fifty-eight-gate' skills/` → 0 matches\n- README and site copy already said 57 (unchanged)\n\n## Impact\n\n- Agents running the skill now emit a consistent, achievable `57 / 57 ✓`\n- Preview blocks, Step 5/6/7 instructions, and the redesign verb all agree with the actual gate file\n",
+          "pr": true
+        }
+      ]
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "repo": "pbakaus/impeccable",
+      "issues": [
+        {
+          "url": "https://github.com/pbakaus/impeccable/issues/841",
+          "user": "dvakatsiienko",
+          "association": "NONE",
+          "title": "README gitignore block does not cover nested workspaces (patterns with a slash are anchored)",
+          "body": "The README's \"Keeping Impeccable out of git\" block says its patterns are unanchored on purpose so that a nested workspace (`apps/web/.impeccable/...`) is covered too. That is not how git reads them: a pattern with a `/` anywhere but the end is anchored to the directory of the ignore file (gitignore(5), \"If there is a separator at the beginning or middle of the pattern, then the pattern is relative to the directory level of the particular .gitignore file itself\").\n\nMeasured in a pnpm monorepo, with the block at the repo root:\n\n```\n$ git check-ignore -v .impeccable/hook.cache.json apps/proto-lab/.impeccable/hook.cache.json\n.gitignore:15:.impeccable/hook.cache.json    .impeccable/hook.cache.json\n```\n\nOnly the root path matches. With `**/` in front of each line both paths match and `config.json` stays tracked.\n\nSuggested fix: prefix every `.impeccable/` line in the block with `**/`, and drop the \"unanchored\" sentence from the comment.\n\nLabel I would pick: documentation.\n\n— printed by Claude Code, signed by me.\n",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/pull/840",
+          "user": "pbakaus",
+          "association": "OWNER",
+          "title": "Five rendered rules measure what they claim, and a hit records the width it fired at",
+          "body": "Pristine's noise pass over its case corpus (every well-designed base page in real Chrome) showed five rendered rules charging measurement errors, and phone-only hits never reaching the review:\n\n- `line-length` measured the box's capacity (`rect.width / (fontSize * 0.5)`), not the rendered line; now a per-line-box measurement (`direct_text_line_rects`), charged only when two or more rendered lines run long.\n- `cramped-padding` read the declared padding; a 44px flex-centred button with `padding: 0 16px` was \"0px vertical padding\"; now the rendered inset between text and border box, on both shapes.\n- `gray-on-color` called anything under 0.85 luminance gray; now gray means low chroma at its own lightness and not a near-neutral ink; the contrast check is untouched and the recorded vectors still pass.\n- `ai-color-palette` treated every hue between 160° and 200° on a dark ground as neon; gradients in a tell hue still fire alone, flat neon ink needs a second tell hue on the page.\n- `kicker-above-heading` named `body` and fired on an eyebrow the author's DESIGN.md declares; it now names the element and stands down where the design system declares the class.\n- Hits carry the viewport they fired at, so a rule firing only on the phone render can be reported (\"at 390px only\").\n\nPristine pins this branch at f285b3d7 (renaissance-geek-inc/pristine#772) and its noise harness now charges nothing on eight base trees at three widths while every planted defect still fires.\n\nReviewed with Claude Code.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01LQBUunp8QttxZqihybNmtL\n\n<!-- CURSOR_SUMMARY -->\n---\n\n> [!NOTE]\n> **Medium Risk**\n> Changes core browser finding logic and measurement probes used on every scan; regressions could miss real issues or reintroduce noise, but behavior is heavily covered by new regression tests (REN-402–406).\n> \n> **Overview**\n> This PR retunes several browser rules so they judge **what actually renders** instead of box capacity or declared CSS, and reduces false positives on intentional design systems.\n> \n> The DOM probe gains **`direct_text_line_rects`** (per line-box client rects via shared `__textLineRects`), which powers **line-length** (chars estimated from rendered line widths; fires only when **two or more** lines exceed the limit), **cramped-padding** (gap between **text ink** and the border box), and **flush/inset** checks (text edges, not cell border boxes; **overflow past the container** no ",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/pull/839",
+          "user": "abdulwahabone",
+          "association": "COLLABORATOR",
+          "title": "Fix: skip border-accent-on-rounded on Tailwind spinners (#837)",
+          "body": "The Tailwind `border-accent-on-rounded` matcher treated `border-b-2` plus `rounded-full` as a card accent, so the hook flagged the canonical `animate-spin` spinner. Lines with `animate-spin` are now exempt; a rounded card with a top/bottom accent still flags.\n\nFixes #837\n\nWritten with AI assistance.\n\nMade with [Cursor](https://cursor.com)",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/pull/838",
+          "user": "abdulwahabone",
+          "association": "COLLABORATOR",
+          "title": "Fix: forward engine exit code from impeccable.cmd (#836)",
+          "body": "impeccable.cmd ended both engine-run paths with a bare `exit /b`, so when PowerShell or Node spawned it via `cmd /c` the process always exited 0 even if the engine returned 2 (findings) or 1. Both paths now use `exit /b %errorlevel%`.\n\nFixes #836\n\nAI assistance: implemented by Cursor Grok 4.6.\n\nMade with [Cursor](https://cursor.com)",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/issues/837",
+          "user": "rhoadrunner",
+          "association": "NONE",
+          "title": "border-accent-on-rounded false-positives on the canonical Tailwind spinner (animate-spin + rounded-full + border-b-2)",
+          "body": "**Version:** 4.1.1\n\n`border-accent-on-rounded` fires on the canonical Tailwind loading spinner, where a single thick border side is the mechanism that makes the animation visible rather than a decorative accent stripe.\n\n### Repro\n\n```tsx\n<div className=\"animate-spin rounded-full h-12 w-12 border-b-2 border-accent\" />\n```\n\n> L760 [border-accent-on-rounded] Border accent on rounded element. Thick accent border on a rounded card — the border clashes with the rounded corners. Remove the border or the border-radius.\n\nTaking the advice literally breaks the component: removing either the border or the border-radius leaves no visible spinner.\n\n### Why it matches\n\n`skills/impeccable/scripts/detector/engines/regex/detect-text.mjs:374`\n\n```js\n{ id: 'border-accent-on-rounded', regex: /\\bborder-[tb]-(\\d+)\\b/g,\n  test: (m, line) => hasRounded(line) && +m[1] >= 1,\n  fmt: (m) => m[0] },\n```\n\n`border-b-2` + `rounded-full` on one line satisfies both conditions. Two details make this fire more readily than the CSS-syntax sibling two lines below:\n\n- the threshold is `>= 1`, where the CSS variant (`:377`) uses `>= 3`, so a 2px spinner border is under the CSS bar but over the Tailwind one;\n- `isSafeElement` is applied to the `border-[tb]-N` rule for `side-tab` (`:368`) but not to this one — though it would not help here anyway, since a spinner is typically a `<div>`.\n\n### Suggested fix\n\nExempt lines carrying `animate-spin` — a spinning element is not a card, and the spinner idiom always pairs `rounded-full` with a partial border:\n\n```js\n{ id: 'border-accent-on-rounded', regex: /\\bborder-[tb]-(\\d+)\\b/g,\n  test: (m, line) => hasRounded(line) && +m[1] >= 1 && !/\\banimate-spin\\b/.test(line),\n  fmt: (m) => m[0] },\n```\n\nA narrower variant — exempt only when `animate-spin` **and** `rounded-full` co-occur — would also work and keeps the rule live for a spinning element that is genuinely a rounded card.\n\n### Precedent in this codebase\n\nThe detector already treats spinners as a recognised exception elsewhere; this rule looks like an oversight rather than a deliberate difference:\n\n- `scripts/detector/rules/checks.mjs:1150` — *\"(spinners) are explicitly not pulses.\"*\n- `scripts/detector/rules/checks.mjs:1295` — *\"(spinners) never flag.\"*\n- mirrored at `detect-antipatterns-browser.js:2384` and `:2529`\n\n### Impact\n\nThe false positive is persistent rather than one-off: the hook re-raises it on every edit to any file containing a spinner, which pushes real findings down the list. In the file t",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/issues/836",
+          "user": "PMaxus",
+          "association": "NONE",
+          "title": "[Bug] impeccable.cmd drops the engine exit code when the launcher is the cmd /c entry point",
+          "body": "## What happened?\n\n`skill/scripts/impeccable.cmd` ends both run paths with a bare `exit /b` (lines 62 and 169 at `f2c7051`). When the launcher is the entry point of its own `cmd.exe` process, the engine's exit code is dropped and the process exits 0. That is the ordinary case on Windows: PowerShell runs a `.cmd` through `cmd /c`, and so do `Start-Process` and Node's `spawn`.\n\nThe POSIX launcher is unaffected. `scripts/impeccable` ends in `exec \"$run\" \"$@\"`, so the engine's code is the launcher's code.\n\nThe skill reads these codes. `reference/critique.md` states \"Exit code 0 = clean; 2 = findings\", and `reference/new-work.md` gates each build phase on \"exit 2 means the gate failed and printed why\". On a Windows harness that shells out through PowerShell, a detector run with findings and a failed phase gate are both reported as success.\n\n## Steps to reproduce\n\nWindows 11, PowerShell 5.1, skill installed at `~\\.claude\\skills\\impeccable`, engine 0.1.5 sitting next to the launcher. `bad.html` is a page with 13 anti-patterns (the engine agrees: 13 entries in `--json`).\n\n```powershell\n& \"$HOME\\.claude\\skills\\impeccable\\scripts\\bin\\windows-x64\\impeccable.exe\" detect --no-config --json bad.html | Out-Null\n$LASTEXITCODE   # 2, the engine itself\n\n& \"$HOME\\.claude\\skills\\impeccable\\scripts\\impeccable.cmd\" detect --no-config --json bad.html | Out-Null\n$LASTEXITCODE   # 0, the same run through the launcher\n\n& \"$HOME\\.claude\\skills\\impeccable\\scripts\\impeccable.cmd\" no-such-verb | Out-Null\n$LASTEXITCODE   # 0, the engine returns 1\n```\n\nStdout is correct in every case, only the exit code is lost. Inside one `cmd.exe` session `call impeccable.cmd ...` leaves `errorlevel` at 2, so the value survives the batch file and disappears when `cmd.exe` itself exits. Git Bash is unaffected: the same three commands through `scripts/impeccable` return 2, 0 and 1.\n\n## Expected behavior\n\n`impeccable.cmd <verb>` exits with the engine's exit code, the way `scripts/impeccable` does and the way the 0/2 contract in the references assumes.\n\n## Provider & environment\n\n- **Provider**: Claude Code, skill installed at user level from the repository, no hooks\n- **Provider version**: 2.1.271\n- **OS**: Windows 11 Home 10.0.26200, PowerShell 5.1, Git Bash 2.53\n- **Engine**: 0.1.5, `impeccable-windows-x64.exe`, sha256 `477e544fc8880a5e82e427490cb9a5f5adab480c0e02966d33fd50772b531c71`\n\n## Additional context\n\nTwo lines in `skill/scripts/impeccable.cmd`:\n\n```diff\n :run\n \"%run%\" %*\n-exit /b\n+exit /b %error",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/issues/835",
+          "user": "andrewknauf1-byte",
+          "association": "NONE",
+          "title": "Design rules",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/issues/834",
+          "user": "probablykabari",
+          "association": "NONE",
+          "title": "[Feature] Guidance on .gitignore during /init and other cleanup",
+          "body": "## What problem does this solve?\n\nDocumentation of initialization setting that defines which generated files from impeccable should be committed in version control or ignored. There are also image files generated during `critique` and other commands that do not get cleaned up afterwards.\n\n<!-- Describe the design/UX problem you keep running into. -->\n\nWhen using `/impeccable` commands it generates a lot of different files in the `.impeccable` folder of each project but does not set up anything in .gitignore or provide a cleanup command or hook. This is especially noticeable when using worktrees.\n\n## Proposed solution\n\n<!-- What command, skill update, or anti-pattern guidance would help? -->\n\nDuring `/impeccable init` there should be `.gitignore` instructions. Additionally there should be either a hook or `/impeccable clean` command that gets rid of files no longer needed in design sessions (I've noticed these are usually called out as stale when running the same command later)\n\n## Provider(s) this applies to\n\n- [ ] Cursor\n- [ ] Claude Code\n- [ ] Gemini CLI\n- [ ] Codex CLI\n- [ ] VS Code Copilot\n- [ ] Grok Build\n- [ ] Kiro\n- [ ] OpenCode\n- [ ] Qoder\n- [ ] Mistral Vibe\n- [x] All providers\n\n## Alternatives considered\n\n<!-- Any other approaches you thought about? -->\nI currently have all of it git ignored, but this sometimes creates warnings if work is done in a worktree since the reference files don't exist after a merge.\n\n## Willing to work on this?\n\n<!-- If yes, say so here. Unless you are pbakaus or abdulwahabone, please wait for maintainer approval before opening a PR. -->\n\nSure, let me know which approach is best for the project.\n",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/pull/833",
+          "user": "0xenzyme",
+          "association": "NONE",
+          "title": "Fix: Grok Windows Stop hook ParserError under PowerShell",
+          "body": "## Summary\n\nGrok's default Windows shell is PowerShell (`GROK_SHELL` auto-detect: pwsh, then Git Bash, then powershell.exe). grok.exe has no `commandWindows` field, so the POSIX `[ ! -f ... ]` guard in `.grok/hooks/impeccable.json` `command` ParserErrors on every Stop (`stop hook (project/settings) failed, ignored: exit code 1`). Codex's parenthesized `if exist` form ParserErrors the same way.\n\nWindows installs now write `cmd /c if exist \"p\" \"p\" hook` (backslash paths, no extra wrapping quotes) into `command`, and the same string into an unused `commandWindows` sibling. PowerShell, `GROK_SHELL=cmd`, and Git Bash all parse that form. Unix keeps the POSIX `command`.\n\n`impeccable hooks on` now also writes `.grok/hooks/impeccable.json` when the Grok skill is present.\n\nThis contribution was prepared with AI assistance.\n\n## Files\n\nSource-first. Generated harness dirs and this checkout's local Windows hook rewrites are not in the PR.\n\n- `scripts/lib/transformers/hooks.js` — `grokWindowsLauncherCommand`\n- `crates/skills/src/hook_manifest.rs` — Windows `command` + `commandWindows` for `.grok`\n- `crates/hook/src/admin.rs` — Grok manifest target\n- tests, `README.md`, `docs/CLI-CONTRACT.md`, hook marker regex (accepts one-or-more trailing quotes)\n\n## Validation\n\n- `node --test tests/hook-build.test.mjs` — 22/22 (includes a live Windows probe of pwsh, powershell, cmd, Git Bash)\n- `cargo test -p impeccable-skills --test hook_manifest_tests`\n- `cargo test -p impeccable-hook --test hook_tests admin_on_writes_launcher_manifests`\n- `cargo test -p impeccable-context --lib hook_markers`\n\nDid not run `bun run build:release`. Tracked `.grok/hooks/impeccable.json` stays POSIX until the generated-output sync.\n\n## Notes\n\nNo version bump, no changelog. No related issue; this is the Windows Grok Stop ParserError that Codex `commandWindows` (#453) did not cover.\n\n<!-- CURSOR_SUMMARY -->\n---\n\n> [!NOTE]\n> **Medium Risk**\n> Changes generated and repaired hook manifest command strings for Grok on Windows; mistakes could break or skip the design hook on every edit/Stop, though behavior is narrowly scoped and heavily tested.\n> \n> **Overview**\n> Fixes **Grok Build on Windows** where Stop (and PostToolUse) hooks **ParserError under PowerShell** because `grok.exe` has no `commandWindows` and the POSIX `[ ! -f … ]` guard (and Codex-style `if exist (…)`) is not valid there.\n> \n> Windows installs now emit **`cmd /c if exist \"path\\impeccable.cmd\" \"path\\impeccable.cmd\" hook`** (backslash paths, no",
+          "pr": true
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/issues/832",
+          "user": "prasta1",
+          "association": "NONE",
+          "title": "[Feature] Make generate-image's API base configurable so it can target a local OpenAI-compatible image server",
+          "body": "## What problem does this solve?\n\n`impeccable generate-image` is hardcoded to `https://api.openai.com/v1` and refuses to run without `OPENAI_API_KEY`. On harnesses with no native image tool, that makes the comp-led build path and the whole plates phase unavailable to anyone running a local image model (ComfyUI, MLX, Draw Things, or any OpenAI-compatible server), and metered per-image for everyone else. Plate production in particular is high-volume and a good fit for local generation.\n\n## Proposed solution\n\n`run()` already delegates to `run_with_api_base(args, io, \"https://api.openai.com/v1\")`, and the crate's tests already exercise that function against a local HTTP server, so the plumbing exists. Concretely:\n\n- Read the base from an env var (e.g. `IMPECCABLE_IMAGE_API_BASE`) or an explicit `--api-base` flag in `run()`; default unchanged.\n- When a non-default base is configured, don't hard-fail on a missing `OPENAI_API_KEY`; send the key only when present.\n- Adjust the \"billed to your OpenAI key\" stdout line and the sidecar provider field when the base isn't OpenAI.\n- Report `IMAGE_GEN_AVAILABLE` from `context_cli.rs` for a configured local base too, so `init` still asks the comp-first/code-first question.\n\nOpt-in only — nothing changes unless the operator sets the variable, so there's no path where a request silently goes somewhere unexpected. `--model` already exists, so no new provider-specific request shapes are needed; this is one seam, not a provider plugin system.\n\n## Provider(s) this applies to\n\n- [x] All providers\n\n## Alternatives considered\n\nWrapping a local model as a harness-native image tool (works today, since the skill already prefers native tools — but leaves `IMAGE_GEN_AVAILABLE` and the build-path question unset); an `IMPECCABLE_BIN` wrapper shim; an HTTPS proxy with a custom CA. All are workarounds for one hardcoded string.\n\n## Willing to work on this?\n\nYes, if approved — the diff looks small and I'd add an oracle case alongside `genimg-real-no-key.json`.\n",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/issues/831",
+          "user": "freyjasasi",
+          "association": "NONE",
+          "title": "(Checking UI changes… 2/3  -> how much time it will take?",
+          "body": "Recently i am facing this issue that  (Checking UI changes… 2/3 ) not getting finished \n\nWindows 11\nVersion:          2.1.274 (Claude code)\n\nHow to resolve this?\n\n(Checking UI changes… 2/3 · 5m 3s -> it will even go after that, but not getting stopped\n\n(Checking UI changes… 2/3 · 40m 11s",
+          "pr": false
+        },
+        {
+          "url": "https://github.com/pbakaus/impeccable/pull/830",
+          "user": "Pareshprajapati-777",
+          "association": "NONE",
+          "title": "Update README.md",
+          "body": "## Before opening\r\n\r\nThis repo is issue-first for outside contributions. If you are not `pbakaus` or `abdulwahabone`, please link the issue where a maintainer approved or requested this PR. Unsolicited PRs may be closed without review.\r\n\r\n- Linked issue:\r\n- Contributor status:\r\n  - [ ] I am `pbakaus` or `abdulwahabone`\r\n  - [ ] A maintainer approved this PR in the linked issue\r\n\r\n## Summary\r\n\r\n<!-- What does this PR change and why? -->\r\n\r\n## Type of change\r\n\r\n- [ ] New command\r\n- [ ] New / updated skill reference\r\n- [ ] New anti-pattern guidance\r\n- [ ] Bug fix\r\n- [ ] Documentation update\r\n- [ ] Build system / tooling\r\n- [ ] Other: \r\n\r\n## Checklist\r\n\r\n- [ ] Source files updated in `source/`\r\n- [ ] `bun run build` ran successfully\r\n- [ ] `bun test` passes\r\n- [ ] Tested with at least one provider (Cursor / Claude Code / Gemini CLI / Codex / Copilot / Grok Build / Kiro / OpenCode / Qoder / Mistral Vibe)\r\n- [ ] README / DEVELOP.md updated if needed\r\n- [ ] I reviewed the full diff myself before requesting human review\r\n- [ ] I disclosed any AI assistance in this PR and related commits/comments, or no AI assistance was used\r\n\n<!-- CURSOR_SUMMARY -->\n---\n\n> [!NOTE]\n> **Low Risk**\n> Documentation-only layout change in README with no behavioral or code impact.\n> \n> **Overview**\n> Adds a markdown horizontal rule (`---`) between the **Why Impeccable?** bullet list and the **What's Included** heading, replacing the blank line that was there before.\n> \n> This is a small formatting tweak to visually separate the intro/value prop from the rest of the README; no wording or feature claims change.\n> \n> <sup>Reviewed by [Cursor Bugbot](https://cursor.com/bugbot) for commit 6e09bc3e0cffc7040c5fedb34903050de025b9ed. Bugbot is set up for automated code reviews on this repo. Configure [here](https://www.cursor.com/dashboard/bugbot).</sup>\n<!-- /CURSOR_SUMMARY -->",
+          "pr": true
+        }
+      ]
+    }
+  }
+]

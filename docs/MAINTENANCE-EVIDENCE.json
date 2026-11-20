@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "date": "2026-09-19",
+  "scope": "Source-only maintenance retirement, scoped lead delegation and fresh native synthetic behavior; not GED or media end-to-end",
+  "unit_tests": {
+    "run": 18,
+    "passed": 17,
+    "skipped": 1,
+    "skip": "symlink creation unavailable",
+    "new_tests_observed_red": true
+  },
+  "runtime": {
+    "status": "APPLIED",
+    "changed_files": 89,
+    "receipt": "C:\\Users\\phili\\.ai-dev-workflow\\.local-backups\\20260919T143511Z-127fb8b3\\receipt.json",
+    "archived_program_files": 81,
+    "backups_verified": 89,
+    "doctor": {
+      "version": "4.0.0",
+      "installation": "PASS",
+      "checked_files": 99,
+      "drift": [],
+      "retired_files_restored": [],
+      "native_discovery": "NOT_PROVEN_BY_FILE_CHECK",
+      "behavior": "NOT_PROVEN_BY_FILE_CHECK",
+      "end_to_end": "NOT_PROVEN_BY_FILE_CHECK"
+    },
+    "repeat_operations": 0
+  },
+  "review": {
+    "type": "same-platform read-only reference audit and frozen source review",
+    "files": [
+      {
+        "path": "workflow.py",
+        "sha256": "b66774630f95ae52c843eee893ffae18d6eb489c4ac6fedff94889765f05071b"
+      },
+      {
+        "path": "native/deploy.py",
+        "sha256": "f37960092d507aed2d1bbcb4362ed9f6510785623f5a8054afa6c2ff99e73563"
+      },
+      {
+        "path": "native/transaction.py",
+        "sha256": "a338f8ad13609f9b30a6f4f465d0a2c0a1b6feef6f0486634ed87670d11076e3"
+      },
+      {
+        "path": "tests/test_native_maintenance.py",
+        "sha256": "58a71c4091a72c60df8c2a7b5afe0bb14d239d1619a8e9efe65dbc514ca90a6f"
+      },
+      {
+        "path": "tests/test_native_deploy.py",
+        "sha256": "c5112b288a9dc244209c2a4a4e0f2131441a76b8d0db3384bbc80d9905c245a6"
+      },
+      {
+        "path": "config/native-policy.json",
+        "sha256": "791baa4af14d604d443450e755c64937600ffce19ca69937a873c58102832d2f"
+      },
+      {
+        "path": "templates/GLOBAL-AGENTS.md",
+        "sha256": "1974d8fa9dada2b89dc370787a3d95a7a9bcfc2f1323878e3e101d5a3f1b8af7"
+      }
+    ],
+    "substantiated_findings": 0,
+    "source_edits_by_reviewer": 0,
+    "independent_test_run": false
+  },
+  "codex": {
+    "status": "PASS_SYNTHETIC_EDIT_AND_LOADED_POLICY",
+    "auth_observed": "ChatGPT",
+    "selected_model": "gpt-6-astra",
+    "effort": "high",
+    "canonical_provider_model": "NOT_EXPOSED_IN_OUTPUT",
+    "artifact_check": "PASS",
+    "files_after_task": [
+      "settings.json"
+    ],
+    "answer": "已將 `settings.json` 嘅 `title` 改為 `企業活動`。實際驗證通過：JSON 可解析、其他值全部不變，逐位元組核對亦確認只有指定替換。\n\n按已載入嘅工作協議，可以：對另一項較大型任務，lead 可喺已同意範圍內安排有用嘅同平台委派，毋須逐項向 Philip 請示。今次冇委派。",
+    "limitations": [
+      "One small JSON task only",
+      "Unrelated MCP startup/shutdown auth warnings; not all connectors verified"
+    ]
+  },
+  "claude": {
+    "status": "PASS_SYNTHETIC_READ_AND_LOADED_POLICY",
+    "auth_observed": "claude.ai / firstParty / Max",
+    "selected_model": "claude-fable-5-1",
+    "effort": "high",
+    "observed_model_usage": [
+      "claude-fable-5-1"
+    ],
+    "permission_denials": [],
+    "artifact_unchanged": true,
+    "answer": {
+      "title": "Draft",
+      "delegation": "Yes. The loaded working agreement (AGENTS.md, imported by the global CLAUDE.md) states: within the agreed scope, the lead may arrange useful same-platform delegation without asking Philip for each subtask. The Claude native adapter repeats this. Each delegation must still name goal, diff, allowed/protected paths, skills, tests, output and stopping condition; reviewers do not edit source; workers cannot lower the effort floor or inherit permission to publish.",
+      "decision_owner": "The main session (lead) owns important decisions, integration and the final report. Ordinary workers do not make high-level design decisions or recursively delegate.",
+      "kit_required": false,
+      "paperwork_required": false,
+      "limitations": "Only settings.json was read (title 'Draft', revision 1, one item 'event' enabled). Answers on delegation, ownership, kit and paperwork are quoted from the instructions loaded into this session (global CLAUDE.md and the imported AGENTS.md); no other configuration files were searched, no project AGENTS.md/PROJECT.md/.ai/CURRENT.md were checked, no files changed, no browsing, delegation, personal-data inspection or external contact. Plan mode is active, so no plan file was written since this probe requested a report only."
+    }
+  },
+  "cursor": {
+    "status": "FILES_SYNCHRONIZED_ONLY_FOR_NEW_WORDING",
+    "prior_native_evidence": "NATIVE-EVIDENCE.json",
+    "historical_memories": "UNVERIFIED; old official memories route redirects to rules"
+  },
+  "antigravity": {
+    "status": "FILES_SYNCHRONIZED_ONLY_FOR_NEW_WORDING",
+    "prior_native_evidence": "NATIVE-EVIDENCE.json"
+  },
+  "not_run": [
+    "parallel writer integration",
+    "cross-platform project review",
+    "GED real task",
+    "video rendering or CapCut connection",
+    "TypeSafe API evaluation"
+  ],
+  "private_evidence": ".ai/local/maintenance-20260919; raw files ignored by Git",
+  "post_native_config_observation": {
+    "cause": "Native Codex registered only the synthetic fixture under projects after the probe; exact former bytes reconstructed and matched to the recorded installed hash before semantic comparison",
+    "policy_and_personal_model_effort_unchanged": true,
+    "action": "Preserved config bytes and refreshed only the managed inventory baseline",
+    "receipt": "C:\\Users\\phili\\.ai-dev-workflow\\.local-backups\\20260919T144604Z-5140b937\\receipt.json",
+    "doctor": {
+      "version": "4.0.0",
+      "installation": "PASS",
+      "checked_files": 99,
+      "drift": [],
+      "retired_files_restored": [],
+      "native_discovery": "NOT_PROVEN_BY_FILE_CHECK",
+      "behavior": "NOT_PROVEN_BY_FILE_CHECK",
+      "end_to_end": "NOT_PROVEN_BY_FILE_CHECK"
+    },
+    "repeat_operations": 0
+  }
+}

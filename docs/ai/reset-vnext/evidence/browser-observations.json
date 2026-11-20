@@ -1,0 +1,87 @@
+{
+  "recorded_at": "2026-09-19T11:07:41.662Z",
+  "source": "Actual Playwright DOM observations in this task; public synthetic demo only",
+  "empty_state": {
+    "emptyVisible": true,
+    "cards": 0,
+    "result": "顯示 0 篇"
+  },
+  "mobile_before_fix": {
+    "viewport": 375,
+    "documentWidth": 440,
+    "cards": 4,
+    "successWidth": 398,
+    "successClientWidth": 277,
+    "lang": "zh-HK",
+    "form": {
+      "x": 20,
+      "y": 1289.259033203125,
+      "width": 320.5714416503906,
+      "height": 792.1607666015625,
+      "top": 1289.259033203125,
+      "right": 340.5714416503906,
+      "bottom": 2081.4197998046875,
+      "left": 20
+    }
+  },
+  "mobile_after_fix": {
+    "viewport": 375,
+    "documentWidth": 360,
+    "hash": "#new-post",
+    "total": "4",
+    "ready": "2",
+    "firstTitle": "香港繁中長標題測試：「週末小店散步」與 CreativePlanningForHongKongTraditionalChineseLayout",
+    "successWidth": 277,
+    "successClientWidth": 277,
+    "noHorizontalOverflow": true,
+    "formErrorVisible": false
+  },
+  "desktop": {
+    "viewport": 1280,
+    "documentWidth": 1280,
+    "noHorizontalOverflow": true,
+    "total": "4",
+    "controls": [
+      {
+        "id": "platform-filter",
+        "hasLabel": true
+      },
+      {
+        "id": "status-filter",
+        "hasLabel": true
+      },
+      {
+        "id": "title",
+        "hasLabel": true
+      },
+      {
+        "id": "platform",
+        "hasLabel": true
+      },
+      {
+        "id": "date",
+        "hasLabel": true
+      },
+      {
+        "id": "status",
+        "hasLabel": true
+      }
+    ],
+    "lang": "zh-HK"
+  },
+  "console_after_fix": "### Result\nTotal messages: 0 (Errors: 0, Warnings: 0)\n",
+  "screenshots": {
+    "accepted": [
+      "desktop.png",
+      "mobile.png",
+      "mobile-form.png"
+    ],
+    "rejected": "Full-page screenshots composited an offscreen fixed skip link into the page. Used actual viewport screenshots instead."
+  },
+  "limitations": [
+    "No complete WCAG audit",
+    "No native discovery of new global candidate rules",
+    "No multi-agent or cross-platform run on this new fixture"
+  ]
+}
+

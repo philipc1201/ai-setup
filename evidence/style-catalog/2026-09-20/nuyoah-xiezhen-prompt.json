@@ -1,0 +1,164 @@
+{
+  "repo": "https://github.com/nuyoah-ai-works/nuyoah-xiezhen-prompt",
+  "commit": "7482a14074bcffb9fed8eb8fe2ddcdc4ac2e980b",
+  "reviewed_at_utc": "2026-09-20T04:44:30.969992+00:00",
+  "status": "COMPLETE_SOURCE_REVIEW",
+  "license": "MIT",
+  "license_read_in_full": true,
+  "manual_full_text_review": [
+    {
+      "path": ".gitignore",
+      "bytes": 10,
+      "sha256": "cf237c7aff44efbe6e502e645c3e06da03a69d7bdeb43392108ef3348143417e"
+    },
+    {
+      "path": "agents/interface.yaml",
+      "bytes": 648,
+      "sha256": "7ad6f9abc216ab9398cd695e70a2bead515edef073a33ef39923002cd2a11c82"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 282,
+      "sha256": "80e70be188f9ca813bd78cf279f312ca8ec983cfb87d6ffc4124c046e142097c"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1409,
+      "sha256": "aa8125c1803a261f348ea17bf231d4e77d8638ce833eb08d507426290e7accb1"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 627,
+      "sha256": "3e9bf2bc0e14f27a051ed573dd9f0460c7517d2e1c5b7f49ed9d82df89da1adb"
+    },
+    {
+      "path": "evals/production_reshoot_cases.json",
+      "bytes": 12322,
+      "sha256": "d26ab3fdc9ad3b921727aee672571f282eaeb7bc22cd266f43081b67d6843c5c"
+    },
+    {
+      "path": "evals/semantic_config.json",
+      "bytes": 969,
+      "sha256": "45fa71f5c5a2ba032622d62b74cfc18935f88959a62c5e66ac8c23fd040df18e"
+    },
+    {
+      "path": "evals/skin_reflection_cases.json",
+      "bytes": 1632,
+      "sha256": "74d2d4dc9968070a8ceb463fabc840b6f259aa5c96b1a317fc28a4d2c8c0720b"
+    },
+    {
+      "path": "evals/trigger_cases.json",
+      "bytes": 1722,
+      "sha256": "0646cfaaf642ec3275fb7351c74a721effbe1cf0dd4aef8b62fcd8339634243e"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1070,
+      "sha256": "b5fde44b81590f0f06dd9d1af6a13a79eb322ba219c2578369f5b258fdf07e9b"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3115,
+      "sha256": "3f25f4d1859b6c5e847e5738f51db8305a60a6a8dd389a6b670e3d621dbf929d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3501,
+      "sha256": "2ab097bd4f125d1bbd19700a7bcbdb80b9df58054c45b73897efe957a3914d03"
+    },
+    {
+      "path": "references/production-reshoot.md",
+      "bytes": 24101,
+      "sha256": "69c7df3780814ce3f352a3dfb116a553b51ef1bad5261a7b87c98b36a8074d70"
+    },
+    {
+      "path": "references/prompt-logic.md",
+      "bytes": 60412,
+      "sha256": "766501bcefeb5a9ca6cd9a98dd522fd5292d7c56f5e657d487f13984b1fb1e8a"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 6995,
+      "sha256": "e73b71995fa141d85283f1a1e0a0e1e1d4343e3ff4d2b19d9083099a2bfa5d52"
+    },
+    {
+      "path": "SOURCE.md",
+      "bytes": 548,
+      "sha256": "15a411f5d0d0cfc454f10ea74b6700d49e6804b90fdb5b1f69a2f071eccac5f9"
+    },
+    {
+      "path": "tests/run_contract_tests.py",
+      "bytes": 9818,
+      "sha256": "886905301938ce08f57e8706c663f7c81105103623ffcdf1a3ed94d636e4682b"
+    }
+  ],
+  "source_file_count": 17,
+  "source_bytes": 129181,
+  "runtime_package_files": 17,
+  "upstream_manifest_hashes_verified": 16,
+  "source_archive_sha256": "c390daea8b82d4ae44bf94e787f48ce7bb1fd6c6d008419c1e5927bbe50d02e9",
+  "upstream_preserved": true,
+  "script_execution": [],
+  "skill_application": false,
+  "installation": false,
+  "reference_closure": "Both references and all four eval JSON files included. All 17 files manually read completely. Private release script named in AGENTS is a maintainer publishing task, not runtime dependency. Eagle and personal knowledge base explicitly optional.",
+  "chinese_support": "Chinese-first portrait/editorial photography prompts, with selective English photography terms. Chinese instruction/output support is explicit; this is not CJK website typography or rendered image text proof.",
+  "styles": {
+    "engines": 1,
+    "fixed_preset_registry": false,
+    "high_frequency_style_entries": [
+      "Y2K 猫系街头",
+      "豹纹复古直闪",
+      "橘子汽水海边",
+      "overexposed tropical VHS travelogue",
+      "古风旧室鸟笼",
+      "雏菊花丛富士",
+      "夏日果园 35mm",
+      "复古欧式柔雾室内",
+      "暗调强身份道具写真"
+    ],
+    "quick_examples": [
+      "夏日果园胶片抓拍",
+      "白兰奶油柔雾棚拍",
+      "黑板职感直闪写真"
+    ],
+    "note": "Nine candidate style entry examples, not a fixed all-styles registry. Four prompt output modes plus reverse analysis and photography-plan reshoot."
+  },
+  "demo_requirements": {
+    "portrait_upload_required": false,
+    "basic_prompt_demo": "Original adult fictional subject and theme suffice. No personal portrait or photography reference needed for ordinary prompt generation.",
+    "reshoot_mode": "Requires a photography reference image/group; identity portrait optional. Real generation requires explicit user request and an available image tool.",
+    "website_fit": "Adjacent photography-prompt engine; do not mislabel prompt sample or website shell as rendered portrait engine output."
+  },
+  "findings": [
+    {
+      "type": "scope",
+      "detail": "Upstream personal taste defaults favor young adult female portrait photography; this is not an institutional website style system. User task and GED factual/photo restrictions remain controlling."
+    },
+    {
+      "type": "script-review",
+      "detail": "tests/run_contract_tests.py reads only package-local source/eval files and prints substring/shape checks with json/re/pathlib. No network, subprocess, eval or writes. Not executed; tests cannot validate real generated images."
+    },
+    {
+      "type": "provenance",
+      "detail": "manifest sourceCommit names private upstream release source; audited public GitHub pin is separately recorded, not silently replaced by manifest sourceCommit."
+    },
+    {
+      "type": "optional-integration",
+      "detail": "Eagle integration and private knowledge base not required; no external archive activated. The public maintenance release script is absent and not needed for prompt use."
+    }
+  ],
+  "verification": [
+    "All 17 stage files exact-byte equal to pinned downloaded source",
+    "All 16 entries in upstream manifest matched bytes and SHA-256",
+    "All JSON source files parsed without executing upstream code"
+  ],
+  "limits": [
+    "No upstream tests executed, no native discovery, installation, skill application, image generation or browser verification",
+    "No independent identity verification of anonymous install events",
+    "Nine style-entry suggestions are source vocabulary, not separate skills or quality-tested presets"
+  ],
+  "adoption_evidence": [
+    "https://www.skills.sh/nuyoah-ai-works/nuyoah-xiezhen-prompt/nuyoah-xiezhen-prompt"
+  ]
+}

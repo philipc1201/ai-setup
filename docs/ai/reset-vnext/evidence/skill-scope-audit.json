@@ -1,0 +1,653 @@
+{
+  "status": "READ_ONLY_SCOPE_AUDIT",
+  "observed_at": "2026-09-19T11:33:42.704162+00:00",
+  "repository_head": "105c119d890d1b9bf6cbac489732a24961f99cdd",
+  "registry_sha256": "91343bc0e1ad52b5df8756bd638402becfe091e04aebc20b7039a76a7c4876b3",
+  "catalog_index_sha256": "b24f17b96613332f5c1a21d9b75b893376b91f52fefb5382270e59b1852d32fc",
+  "source_review_scope": "SKILL.md entrypoint metadata, selected rule/dependency excerpts and entrypoint diffs. Not a complete package/security/license re-audit or behavioral evaluation.",
+  "kit_verification": "PACKAGE_BYTES_VERIFIED",
+  "latest_parent_context": {
+    "model": "gpt-6-astra",
+    "effort": "max",
+    "cwd": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup",
+    "timestamp": "2026-09-19T11:31:00.462Z"
+  },
+  "runtime_changes": 0,
+  "source_changes": 0,
+  "records": [
+    {
+      "id": "brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.",
+      "lines": 250,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\brainstorming\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\brainstorming\\SKILL.md",
+          "sha256": "74edf03ea6d24ef53db48677b93558d14a979bdf052ca3f57ecdca0c66791608",
+          "bytes": 15456
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\brainstorming\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\brainstorming\\SKILL.md",
+          "sha256": "74edf03ea6d24ef53db48677b93558d14a979bdf052ca3f57ecdca0c66791608",
+          "bytes": 15456
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": [],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\brainstorming\\SKILL.md",
+        "sha256": "a32d2255354775aa124855aa7100cf276bea096fff4ebb3a0edf57be216e6c72",
+        "bytes": 17548,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation."
+      }
+    },
+    {
+      "id": "capability-router",
+      "description": "Route new/ambiguous tasks to a small approved, non-overlapping phase bundle.",
+      "lines": 10,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\capability-router\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\capability-router\\SKILL.md",
+          "sha256": "c1be3290fdf856156a0aaae7d58b5a827c6848183f59efc7c90e303f3ccb0723",
+          "bytes": 1042
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\capability-router\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\capability-router\\SKILL.md",
+          "sha256": "c1be3290fdf856156a0aaae7d58b5a827c6848183f59efc7c90e303f3ccb0723",
+          "bytes": 1042
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": []
+    },
+    {
+      "id": "cross-platform-handoff",
+      "description": "Transfer a phase between Claude, Cursor and Codex using durable SHA-bound evidence.",
+      "lines": 10,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\cross-platform-handoff\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\cross-platform-handoff\\SKILL.md",
+          "sha256": "0e6ce4fe6ab8969ca258b15bd386dceb89a4453b8b5208314b3bff07c85c4456",
+          "bytes": 1197
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\cross-platform-handoff\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\cross-platform-handoff\\SKILL.md",
+          "sha256": "0e6ce4fe6ab8969ca258b15bd386dceb89a4453b8b5208314b3bff07c85c4456",
+          "bytes": 1197
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": []
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "lines": 167,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\dispatching-parallel-agents\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\dispatching-parallel-agents\\SKILL.md",
+          "sha256": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
+          "bytes": 6078
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\dispatching-parallel-agents\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\dispatching-parallel-agents\\SKILL.md",
+          "sha256": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
+          "bytes": 6078
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": [],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\dispatching-parallel-agents\\SKILL.md",
+        "sha256": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
+        "bytes": 6078,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies"
+      }
+    },
+    {
+      "id": "evidence-ledger",
+      "description": "Maintain human-supplied provenance, claims, rights and requirement traceability.",
+      "lines": 10,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\evidence-ledger\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\evidence-ledger\\SKILL.md",
+          "sha256": "753d7a1b390f2172b1bb104fa6a7bf9cf1d441f4c8d3963f239a3a4cfff01210",
+          "bytes": 807
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\evidence-ledger\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\evidence-ledger\\SKILL.md",
+          "sha256": "753d7a1b390f2172b1bb104fa6a7bf9cf1d441f4c8d3963f239a3a4cfff01210",
+          "bytes": 807
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": []
+    },
+    {
+      "id": "executing-plans",
+      "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
+      "lines": 64,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\executing-plans\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\executing-plans\\SKILL.md",
+          "sha256": "c4c3d8b628c51114cd165fb8246fe02744cd8be180032328391252e653028d9b",
+          "bytes": 2305
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\executing-plans\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\executing-plans\\SKILL.md",
+          "sha256": "c4c3d8b628c51114cd165fb8246fe02744cd8be180032328391252e653028d9b",
+          "bytes": 2305
+        }
+      ],
+      "named_dependencies": [
+        "finishing-a-development-branch",
+        "subagent-driven-development",
+        "using-git-worktrees"
+      ],
+      "relative_reference_checks": [],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\executing-plans\\SKILL.md",
+        "sha256": "f38e8f2ddcf079f65493adc713c1fed78421dfaf5f4dbf6b3a6b2b1d95466e71",
+        "bytes": 20405,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available"
+      }
+    },
+    {
+      "id": "external-code-worker",
+      "description": "Delegate a bounded source change to a Claude or Codex CLI in an isolated worktree.",
+      "lines": 10,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\external-code-worker\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\external-code-worker\\SKILL.md",
+          "sha256": "20a696f36448f88d01818a884d6c58595439ac0cf803e06cf29535ef05085fe4",
+          "bytes": 848
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\external-code-worker\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\external-code-worker\\SKILL.md",
+          "sha256": "20a696f36448f88d01818a884d6c58595439ac0cf803e06cf29535ef05085fe4",
+          "bytes": 848
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": []
+    },
+    {
+      "id": "finishing-a-development-branch",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+      "lines": 225,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\finishing-a-development-branch\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\finishing-a-development-branch\\SKILL.md",
+          "sha256": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
+          "bytes": 7781
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\finishing-a-development-branch\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\finishing-a-development-branch\\SKILL.md",
+          "sha256": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
+          "bytes": 7781
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": [],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\finishing-a-development-branch\\SKILL.md",
+        "sha256": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
+        "bytes": 7781,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work"
+      }
+    },
+    {
+      "id": "grill-me",
+      "description": "A relentless interview to sharpen a plan or design.",
+      "lines": 7,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\grill-me\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\grill-me\\SKILL.md",
+          "sha256": "19e660207b447acf6ee0d600471c02e549c7aca8fb3ab38fdc2c7056aa442fc8",
+          "bytes": 164
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\grill-me\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\grill-me\\SKILL.md",
+          "sha256": "19e660207b447acf6ee0d600471c02e549c7aca8fb3ab38fdc2c7056aa442fc8",
+          "bytes": 164
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": []
+    },
+    {
+      "id": "grilling",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "lines": 28,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\grilling\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\grilling\\SKILL.md",
+          "sha256": "d806733216b16e51adad834e724bfec5540a436d06395bfc75b843cda9f7404b",
+          "bytes": 2015
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\grilling\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\grilling\\SKILL.md",
+          "sha256": "d806733216b16e51adad834e724bfec5540a436d06395bfc75b843cda9f7404b",
+          "bytes": 2015
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": []
+    },
+    {
+      "id": "project-kickoff",
+      "description": "Initialize a new repository once and propose its discovery bundle.",
+      "lines": 10,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\project-kickoff\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\project-kickoff\\SKILL.md",
+          "sha256": "cb330679fc8f9fdbe7c6198c961e3ac89aadb1fb65cec920bf7918654ed1eed2",
+          "bytes": 951
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\project-kickoff\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\project-kickoff\\SKILL.md",
+          "sha256": "cb330679fc8f9fdbe7c6198c961e3ac89aadb1fb65cec920bf7918654ed1eed2",
+          "bytes": 951
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": []
+    },
+    {
+      "id": "receiving-code-review",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "lines": 205,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\receiving-code-review\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\receiving-code-review\\SKILL.md",
+          "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+          "bytes": 6203
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\receiving-code-review\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\receiving-code-review\\SKILL.md",
+          "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+          "bytes": 6203
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": [],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\receiving-code-review\\SKILL.md",
+        "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+        "bytes": 6203,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation"
+      }
+    },
+    {
+      "id": "release-gate",
+      "description": "Assess release readiness from fresh, scoped evidence without publishing or merging.",
+      "lines": 10,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\release-gate\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\release-gate\\SKILL.md",
+          "sha256": "fac3d74c6512927a73d31c67cf1fd4b5c8862dc9767ffbfd229f5811a0c0173a",
+          "bytes": 1020
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\release-gate\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\release-gate\\SKILL.md",
+          "sha256": "fac3d74c6512927a73d31c67cf1fd4b5c8862dc9767ffbfd229f5811a0c0173a",
+          "bytes": 1020
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": []
+    },
+    {
+      "id": "requesting-code-review",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "lines": 95,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\requesting-code-review\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\requesting-code-review\\SKILL.md",
+          "sha256": "d71cc01ba56d2325cf8af5f7c11837819b63ecd57de0bfdb812f7f3ff7751df8",
+          "bytes": 2956
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\requesting-code-review\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\requesting-code-review\\SKILL.md",
+          "sha256": "d71cc01ba56d2325cf8af5f7c11837819b63ecd57de0bfdb812f7f3ff7751df8",
+          "bytes": 2956
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": [
+        {
+          "reference": "code-reviewer.md",
+          "exists_at_runtime": true,
+          "line": 34
+        },
+        {
+          "reference": "code-reviewer.md",
+          "exists_at_runtime": true,
+          "line": 95
+        }
+      ],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\requesting-code-review\\SKILL.md",
+        "sha256": "cfcee1b06774e7c0517f1e09be1a11f2d5680257072723e709ddbcf7e08b795a",
+        "bytes": 2977,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+      }
+    },
+    {
+      "id": "subagent-driven-development",
+      "description": "Use when executing implementation plans with independent tasks in the current session",
+      "lines": 568,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\subagent-driven-development\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\subagent-driven-development\\SKILL.md",
+          "sha256": "8dd1b8e698edec3700c6d89517dbe96febd3bacd3f6ea21c1a3569c62ea104b5",
+          "bytes": 32339
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\subagent-driven-development\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\subagent-driven-development\\SKILL.md",
+          "sha256": "8dd1b8e698edec3700c6d89517dbe96febd3bacd3f6ea21c1a3569c62ea104b5",
+          "bytes": 32339
+        }
+      ],
+      "named_dependencies": [
+        "finishing-a-development-branch",
+        "requesting-code-review",
+        "using-git-worktrees"
+      ],
+      "relative_reference_checks": [
+        {
+          "reference": "implementer-prompt.md",
+          "exists_at_runtime": true,
+          "line": 284
+        },
+        {
+          "reference": "task-reviewer-prompt.md",
+          "exists_at_runtime": true,
+          "line": 352
+        },
+        {
+          "reference": "re-review-prompt.md",
+          "exists_at_runtime": true,
+          "line": 398
+        },
+        {
+          "reference": "../requesting-code-review/code-reviewer.md",
+          "exists_at_runtime": true,
+          "line": 454
+        },
+        {
+          "reference": "re-review-prompt.md",
+          "exists_at_runtime": true,
+          "line": 464
+        }
+      ],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\subagent-driven-development\\SKILL.md",
+        "sha256": "8dde5589ee083fb4999106d116f01c8fdaf3116a8a9813fdedeb80329de49046",
+        "bytes": 32577,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when executing implementation plans with independent tasks in the current session"
+      }
+    },
+    {
+      "id": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "lines": 283,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\systematic-debugging\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\systematic-debugging\\SKILL.md",
+          "sha256": "808fc5717aa88ad65efff312b11c186294d3e6ee301afb584e2f86599b137787",
+          "bytes": 9465
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\systematic-debugging\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\systematic-debugging\\SKILL.md",
+          "sha256": "808fc5717aa88ad65efff312b11c186294d3e6ee301afb584e2f86599b137787",
+          "bytes": 9465
+        }
+      ],
+      "named_dependencies": [
+        "test-driven-development",
+        "verification-before-completion"
+      ],
+      "relative_reference_checks": [],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\systematic-debugging\\SKILL.md",
+        "sha256": "808fc5717aa88ad65efff312b11c186294d3e6ee301afb584e2f86599b137787",
+        "bytes": 9465,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+      }
+    },
+    {
+      "id": "test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "lines": 320,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\test-driven-development\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\test-driven-development\\SKILL.md",
+          "sha256": "bf1b8216e523851a411e91d429a7c1c2a173e79d88957bc78e348218d50edd54",
+          "bytes": 9015
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\test-driven-development\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\test-driven-development\\SKILL.md",
+          "sha256": "bf1b8216e523851a411e91d429a7c1c2a173e79d88957bc78e348218d50edd54",
+          "bytes": 9015
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": [
+        {
+          "reference": "writing-good-tests.md",
+          "exists_at_runtime": true,
+          "line": 206
+        }
+      ],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\test-driven-development\\SKILL.md",
+        "sha256": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
+        "bytes": 9578,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when implementing any feature or bugfix, before writing implementation code"
+      }
+    },
+    {
+      "id": "using-git-worktrees",
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+      "lines": 167,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\using-git-worktrees\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\using-git-worktrees\\SKILL.md",
+          "sha256": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd",
+          "bytes": 6813
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\using-git-worktrees\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\using-git-worktrees\\SKILL.md",
+          "sha256": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd",
+          "bytes": 6813
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": [],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\using-git-worktrees\\SKILL.md",
+        "sha256": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd",
+        "bytes": 6813,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback"
+      }
+    },
+    {
+      "id": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "lines": 120,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\verification-before-completion\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\verification-before-completion\\SKILL.md",
+          "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+          "bytes": 3646
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\verification-before-completion\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\verification-before-completion\\SKILL.md",
+          "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+          "bytes": 3646
+        }
+      ],
+      "named_dependencies": [],
+      "relative_reference_checks": [],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\verification-before-completion\\SKILL.md",
+        "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+        "bytes": 3646,
+        "same_bytes": true,
+        "same_text": true,
+        "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always"
+      }
+    },
+    {
+      "id": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "lines": 171,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\writing-plans\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\writing-plans\\SKILL.md",
+          "sha256": "48508f44bbfd7d24b029fbf3a314f3cd14c9615599059366e922f47b8dc08cf2",
+          "bytes": 7053
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\writing-plans\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\writing-plans\\SKILL.md",
+          "sha256": "48508f44bbfd7d24b029fbf3a314f3cd14c9615599059366e922f47b8dc08cf2",
+          "bytes": 7053
+        }
+      ],
+      "named_dependencies": [
+        "executing-plans",
+        "subagent-driven-development",
+        "using-git-worktrees"
+      ],
+      "relative_reference_checks": [],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\writing-plans\\SKILL.md",
+        "sha256": "0bc3d36590f7b2c323ed3ec18ff77e9f8ed57af42f5680a02b11a2d20de265cf",
+        "bytes": 9092,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when you have a spec or requirements for a multi-step task, before touching code"
+      }
+    },
+    {
+      "id": "writing-skills",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "lines": 679,
+      "sources": [
+        {
+          "path": "C:\\Users\\phili\\.agents\\skills\\writing-skills\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.agents\\skills\\writing-skills\\SKILL.md",
+          "sha256": "d34db5c8aed6a4e0440132bd0613aace70a693ec7819d5637ad77481d8e10d1b",
+          "bytes": 26360
+        },
+        {
+          "path": "C:\\Users\\phili\\.claude\\skills\\writing-skills\\SKILL.md",
+          "resolved": "C:\\Users\\phili\\.claude\\skills\\writing-skills\\SKILL.md",
+          "sha256": "d34db5c8aed6a4e0440132bd0613aace70a693ec7819d5637ad77481d8e10d1b",
+          "bytes": 26360
+        }
+      ],
+      "named_dependencies": [
+        "systematic-debugging",
+        "test-driven-development"
+      ],
+      "relative_reference_checks": [
+        {
+          "reference": "../using-superpowers/references/codex-tools.md",
+          "exists_at_runtime": false,
+          "line": 12
+        },
+        {
+          "reference": "../using-superpowers/references/gemini-tools.md",
+          "exists_at_runtime": false,
+          "line": 12
+        },
+        {
+          "reference": "testing-skills-with-subagents.md",
+          "exists_at_runtime": true,
+          "line": 587
+        }
+      ],
+      "plugin": {
+        "path": "C:\\Users\\phili\\.codex\\plugins\\cache\\openai-curated-remote\\superpowers\\6.4.1\\skills\\writing-skills\\SKILL.md",
+        "sha256": "bbdfe742f853562e643a3d40d64476359d47881e39cef80a189283fa26d11ab9",
+        "bytes": 26623,
+        "same_bytes": false,
+        "same_text": false,
+        "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment"
+      }
+    }
+  ],
+  "overlap_counts": {
+    "personal_entrypoints": 21,
+    "matching_plugin_names": 13,
+    "identical_entrypoint_bytes": 6,
+    "different_entrypoint_bytes": 7
+  },
+  "discovery_scope": {
+    "codex": "Personal and Superpowers names also present in current session skill list; behavior not evaluated",
+    "claude": "Personal mirror files observed; native discovery not rerun",
+    "cursor": "NOT_RUN",
+    "antigravity": "NOT_RUN"
+  }
+}

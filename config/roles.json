@@ -1,109 +1,41 @@
 {
-  "roles": {
-    "researcher": {
-      "purpose": "Research primary sources and return cited facts, inferences and unknowns. Do not edit source.",
-      "write": false,
-      "claude": "claude-sonnet-5",
-      "codex": "gpt-5.6-terra",
-      "cursor": "cursor-auto",
-      "effort": {
-        "claude": "high",
-        "codex": "high",
-        "cursor": "default"
+  "schema": 4,
+  "main_session": "native lead and integration owner",
+  "profiles": {
+    "worker": {
+      "scope": "ordinary bounded implementation in isolated checkout",
+      "codex": "gpt-6-luna",
+      "claude": "claude-sonnet-5-5",
+      "effort": "medium",
+      "effort_by_platform": {
+        "codex": "high"
       }
     },
-    "architecture-advisor": {
-      "purpose": "Compare architectures and risks against the approved scope; no code edits.",
-      "write": false,
-      "claude": "claude-opus-5",
+    "reviewer": {
+      "scope": "independent source-read-only review",
       "codex": "gpt-6-astra",
-      "cursor": "cursor-auto",
-      "effort": {
-        "claude": "high",
-        "codex": "high",
-        "cursor": "default"
-      }
+      "claude": "inherit",
+      "effort": "high"
     },
-    "design-director": {
-      "purpose": "Recommend the single approved visual direction; no implementation until a writer contract exists.",
-      "write": false,
-      "claude": "claude-opus-5",
-      "codex": "gpt-6-astra",
-      "cursor": "cursor-auto",
-      "effort": {
-        "claude": "high",
-        "codex": "high",
-        "cursor": "default"
-      }
+    "worker-sol": {
+      "kind": "worker",
+      "platforms": [
+        "codex"
+      ],
+      "scope": "more complex bounded implementation in isolated checkout; lead owns architecture and integration",
+      "codex": "gpt-6.1-sol",
+      "effort": "medium"
     },
-    "marketing-content-specialist": {
-      "purpose": "Draft/edit approved content using claims and voice. Never invent proof; delegated source changes require a writer contract.",
-      "write": false,
-      "claude": "claude-sonnet-5",
-      "codex": "gpt-5.6-terra",
-      "cursor": "cursor-auto",
-      "effort": {
-        "claude": "high",
-        "codex": "high",
-        "cursor": "default"
-      }
-    },
-    "independent-reviewer": {
-      "purpose": "Review the pinned SHA independently; report substantiated findings with file/line. Do not change source or bless your own implementation.",
-      "write": false,
-      "claude": "claude-opus-5",
-      "codex": "gpt-6-astra",
-      "cursor": "cursor-auto",
-      "effort": {
-        "claude": "high",
-        "codex": "high",
-        "cursor": "default"
-      }
-    },
-    "release-verifier": {
-      "purpose": "Inspect fresh deterministic evidence. Report not-run checks. Do not merge, publish or deploy.",
-      "write": false,
-      "claude": "claude-sonnet-5",
-      "codex": "gpt-6-astra",
-      "cursor": "cursor-auto",
-      "effort": {
-        "claude": "high",
-        "codex": "high",
-        "cursor": "default"
-      }
-    },
-    "isolated-code-worker": {
-      "purpose": "Write only inside an approved isolated worktree. Use the runner task contract and return changes/evidence. No nested dispatch, push, merge, credentials or network expansion.",
-      "write": true,
-      "claude": "claude-sonnet-5",
-      "codex": "gpt-5.6-terra",
-      "cursor": "cursor-auto",
-      "effort": {
-        "claude": "high",
-        "codex": "high",
-        "cursor": "default"
-      }
-    },
-    "skill-curator": {
-      "purpose": "Inspect upstream identity, references, scripts, license and evals. Do not install while acting as a read-only subagent. Main-session installer performs approved writes.",
-      "write": false,
-      "claude": "claude-sonnet-5",
-      "codex": "gpt-5.6-terra",
-      "cursor": "cursor-auto",
-      "effort": {
-        "claude": "high",
-        "codex": "high",
-        "cursor": "default"
-      }
+    "worker-opus": {
+      "kind": "worker",
+      "platforms": [
+        "claude"
+      ],
+      "scope": "important or complex bounded implementation in isolated checkout when Fable leads; lead owns architecture, decisions, integration and review",
+      "claude": "claude-opus-5-5",
+      "effort": "high"
     }
   },
-  "main_session_roles": [
-    "control-tower",
-    "integration-owner"
-  ],
-  "aliases": {
-    "debugger": "isolated-code-worker:debug",
-    "security-advisor": "independent-reviewer:security",
-    "marketing-strategist": "marketing-content-specialist:strategy"
-  }
+  "specialists": "Project/task-specific; no global eight-role pipeline",
+  "generated_from": "native-policy.json#roles (authoritative deployment source)"
 }

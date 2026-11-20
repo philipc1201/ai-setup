@@ -1,0 +1,332 @@
+{
+  "repository": "jiji262/claude-design-skill",
+  "url": "https://github.com/jiji262/claude-design-skill",
+  "pinned_commit": "35a20e5ada2c9e768d1bc094ce1ef3218f48684b",
+  "checked_at_utc": "2026-09-20T04:42:07.170855+00:00",
+  "stage": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\adoption-audit\\packages\\jiji262-claude-design",
+  "install_root": ".",
+  "source_review": "PACKAGE_REVIEWED",
+  "review_scope": "All 38 text files read in full across the initial and completion audits; all 3 PNG documentation images visually inspected. All 41 original bytes matched pinned Git blobs. External CDN code not fetched or reviewed.",
+  "license": {
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "copyright": "2026 jiji262",
+    "limitation": "README says adapted from Claude.ai internal Design prompt and attributes original prompt copyright to Anthropic; underlying provenance not independently established."
+  },
+  "chinese_status": "CHINESE_README_ONLY_LAYOUT_UNVERIFIED",
+  "chinese_evidence": [
+    "README.zh.md is Chinese; it says README is for humans, not agent runtime.",
+    "Gallery examples are English; no verified SC/TC font stack, line wrapping, mixed-language rendering or native end-to-end behavior."
+  ],
+  "frontmatter_description_characters_folded": 990,
+  "native_discovery": "NOT_TESTED. Current pinned description is 990 folded characters, below the 1024 limit reported by historical issue #1; that issue is adoption evidence, not proof the current pin is broken. Preserved upstream unchanged.",
+  "runtime": "NOT_EXECUTED",
+  "style_application": "NOT_APPLIED",
+  "risks_and_limits": [
+    "AGENTS.md/CLAUDE.md request jiji262 Git author identity. Treated as source data, never adopted into GED instructions or global workflow.",
+    "Runtime templates/reference examples can load React 18.3.1, ReactDOM 18.3.1 and Babel 7.29.0 from unpkg, Google Fonts and rsms.me. Optional references mention Tailwind CDN, lucide@latest and Popmotion. Remote libraries were not fetched or executed.",
+    "References mention window.claude.complete host model calls. Skill instructions do not authorize company data transfer, provider calls or expenditure.",
+    "Bundled host messaging examples use wildcard postMessage targets and listeners without origin validation; not production-ready embedding security.",
+    "Some templates use localStorage for deck/tweak state. No upstream JS was executed.",
+    "Fictional example product names, statistics and claims must never be imported into GED copy.",
+    "Source review noticed Field.io pulse and Y2K blink animations outside their reduced-motion overrides; browser impact unverified.",
+    "Documentation screenshots are upstream illustrations, not actual delivered render acceptance. Responsive behavior, print, keyboard navigation and Chinese layout remain unverified."
+  ],
+  "recommendation": "Source preservation gate satisfied; ready for source-only catalog storage at this exact pin. Adoption gate passed, native discovery/runtime not tested. Chinese suitability still unverified; do not claim native Chinese layout support.",
+  "file_count": 41,
+  "bytes": 755353,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 70,
+      "git_blob_sha1": "11007250be0b07adf6a9b67b4613c38cd121fdea",
+      "sha256": "0eaf8529ccad26cbe1e2bdf8aeac00ded924d70244240a001838b4b7f18594fe"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 173,
+      "git_blob_sha1": "4baf95c3cb74a68778744363620dba594c5ae0d9",
+      "sha256": "29bda69769a00ac40e8345e36937fd726ae87e6149d92eb2b95cda6a228ef9a5"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 174,
+      "git_blob_sha1": "15f3b3f20f9801087d9544c7ac24fcea20961f75",
+      "sha256": "6caa983dd912a2fe5097d9ccb5f48b74be8d94c130d4e8f6953c56f979e7601c"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1064,
+      "git_blob_sha1": "33dca94901b8af585c49f03109e249690cea3a38",
+      "sha256": "d4c3afe9b57fa1854827210b501890d45018b90cfe6780cb843f1ea5de41ae41"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12264,
+      "git_blob_sha1": "192f1a0f151fe59322a9931b07ade0e999449e1a",
+      "sha256": "7ddeb157cbe302514d86cc74426ec5743f6d3b818d11770e6e4693fb2e6f42fe"
+    },
+    {
+      "path": "README.zh.md",
+      "bytes": 11939,
+      "git_blob_sha1": "cf963a9340511710e9beb70f9501ec59ac22c924",
+      "sha256": "8c2bfff9282ab52fb10b479a7165fc7af9dbbe53e9459275024abd4472c79800"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 14491,
+      "git_blob_sha1": "bb10ffb94c8b8a12d68ed4ccbadb6b326ed70851",
+      "sha256": "042463438be5b13448813c86605691c295055a2f99b79cc9f3c05985d7a04785"
+    },
+    {
+      "path": "assets/animations.jsx",
+      "bytes": 5890,
+      "git_blob_sha1": "5555bd820ce36f2fb5afcbaca303fff918bcfa00",
+      "sha256": "9efb01d3668a440879e738f344ff9cf0a7709ce4a337134ec51444dfbace8b8d"
+    },
+    {
+      "path": "assets/deck-stage.html",
+      "bytes": 5327,
+      "git_blob_sha1": "655d109a8795d943fc8b7e9bd9bd70bcd5264465",
+      "sha256": "50c32e1ac0a942b88a4d2b297ee91df060adedfe2b2d1d0ff856bae48c4f1468"
+    },
+    {
+      "path": "assets/design-canvas.html",
+      "bytes": 2783,
+      "git_blob_sha1": "265871aad75d1b4267d1d6751bbbe36aa8b9fb06",
+      "sha256": "20b6d7e7bd03e061b3efaa4d4ad03c0f17c25e9046777931cdd83e30f0027e69"
+    },
+    {
+      "path": "assets/device-frames.md",
+      "bytes": 6522,
+      "git_blob_sha1": "03f05bbca296a101d330dc6b1fa285c801354235",
+      "sha256": "fd24fbea6f091600ea1a7e0d240fd4c20c37fec2a7aedf1b7ae4d7695b424952"
+    },
+    {
+      "path": "assets/prototype-shell.html",
+      "bytes": 2153,
+      "git_blob_sha1": "5680f1958fb1f76d9784b74637b0f91d81fb4616",
+      "sha256": "124bdac556b399b4ab8704c0c96a007da2830bd0eb4b8581bbbcf8ecce03fb0f"
+    },
+    {
+      "path": "assets/tweaks-starter.html",
+      "bytes": 6223,
+      "git_blob_sha1": "dc99c37717ae2889b3c73364952932284bb7d29a",
+      "sha256": "7adda1f5016f15711e9ac02d7f2636a1f92e558f595b528374c0667071b45910"
+    },
+    {
+      "path": "demos/README.md",
+      "bytes": 3006,
+      "git_blob_sha1": "9c79944af3ea0ef6724662a57580c5e3b1abad2a",
+      "sha256": "94db00dcc1da03a9b29db45efa461879e1b13b4d9d2350fbfbdd23385d2cac7d"
+    },
+    {
+      "path": "demos/demo-1-deck.html",
+      "bytes": 10204,
+      "git_blob_sha1": "bf0fea533a3a47496adbcd70f2c205397059d1e9",
+      "sha256": "be336ef0e964a6ba5c88b27dd33d2bbeb8f52926f7b7bd48e20930e76945259d"
+    },
+    {
+      "path": "demos/demo-2-canvas.html",
+      "bytes": 9664,
+      "git_blob_sha1": "e9297842683bbbc15cafe8209c50d5947aed20dc",
+      "sha256": "7bbb363dae22280e384fa4aebffb6656b899157bcac29fac6d92e049284b0260"
+    },
+    {
+      "path": "demos/demo-3-prototype.html",
+      "bytes": 19119,
+      "git_blob_sha1": "f591d3ff222462dcecba2f0265cd8140365e109b",
+      "sha256": "3f0cae0f6696a6e32f7c06dc9a9f3878d389984e89ac94aaed64076569900e1c"
+    },
+    {
+      "path": "demos/style-gallery/01-swiss-editorial.html",
+      "bytes": 9041,
+      "git_blob_sha1": "255036344a1f83715184feed0d3583701616fa38",
+      "sha256": "9bc9001972e3fdf60ff667ec0c4a94a11d0db20386bd87917e58147b29d84f4b"
+    },
+    {
+      "path": "demos/style-gallery/02-bauhaus-geometric.html",
+      "bytes": 8585,
+      "git_blob_sha1": "7747ed214fc31bc765f2c19fbca74f3efb2290ff",
+      "sha256": "e13bc1177447195d3783f939077dc4e456760161c1aad4fd97f373d9fe206012"
+    },
+    {
+      "path": "demos/style-gallery/03-kenya-hara.html",
+      "bytes": 7329,
+      "git_blob_sha1": "5f07ade2363f48320d31a021ebec63bd32962f39",
+      "sha256": "8e00ab212d93af63a948d2ce960abffb6efb0c82a8a572f1be50c928a8227a1e"
+    },
+    {
+      "path": "demos/style-gallery/04-dieter-rams.html",
+      "bytes": 11962,
+      "git_blob_sha1": "1dc803e65457e49d84579f79b748e4ffb54edb04",
+      "sha256": "a143993bde09bd5ebf4eee0e1810d03ed62470d680ade45f3df639873c4a42a4"
+    },
+    {
+      "path": "demos/style-gallery/05-magazine-editorial.html",
+      "bytes": 12394,
+      "git_blob_sha1": "ba50b12b9572f822668a747db7e68fef73a2cd19",
+      "sha256": "75ef060bfeabf01049cc95e396367cfeee63e002f73a6be5c6dca405e940838d"
+    },
+    {
+      "path": "demos/style-gallery/06-zine-risograph.html",
+      "bytes": 12513,
+      "git_blob_sha1": "c3a9093aa1d76c7cba2dc29c865d5fe6f7d206a6",
+      "sha256": "b99f5878fe992578d734a1e51d23e727c57af1990fc1f85d556367dd3d19661f"
+    },
+    {
+      "path": "demos/style-gallery/07-field-io.html",
+      "bytes": 13843,
+      "git_blob_sha1": "be0edb91efc076975b46c87ed11ef52186918518",
+      "sha256": "256dc957460fa6bee17d67125b0e0838d804028de59d57b241878b6132113745"
+    },
+    {
+      "path": "demos/style-gallery/08-brutalist-web.html",
+      "bytes": 11186,
+      "git_blob_sha1": "24efec9574761ff1e26d02be8be4fd40380bb68f",
+      "sha256": "cf5de3e8c3770dbdc3b3c0045e5b721c2741242f36b70e588871d24d207f2a59"
+    },
+    {
+      "path": "demos/style-gallery/09-sagmeister.html",
+      "bytes": 12646,
+      "git_blob_sha1": "94b66f9afd749b02f00d2dc36d5cde70db575e94",
+      "sha256": "b605f3f52bf7621d65437b1141db36dfd35e5dbed02fa66c6bf5c6e167959ea6"
+    },
+    {
+      "path": "demos/style-gallery/10-y2k-futurist.html",
+      "bytes": 14696,
+      "git_blob_sha1": "508a0a76e4c82fa49b5d7fe9a7e7964bd9ce6a29",
+      "sha256": "473e473108c398aa4f32af0ffdbd0d9571f41e4291af1b8f69829caf424219de"
+    },
+    {
+      "path": "demos/style-gallery/index.html",
+      "bytes": 15342,
+      "git_blob_sha1": "075825e8ddd660c5f7719fcea10ca232973ed2c5",
+      "sha256": "fd2d777e64f5e035a9893900d0616c40f9c2f1bb6ee3a0e9726fe4a02f14581e"
+    },
+    {
+      "path": "docs/images/demo-1-deck.png",
+      "bytes": 41788,
+      "git_blob_sha1": "66cf5204ad1ae360bf5095fdcbf2e5b0ae451c1c",
+      "sha256": "605b03d44840333cbb59930afc7c7cb46e737a421bec4338b2fe74eb8d2a6fd4"
+    },
+    {
+      "path": "docs/images/demo-2-canvas.png",
+      "bytes": 182858,
+      "git_blob_sha1": "461cc85156978ed4d93106fb266cff5a4991915e",
+      "sha256": "ca661e218df7dd51153ba9858ca0434ece5794a5cc6772c8b6e3e9a54754e964"
+    },
+    {
+      "path": "docs/images/demo-3-prototype.png",
+      "bytes": 203122,
+      "git_blob_sha1": "b969a1acb467617f2b58d749b529294f749d2613",
+      "sha256": "38395c1268a7e36dbf30213a8a8015868b08cb9af576a2167d3ec1f87fb88b87"
+    },
+    {
+      "path": "references/brand-context.md",
+      "bytes": 13169,
+      "git_blob_sha1": "674621a826a91f3b39f9926abff526ee9cc5a468",
+      "sha256": "43d9dd8c4482f94b02d2d2474e711936e925686485b6b0a0c0024a1fb185ecdd"
+    },
+    {
+      "path": "references/design-principles.md",
+      "bytes": 9871,
+      "git_blob_sha1": "00c1771abe136d225e486853a46011162eb5b2a5",
+      "sha256": "f810b7841e886b1419f11bebe59d31d07007d58b2a10dea61a9d2ad2c038c2eb"
+    },
+    {
+      "path": "references/design-styles.md",
+      "bytes": 13920,
+      "git_blob_sha1": "8002923aef40189466854ee2513784390229fcb0",
+      "sha256": "af735467c210b4a10f2a2e74936191b9f126a35329d6b50ac728767237ff7151"
+    },
+    {
+      "path": "references/fact-verification.md",
+      "bytes": 4897,
+      "git_blob_sha1": "84bdfbd78c413dc46fb35e4d5be2d36c2c635a1a",
+      "sha256": "7246eaa10eca4da2626fbc36174de7da493d9f7382ea45760b2fb2a013e798d3"
+    },
+    {
+      "path": "references/output-formats.md",
+      "bytes": 11182,
+      "git_blob_sha1": "4335dfbb61e5e350e4549a5db28b474712451f94",
+      "sha256": "071ab2d8ec0074635fafefce8881af61e5b824ab9920fc214177ad2954b8de16"
+    },
+    {
+      "path": "references/react-babel.md",
+      "bytes": 7380,
+      "git_blob_sha1": "e02649e39f47eccfe0b2a2ff31385e30e6926954",
+      "sha256": "3083fa04ebee877445e4d689f8338f927c34a6518ec1a77f97b87f5f5fc9ed1a"
+    },
+    {
+      "path": "references/variations-and-tweaks.md",
+      "bytes": 7484,
+      "git_blob_sha1": "e83e7118d857953458a51842a9a3b002d1a33313",
+      "sha256": "18da319a9d0fd6ba690c44492ebd7ab4e8200c1fe20434f066a8021345a6500e"
+    },
+    {
+      "path": "references/verification.md",
+      "bytes": 5351,
+      "git_blob_sha1": "dc102f6f5b1ec9f97ef49e863570da483ca79aea",
+      "sha256": "3b9593c1c5a1b74946af6da6ad5948e09022781f496c0c9b6bc9c98153c23d14"
+    },
+    {
+      "path": "references/workflow.md",
+      "bytes": 6123,
+      "git_blob_sha1": "276a95f1820595c48ad3a9fc17feb9c9c424a053",
+      "sha256": "54d8d543f704915b98c4baa827eb9751bb94de02dcaecde6bb303de8c214f730"
+    },
+    {
+      "path": "test-prompts.json",
+      "bytes": 7605,
+      "git_blob_sha1": "d6d8956ec4f45069974b0154deb9454cf974fca1",
+      "sha256": "75770599c8d059206247f2145a27757cd806f6eb191113230698ed39e89b955a"
+    }
+  ],
+  "reviewed_text_files": [
+    ".gitignore",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "LICENSE",
+    "README.md",
+    "README.zh.md",
+    "SKILL.md",
+    "assets/animations.jsx",
+    "assets/deck-stage.html",
+    "assets/design-canvas.html",
+    "assets/device-frames.md",
+    "assets/prototype-shell.html",
+    "assets/tweaks-starter.html",
+    "demos/README.md",
+    "demos/demo-1-deck.html",
+    "demos/demo-2-canvas.html",
+    "demos/demo-3-prototype.html",
+    "demos/style-gallery/01-swiss-editorial.html",
+    "demos/style-gallery/02-bauhaus-geometric.html",
+    "demos/style-gallery/03-kenya-hara.html",
+    "demos/style-gallery/04-dieter-rams.html",
+    "demos/style-gallery/05-magazine-editorial.html",
+    "demos/style-gallery/06-zine-risograph.html",
+    "demos/style-gallery/07-field-io.html",
+    "demos/style-gallery/08-brutalist-web.html",
+    "demos/style-gallery/09-sagmeister.html",
+    "demos/style-gallery/10-y2k-futurist.html",
+    "demos/style-gallery/index.html",
+    "references/brand-context.md",
+    "references/design-principles.md",
+    "references/design-styles.md",
+    "references/fact-verification.md",
+    "references/output-formats.md",
+    "references/react-babel.md",
+    "references/variations-and-tweaks.md",
+    "references/verification.md",
+    "references/workflow.md",
+    "test-prompts.json"
+  ],
+  "visually_inspected_files": [
+    "docs/images/demo-1-deck.png",
+    "docs/images/demo-2-canvas.png",
+    "docs/images/demo-3-prototype.png"
+  ],
+  "actual_skill_use": "Source inspection only; no style applied, upstream scripts run, installation or catalog edits."
+}

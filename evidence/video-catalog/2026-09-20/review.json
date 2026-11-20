@@ -1,0 +1,1919 @@
+{
+  "date": "2026-09-20",
+  "scope": "Four user-requested sources added to dormant video catalog; no global/project activation",
+  "source_review_is_not_behavior_acceptance": true,
+  "archive_identity": "GitHub commits API + codeload immutable SHA; every cached file checked against recursive Git tree blob SHA-1",
+  "skill_used": "system skill-installer; Seedance pinned download into temporary catalog staging",
+  "no_provider_calls_uploads_installs_or_credentials": true,
+  "initial_package_failures": [
+    ".ai/CURRENT.md",
+    "config/registry.json"
+  ],
+  "initial_runtime_doctor": {
+    "installation": "PASS",
+    "checked_files": 26
+  },
+  "existing_registry_records_preserved": 164,
+  "existing_runtime_rows_preserved": 164,
+  "sources": [
+    {
+      "id": "generative-media-skills",
+      "name": "Generative Media Skills / MuAPI",
+      "collection": true,
+      "review": "PARTIALLY_REVIEWED",
+      "adoption": "REFERENCE_PENDING_SERVICE_REVIEW",
+      "purpose": "剪片／素材生成來源集合：廣告、B-roll、長片抽精華；MuAPI 雲端付費及上傳依賴，未可直接啟用",
+      "license": "MIT",
+      "dependencies": [
+        "Bash",
+        "jq",
+        "curl",
+        "Python 3 (selected wrappers)",
+        "muapi-cli (selected wrappers)",
+        "MuAPI account and separately authorized credits/uploads"
+      ],
+      "entrypoints": [
+        "library/edit/ai-clipping/SKILL.md",
+        "library/motion/cinema-director/SKILL.md",
+        "library/motion/seedance-2/SKILL.md",
+        "library/social/youtube-shorts/SKILL.md"
+      ],
+      "reviewed_files": [
+        "LICENSE",
+        ".codex-plugin/plugin.json",
+        "SECURITY.md",
+        "core/media/SKILL.md",
+        "core/platform/SKILL.md",
+        "core/platform/setup.sh",
+        "core/platform/check-result.sh",
+        "core/media/upload.sh",
+        "core/media/generate-video.sh",
+        "library/edit/ai-clipping/SKILL.md",
+        "library/edit/ai-clipping/scripts/run-ai-clipping.sh",
+        "library/motion/cinema-director/SKILL.md",
+        "library/motion/cinema-director/scripts/generate-film.sh"
+      ],
+      "coverage": "Lead reviewed the listed files completely and inspected README plus cross-tree dependency signals. This is NOT a complete collection/runtime review. Other skills/scripts and the external muapi-cli/service remain unreviewed; the entire source is cached for later selection, not installed as a plugin.",
+      "notes": [
+        "有用喺生成補鏡、產品廣告，同長片抽 Shorts；唔等於本地多軌剪輯器。先挑一個真實用途，再決定值唔值得接 MuAPI。",
+        "ai-clipping wrapper 會自動將本地片上傳，轉錄／揀精華／追面裁切都喺 MuAPI 服務處理；現有模型訂閱唔代表包埋呢個服務。",
+        "README／SECURITY 聲稱都經 CLI，但實際 core/media/upload.sh、generate-video.sh 直接 curl；MUAPI_API_KEY 同 MUAPI_KEY 兩套設定並存，唔可只照 README 當已可用。",
+        "腳本有 source .env；部分命令會保存 key，README MCP 亦包括 key 管理及 top-up。今次冇執行、冇存 key、冇接 MCP。",
+        "Bash/jq/curl/Python 依賴及 macOS --view 例子需要 Windows 適配；廣東話識別／繁中／成片質素未驗。",
+        "唔好逐個 recipe 全部啟用。只審選中子技能及完整呼叫鏈；首次用服務前另定素材範圍及預算。"
+      ],
+      "observations": [
+        {
+          "source": "library/edit/ai-clipping/scripts/run-ai-clipping.sh:23-25,124-144",
+          "finding": "Sources local .env and can upload local media before hosted clipping."
+        },
+        {
+          "source": "core/media/upload.sh:27-33",
+          "finding": "Direct curl upload with MUAPI_KEY differs from README CLI/MUAPI_API_KEY generalization."
+        },
+        {
+          "source": "core/platform/setup.sh:7-13",
+          "finding": "Auth configure can persist credentials; not run."
+        },
+        {
+          "source": "README.md:280-300",
+          "finding": "Advertised MCP includes API key management and account top-up; not installed."
+        }
+      ],
+      "repo": "https://github.com/SamurAIGPT/Generative-Media-Skills",
+      "requested_repo": "samuraigpt/generative-media-skills",
+      "commit": "5519622e885abc60217a65c8e090bcb1d9830746",
+      "archive_sha256": "d7147944bc86751e121f0ca6845cdf7a5c7239573ade5abf30dac2782fa015cb",
+      "source_files": [
+        {
+          "path": ".codex-plugin/plugin.json",
+          "bytes": 2103,
+          "git_blob_sha1": "0847971f85d717974b225fa8bf802cb21fb9159a",
+          "sha256": "1430c05d4bb0b94682772306a3b3bec4c56252bceec61adfd67ee6e3b659f496"
+        },
+        {
+          "path": ".codexignore",
+          "bytes": 131,
+          "git_blob_sha1": "ef3a64514180ba3a831e10aefe14e592999fc4ef",
+          "sha256": "c0f9e57861de0f2bc7f7658087f136315688a967589ad2cc1e8589586fd88d64"
+        },
+        {
+          "path": ".github/dependabot.yml",
+          "bytes": 118,
+          "git_blob_sha1": "5ace4600a1f26e6892982f3e2f069ebfab108d87",
+          "sha256": "883b95e3be554fbadd92b315e4a8c6ea6ca688b64924e22dd61222b07f683507"
+        },
+        {
+          "path": ".github/workflows/hol-plugin-scanner.yml",
+          "bytes": 569,
+          "git_blob_sha1": "b22181f6bb3a49559fa576e2560b6b109544c143",
+          "sha256": "9c94f6ded7743cf6ad6febed917083f849db6f9b061afb1e84f5a10ce837f4bf"
+        },
+        {
+          "path": ".gitignore",
+          "bytes": 292,
+          "git_blob_sha1": "271ce4170b6b07a6faeca3bb3aa1830dfa866417",
+          "sha256": "ad8c8070fb66ab1c4437225ff362529acfce85d54d8a71b50d8b81051d408934"
+        },
+        {
+          "path": ".opencode/skills/muapi-ad-creative/SKILL.md",
+          "bytes": 3970,
+          "git_blob_sha1": "5bf8d8ff72187e818b2a325e799092d2ae44cd6d",
+          "sha256": "c2310ee46ac3d6e23dbeb11085e2fb42fb6459c8e79b9de1006774f4ee46d5e0"
+        },
+        {
+          "path": ".opencode/skills/muapi-ai-clipping/SKILL.md",
+          "bytes": 6821,
+          "git_blob_sha1": "2011b786ea788b14b527308e90d732c350d3dbe8",
+          "sha256": "df222c2fa2c84a377723ea90ec73d6cb0d2f44f765f926773aaa25b61428fda2"
+        },
+        {
+          "path": ".opencode/skills/muapi-cinema-director/SKILL.md",
+          "bytes": 4426,
+          "git_blob_sha1": "3bf978153410a18a52765adf86ca58244fdd83bf",
+          "sha256": "24a884942a0b8b02f835071f5e25b431030ad9135e6578ce21b062a7d3491042"
+        },
+        {
+          "path": ".opencode/skills/muapi-instagram-post/SKILL.md",
+          "bytes": 2859,
+          "git_blob_sha1": "96842884156f0777f0d9d58b6d1e33ee596dffb9",
+          "sha256": "70b2dd07fada5c16781f46da1abf939f5605966a5773dd085ba820aef75b49ee"
+        },
+        {
+          "path": ".opencode/skills/muapi-logo-creator/SKILL.md",
+          "bytes": 3435,
+          "git_blob_sha1": "d2ecfd10ad8707f6ca2398ae493d95300a43f282",
+          "sha256": "c32a825ca4b269b6778e523893952683fbe0d985d8aecd5f6dca38f69453e0a0"
+        },
+        {
+          "path": ".opencode/skills/muapi-nano-banana/SKILL.md",
+          "bytes": 3815,
+          "git_blob_sha1": "5521365d7a012c378864c064b8a7750baa680e78",
+          "sha256": "e26187b5a7c6af5397e60118ac534b2c945dab6010ea1889089926b3210ba97f"
+        },
+        {
+          "path": ".opencode/skills/muapi-product-video-ad-maker/SKILL.md",
+          "bytes": 2798,
+          "git_blob_sha1": "f5a742a2c6c4158a578b1c92ecd42aebd2772dc8",
+          "sha256": "95ce74424f4201310b1e0dafe072f8e0753ef7e1c414a92a794da6e5251aa7cb"
+        },
+        {
+          "path": ".opencode/skills/muapi-seedance-2/SKILL.md",
+          "bytes": 27145,
+          "git_blob_sha1": "5d5f203ed9e9a555f89e3e1da8ce4ed82fcd19d5",
+          "sha256": "21e344f0ac69e7f51a1062e39b62f4303c78a806eba99957b0564abcdba9cedc"
+        },
+        {
+          "path": ".opencode/skills/muapi-social-media-video/SKILL.md",
+          "bytes": 11501,
+          "git_blob_sha1": "aef9d56d9bf7c0531f4e7557a6155ae35667ac33",
+          "sha256": "8990bd91d06efaa664fd0f8812cfc6b8764475d8fc61da5f818669dd1980d6a4"
+        },
+        {
+          "path": ".opencode/skills/muapi-ugc-video-factory/SKILL.md",
+          "bytes": 6675,
+          "git_blob_sha1": "8439ddb0571707953dabdc14f0dc344183ea464d",
+          "sha256": "4bc74d1e43371befc213297054854f714e5c55bc539256224ac0c7dee5696919"
+        },
+        {
+          "path": ".opencode/skills/muapi-ui-design/SKILL.md",
+          "bytes": 3555,
+          "git_blob_sha1": "aa5d40c86cd4f932cda35e1e2fbf540047936857",
+          "sha256": "a20a92821587cd5ac3a133c9aea38b93747e48fb45f29e697256766c9199e4a3"
+        },
+        {
+          "path": ".opencode/skills/muapi-youtube-shorts/SKILL.md",
+          "bytes": 6024,
+          "git_blob_sha1": "22139e3d7f61cf1717ab5f98893254c41edae93b",
+          "sha256": "4d8c374199c9cfa5a14bd8e23bcaf2dd1e83d91ce2189508db74698dc3903df3"
+        },
+        {
+          "path": ".opencode/skills/muapi-youtube-thumbnail/SKILL.md",
+          "bytes": 3304,
+          "git_blob_sha1": "d63ccc36a3284a0d61c4832469c9e54b30f61c38",
+          "sha256": "c5a8a08d04c0b989acb0b8e1c0add3a0110dfeaeb0a4ec6acac7f277e88d9586"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1056,
+          "git_blob_sha1": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+          "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
+        },
+        {
+          "path": "README.md",
+          "bytes": 21044,
+          "git_blob_sha1": "0e6af9a3e8fa7ba8414b2fa93d10eeec43726f23",
+          "sha256": "66bb2ac9537c17f62e95ac1123218cc11d4505ad05f8d099853da474918e6f4f"
+        },
+        {
+          "path": "SECURITY.md",
+          "bytes": 1029,
+          "git_blob_sha1": "9634019c88f95ac86f34d43edce01f182d3e00d7",
+          "sha256": "02a624c66e45c590f6a3f980ed9d848d82404c6cae525751f040aed485374629"
+        },
+        {
+          "path": "assets/icon.svg",
+          "bytes": 285,
+          "git_blob_sha1": "a76f8bf73125dfe4c37b7f9b9a6f5676a9e01bdc",
+          "sha256": "2f80736b2bd21e4e39e67b273a6141fc953bd6434cc6751f099f1f98be95f6a6"
+        },
+        {
+          "path": "core/edit/SKILL.md",
+          "bytes": 1763,
+          "git_blob_sha1": "195ff1a19441223a6336583136bb04180e03fcb0",
+          "sha256": "0028d610f53ad739405b142084958fa6e6cb7c9c5bd1d70bee761a9fce7d4d6b"
+        },
+        {
+          "path": "core/edit/edit-image.sh",
+          "bytes": 1696,
+          "git_blob_sha1": "5ebe15f6b0f8b3b3c55867056aa62b9cd7620c6d",
+          "sha256": "1e9629d5c8982dbea58186ea47e673992c368f065221fb19440c7785629f2f5b"
+        },
+        {
+          "path": "core/edit/enhance-image.sh",
+          "bytes": 8055,
+          "git_blob_sha1": "1c201004e5cc0dfc751c58ac286f28077557c2df",
+          "sha256": "de34e7c8be8e5a6e0429871ce2134593b6c19ef9a3df2f335c6ba9ba627b75b2"
+        },
+        {
+          "path": "core/edit/lipsync.sh",
+          "bytes": 5672,
+          "git_blob_sha1": "5bebf765cd30dc191e48bff767f6038eba2644f1",
+          "sha256": "f926983056dde159a4cba932f672d33b39df28e6d5a4d12686c87e27b37ceaa5"
+        },
+        {
+          "path": "core/edit/video-effects.sh",
+          "bytes": 8647,
+          "git_blob_sha1": "768c10b96b398369e8f232f15b8bac81b2cbc7a8",
+          "sha256": "14ccf4a47fb6d01c11012a92e9da9d1b3526899e072ba463fa40a3ef30517173"
+        },
+        {
+          "path": "core/media/SKILL.md",
+          "bytes": 1699,
+          "git_blob_sha1": "fb6140df0b201cdaf35154f8f30ec56e8e32fe83",
+          "sha256": "47110007f55dd1e20956f9793d1874e858215332979d79c555fb13db499d80a7"
+        },
+        {
+          "path": "core/media/create-music.sh",
+          "bytes": 7511,
+          "git_blob_sha1": "b81577826f6351ceaa672ce9557d0e63e595a42e",
+          "sha256": "ac5df8e3b320e80de88fbd7ff3aad84452f8c994f5a492e657fa0d643cc795d2"
+        },
+        {
+          "path": "core/media/generate-image.sh",
+          "bytes": 6062,
+          "git_blob_sha1": "5d38fb8569259edc56c9bd72dbf7347fab25205a",
+          "sha256": "ca1b3c5ec00efe7f1009ed79442b93c754df9d47d86a17578cab957650663d8f"
+        },
+        {
+          "path": "core/media/generate-video.sh",
+          "bytes": 5160,
+          "git_blob_sha1": "70716a9c641100ebd62ee8953802213017c528e7",
+          "sha256": "176f2eab4280061391713ec3e94ebe21e6041bcf31d11a85b3a6df264f9743b3"
+        },
+        {
+          "path": "core/media/image-to-video.sh",
+          "bytes": 8846,
+          "git_blob_sha1": "9d5d864787c3287f81163aa8ae49ca26f397b816",
+          "sha256": "d9d3e43ece1c53811b2b56ba156253fb84d489e2187856eaebe310ae6f0005d9"
+        },
+        {
+          "path": "core/media/upload.sh",
+          "bytes": 1118,
+          "git_blob_sha1": "0116b5086ce16e62ff134c3fe295d7eb40a9e43e",
+          "sha256": "44ead843c01ade77b6e88a3a189aaa9155b0458d1119a4073abd9bb4591bffa6"
+        },
+        {
+          "path": "core/platform/SKILL.md",
+          "bytes": 950,
+          "git_blob_sha1": "a586438592b52b3eb5e7657eeb131db969fa3b0c",
+          "sha256": "7a0327750278a2d4f712729a58833519b07a0788fdb76de0364e1c25ea49669d"
+        },
+        {
+          "path": "core/platform/check-result.sh",
+          "bytes": 1004,
+          "git_blob_sha1": "43bd4c8353f1d8560e2339bf20e9bb2d907046ba",
+          "sha256": "95270854fa2419740b4e7cf8ba026cb71f948629f70c65ab734b6f69acae7332"
+        },
+        {
+          "path": "core/platform/setup.sh",
+          "bytes": 819,
+          "git_blob_sha1": "55bf9f04f984c307e674d7af4988e1a171e13d13",
+          "sha256": "8478979761b7adf263a2c66b96e3890945e98f62ec3385189d420f37af1b9508"
+        },
+        {
+          "path": "library/edit/ai-clipping/SKILL.md",
+          "bytes": 6821,
+          "git_blob_sha1": "2011b786ea788b14b527308e90d732c350d3dbe8",
+          "sha256": "df222c2fa2c84a377723ea90ec73d6cb0d2f44f765f926773aaa25b61428fda2"
+        },
+        {
+          "path": "library/edit/ai-clipping/scripts/run-ai-clipping.sh",
+          "bytes": 6981,
+          "git_blob_sha1": "56305318f1f8114f902af5993acd511629d13b00",
+          "sha256": "8d644b771a0585b6a7e249ef4bb27cddf3ed9ba720672ca73a100cb79dae705b"
+        },
+        {
+          "path": "library/motion/3d-logo-animation/SKILL.md",
+          "bytes": 2680,
+          "git_blob_sha1": "aa910f590da656ce9a70505265985559ad490753",
+          "sha256": "82c7adf55f4e9e767a274530ef3270141747cca0610fefeae64e639be74697f3"
+        },
+        {
+          "path": "library/motion/ai-fight-scene/SKILL.md",
+          "bytes": 8277,
+          "git_blob_sha1": "ccfcc5160c3dd2a0e0af6bc28b8e646815ae5c49",
+          "sha256": "470758b2922dde31ab21138d1bf3c69dac6ecd483e949e660663dad6c94315be"
+        },
+        {
+          "path": "library/motion/animal-video-generator/SKILL.md",
+          "bytes": 3418,
+          "git_blob_sha1": "7252e7749067750fbc4f2b078ce590607dde1df3",
+          "sha256": "b9a16065c6f2f5dfa347426c89397212fed1a5d2c13efac91902843c560d4a6c"
+        },
+        {
+          "path": "library/motion/award-ceremony-video/SKILL.md",
+          "bytes": 8221,
+          "git_blob_sha1": "719988abdacdd45f47da88ae46326c299452266e",
+          "sha256": "b676fbc9cdc4e4f857a4597806e2f36180c17d49a81a1af064254b038999d054"
+        },
+        {
+          "path": "library/motion/cartoon-dance-animation/SKILL.md",
+          "bytes": 4666,
+          "git_blob_sha1": "8c715f1fa35ce147e3aafdb5d402ce6a54a1813d",
+          "sha256": "961580bddcb9eff70f81ce5bf05d6bd703d79f72c2d17dae5db29e3971031797"
+        },
+        {
+          "path": "library/motion/character-story-video/SKILL.md",
+          "bytes": 4523,
+          "git_blob_sha1": "919dc0d537b9357d5e2b2907bfaf735418975e55",
+          "sha256": "9e24b4e2dac24c38dff77870b13772b99ac605f6762da96309d3e9111b1075f4"
+        },
+        {
+          "path": "library/motion/cinema-director/SKILL.md",
+          "bytes": 4426,
+          "git_blob_sha1": "3bf978153410a18a52765adf86ca58244fdd83bf",
+          "sha256": "24a884942a0b8b02f835071f5e25b431030ad9135e6578ce21b062a7d3491042"
+        },
+        {
+          "path": "library/motion/cinema-director/scripts/generate-film.sh",
+          "bytes": 2449,
+          "git_blob_sha1": "ca5861422e3443c44d30292dd1b2862c5f394210",
+          "sha256": "4a831baaf8b7361771d129adb39112b66131783d7f030c10c324874304625642"
+        },
+        {
+          "path": "library/motion/drone-style-video/SKILL.md",
+          "bytes": 3334,
+          "git_blob_sha1": "3a3bdaf3d5991515173ae119208ba8ed3ee36804",
+          "sha256": "25d2bc9996337d71d1e06f2655a239ac06cf31deaafe31e554d256e9bbed1e70"
+        },
+        {
+          "path": "library/motion/freeze-effect-video/SKILL.md",
+          "bytes": 5007,
+          "git_blob_sha1": "94043cfa0a565cb34ed82c3e5ffb9e281615d949",
+          "sha256": "0097541b435be5d6c827779365c9b66b9af7da2c187a30d1d8546c1b3f082848"
+        },
+        {
+          "path": "library/motion/giant-product-showcase/SKILL.md",
+          "bytes": 3069,
+          "git_blob_sha1": "51d0e502d4c9a7bfff48e80e2531a5ade8037c9d",
+          "sha256": "482a1c9df1933bf19377ddad4c92cffe2b61b00844113f486ddac5370f1b8e58"
+        },
+        {
+          "path": "library/motion/jewelry-product-video/SKILL.md",
+          "bytes": 3188,
+          "git_blob_sha1": "dda8fd4f47388b768495a26887df44f000fb1da5",
+          "sha256": "4d7ebd6ab3860949a2f7d54bac06acd27b751975f03103b37710537986042ebc"
+        },
+        {
+          "path": "library/motion/music-video/SKILL.md",
+          "bytes": 2608,
+          "git_blob_sha1": "dd8edb00a21cb1ee47af81b3e60a1d3b25862a1f",
+          "sha256": "95aa5c9a734b99031dbd42fb2999ebc554dcac6af5524c6715dd027ca7fa8e16"
+        },
+        {
+          "path": "library/motion/one-shot-video/SKILL.md",
+          "bytes": 2658,
+          "git_blob_sha1": "47684a3e09c6b4333b151196d3e7db3cdba81033",
+          "sha256": "63c2af5d2bd180160fef8d2ec584c36fe2bd028be6464c307dcbc124f8cedeae"
+        },
+        {
+          "path": "library/motion/product-ad-cinematic/SKILL.md",
+          "bytes": 3272,
+          "git_blob_sha1": "725aff4e069cde8a46bd8e072475123ce8bdc943",
+          "sha256": "9cb3fa55fa85455a5cf9fbd69aec964bc8cbcadc20c7118959a0cd93c42f8ef0"
+        },
+        {
+          "path": "library/motion/product-showcase-video/SKILL.md",
+          "bytes": 3004,
+          "git_blob_sha1": "cb79738906edf8512c14bee096afeda7f2d35e73",
+          "sha256": "5d92a8782c93251c5df882b703c305e4658397d87b839fd967a5bf7d1329fa4a"
+        },
+        {
+          "path": "library/motion/product-video-ad-maker/SKILL.md",
+          "bytes": 2798,
+          "git_blob_sha1": "f5a742a2c6c4158a578b1c92ecd42aebd2772dc8",
+          "sha256": "95ce74424f4201310b1e0dafe072f8e0753ef7e1c414a92a794da6e5251aa7cb"
+        },
+        {
+          "path": "library/motion/seedance-2/SKILL.md",
+          "bytes": 27145,
+          "git_blob_sha1": "5d5f203ed9e9a555f89e3e1da8ce4ed82fcd19d5",
+          "sha256": "21e344f0ac69e7f51a1062e39b62f4303c78a806eba99957b0564abcdba9cedc"
+        },
+        {
+          "path": "library/motion/seedance-2/scripts/generate-seedance.sh",
+          "bytes": 32835,
+          "git_blob_sha1": "7ec3f3e02c645093799bad6bc8ca64ea9617198e",
+          "sha256": "ea77f85b78c8c45608329b68698a3440eb1e51ff3e204f6a37559425a930286f"
+        },
+        {
+          "path": "library/motion/storyboard-to-cooking-video/SKILL.md",
+          "bytes": 8794,
+          "git_blob_sha1": "e4bf7c60b9d28d38d90fdb4a70d62ed99976a03c",
+          "sha256": "03f31cbdb1d74c32dc03c83b10cc9a2bb83084c908320324667890407409d2fc"
+        },
+        {
+          "path": "library/motion/talking-baby-video/SKILL.md",
+          "bytes": 2580,
+          "git_blob_sha1": "f9b3fa06598ee825326fd6f069b4cebe1cf79fd4",
+          "sha256": "219153b88e4903b24934f108fc2276f88e30e354caa982e1f04305029dad528b"
+        },
+        {
+          "path": "library/motion/ugc-lifestyle-try-on/SKILL.md",
+          "bytes": 3784,
+          "git_blob_sha1": "8113f8cb046929ba3a33b799c5106aeba2cf3daf",
+          "sha256": "a4eed7492d0676f28c72091c515e3938e6afa1ff88e59f29ae8d6fefebb4c938"
+        },
+        {
+          "path": "library/motion/ugc-video-factory/SKILL.md",
+          "bytes": 6675,
+          "git_blob_sha1": "8439ddb0571707953dabdc14f0dc344183ea464d",
+          "sha256": "4bc74d1e43371befc213297054854f714e5c55bc539256224ac0c7dee5696919"
+        },
+        {
+          "path": "library/social/instagram-post/SKILL.md",
+          "bytes": 2859,
+          "git_blob_sha1": "96842884156f0777f0d9d58b6d1e33ee596dffb9",
+          "sha256": "70b2dd07fada5c16781f46da1abf939f5605966a5773dd085ba820aef75b49ee"
+        },
+        {
+          "path": "library/social/product-campaign/SKILL.md",
+          "bytes": 4557,
+          "git_blob_sha1": "f4f5bf0027eedca54b88fd11ad33d2cd221102a2",
+          "sha256": "d1836e8f96875a9c521c4cd468609f52c362fc602190b75ada8ec3cc5780d0b9"
+        },
+        {
+          "path": "library/social/rednote-cover/SKILL.md",
+          "bytes": 3326,
+          "git_blob_sha1": "946974293a9cff5ade21ef435402f5227b4f32b4",
+          "sha256": "db08459acc202e14453b055ef3cd0f728a45d2002b2bd3a7297cdd44e4b930f2"
+        },
+        {
+          "path": "library/social/social-media-video/SKILL.md",
+          "bytes": 11501,
+          "git_blob_sha1": "aef9d56d9bf7c0531f4e7557a6155ae35667ac33",
+          "sha256": "8990bd91d06efaa664fd0f8812cfc6b8764475d8fc61da5f818669dd1980d6a4"
+        },
+        {
+          "path": "library/social/social-media-video/scripts/run-social-video.sh",
+          "bytes": 11241,
+          "git_blob_sha1": "e7ff8af9966ab0323c08628991974abae55d688f",
+          "sha256": "cdaa0ec79d54cd9294c4c92b44b1758e2152f1faac097aa931e9fae374c35945"
+        },
+        {
+          "path": "library/social/social-pack/SKILL.md",
+          "bytes": 2361,
+          "git_blob_sha1": "dd914f272fca9b711b0df9ed933b2996492d8a83",
+          "sha256": "5c558d38ab5778cb3b0292209d4b75baa74addd1dcb8a875579afc159da1cff4"
+        },
+        {
+          "path": "library/social/ugc-ads-workflow/SKILL.md",
+          "bytes": 3820,
+          "git_blob_sha1": "0ffc333677cb8db151f2f822189f2d712753433a",
+          "sha256": "ddabec2fcfda3eae8858fb44f1eb1cf6f2214446824a05270e8204a4ed16f133"
+        },
+        {
+          "path": "library/social/youtube-shorts/SKILL.md",
+          "bytes": 6024,
+          "git_blob_sha1": "22139e3d7f61cf1717ab5f98893254c41edae93b",
+          "sha256": "4d8c374199c9cfa5a14bd8e23bcaf2dd1e83d91ce2189508db74698dc3903df3"
+        },
+        {
+          "path": "library/social/youtube-shorts/scripts/run-youtube-shorts.sh",
+          "bytes": 5034,
+          "git_blob_sha1": "9fbdc369ee92cd96d96f39a7c09c60c4e62f1083",
+          "sha256": "59758898d2af032fcfc6f41b90b09bb60cc524c4469dfc31002deb45ccbd69ae"
+        },
+        {
+          "path": "library/visual/action-figure-generator/SKILL.md",
+          "bytes": 2492,
+          "git_blob_sha1": "12fabbcf6ba40e9bebcca09eaa45e34ea15c6d95",
+          "sha256": "6ce9d749b55a7d40926fe05e7895d08a7bdef84ce4ff3e808037518985876e63"
+        },
+        {
+          "path": "library/visual/ad-creative/SKILL.md",
+          "bytes": 3970,
+          "git_blob_sha1": "5bf8d8ff72187e818b2a325e799092d2ae44cd6d",
+          "sha256": "c2310ee46ac3d6e23dbeb11085e2fb42fb6459c8e79b9de1006774f4ee46d5e0"
+        },
+        {
+          "path": "library/visual/amazon-product-listing/SKILL.md",
+          "bytes": 4343,
+          "git_blob_sha1": "9e0cba547419976189ec1d424645a8e11454cc46",
+          "sha256": "f42bd4aeb1e35f075af0eed2dd86785d78207954aa0b7fc06db9d01a0efadbd8"
+        },
+        {
+          "path": "library/visual/blog-header/SKILL.md",
+          "bytes": 2933,
+          "git_blob_sha1": "b0013c034fa72ec38965ede5c956a8db7021cb34",
+          "sha256": "ff7326088a43682cec12b92f19ede60694c1bc221661ee6abdcc076a9577022a"
+        },
+        {
+          "path": "library/visual/brand-kit/SKILL.md",
+          "bytes": 3876,
+          "git_blob_sha1": "4b6267dda598bbcf6e3617d2813bde03e8a4d806",
+          "sha256": "d8777ede507f06a63b4586cf42e83103f95f3c566e76418993b9082b0435bd22"
+        },
+        {
+          "path": "library/visual/brochures/SKILL.md",
+          "bytes": 4094,
+          "git_blob_sha1": "9a6b4b1ffb1cf03fbb5c1c097b65f4fadb00df5d",
+          "sha256": "47a5a8b5ee898dff4edc2fff4da5f83775b63bf9c8231573aa06f67e3ae6b5e7"
+        },
+        {
+          "path": "library/visual/chibi-collage-effect/SKILL.md",
+          "bytes": 5095,
+          "git_blob_sha1": "faeed0d22a54d656e8754a23ac8ade28fb1d344f",
+          "sha256": "da36d4ec0280d081c3597757269a1751348b3b52d18a398a8a91cf833635ddba"
+        },
+        {
+          "path": "library/visual/color-analysis-board/SKILL.md",
+          "bytes": 4216,
+          "git_blob_sha1": "e7768a493ee3d159780808b11f050588950af2a7",
+          "sha256": "776a2ab227fd4bab4f1f2797a4f5e39b41e16ea6333142cc8d497fedc5845aae"
+        },
+        {
+          "path": "library/visual/couple-grid-creator/SKILL.md",
+          "bytes": 2449,
+          "git_blob_sha1": "66617862bd13f5b402491eff367b705625dcda8f",
+          "sha256": "a62f09995c5716b73cd0e621e5414a61edaaccd77f9b5fe990f8c5f9d8ee02c2"
+        },
+        {
+          "path": "library/visual/design-guide/SKILL.md",
+          "bytes": 4358,
+          "git_blob_sha1": "4b02415e3bd231a6d27d55f0f16c665f2d4b2d63",
+          "sha256": "184c567b9f8009b63b513d1ad18f7cacb706293ed38cb225d37eacb73ed14225"
+        },
+        {
+          "path": "library/visual/fashion-try-on/SKILL.md",
+          "bytes": 2971,
+          "git_blob_sha1": "a3bf54c318257410691a1b905893270565151f38",
+          "sha256": "a9cc5b49ae71a2854fd5da8015be5268ed09211090b20f9626f266bce1b41ab3"
+        },
+        {
+          "path": "library/visual/floor-plan-rendering/SKILL.md",
+          "bytes": 2626,
+          "git_blob_sha1": "1db32e382650f51077fc8149f66d7f3493d8f8ed",
+          "sha256": "88ae8e711035d5b6db998e00ecc5881df74671e41b415f1cdcf99955121ee8c3"
+        },
+        {
+          "path": "library/visual/interior-design-visualizer/SKILL.md",
+          "bytes": 3080,
+          "git_blob_sha1": "df82026f6deab6e4999794af584632f8769ce1eb",
+          "sha256": "b2bc8a53d49848425a0afe6d0bd7e60bc39a6a87f877462f7cbd3458f8d0bebb"
+        },
+        {
+          "path": "library/visual/interior-design/SKILL.md",
+          "bytes": 3853,
+          "git_blob_sha1": "7820711e67bf3f7e67016c848ca76b8fa698e697",
+          "sha256": "99c47f090881e01aebe4362090aa396b5de38930f4fcc25a14d0017b02c60bfb"
+        },
+        {
+          "path": "library/visual/keyboard-art-maker/SKILL.md",
+          "bytes": 2048,
+          "git_blob_sha1": "f0a376645b69c7632c79b3ff6d089963fe03f804",
+          "sha256": "efe520c3b55e0695c0e685fac0461a10f3cee6bc9384dea6d6654bcaefe2e9c8"
+        },
+        {
+          "path": "library/visual/logo-branding/SKILL.md",
+          "bytes": 4351,
+          "git_blob_sha1": "639c41d51526dadd264fe917f4bf95527b48577c",
+          "sha256": "4304faa75c4bd1a85d81f2c1afcb2176d35ddf93a5ed3a90e10e829f374455d6"
+        },
+        {
+          "path": "library/visual/logo-creator/SKILL.md",
+          "bytes": 3435,
+          "git_blob_sha1": "d2ecfd10ad8707f6ca2398ae493d95300a43f282",
+          "sha256": "c32a825ca4b269b6778e523893952683fbe0d985d8aecd5f6dca38f69453e0a0"
+        },
+        {
+          "path": "library/visual/logo-creator/scripts/create-logo.sh",
+          "bytes": 1256,
+          "git_blob_sha1": "bcb05c7bbbd24251f7b540645725c47d98798957",
+          "sha256": "78811358a88f781f86b06e4c4eb594f1984fc5fb2e1d087d605c3f5fefb62d67"
+        },
+        {
+          "path": "library/visual/logo-generator/SKILL.md",
+          "bytes": 3087,
+          "git_blob_sha1": "b4e465478a8ff7b24ad1237a8a9bb89c38691c3b",
+          "sha256": "30360348c188d2e12c162a341d2cd1689373ab147de1cc7d9b9f16a683c1fa84"
+        },
+        {
+          "path": "library/visual/multi-angle-reshoot/SKILL.md",
+          "bytes": 3886,
+          "git_blob_sha1": "910645d099d0158c3c6cb0d36a2b4285e376add0",
+          "sha256": "d4312a3463b909e8a846df343f7bb2eff43f78f851d3e7b6223d00e7157d7ccd"
+        },
+        {
+          "path": "library/visual/multi-angle-shots/SKILL.md",
+          "bytes": 4460,
+          "git_blob_sha1": "23591cf41f77071c3f799543962f942c880d9fa1",
+          "sha256": "7c1d068c18099ac32e6361b5cb33103a0849c25f8bdfea9348c37c95f9a4bd5f"
+        },
+        {
+          "path": "library/visual/nano-banana/SKILL.md",
+          "bytes": 3815,
+          "git_blob_sha1": "5521365d7a012c378864c064b8a7750baa680e78",
+          "sha256": "e26187b5a7c6af5397e60118ac534b2c945dab6010ea1889089926b3210ba97f"
+        },
+        {
+          "path": "library/visual/nano-banana/scripts/generate-nano-art.sh",
+          "bytes": 1801,
+          "git_blob_sha1": "61fde693fe40a499fa74a8834fdb35dceb89de9b",
+          "sha256": "9c9fd9fd940c5612dbe76c5fb7a424a218480ec6d23aeab54fdf347fa96d3358"
+        },
+        {
+          "path": "library/visual/photo-pack-generator/SKILL.md",
+          "bytes": 3881,
+          "git_blob_sha1": "3fb0b8afe6d9e523a6b24c1f3401c8a7c376470f",
+          "sha256": "131f51be51afc8fbc429da35aaccf0c776abf94f8fd38cfc54aca83ccbaf47d3"
+        },
+        {
+          "path": "library/visual/photo-pack-generator/scripts/generate-pack.sh",
+          "bytes": 17896,
+          "git_blob_sha1": "c590930c989250f0bffd836a28b8fbb62e4e44a8",
+          "sha256": "5bd4ca806806410e0ceabcf5a0b406e28c218eea0260cf3a668a069a296fc22a"
+        },
+        {
+          "path": "library/visual/selfie-with-celebrities/SKILL.md",
+          "bytes": 3796,
+          "git_blob_sha1": "0f59ccbac638d2eaad2b66ce31d485c6a9a763a3",
+          "sha256": "1c18a49f5e5ba8b16b570a771510687c330949d932a69810affaf6279da5c3b8"
+        },
+        {
+          "path": "library/visual/storyboard/SKILL.md",
+          "bytes": 2424,
+          "git_blob_sha1": "202839c198076231f4c7218f272bc919cc9fbc4b",
+          "sha256": "976950c03788d492d1674502348ea415b63c78863bf2cfc47d5a0c3dfaf94037"
+        },
+        {
+          "path": "library/visual/ui-design/SKILL.md",
+          "bytes": 3555,
+          "git_blob_sha1": "aa5d40c86cd4f932cda35e1e2fbf540047936857",
+          "sha256": "a20a92821587cd5ac3a133c9aea38b93747e48fb45f29e697256766c9199e4a3"
+        },
+        {
+          "path": "library/visual/ui-design/scripts/generate-mockup.sh",
+          "bytes": 1627,
+          "git_blob_sha1": "d6f5519dfc29456fc740fd1589c2e6ae7bab33b8",
+          "sha256": "f57755e967bd9a75b2ae6289842a880815af13acf777f1d2d5fc84b098068075"
+        },
+        {
+          "path": "library/visual/url-to-design/SKILL.md",
+          "bytes": 3534,
+          "git_blob_sha1": "fd1ea36f2ab28ece106fd9456ce172a2b0cf0649",
+          "sha256": "76245e1a0a2f7bb5d776493ee3671d7ee1440091d03bb1fa21ea94eb59471b5a"
+        },
+        {
+          "path": "library/visual/youtube-thumbnail/SKILL.md",
+          "bytes": 3304,
+          "git_blob_sha1": "d63ccc36a3284a0d61c4832469c9e54b30f61c38",
+          "sha256": "c5a8a08d04c0b989acb0b8e1c0add3a0110dfeaeb0a4ec6acac7f277e88d9586"
+        },
+        {
+          "path": "library/workflow/SKILL.md",
+          "bytes": 6618,
+          "git_blob_sha1": "d0647495c713f836dd506492ee058619a3677c67",
+          "sha256": "8a0802d978286a55dea2dda3be44b63287d5ce1511e6b4f4f0286a33bcc0b97f"
+        },
+        {
+          "path": "library/workflow/scripts/discover-workflow.sh",
+          "bytes": 397,
+          "git_blob_sha1": "c476b2c01bd87f5660c4f812fcd448c0f1db0a87",
+          "sha256": "0d58e190ae52d9ade719625716412b81c200e4a9a15e25d8762f61466bb2bdea"
+        },
+        {
+          "path": "library/workflow/scripts/generate-workflow.sh",
+          "bytes": 892,
+          "git_blob_sha1": "2a8e0a673a4a78e4200149c86c25d7c4a556fb84",
+          "sha256": "cadfa1a532b42043f002f8932b30a7db0f8884321d15730058e3e1b15d44de2e"
+        },
+        {
+          "path": "library/workflow/scripts/interactive-run.sh",
+          "bytes": 373,
+          "git_blob_sha1": "f6e663b1afca18f5b586cbe65a59143e143eee57",
+          "sha256": "2538829c9d0df4b658b638209192049ae043d83ef5cdb639ac9616966ca8a014"
+        },
+        {
+          "path": "library/workflow/scripts/list-workflows.sh",
+          "bytes": 390,
+          "git_blob_sha1": "fc88df4dbd4381ded4fc61e5d0c4aa550f2f3fd7",
+          "sha256": "83628b1edeb178f53d85aca15bd97b1a73c9ee13eb9ce79a9eaa28216b70ae3e"
+        },
+        {
+          "path": "library/workflow/scripts/run-workflow.sh",
+          "bytes": 981,
+          "git_blob_sha1": "a984f9a67a60b609971d407f9380139387fe6577",
+          "sha256": "7a3ba4cd7b4031daac5e244a68b0475e4510ad0c8ee79d3e826bb742e5fdb53f"
+        },
+        {
+          "path": "media_outputs/cld6-demo.webp",
+          "bytes": 479774,
+          "git_blob_sha1": "fa14887dd855d3e338a5df287ab1d1e5e52c78f0",
+          "sha256": "794956615fdbf49a7ae2448d808adfdc26e28dedd9f4635988f560e45f28b7a9"
+        },
+        {
+          "path": "media_outputs/muapi_1772030030.jpg",
+          "bytes": 791445,
+          "git_blob_sha1": "3382a035dc8bfe8498169c4df9ae146ef2c020d7",
+          "sha256": "735ffaeb073f92053a6a838f28bb65fbe8106fdbe16a1924f4f311768edb5336"
+        },
+        {
+          "path": "media_outputs/muapi_1772030623.jpg",
+          "bytes": 286181,
+          "git_blob_sha1": "0250cb35ca9599af7bc5c2f2d4a804397c65ecf3",
+          "sha256": "f5703c1fa57221cefe47d634aed58f4896e13b22e951809b7d0ed740ad1902a5"
+        },
+        {
+          "path": "schema_data.json",
+          "bytes": 637891,
+          "git_blob_sha1": "c32ff5bff2fa394fc932cd4d038d4ad3230c18db",
+          "sha256": "cfbb74043487f7618f44d6f209a1154fcab55aeb75fcf8cfcb63a55c9b5251fb"
+        }
+      ],
+      "catalog_path": "C:\\Users\\phili\\.ai-dev-workflow\\catalog\\generative-media-skills",
+      "catalog_tree_hash": "6ee19d00e555172afec34d78d5faf92e126f962d5569cbf4fc683a075d5b9297",
+      "source_instruction_application": "NOT_APPLIED",
+      "runtime_scripts_executed": false,
+      "behavior": "NOT_EXECUTED",
+      "native_discovery": "NOT_INSTALLED",
+      "reviewer": "lead"
+    },
+    {
+      "id": "chengfeng-videocut",
+      "name": "成峰 Videocut",
+      "collection": true,
+      "review": "PARTIALLY_REVIEWED",
+      "adoption": "REFERENCE_PENDING_RUNTIME_REVIEW",
+      "purpose": "中文口播剪輯、字幕修正、畫面及匯出 plugin 集合；需外置 Runtime／雲端 ASR 審查及 Windows 小試",
+      "license": "Apache-2.0 (repository); bundled assets and external Runtime require separate checks",
+      "dependencies": [
+        "Codex plugin integration",
+        "compatible Chengfeng Videocut Runtime",
+        "Node/Bun and media dependencies as pinned by Runtime",
+        "cloud ASR credentials and separately authorized uploads/cost"
+      ],
+      "entrypoints": [
+        "plugins/chengfeng-videocut/skills/chengfeng-cut/SKILL.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-subtitle/SKILL.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/SKILL.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-export/SKILL.md"
+      ],
+      "reviewed_files": [
+        ".agents/plugins/marketplace.json",
+        "CITATION.cff",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "bin/install.cjs",
+        "installer-manifest.json",
+        "package.json",
+        "plugins/chengfeng-videocut/.codex-plugin/plugin.json",
+        "plugins/chengfeng-videocut/.codex-plugin/update-provenance.json",
+        "plugins/chengfeng-videocut/.mcp.json",
+        "plugins/chengfeng-videocut/README.md",
+        "plugins/chengfeng-videocut/package.json",
+        "plugins/chengfeng-videocut/public/review-confirm.html",
+        "plugins/chengfeng-videocut/references/ai-term-dictionary.md",
+        "plugins/chengfeng-videocut/references/business-workflow-contract.md",
+        "plugins/chengfeng-videocut/references/runtime-and-product-contract.md",
+        "plugins/chengfeng-videocut/runtime-requirements.json",
+        "plugins/chengfeng-videocut/scripts/check-plugin-update.cjs",
+        "plugins/chengfeng-videocut/scripts/ensure-running.cjs",
+        "plugins/chengfeng-videocut/scripts/ensure-runtime.cjs",
+        "plugins/chengfeng-videocut/scripts/ensure-studio.cjs",
+        "plugins/chengfeng-videocut/scripts/plugin-inventory.cjs",
+        "plugins/chengfeng-videocut/scripts/videocut-cli.cjs",
+        "plugins/chengfeng-videocut/scripts/write-update-provenance.cjs",
+        "plugins/chengfeng-videocut/server.mjs",
+        "plugins/chengfeng-videocut/skills/chengfeng-check-updates/SKILL.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-check-updates/agents/openai.yaml",
+        "plugins/chengfeng-videocut/skills/chengfeng-cut/SKILL.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-cut/agents/openai.yaml",
+        "plugins/chengfeng-videocut/skills/chengfeng-cut/references/lessons.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-cut/references/semantic-deletion.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-export/SKILL.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-export/agents/openai.yaml",
+        "plugins/chengfeng-videocut/skills/chengfeng-report-bug/SKILL.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-report-bug/agents/openai.yaml",
+        "plugins/chengfeng-videocut/skills/chengfeng-report-bug/scripts/report-bug.cjs",
+        "plugins/chengfeng-videocut/skills/chengfeng-subtitle/SKILL.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-subtitle/agents/openai.yaml",
+        "plugins/chengfeng-videocut/skills/chengfeng-subtitle/references/subtitle-correction.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/SKILL.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/agents/openai.yaml",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/SKILL.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/agents/openai.yaml",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/README.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/ai-models/README.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-comic-motion/README.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-series-reference/README.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/references/motion-rules.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/references/style-rules.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/references/svg-layering.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/styles.json",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/references/visual-judgment.md",
+        "plugins/chengfeng-videocut/skills/chengfeng-visual/references/visual-module-contract.md"
+      ],
+      "coverage": "Same-platform reviewer reports complete reading of all listed skill/reference/server/installer/runtime-management source. dist/server.mjs (1,035,398 bytes), template HTML, vendor code, icons, tests, CI and external Runtime/installer/dependency licenses are NOT fully reviewed. Plugin bundle is NOT installation-approved.",
+      "notes": [
+        "適合留作中文口播剪輯／字幕工作台候選。依家係 Codex Plugin 加 Runtime，唔係將一份 SKILL.md copy 去 Claude 就用得。",
+        "業務技能依賴共享 scripts/references；第 0 步可能聯網查更新，缺 Runtime 時可以下載安裝。今次只存固定來源，冇安裝或啟動。",
+        "口播轉錄路線涉及雲端 ASR 同額外憑證／收費，廣東話及繁體中文字幕未驗，唔因為文件係中文就當通過。",
+        "Root Apache-2.0 LICENSE、NOTICE、CITATION 保留；外置 Runtime、vendor 動畫庫、字型及圖像授權未作完整確認。",
+        "現有 Runtime 同獨立小黑動畫有版本／接口差異，唔可將安裝 plugin 當成全部動畫工具接通。",
+        "之後若試，先核對當時固定發行版及依賴，再用一段非客戶素材驗剪接、字幕及匯出；唔直接做全域安裝。",
+        "installer-manifest 固定安裝目標係 442523b 開頭另一 commit，唔等於今次快照；run installer 會更改 Codex plugin／marketplace。",
+        "reviewer 指出字幕 agents/openai.yaml 與 SKILL.md 對重新轉錄有衝突；export 同 shared contract 對直接寫工程指紋／刪 source 亦需先核對。",
+        "vendor GSAP 標示 GreenSock 授權，Rough.js／部分 icons 授權文字未齊；唔將整個 bundle 都當 Apache-2.0。"
+      ],
+      "observations": [
+        {
+          "source": "installer-manifest.json:7-9",
+          "finding": "Installer resolves another fixed plugin snapshot, distinct from the fetched repository commit."
+        },
+        {
+          "source": "plugins/chengfeng-videocut/skills/chengfeng-cut/SKILL.md:61-64",
+          "finding": "Uses authorized cloud ASR; local fallback is explicitly prohibited by upstream."
+        },
+        {
+          "source": "plugins/chengfeng-videocut/scripts/ensure-runtime.cjs:296-383",
+          "finding": "Can download and run external Runtime installer; local-installer override skips checksum branch."
+        },
+        {
+          "source": "plugins/chengfeng-videocut/skills/chengfeng-subtitle/agents/openai.yaml:3-4",
+          "finding": "Re-transcription guidance conflicts with subtitle SKILL.md:66-81."
+        },
+        {
+          "source": "plugins/chengfeng-videocut/dist/server.mjs",
+          "finding": "Bundled 1 MB artifact and its correspondence to source not fully audited."
+        }
+      ],
+      "repo": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+      "requested_repo": "Agentchengfeng/chengfeng-videocut-skills",
+      "commit": "b10e85e1694ac562cb9d0a9496e1a79545d10071",
+      "archive_sha256": "a5f790bc9bfda5fd886c2b9da77a980f078aff0ae0532774f1a3f6ed7d7944cf",
+      "source_files": [
+        {
+          "path": ".agents/plugins/marketplace.json",
+          "bytes": 396,
+          "git_blob_sha1": "10fed1658c97a9889063112a8305e825f4364f75",
+          "sha256": "749fec03e281bd7b421dcced622a5fb30ec07b4134ea1b2467ff1c3e75a1cb50"
+        },
+        {
+          "path": ".gitattributes",
+          "bytes": 32,
+          "git_blob_sha1": "d0d6371de329ffb232ba2fb9b79732165a702be7",
+          "sha256": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651"
+        },
+        {
+          "path": ".github/workflows/windows-smoke.yml",
+          "bytes": 2486,
+          "git_blob_sha1": "ba7ece8de959874c31ca8227cefe9e9906d706b7",
+          "sha256": "a2f35a4a60414ee323614f1a118e3a112b32465d62dc7e56bcf76c537e5e7a69"
+        },
+        {
+          "path": ".gitignore",
+          "bytes": 357,
+          "git_blob_sha1": "0f65e77b9b740c423caa225f9a371ec4c3a37b14",
+          "sha256": "1348f942d3dfed9bb8bf530451fcb0ac380c03ec3c790f47491256d67423c5ec"
+        },
+        {
+          "path": "CITATION.cff",
+          "bytes": 317,
+          "git_blob_sha1": "c34aaca2f3a3ab15537908152f7b04bde12c96b5",
+          "sha256": "ac3f018272ee2eb0c1e98c4198eb6e5d4a2c708ac0250d03476dbd665c388fa8"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 11357,
+          "git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "NOTICE.md",
+          "bytes": 774,
+          "git_blob_sha1": "11116b25e1a3ba80647aa1028ce7e03ef58b7122",
+          "sha256": "ef21f4b9286fd6c3cabbf8464b94c18212253b89e7d27adda5554a9febca8bcd"
+        },
+        {
+          "path": "README.md",
+          "bytes": 5504,
+          "git_blob_sha1": "51da516b98c6458d0b503daa8f33c04a5347a5d8",
+          "sha256": "c5c869be842d0eb85355ba5ae16c3756dc7711ae5663a1bad41ac24d5915ea75"
+        },
+        {
+          "path": "bin/install.cjs",
+          "bytes": 24503,
+          "git_blob_sha1": "6a4e9562c024e5e9415e408f78f9b2f2c23c0831",
+          "sha256": "6bbf8d177aaeb88be524391c61f724277d7b58e6c0ce16a1b6a4a11d32a61f46"
+        },
+        {
+          "path": "installer-manifest.json",
+          "bytes": 622,
+          "git_blob_sha1": "aa0baad3f5f815d875c9e24838472c3d1f48dcad",
+          "sha256": "0a354eb1a1dde6057365533a2153595ab106d64750c552e1c845b2951a07aa2e"
+        },
+        {
+          "path": "package.json",
+          "bytes": 473,
+          "git_blob_sha1": "f514650173759e5460dafb989485a174747357b8",
+          "sha256": "913f1f615a91db64ba441572bca7b43a6522dd38193d0dad725ba232660c4a78"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/.codex-plugin/plugin.json",
+          "bytes": 1673,
+          "git_blob_sha1": "22f2e73ad963d16abf9b48cb24c57427b8314008",
+          "sha256": "13fa7633a5debba2d093d25108b81fa7109c999cc4f288966fbcd46d9a332326"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/.codex-plugin/update-provenance.json",
+          "bytes": 212,
+          "git_blob_sha1": "e4b48cef646ae24c043e9c51487514970b14f00a",
+          "sha256": "d085b0ee65ff27cc779c470182b828e479c35520f838886ad100fb5a72aab972"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/.gitignore",
+          "bytes": 24,
+          "git_blob_sha1": "2752eb92e5922f0f1d60494d1793a54775e0d830",
+          "sha256": "6c7d15d2ab1a0b51ebcae7e88b9ad01f0713d0833bc2dbe8f3bcc7a81b66b344"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/.mcp.json",
+          "bytes": 137,
+          "git_blob_sha1": "b4513bf7a4505746a6d8d6a968e6937e8a992aa4",
+          "sha256": "9fb07d98d8c166ba52a5e94fec42b399d6bc6dc5acca7d346367833e3bb385ad"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/README.md",
+          "bytes": 8128,
+          "git_blob_sha1": "fe7784b41c5196539b19803bd130dfa1063d7630",
+          "sha256": "de547e50f35eb245b41f59079d3795820fbd236b9328fa28a790dcc1a7847b65"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/dist/server.mjs",
+          "bytes": 1035398,
+          "git_blob_sha1": "3747a34c26107e863174553fc6721bcad44483a3",
+          "sha256": "81f5cc6afcdd583c32ab41a556378f8ef10e29471b56d4cff95cd647024db7cc"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/package-lock.json",
+          "bytes": 50627,
+          "git_blob_sha1": "3df8071be47c5bb23d8db79e2af68b45e9dc96b2",
+          "sha256": "40e109310c891b78948d62608ae47106c0de1b01810d3fb3db5df73c7442b69a"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/package.json",
+          "bytes": 851,
+          "git_blob_sha1": "76a9469268699f37dfab32c263dedda71220b577",
+          "sha256": "21d3baa67adca0cd98fa266165c1b8a7790e8807f3f3bd7ad8fd057139b7da74"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/public/review-confirm.html",
+          "bytes": 7426,
+          "git_blob_sha1": "3d95e8dab0c2b0e9295432b2eedf9a36ccfad1a1",
+          "sha256": "3ceef0a4a0abf2db856804b5347d182818c5ded13f654e9f69b751844a14b0f4"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/references/ai-term-dictionary.md",
+          "bytes": 3554,
+          "git_blob_sha1": "3af4d77d7a8f117bf4203dab8ab64cc88daf77c4",
+          "sha256": "d1a62bea810094c64c614396e7c878ef34afd66d070773bbc7377cea15f3dc21"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/references/business-workflow-contract.md",
+          "bytes": 4596,
+          "git_blob_sha1": "1a811cde32b64173552a68b7b0c180cb705cb002",
+          "sha256": "0862d30a3b89163f13dae9e51b7fc4de1a9975ca23921760c131dfe7a756eaf3"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/references/runtime-and-product-contract.md",
+          "bytes": 16382,
+          "git_blob_sha1": "a482730136bb96cefe3a30da2c6ea274e0b9ac96",
+          "sha256": "3c5acc677ea79c5531cd66da85dea9c2add12e5a234e897213793d3839ce9992"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/runtime-requirements.json",
+          "bytes": 1224,
+          "git_blob_sha1": "a4a54311828f49b65bbb704eab87e23822e3d7bc",
+          "sha256": "21b2410157e37c20f13b5072879a539881728b52019470fb95bacf08a7eee033"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/bug-report.test.cjs",
+          "bytes": 10389,
+          "git_blob_sha1": "dc7a16c0e60bd0bfc65a94179f851d3f989d2e19",
+          "sha256": "b94fc177e2aae645ed57c844efd0c13ab32850bbd37e32ccf9b9dc52b72b0ee3"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/business-workflow-contract.test.cjs",
+          "bytes": 3212,
+          "git_blob_sha1": "c372707d150d736c8eaf4a9cc61071a974945f5f",
+          "sha256": "ae6b3629b54965472c482e5ba4d047cb37efde9130a9b3bbb5238feff3cccf1d"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/check-plugin-update-windows-shim.test.cjs",
+          "bytes": 8370,
+          "git_blob_sha1": "43fa037f14b83625febb80f286dfdb2fe49f657e",
+          "sha256": "62ee489aa05baf7195c2a3aa83db21b8d0ff4ef95a712a1a5ca1ef366834b379"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/check-plugin-update.cjs",
+          "bytes": 50782,
+          "git_blob_sha1": "310fcd38e168dc91debad41ffa0aac6e4c91ddfb",
+          "sha256": "f3f50f7fd6b6cc452c85cf982e1012eb7e7681fabb6bf9fe0567fd9e2b10f4d3"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/check-plugin-update.test.cjs",
+          "bytes": 37236,
+          "git_blob_sha1": "ca4cfc22b2acc0e27b55fe55aa7a3e0004f4bdbf",
+          "sha256": "9fcd15d41a7964814f26d6d9b8105634a49d1ee78d744457b3b2c6e0c26e6b74"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/ensure-running.cjs",
+          "bytes": 5293,
+          "git_blob_sha1": "fefc7212b0e1b4f10b51b7bcba56852f7bd174f5",
+          "sha256": "04e9dddd13387db1a4befe5d1ea47ec9265b6246e4e19153ba5137ae40cc771e"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/ensure-running.test.cjs",
+          "bytes": 11524,
+          "git_blob_sha1": "e7bedbb0f0c4eca14186ebfab895f66148b054c5",
+          "sha256": "57c48253d6ad4a482ba0a6c6fcc4b856435f8ea3193b62dfc4fb7a81a780f949"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/ensure-runtime.cjs",
+          "bytes": 19948,
+          "git_blob_sha1": "bfcf39b6354c8d5b81bd46d9dd77d5df5eca4b0d",
+          "sha256": "f4a08a62d52c2eda129246a6dfcd3cf104da6cea4bf9e1e14a4463452ebf5fbb"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/ensure-studio.cjs",
+          "bytes": 11749,
+          "git_blob_sha1": "5779614314061a553892f38ae5519c0cd22bccfb",
+          "sha256": "aba747f91788a6aa14f05c84cd22c477b6ad7d410c6970e0599882487376d86f"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/mcp-cache-release-windows.test.cjs",
+          "bytes": 2278,
+          "git_blob_sha1": "487cd01c264198c11cf9993b8f5e2c389ad58bb5",
+          "sha256": "ea5a7c99291c30f972204e39cdcf9adfc3fdc11a2ad7a1223e5b5ceab54edd01"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/mcp-smoke-test.mjs",
+          "bytes": 3637,
+          "git_blob_sha1": "6a63ff247aa081c0b69449f182f36dff5af80148",
+          "sha256": "f9c585a760db3933cc703d4f201fad21d35b740b07379f339750a35bee04c4c9"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/plugin-inventory.cjs",
+          "bytes": 4440,
+          "git_blob_sha1": "baea07ff0c941004e1dadc6e8eadf1b3aa616426",
+          "sha256": "87270f86d472842229e3a400f3885b048c706823b36353ee977091943bb082d4"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/runtime-preflight.test.cjs",
+          "bytes": 14479,
+          "git_blob_sha1": "1514cc2fb38f511093b65ba13969d67a54d7f2ee",
+          "sha256": "c08ff4fe87aab060b1b14a9220db646584018007f8bbd2e99d64e31b7be05346"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/skill-paths.test.cjs",
+          "bytes": 5031,
+          "git_blob_sha1": "a1540d52f183e676b8c3a13ffa2f923b4a4e825e",
+          "sha256": "f757bba12edf7f60e3faea5e91ba44a68c849f2bb74c3b1284fe69deb2a649af"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/studio-capability.test.cjs",
+          "bytes": 6436,
+          "git_blob_sha1": "9abf6cedcf7a94c5bcebb4735742694ca2b4e468",
+          "sha256": "d5a132e6f5d2f122693783834370424e9fc7747e8e587885df91ae7324fd644e"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/update-provenance.test.cjs",
+          "bytes": 13628,
+          "git_blob_sha1": "0ba1be9e006faffd6bd7e86b63e908ae6a07af07",
+          "sha256": "325de82230c71bdf6593d22ef9b87a630347e7b8b306d13d9b89cd4ddb8e0898"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/videocut-cli.cjs",
+          "bytes": 1377,
+          "git_blob_sha1": "0165dd3f6d35d2f1eb64dfeec61f9d13203d0ba6",
+          "sha256": "179a639d621bd3665ae98f4f70d7fc918a7a2672b7ade75c58498314b9f57084"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/scripts/write-update-provenance.cjs",
+          "bytes": 8314,
+          "git_blob_sha1": "14620c507e3e01a5f6dc6ff3b1f84c58c295f5ad",
+          "sha256": "fe50369ce7c5b595b108a69f87243c8dc53972182899d6a6c8a8e7a57f85b08f"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/server.mjs",
+          "bytes": 6924,
+          "git_blob_sha1": "138e1630943307cd38a43347f2fe4d072a326f40",
+          "sha256": "61859de91385c67fc842cc0ac317c5b26baea09c8e1384738c76344cafc1728f"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-check-updates/SKILL.md",
+          "bytes": 14283,
+          "git_blob_sha1": "c9f0964f3b8ea246a5d68f4d73868bf904571acb",
+          "sha256": "5408236fb12b97824cba97623e1f89895720447440173246a9a940f9c8812452"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-check-updates/agents/openai.yaml",
+          "bytes": 286,
+          "git_blob_sha1": "f5309c4c1231f11049a2b17388fb3628481cf878",
+          "sha256": "82b88e5780005e2bef4c75bd72b5759cad54309a497529380c3ad862507a16f4"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-cut/SKILL.md",
+          "bytes": 16550,
+          "git_blob_sha1": "bb47a0132d618cd36f23793744041098a84a082e",
+          "sha256": "56322f1f988785167a6aca73eecc73ec5a672c9861532d0ba4ef8e2d1e796a75"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-cut/agents/openai.yaml",
+          "bytes": 383,
+          "git_blob_sha1": "a5eaee4b04e70f32437971ce28f96e941d7a3bf3",
+          "sha256": "9083459e09be9b70b8023d6edac1d5438b4b59acab03b14874260876b4d33805"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-cut/references/lessons.md",
+          "bytes": 1517,
+          "git_blob_sha1": "63bfe0b28039371103522d952fe1f81d08a71487",
+          "sha256": "7bd57358f70b4cd6ea208177d591b795b6b3b26ae5799e301e0fbc122686bc99"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-cut/references/semantic-deletion.md",
+          "bytes": 8180,
+          "git_blob_sha1": "f07f045113519b30427826c28d1f7413ecc14642",
+          "sha256": "0ce6e228f969f8c9119f5b263888befe88882b120bcf07f56f249c0ad69ed63e"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-export/SKILL.md",
+          "bytes": 9388,
+          "git_blob_sha1": "1875d3184306f320d6857d096c2980c8e660085f",
+          "sha256": "7d08a11ad76fecbe5b14cf7d8ab0ce42773d8d98b2e0a36c7009db389eab8188"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-export/agents/openai.yaml",
+          "bytes": 372,
+          "git_blob_sha1": "51746a99202e61f78cd823947d34a2ae5400263b",
+          "sha256": "a15e180a349533887978b63b62924d6c8036f30bc834b1fe3ca5968f7d04cff1"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-report-bug/SKILL.md",
+          "bytes": 5738,
+          "git_blob_sha1": "97bd0b1020d2267fd9af5c905ac4f7900bf60cdf",
+          "sha256": "3e2826ef564298b9cd6805b301ebf76ec1cf2049661dca97f6e8c2db83d77beb"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-report-bug/agents/openai.yaml",
+          "bytes": 335,
+          "git_blob_sha1": "c7b7cfc5b229e862bfc996949b30d14c96690047",
+          "sha256": "5553be8f7d1802e08e5f7a7a3bcc7ae8d92562170469accaeac5763c1a50bce8"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-report-bug/scripts/report-bug.cjs",
+          "bytes": 19521,
+          "git_blob_sha1": "2ee5927e4368befad0d920bf5651ca345f337f5c",
+          "sha256": "201d5ab7c899efa7ec8bcca64ea3715e35f440544eb77bea1a51b92031f386a3"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-subtitle/SKILL.md",
+          "bytes": 10746,
+          "git_blob_sha1": "8ecd698e06a6516ef4cafa88568d3ec216cb8d30",
+          "sha256": "5ec0144f9ec9ec855c0e7d238ca1c10bb1e1038f6659b562859e86c87b2735a8"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-subtitle/agents/openai.yaml",
+          "bytes": 374,
+          "git_blob_sha1": "601745f4a57c1b8b0e32ab2f5108110e3636c6c2",
+          "sha256": "35458b0b280c415fdff510aaad4b82cfc6dbe50849ce9f7d963ac9351648152f"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-subtitle/references/subtitle-correction.md",
+          "bytes": 4166,
+          "git_blob_sha1": "ab9357709a2c560845087c2ca5e7efb95bbaf20c",
+          "sha256": "1b1b759563b18985eb8b808529c9fac2bb6ba0a8cfb6db85eafd3a3775896f51"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/SKILL.md",
+          "bytes": 5448,
+          "git_blob_sha1": "281dab113b3fc67a2b6948db774e8a48286dc377",
+          "sha256": "d4b88ccc9c70f3a67a3d5362cacdb0f7c914510879c167e7cab3d2a1514d18a0"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/agents/openai.yaml",
+          "bytes": 434,
+          "git_blob_sha1": "15e8565d44d070418018e094477c47aec4391063",
+          "sha256": "b1d5e65c5b4c7979849ee11624c26bbdd130b78716dcbfeee6fb9deac3c17d15"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/SKILL.md",
+          "bytes": 4909,
+          "git_blob_sha1": "5e90df5dbddcec37090569328ee6339bf55467aa",
+          "sha256": "84ef6a5d61144432e18444bf4b67661efb8c364b5ea6d56850664977c242d344"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/agents/openai.yaml",
+          "bytes": 325,
+          "git_blob_sha1": "ff6ec0ba9edf083aaa99a48e32368ae8e957c051",
+          "sha256": "5c955b3464607db7ab3402b0e1e08bd278bf3551190b191b2e733900cfd5f372"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/README.md",
+          "bytes": 614,
+          "git_blob_sha1": "585b344572e5e36d1e9961ff0901790e09e0f8b7",
+          "sha256": "25be257980521cd15d43447809ebf76113314cd6c9ceb5ef164ecb01479b95cc"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/ai-models/README.md",
+          "bytes": 633,
+          "git_blob_sha1": "698169617981221400636757f1e7a88eeddfcf87",
+          "sha256": "c6cee423e256e37386e8430cbcf6e664626b022cffdb552138b1919897df8a26"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/ai-models/chatgpt.svg",
+          "bytes": 6522,
+          "git_blob_sha1": "11139db1471cbbe594e7fd350220368355510947",
+          "sha256": "48bf8e64a64f36a1fad3063fe216a581352ac31cbfb21fe42882a5bf2c6f81e3"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/ai-models/claude.svg",
+          "bytes": 2554,
+          "git_blob_sha1": "937b4829a795277ebabbf9a65003384d4172c5f7",
+          "sha256": "ecfd96c0fdd2ae3a8357ae25fbfaa29a75a65afbe6cfc041e3ed93e962914d35"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/ai-models/codex-color.png",
+          "bytes": 7578,
+          "git_blob_sha1": "11155e4d8d043c5f0c64256501150001b1c659aa",
+          "sha256": "fcea9ddbaafdca236a8380cef2ecd3342ecd9914a7b080873873cf45f415686d"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/ai-models/deepseek.svg",
+          "bytes": 2164,
+          "git_blob_sha1": "3fc2302406e22f064f3efda71d8a7bcf0fc1dd41",
+          "sha256": "deba5f98a5c1796e20fcac3149bcd7eb8a32f0bdd04d048819400b1f28bd1439"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/ai-models/flash-lightning.svg",
+          "bytes": 759,
+          "git_blob_sha1": "45e6ed939093b45cabb86d357370354a7fdfc0ec",
+          "sha256": "36c67716e6af22989aa7c54fb5c37b8ba687abe57cc6b2364d543e0c7105da5b"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/ai-models/index.json",
+          "bytes": 1344,
+          "git_blob_sha1": "e2393406b51f1885ba8e3311150088a94a9bded7",
+          "sha256": "a86bc554eeea928a2b93593ce0c56989a1f7c0789db3070e17156d9c55ca77c6"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/ai-models/qwen.svg",
+          "bytes": 2044,
+          "git_blob_sha1": "f2d0ada1616a6297ea2919b8b08c116ad2dbd8b5",
+          "sha256": "77f5768c66d08ce1d3d14e73373975c1bc0454be88c81523ddd0ffd7e2974029"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/ai-models/stepfun.svg",
+          "bytes": 676,
+          "git_blob_sha1": "920e8a607a09ea8d9e2b10efcefb5fbaf923d388",
+          "sha256": "f55afc0e6004c8854f76bd5bbcc0fce9fc0ed9316691d54fb02d088c24fab40d"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/brain.svg",
+          "bytes": 677,
+          "git_blob_sha1": "3dc05b7d5541d9ef3bbb9ee5d3497055b64d4e46",
+          "sha256": "0952df83f3365ea1278b8f24b07c1a524bde6d2248b468a377600a7d61fbf903"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/bug.svg",
+          "bytes": 689,
+          "git_blob_sha1": "7b0d1b05d047ab6968f8cc53ec53ab8388eceae7",
+          "sha256": "e2f1fdbb5d02699768c65888699b6f8403479ad1f30fd323f29678994a78f028"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/chart-line.svg",
+          "bytes": 362,
+          "git_blob_sha1": "15d1e6e72c7cd5f8c88bc52aae41c6f5702ba150",
+          "sha256": "7ee1cc77d16b8a4351b8c670a1d6a9333b35f34f4c5e3583c8d3931b797ab9ce"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/clipboard-list.svg",
+          "bytes": 537,
+          "git_blob_sha1": "6331a6a4be0b750e340c0e306d05d16d0086bc2f",
+          "sha256": "7d4eb6a8c6f7fe5b0f338a64d9245d66bbb4e1dabed3ee0fb25a015800c5701d"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/code-2.svg",
+          "bytes": 371,
+          "git_blob_sha1": "ea45e13edadadf549752e2da0306db293c860f36",
+          "sha256": "627b49aac782cf90419adc2be83e375d5281623c78e1702161fb9108f8c111c0"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/copy.svg",
+          "bytes": 414,
+          "git_blob_sha1": "f353d6baf1a9c7f8c37057b882863b1560af5f45",
+          "sha256": "21ea3827c68ba3467e536ad6df24c07dcc78be0cb499f12893354b7b16d79be2"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/database.svg",
+          "bytes": 408,
+          "git_blob_sha1": "396d48451bd056df57139be4cf1b236c25055d62",
+          "sha256": "7ec80f586afbb582feb9aae69a9efb5b008ab4b8033999987a1577cd2065b4ed"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/gauge.svg",
+          "bytes": 354,
+          "git_blob_sha1": "561c57379f06e6224ba7591796f888b6012c1c25",
+          "sha256": "8bd7facb9736fc92dc35a6108f700273ea4539713ba72030e8119bcb1550edc1"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/globe.svg",
+          "bytes": 407,
+          "git_blob_sha1": "92c7e4e54572be0972bfc88de13e0a98d8a1c101",
+          "sha256": "edb7d9bb40a8c043de03976b4908e7274cc9b78d7d959f762d22c021e99dca7a"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/image.svg",
+          "bytes": 434,
+          "git_blob_sha1": "f1440e2d97ae308d659bac893034f738377c5500",
+          "sha256": "a45f7fdcf6ea69117c44d6d0cb4afa57211e7b91d63a37b5987d41e6f8123843"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/table.svg",
+          "bytes": 408,
+          "git_blob_sha1": "74ebd5b4dabf7f17108d5a0a0ebb8e1111ec9d99",
+          "sha256": "18f16f1938dbc40d9c479f9aa6c84628ef5646a94e5e0f3f5e33732cba55b5d9"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/trending-down.svg",
+          "bytes": 357,
+          "git_blob_sha1": "32a95344823326b0b1abebfd0813c13808b3c322",
+          "sha256": "d325355dc5f12ff9176214bf4ec236e8fb238ee31d4b3f1c812b2c72f9da1654"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/common/zap.svg",
+          "bytes": 453,
+          "git_blob_sha1": "2b3782f0ead0cc864d8e3c9a2a785a2e59fe8001",
+          "sha256": "12b1a3c95b289a099cb06edf2d96b6b5a631b5c1156b576876e7728271a0e4d8"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/icons/index.json",
+          "bytes": 4275,
+          "git_blob_sha1": "48943969d4bd7ab43cf87d91d64ae59452db16d0",
+          "sha256": "68c1348c33d7340d97c8acc09a30ade02f56cbb861b7a9fd750e65d8826cc68b"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-comic-motion/README.md",
+          "bytes": 2506,
+          "git_blob_sha1": "8902c1dc8f8223a7be6f52bc9ec13ca296a415ae",
+          "sha256": "43586ef1cbe06649ac92c6343fcb649aa81436ee930ad3bf53d123b4dee1f3a8"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-comic-motion/index.html",
+          "bytes": 15312,
+          "git_blob_sha1": "d8c705d0b015f7fc790dde94a192cae8d99ba7c4",
+          "sha256": "218d56ac296f470b4ba6144eafeb62e380e84e8b74bf7afb5fc11f6fe989ca26"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-comic-motion/preview-mid.png",
+          "bytes": 192543,
+          "git_blob_sha1": "f7b54ec8c1b04e8cbce8b7760bc8be48feb74ae1",
+          "sha256": "38e81ac82d78017d2da5a0f8866481a84a2731935fbef1d4d74da482fa330d46"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-comic-motion/preview.png",
+          "bytes": 231597,
+          "git_blob_sha1": "6ac86145774fcb40af5f80e581489357c68c2872",
+          "sha256": "259d02150e47db75df28027a98bf4eb78d24a27765fd7c842cd66911ff9f241b"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-comic-motion/vendor/gsap.min.js",
+          "bytes": 72927,
+          "git_blob_sha1": "3c73d761a9a7dbd166549451ba7afd62dc7121d0",
+          "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-comic-motion/vendor/rough.js",
+          "bytes": 27762,
+          "git_blob_sha1": "8edc5fce571f5b796ccc8eadf1d2b76086378635",
+          "sha256": "6853af8619532f3939b156cd16824d2e14f31e71d3df306ad5558eeafacab194"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-series-reference/README.md",
+          "bytes": 1452,
+          "git_blob_sha1": "cfb20510c5fbfbb1f099a529909c006356197b07",
+          "sha256": "24363dea1c531e1f04f402f5d8db1748c77389d7b079271de7b2bdf161935589"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-series-reference/index.html",
+          "bytes": 25712,
+          "git_blob_sha1": "fec5c35056cfd6dfed80c951a5baa8656426e80f",
+          "sha256": "770ced5461586279079c97912ae14a15792848ebc7ab21627e5a7a86e50222aa"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-series-reference/preview-mid.png",
+          "bytes": 464732,
+          "git_blob_sha1": "abc4ebdcb16dcbe0e7a1f8888462cb55afa964a1",
+          "sha256": "a72633a1e9925fb6405abd3c7b90b78a2e6fa05c520a64a59e73d1c82c4575d5"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-series-reference/preview.png",
+          "bytes": 489379,
+          "git_blob_sha1": "fdb41774755d9f736854f9a52bc27ec100ff2fd4",
+          "sha256": "28f62157eb961dd7f1e7f8b7f36923b2edaae5e03cbe77052c318911539f1a45"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/assets/templates/xiaohei-series-reference/vendor/gsap.min.js",
+          "bytes": 72927,
+          "git_blob_sha1": "3c73d761a9a7dbd166549451ba7afd62dc7121d0",
+          "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/references/motion-rules.md",
+          "bytes": 4137,
+          "git_blob_sha1": "c0f767614a20fa094a010275dbff7040bd2fd202",
+          "sha256": "cd17a323842c006353d70ee43f711dac3c37ad8212028e9cc1c3276369c56e59"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/references/style-rules.md",
+          "bytes": 2345,
+          "git_blob_sha1": "96ffb85d76b37ceffd9c10793c016512e6aaff8c",
+          "sha256": "297a6a9a897a26bb6b2b9a9e4d188f64beaf2efacb4e43035cd20c8d564e3e66"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/ian-xiaohei-svg-motion/references/svg-layering.md",
+          "bytes": 2355,
+          "git_blob_sha1": "9432aa5cc2c67aeb99c13fb0a22df76aa8675a57",
+          "sha256": "696b8d19519947146b5e3ec4798c06ca86a25f113433d4b72b276186fd6ee96c"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/animation-styles/styles.json",
+          "bytes": 533,
+          "git_blob_sha1": "9fdb5885676a7f918778f7c0b554cf0ce7344d29",
+          "sha256": "10f084c0afdc3d6b9ada722d65fd748084118ba06d5f5d1fbd697ea0d8bedcc7"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/references/visual-judgment.md",
+          "bytes": 1988,
+          "git_blob_sha1": "d5d4015275ce7b140ab16de8704f0b75997a812e",
+          "sha256": "b3367f3357b8d5cc6453fad04d9c31f29f4c660b113ed7955534f0de978d8b4e"
+        },
+        {
+          "path": "plugins/chengfeng-videocut/skills/chengfeng-visual/references/visual-module-contract.md",
+          "bytes": 3021,
+          "git_blob_sha1": "5e03a3df7c38c22252afa04a2e59ecad581418e2",
+          "sha256": "a63d4e688599ea44207cd734b1afea518931127f199b4629093dad56af5d665b"
+        },
+        {
+          "path": "test/bootstrap.test.cjs",
+          "bytes": 32004,
+          "git_blob_sha1": "2519dc78dc52aefab0874e8560bfdaaf554b0245",
+          "sha256": "d97cc8bd6f6140019a06e02db67544c189b6b031397415658f9afa0ea786c784"
+        }
+      ],
+      "catalog_path": "C:\\Users\\phili\\.ai-dev-workflow\\catalog\\chengfeng-videocut",
+      "catalog_tree_hash": "5db46e1f7f265a9b1a4bba152ce79087c61abf78b6e85a6ae7d1ed4de5e80142",
+      "source_instruction_application": "NOT_APPLIED",
+      "runtime_scripts_executed": false,
+      "behavior": "NOT_EXECUTED",
+      "native_discovery": "NOT_INSTALLED",
+      "reviewer": "same-platform read-only agent; coverage agent-reported, identity independently verified by lead"
+    },
+    {
+      "id": "seedance2-prompt",
+      "name": "Seedance 2.0 Prompt Writing",
+      "collection": false,
+      "review": "REVIEWED",
+      "adoption": "PROMPT_REFERENCE_READY",
+      "purpose": "Seedance 鏡頭／分時段／素材 @ 引用 prompt 指南，中英版本；純文字可按需使用，唔會自動生成影片",
+      "license": "MIT",
+      "dependencies": [],
+      "entrypoints": [
+        "SKILL.md",
+        "zh/SKILL.md"
+      ],
+      "reviewed_files": [
+        "SKILL.md",
+        "zh/SKILL.md",
+        "README.md",
+        "README-zh.md",
+        "LICENSE",
+        ".gitignore",
+        "assets/thumbnail-prompt.txt"
+      ],
+      "coverage": "Lead read all textual source files. The remaining PNG is a promotional thumbnail, not executable or a skill dependency. No scripts, tools or API integration are included. Both upstream skill bodies preserved byte-for-byte; English and Simplified Chinese are alternatives, not two compulsory steps.",
+      "notes": [
+        "四個入面最容易先用：將廣告／補鏡構想整理成分鏡、時間、運鏡、音效，同每張參考素材嘅用途。",
+        "只係寫 prompt 嘅方法，唔會自己生成／剪接／輸出片，亦唔要求 API key。真正生成要用你選定、有權使用嘅服務。",
+        "有英文同簡中原文；香港繁中用語由 project brief 處理，唔修改上游 SKILL.md。每次只選一個語言版本。",
+        "內文對時長、解像度、素材數量同真人臉部限制係該版本寫法；未核實今日產品仍一致。用時以所選服務最新官方要求為準。",
+        "有啲示例偏短劇／炫技；唔應套入所有企業片。效果需比較真實生成結果，source review 唔等於已驗較靚。"
+      ],
+      "observations": [
+        {
+          "source": "SKILL.md and zh/SKILL.md",
+          "finding": "Prompt-only guides. Fixed platform limits and face restrictions are upstream assertions, not independently verified current specifications."
+        }
+      ],
+      "repo": "https://github.com/dexhunter/seedance2-skill",
+      "requested_repo": "dexhunter/seedance2-skill",
+      "commit": "516284d5bab58361bfdfed3cc96cee3e837d4c44",
+      "archive_sha256": "0c74767fb967ba2d266bcad46fc5568b5dd326bc7ef22dc16e811d61161e4d39",
+      "source_files": [
+        {
+          "path": ".gitignore",
+          "bytes": 174,
+          "git_blob_sha1": "e0f78c48353611c892c2d9952bddc2d3b4bd0919",
+          "sha256": "f01a735db7a543b6ef3ea48bda109e9f43788356e5283fcefe2bf6b6e6388db4"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1072,
+          "git_blob_sha1": "4e7c4074517ed0f6e9c7c383361877a76353a85b",
+          "sha256": "56abf51bba5502dcc1cd014c9adea5787cd9eec67421858484b660ec97922978"
+        },
+        {
+          "path": "README-zh.md",
+          "bytes": 1642,
+          "git_blob_sha1": "10f794540e217e3982fe2a5b78c79a9857a67e6c",
+          "sha256": "8f3a0c56c8b64e818088d6a8b4ecd57fbb3982e7b638646f85b2eb7ec8104a9e"
+        },
+        {
+          "path": "README.md",
+          "bytes": 1703,
+          "git_blob_sha1": "6064aa4e8dd0f5377ad864982f9d8b4b5d738817",
+          "sha256": "a8134a64991da32e3f2bb33ad805b012ed7dfc9d427ecfbd5b1923f65bb89c38"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 15337,
+          "git_blob_sha1": "54e90d16201362c206e41888db0f34ad1334950a",
+          "sha256": "107dd9fa5ef46f64d3d5183957244fd42f32a91df57e615ba63338c1344cf442"
+        },
+        {
+          "path": "assets/seedance2-thumbnail.png",
+          "bytes": 2097669,
+          "git_blob_sha1": "f9f93e84112901e676a395f180768fe50940e11b",
+          "sha256": "af3e90a7f33f1799df234528387f4d9ce282ef79aa1ed9189de729117b2b429b"
+        },
+        {
+          "path": "assets/thumbnail-prompt.txt",
+          "bytes": 2526,
+          "git_blob_sha1": "2a3b43400a81892506a59db4220dbe4fc57ba2e0",
+          "sha256": "c1718e98cc9d845cd52609e75bd0e42be49ecc3c3550a64a150b574d2072d5ae"
+        },
+        {
+          "path": "zh/SKILL.md",
+          "bytes": 17450,
+          "git_blob_sha1": "1bd2d2c36d8d041731a78aafb05b93f0521d9d09",
+          "sha256": "3ef949443bf7947bd45f53571176602a313df5eec41b7e2a2cb97d54625c6833"
+        }
+      ],
+      "catalog_path": "C:\\Users\\phili\\.ai-dev-workflow\\catalog\\seedance2-prompt",
+      "catalog_tree_hash": "3146d36dcbd077288b5c271e243e26e8c7e247a8161ae2d36252b74db005e01b",
+      "source_instruction_application": "NOT_APPLIED",
+      "runtime_scripts_executed": false,
+      "behavior": "NOT_EXECUTED",
+      "native_discovery": "NOT_INSTALLED",
+      "reviewer": "lead"
+    },
+    {
+      "id": "video-use",
+      "name": "Browser Use video-use",
+      "collection": false,
+      "review": "REVIEWED_WITH_CONDITIONS",
+      "adoption": "ADAPT_BEFORE_ACTIVATION",
+      "purpose": "以逐字稿揀 take、剪輯／字幕／波形預覽，附 Manim；源碼已審但需改雲端轉錄、Windows／繁中適配後小試",
+      "license": "MIT (repository); optional dependencies have their own licenses",
+      "dependencies": [
+        "Python >=3.10 (pyproject); install guide/runtime compatibility still requires a project trial",
+        "FFmpeg/ffprobe",
+        "Python packages listed by pyproject/install guide",
+        "ElevenLabs Scribe in original workflow (separate credits/uploads)",
+        "optional HyperFrames/Remotion/Manim dependencies"
+      ],
+      "entrypoints": [
+        "SKILL.md",
+        "skills/manim-video/SKILL.md"
+      ],
+      "reviewed_files": [
+        "SKILL.md",
+        "README.md",
+        "install.md",
+        "pyproject.toml",
+        "LICENSE",
+        ".env.example",
+        ".gitignore",
+        "helpers/transcribe.py",
+        "helpers/transcribe_batch.py",
+        "helpers/pack_transcripts.py",
+        "helpers/grade.py",
+        "helpers/timeline_view.py",
+        "helpers/render.py",
+        "skills/manim-video/SKILL.md",
+        "skills/manim-video/README.md",
+        "skills/manim-video/scripts/setup.sh",
+        "skills/manim-video/references/animation-design-thinking.md",
+        "skills/manim-video/references/animations.md",
+        "skills/manim-video/references/camera-and-3d.md",
+        "skills/manim-video/references/decorations.md",
+        "skills/manim-video/references/equations.md",
+        "skills/manim-video/references/graphs-and-data.md",
+        "skills/manim-video/references/mobjects.md",
+        "skills/manim-video/references/paper-explainer.md",
+        "skills/manim-video/references/production-quality.md",
+        "skills/manim-video/references/rendering.md",
+        "skills/manim-video/references/scene-planning.md",
+        "skills/manim-video/references/troubleshooting.md",
+        "skills/manim-video/references/updaters-and-trackers.md",
+        "skills/manim-video/references/visual-design.md"
+      ],
+      "coverage": "Same-platform agent reports complete reading of the listed runtime/skill source including all 14 Manim references; lead independently pinned and verified all 35 snapshot blobs. Promotional poster/static assets, two test files and external dependency source are outside the source-review scope. No scripts/tests/API/render ran. Conditions deliberately fail checked_catalog activation until an adapted project route is reviewed.",
+      "notes": [
+        "值得優先試嘅剪輯候選：有對白影片、揀 take、刪廢話、字幕、局部波形／filmstrip 覆核。唔係要取代所有 HyperFrames／Remotion 動畫工作。",
+        "原版會抽出完整音訊傳去 ElevenLabs Scribe，消耗額外 credits；SKILL 仲將轉錄放喺確認策略之前。呢啲唔喺今次授權範圍；之後可先評估接現有本地逐字稿。",
+        "install.md 涉及全域 symlink、裝依賴、寫 .env、查帳戶，同部分 @latest 工具；唔直接照抄執行。保持 project scope。",
+        "Windows ffmpeg 路徑、SRT UTF-8、字型及字幕斷句需適配。現有 Latin 字型、每兩個 ASR word 分句／空格拼接唔等於適合廣東話繁中。",
+        "transcribe.py 只靠 stem 命名與 JSON 存在判斷 cache，冇驗原片 hash/mtime；換素材可能重用舊逐字稿。",
+        "文件有不存在嘅 Manim setup 路徑、HEURISTICS reference、render --filter，同 preview／MarginV 數值 drift；新項目採用前先修正／核對選中路線。",
+        "Optional Manim、TTS、HyperFrames／Remotion 依賴各自審核；主技能強制派工／English plan／style 規則唔取代 Philip 工作約定。",
+        "第一次用非客戶廣東話樣本驗讀入逐字稿、剪口、繁中字型／safe area、字幕 timing、音畫同步，再完整睇成片；未有真實效果比較。"
+      ],
+      "observations": [
+        {
+          "source": "helpers/transcribe.py:74-108",
+          "finding": "Extracts WAV and POSTs it to ElevenLabs speech-to-text; hosted ASR is not local."
+        },
+        {
+          "source": "helpers/transcribe.py:116-148",
+          "finding": "Existing stem-based JSON is reused without source hash/mtime verification."
+        },
+        {
+          "source": "helpers/render.py:393-487",
+          "finding": "Two-word grouping, ASCII punctuation and Latin-oriented font/spacing need Cantonese/TC adaptation."
+        },
+        {
+          "source": "install.md:35-160",
+          "finding": "Dependency installs, global symlink, key storage and account request are outside catalog scope."
+        },
+        {
+          "source": "skills/manim-video/README.md:22",
+          "finding": "Documented skills/creative/manim-video path does not exist at the pinned revision."
+        }
+      ],
+      "repo": "https://github.com/browser-use/video-use",
+      "requested_repo": "browser-use/video-use",
+      "commit": "9575612f066aa517354790a645fd90f9f95a743b",
+      "archive_sha256": "e09e6e0ffac2d2194fac7325a03d657522389fad1ced4e2df976a9640475e65a",
+      "source_files": [
+        {
+          "path": ".env.example",
+          "bytes": 20,
+          "git_blob_sha1": "4c49a949b9fea7c267047c2e558f101572326107",
+          "sha256": "269c7c4459e673f2d063d361995fa4b814075fed239ff909098cc188a67e95dc"
+        },
+        {
+          "path": ".gitignore",
+          "bytes": 790,
+          "git_blob_sha1": "ea1791adc059130a6504580bd746de5feb0fb87d",
+          "sha256": "8210cce3716bb9bf0912105c2295e91154f43381719ce1084f5ad3e5c852ca6e"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1068,
+          "git_blob_sha1": "271d8e2807d0d79aee85a231f5c9dbb007902783",
+          "sha256": "5afa3d97bf1e6f998d587fa101e3fe0d0c416840b7fe77bcd6ae97690a334631"
+        },
+        {
+          "path": "README.md",
+          "bytes": 5645,
+          "git_blob_sha1": "0f7b264913faf30f4744162c0ae45edc99de424d",
+          "sha256": "612bca23557cfc4501e80d3ce4babbe086dba77a70fa3a74ae5c0170393ece8f"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 22984,
+          "git_blob_sha1": "fa4b776d94cbc6ae500c1a8e2c1be9b2486a93d2",
+          "sha256": "37b24f7ec55473996c3eecd5ffb4d62ee4021f2c9bc947da49483cc5c65fe4eb"
+        },
+        {
+          "path": "helpers/grade.py",
+          "bytes": 13244,
+          "git_blob_sha1": "becf6fb4cd29b3f43fe0fc283bcf2840acf5c4fd",
+          "sha256": "f5df58e81f31c95a621ffba5973fd866f6662fc481a36ebd37a2e68eb81220c2"
+        },
+        {
+          "path": "helpers/pack_transcripts.py",
+          "bytes": 7207,
+          "git_blob_sha1": "036a1276eb02407eaffb8a65f874a86986979e4b",
+          "sha256": "f9e419def5f0a014d5e1fd16fdad801013ae068854c1d474c3492297e2304f4b"
+        },
+        {
+          "path": "helpers/render.py",
+          "bytes": 28139,
+          "git_blob_sha1": "e464c476a0f1ea174adbaab77a30e36acc44ec66",
+          "sha256": "10b886f399e95d940b80c7dff597a76e304c9427c3fd915bf6492942cdc4166d"
+        },
+        {
+          "path": "helpers/timeline_view.py",
+          "bytes": 13748,
+          "git_blob_sha1": "0b8f72a71ebc168555242f7f087b3ebb92f79d53",
+          "sha256": "69aee88e4204f86127740cca9de6a6eaa75a558df1bb07745dd62f69a3c2e9cf"
+        },
+        {
+          "path": "helpers/transcribe.py",
+          "bytes": 8027,
+          "git_blob_sha1": "b474fdf18b74c32e987230e8f7c0ece79778be7b",
+          "sha256": "5b61a5f92db9baf6e7f7f3ee88d0afaed8485e5f7b537a38e90f87ce8c76e58a"
+        },
+        {
+          "path": "helpers/transcribe_batch.py",
+          "bytes": 3970,
+          "git_blob_sha1": "aa66526099b3a8fa3d10c5fa5746a178a80a7bfb",
+          "sha256": "fcb240f1f2fc422df01d09c2a53335e0b61fa110aac924f9c479c685a52882a1"
+        },
+        {
+          "path": "install.md",
+          "bytes": 7739,
+          "git_blob_sha1": "b3b4d7fff39a9b1d36bdddf31ff40e894dc056a1",
+          "sha256": "9a78c92932864a728cfe80700d1a6bd5a4c4b4cf2d3f4694f3fd53b49fc93394"
+        },
+        {
+          "path": "poster.html",
+          "bytes": 19975,
+          "git_blob_sha1": "37f765d65f9e74c271aa849e83fffcea1c02eda0",
+          "sha256": "9fdded774997b1a502084be4a31ed62d56ad5f0249c939bf6a030da30ac56656"
+        },
+        {
+          "path": "pyproject.toml",
+          "bytes": 450,
+          "git_blob_sha1": "c2cff2942788e52ba8fe548756ee23406f19616d",
+          "sha256": "4b27fdf0275016a5427416ee9a939ed5c8a756af02427394478d416b0909632d"
+        },
+        {
+          "path": "skills/manim-video/README.md",
+          "bytes": 886,
+          "git_blob_sha1": "4ed03d89207bac15f78aaa27583429c8c0424f99",
+          "sha256": "a30f3ec6105d5b23bc5ec28e8e2809e9ceed49f1fd816570d5b5656d0aa65819"
+        },
+        {
+          "path": "skills/manim-video/SKILL.md",
+          "bytes": 11983,
+          "git_blob_sha1": "6edab8e7428c356bc52b664d09d86dbc9ae4bcc2",
+          "sha256": "478ff04a7e3ecf9157b14fc2c24b4ae3fef7460debf27c4ecbe361bf26b0ac29"
+        },
+        {
+          "path": "skills/manim-video/references/animation-design-thinking.md",
+          "bytes": 7205,
+          "git_blob_sha1": "2ef3739aa0342cec1c025de10d2df4b1c66f707f",
+          "sha256": "87812340f4756f5e2cc653e6e13ec922562a58483bcd66a5317c19ace5e08220"
+        },
+        {
+          "path": "skills/manim-video/references/animations.md",
+          "bytes": 8836,
+          "git_blob_sha1": "1bbbc0341d71f17584cd12ea3e580a5a6115a42b",
+          "sha256": "e00bf77a8e17bf457b7669175ac5dc9ffa68e93d35b3f092036a6077892ba51d"
+        },
+        {
+          "path": "skills/manim-video/references/camera-and-3d.md",
+          "bytes": 4132,
+          "git_blob_sha1": "3ac8fc1124b1a5f8784bed84a15e81c7e988b5ce",
+          "sha256": "36a17d79a0d7b9b11b8e645417f10ebcd2e051228c06867611a3271db7f28ad4"
+        },
+        {
+          "path": "skills/manim-video/references/decorations.md",
+          "bytes": 5006,
+          "git_blob_sha1": "4c89fe7d83df80995affd36aed2e42372ab5f916",
+          "sha256": "dfd7bd79a57a0b1860aae5a5d6d282b1b517445457db4d4493519d77c0f568de"
+        },
+        {
+          "path": "skills/manim-video/references/equations.md",
+          "bytes": 6086,
+          "git_blob_sha1": "0a08a5ddd260e7069d33ee510e0d169e26d2c83b",
+          "sha256": "7408d2688b497f423770e33408d883d54e293a1ba3abb892ebb799a698b50e38"
+        },
+        {
+          "path": "skills/manim-video/references/graphs-and-data.md",
+          "bytes": 4628,
+          "git_blob_sha1": "e5c36ada743d913cea84860e245a3d39e6cc7dcd",
+          "sha256": "347847bc60f1e5f00ab8ad0f81deede00e8c702b3e1d13a22358e358f370be12"
+        },
+        {
+          "path": "skills/manim-video/references/mobjects.md",
+          "bytes": 9739,
+          "git_blob_sha1": "ec68b3750d95eae477b97a3629c56e9f98f8d52b",
+          "sha256": "771421e463b526dcc4e2593ae327358ef26919f698c48ee4e32cc7749d32dcda"
+        },
+        {
+          "path": "skills/manim-video/references/paper-explainer.md",
+          "bytes": 9333,
+          "git_blob_sha1": "9088ffcae3c107ef73e948c498525f74f1c3111c",
+          "sha256": "ab67495a01e60f2c45afded7c3c80a4e4501c841a562d1a6d305cc74787a4fc4"
+        },
+        {
+          "path": "skills/manim-video/references/production-quality.md",
+          "bytes": 5904,
+          "git_blob_sha1": "1b371f89b0e6ac993b7777b3cfaf183ad91e3d68",
+          "sha256": "d9f41d3c58396a94750e6d7c56c9fe5aaa0d067679df059adbe472ceab87d9c0"
+        },
+        {
+          "path": "skills/manim-video/references/rendering.md",
+          "bytes": 5375,
+          "git_blob_sha1": "882eb19d34ed6f12a5db57ebe0bb5efdd915fe5c",
+          "sha256": "8a326d4081d658018fccb8ee4df34be6a945b40466f08f4675924f98649c6ac2"
+        },
+        {
+          "path": "skills/manim-video/references/scene-planning.md",
+          "bytes": 2751,
+          "git_blob_sha1": "f42b78f38f79fcdd1f865c2f8d79541b11714a4f",
+          "sha256": "c54a8cf6cf864ff5a60d4569e4e285f0fca88e40f3cbff1350b70b099af319e0"
+        },
+        {
+          "path": "skills/manim-video/references/troubleshooting.md",
+          "bytes": 4319,
+          "git_blob_sha1": "98c63fd2b97db2b30f27cf0a2628b2f5aefefba8",
+          "sha256": "7ee9880cf32ab2b4e1eeaa289464f211e96e9510004635ade59ee6660a4909df"
+        },
+        {
+          "path": "skills/manim-video/references/updaters-and-trackers.md",
+          "bytes": 8500,
+          "git_blob_sha1": "ae39463966ceb653e7d58a24f46879914bccbb27",
+          "sha256": "96c024dce576750a917277e0f4e09135fa7be25ea7e9248b702d36533b22dae5"
+        },
+        {
+          "path": "skills/manim-video/references/visual-design.md",
+          "bytes": 4762,
+          "git_blob_sha1": "e7dcec01aa810cb424d4b176121f75243dcf6f35",
+          "sha256": "6703a312d9e35820a84140343b5c484050874ff19daf5c72789fa00cc1644c99"
+        },
+        {
+          "path": "skills/manim-video/scripts/setup.sh",
+          "bytes": 921,
+          "git_blob_sha1": "0e4676f245f3e9e171ebd987cb2dfb4247e8f3c3",
+          "sha256": "e7563c458764c1b369c26f874cf94acbe43db8f9a3b1e0d9d735230f5d895bae"
+        },
+        {
+          "path": "static/timeline-view.svg",
+          "bytes": 12329,
+          "git_blob_sha1": "bb3f11476546fdf046f6370ee2795f4c18ceffa6",
+          "sha256": "edfbf16f698028ef60ecb29225365e73bb1d55c2c9a49fe17aead275e69722d8"
+        },
+        {
+          "path": "static/video-use-banner.png",
+          "bytes": 511869,
+          "git_blob_sha1": "6d2973effea8f8500b3026404c9a487675b671c6",
+          "sha256": "a22497efc42640c79b921030e430d61f8f4a6005d83475cadeeb877320a76eb7"
+        },
+        {
+          "path": "tests/test_render_fps.py",
+          "bytes": 5347,
+          "git_blob_sha1": "b82a693f6c1e1a43fcd8ffa1a3a0b3daa6c06087",
+          "sha256": "16704cebba3a34371fdcac2bed079a0012c609e0373694beb81444ecb30a12dc"
+        },
+        {
+          "path": "tests/test_render_orientation.py",
+          "bytes": 2313,
+          "git_blob_sha1": "36c0ee61e967c12ef3d0d8e4bfb147e68e7fb3b7",
+          "sha256": "9bdd7c473b28bd79d009057fd3cb6767b441b2e4cc47f3d63932c975a93c7912"
+        }
+      ],
+      "catalog_path": "C:\\Users\\phili\\.ai-dev-workflow\\catalog\\video-use",
+      "catalog_tree_hash": "8a16abc950206e5169c68d43c80c5270b42570e20b4b1e56aac633339b43e2ce",
+      "source_instruction_application": "NOT_APPLIED",
+      "runtime_scripts_executed": false,
+      "behavior": "NOT_EXECUTED",
+      "native_discovery": "NOT_INSTALLED",
+      "reviewer": "same-platform read-only agent; coverage agent-reported, identity independently verified by lead"
+    }
+  ],
+  "final_catalog_records": 168,
+  "placement_counts": {
+    "catalog / repo on demand": 157,
+    "prohibited": 4,
+    "global-method": 1,
+    "legacy-reference; port before reuse": 6
+  }
+}

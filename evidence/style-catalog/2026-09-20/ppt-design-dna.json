@@ -1,0 +1,412 @@
+{
+  "repo": "https://github.com/dakjdakd/PPT-Design-DNA",
+  "commit": "5d1d84cf952f16920d893b6c04bd7cb7cff9d155",
+  "reviewed_at_utc": "2026-09-20T04:41:35.748518+00:00",
+  "status": "COMPLETE_RUNTIME_SOURCE_REVIEW",
+  "license": "Apache-2.0",
+  "license_read_in_full": true,
+  "runtime_file_count": 18,
+  "runtime_bytes": 276005,
+  "manual_full_text_review": [
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 1477,
+      "sha256": "0df660c1ad1866fb50e7f6047d69408982770e478666e9fed8ac9208411a1b9d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11340,
+      "sha256": "4be6e6e57c9a2687c5639660a8a4e77171603a57830734883865d5d0a28c3ec6"
+    },
+    {
+      "path": "references/design-adapter.md",
+      "bytes": 7717,
+      "sha256": "c7efc91e1060932abf5ca6ea0444e7eb7813ca2b4c655b0e98efacd937c124a9"
+    },
+    {
+      "path": "references/design-discovery.md",
+      "bytes": 5267,
+      "sha256": "9e47b09a42b54d6d57d025cfa38de0e87245bede46d09dcf07c959702eb9d422"
+    },
+    {
+      "path": "references/design-dna-schema.md",
+      "bytes": 16826,
+      "sha256": "c0805752ad8746652e504856813c6c0fe7318e1991d7d0e10beac69394a400f4"
+    },
+    {
+      "path": "references/existing-deck-enhancement.md",
+      "bytes": 3389,
+      "sha256": "b04a3998cc6084555f566a7b78f1932f729df270915980b47e4657fba0fa9c89"
+    },
+    {
+      "path": "references/html-generation-rules.md",
+      "bytes": 28914,
+      "sha256": "f7abdf4f7ae133981e4ef4d57ec3a3507d16cfe053a9eb0b992375b9794c63c9"
+    },
+    {
+      "path": "references/image-asset-strategy.md",
+      "bytes": 10620,
+      "sha256": "65932451eee067638bca054a6dd689e4cba2730bf46cbd696ace08e2fc97fb8e"
+    },
+    {
+      "path": "references/output-contract.md",
+      "bytes": 7686,
+      "sha256": "e043d23dd8a3766d7b3a0047cc92cd5efb832f72c78b5baded0ec3abc49b5da7"
+    },
+    {
+      "path": "references/page-spec-contract.md",
+      "bytes": 23283,
+      "sha256": "5776d4e80e6a83d92c0dc80a960b5839ca953897102e321daf9f89214d6387fb"
+    },
+    {
+      "path": "references/profile-management.md",
+      "bytes": 12740,
+      "sha256": "25e839b6667290da4da82f1b80f64aa96faf888457202cc9cad08377679a8193"
+    },
+    {
+      "path": "references/quality-rubric.md",
+      "bytes": 15551,
+      "sha256": "8d7b4ca00c7355bffa8c3f5bfa66cbaaff7f8470246eade867d83405464f2ac2"
+    },
+    {
+      "path": "references/reference-skill-lessons.md",
+      "bytes": 8328,
+      "sha256": "2f5ccf0a0598823f77c9e1412fd07708f2d892425851f617b49ff832343ebdef"
+    },
+    {
+      "path": "references/requirement-panels.md",
+      "bytes": 3202,
+      "sha256": "cdad1b466cf69fd6007f9cb16e9e704c892287bb690b2919bd0574585ec3f9b9"
+    },
+    {
+      "path": "references/visual-safety-rules.md",
+      "bytes": 20993,
+      "sha256": "6aa173de2f2a5da560ab2fd76ff39e82ed62719459fd762eaa5c1cc0be3135d5"
+    },
+    {
+      "path": "references/workflow.md",
+      "bytes": 36223,
+      "sha256": "13f8a0b1ec48f89d6abbc41e6b86f67d7b849642112e04eef2534543734837e3"
+    },
+    {
+      "path": "scripts/ppt-layout-guard.js",
+      "bytes": 23360,
+      "sha256": "663b8c156c72ff94c553241cbb83c18511addc147b7bfb2775cafa915529890d"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 39089,
+      "sha256": "ddf06b00932abcc1f2317972565376f385027cf8a52a9b5caeddd1177a5d4dae"
+    }
+  ],
+  "source_inventory": [
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 1477,
+      "sha256": "0df660c1ad1866fb50e7f6047d69408982770e478666e9fed8ac9208411a1b9d"
+    },
+    {
+      "path": "assets/readme/demo-blue-bubble-en.png",
+      "bytes": 938322,
+      "sha256": "8eb904fc58319db20a3a412c09a2ce9252f2991de7f9c2bf9c718ce48138345d"
+    },
+    {
+      "path": "assets/readme/demo-blue-bubble.png",
+      "bytes": 953920,
+      "sha256": "2cba27045543f012de95e7a1c8073991e9d422ba0ec986df4f3ce3000ed6f527"
+    },
+    {
+      "path": "assets/readme/demo-pop-comic-en.png",
+      "bytes": 717149,
+      "sha256": "8606828214f7ddee5639abb616a3f9848402d9548ffba083fe16917bbbe0878b"
+    },
+    {
+      "path": "assets/readme/demo-pop-comic.png",
+      "bytes": 731462,
+      "sha256": "1a9a3e679336b2b3d77cb9f7b5769c8730a45d81457e77e75803faabfb3cbadf"
+    },
+    {
+      "path": "assets/readme/hero-preview-en.png",
+      "bytes": 512307,
+      "sha256": "527b273630a223410fa0d75e101e7d3aa989689b87643a5768d66ac311749df3"
+    },
+    {
+      "path": "assets/readme/hero-preview.png",
+      "bytes": 530496,
+      "sha256": "3727c364e12c095b0664e8855682e79e4faaaba2b616b7c5e19ad0466ecf2af7"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11340,
+      "sha256": "4be6e6e57c9a2687c5639660a8a4e77171603a57830734883865d5d0a28c3ec6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12788,
+      "sha256": "9cfdd685aeffb110df482fa6c7aac0190fad7c39f8988a532a5c78cb904a0c73"
+    },
+    {
+      "path": "README_en.md",
+      "bytes": 11101,
+      "sha256": "2d06faa1420caa1b2b368ce151c9a7a9ccbdc03f0f2d2a3626993afcc977a4b0"
+    },
+    {
+      "path": "references/design-adapter.md",
+      "bytes": 7717,
+      "sha256": "c7efc91e1060932abf5ca6ea0444e7eb7813ca2b4c655b0e98efacd937c124a9"
+    },
+    {
+      "path": "references/design-discovery.md",
+      "bytes": 5267,
+      "sha256": "9e47b09a42b54d6d57d025cfa38de0e87245bede46d09dcf07c959702eb9d422"
+    },
+    {
+      "path": "references/design-dna-schema.md",
+      "bytes": 16826,
+      "sha256": "c0805752ad8746652e504856813c6c0fe7318e1991d7d0e10beac69394a400f4"
+    },
+    {
+      "path": "references/existing-deck-enhancement.md",
+      "bytes": 3389,
+      "sha256": "b04a3998cc6084555f566a7b78f1932f729df270915980b47e4657fba0fa9c89"
+    },
+    {
+      "path": "references/html-generation-rules.md",
+      "bytes": 28914,
+      "sha256": "f7abdf4f7ae133981e4ef4d57ec3a3507d16cfe053a9eb0b992375b9794c63c9"
+    },
+    {
+      "path": "references/image-asset-strategy.md",
+      "bytes": 10620,
+      "sha256": "65932451eee067638bca054a6dd689e4cba2730bf46cbd696ace08e2fc97fb8e"
+    },
+    {
+      "path": "references/output-contract.md",
+      "bytes": 7686,
+      "sha256": "e043d23dd8a3766d7b3a0047cc92cd5efb832f72c78b5baded0ec3abc49b5da7"
+    },
+    {
+      "path": "references/page-spec-contract.md",
+      "bytes": 23283,
+      "sha256": "5776d4e80e6a83d92c0dc80a960b5839ca953897102e321daf9f89214d6387fb"
+    },
+    {
+      "path": "references/profile-management.md",
+      "bytes": 12740,
+      "sha256": "25e839b6667290da4da82f1b80f64aa96faf888457202cc9cad08377679a8193"
+    },
+    {
+      "path": "references/quality-rubric.md",
+      "bytes": 15551,
+      "sha256": "8d7b4ca00c7355bffa8c3f5bfa66cbaaff7f8470246eade867d83405464f2ac2"
+    },
+    {
+      "path": "references/reference-skill-lessons.md",
+      "bytes": 8328,
+      "sha256": "2f5ccf0a0598823f77c9e1412fd07708f2d892425851f617b49ff832343ebdef"
+    },
+    {
+      "path": "references/requirement-panels.md",
+      "bytes": 3202,
+      "sha256": "cdad1b466cf69fd6007f9cb16e9e704c892287bb690b2919bd0574585ec3f9b9"
+    },
+    {
+      "path": "references/visual-safety-rules.md",
+      "bytes": 20993,
+      "sha256": "6aa173de2f2a5da560ab2fd76ff39e82ed62719459fd762eaa5c1cc0be3135d5"
+    },
+    {
+      "path": "references/workflow.md",
+      "bytes": 36223,
+      "sha256": "13f8a0b1ec48f89d6abbc41e6b86f67d7b849642112e04eef2534543734837e3"
+    },
+    {
+      "path": "scripts/ppt-layout-guard.js",
+      "bytes": 23360,
+      "sha256": "663b8c156c72ff94c553241cbb83c18511addc147b7bfb2775cafa915529890d"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 39089,
+      "sha256": "ddf06b00932abcc1f2317972565376f385027cf8a52a9b5caeddd1177a5d4dae"
+    },
+    {
+      "path": "演示截图/1/参考图.webp",
+      "bytes": 420764,
+      "sha256": "d1b244865f6dbacb823c114e3a3ef9bc4f47fdd249306b2134d648f6b89e90a7"
+    },
+    {
+      "path": "演示截图/1/生成的ppt (1).png",
+      "bytes": 278792,
+      "sha256": "d716b5c72de56783398d0a920f7d7f1bdbf9eb81893c54cf15dafccd515b9834"
+    },
+    {
+      "path": "演示截图/1/生成的ppt (2).png",
+      "bytes": 273450,
+      "sha256": "9a8e60911c42fee209a069d23373d8111ee33491aefbf7d3cb2fc2860354613e"
+    },
+    {
+      "path": "演示截图/2/参考图 (1).webp",
+      "bytes": 301730,
+      "sha256": "a3fecaf7687bdfaf55cad20afd251902dcce9b4ec370e2a6776d9b7d4be3eef2"
+    },
+    {
+      "path": "演示截图/2/参考图 (2).webp",
+      "bytes": 457480,
+      "sha256": "3c87dcfc7ca159415a004f5c75bbd967e794a4f00d9b5c5f003c32450b6bd23e"
+    },
+    {
+      "path": "演示截图/2/生成的ppt (1).png",
+      "bytes": 593545,
+      "sha256": "ffc8c83eb4e8c459125281c52d0e0dd32052f9425f9a8ccc8c9839398059d5e8"
+    },
+    {
+      "path": "演示截图/2/生成的ppt (2).png",
+      "bytes": 654650,
+      "sha256": "cb1145fb7c019dc0028dd398d811c60418bb91b457b5f3f821f47c8661f93c13"
+    },
+    {
+      "path": "演示截图/2/生成的ppt (3).png",
+      "bytes": 1268503,
+      "sha256": "5c852d20bbe904f16f582996053e51af91fe1aa37de54449ca0cd0a5ec38a797"
+    }
+  ],
+  "excluded_nonruntime": [
+    {
+      "path": "assets/readme/demo-blue-bubble-en.png",
+      "bytes": 938322,
+      "sha256": "8eb904fc58319db20a3a412c09a2ce9252f2991de7f9c2bf9c718ce48138345d"
+    },
+    {
+      "path": "assets/readme/demo-blue-bubble.png",
+      "bytes": 953920,
+      "sha256": "2cba27045543f012de95e7a1c8073991e9d422ba0ec986df4f3ce3000ed6f527"
+    },
+    {
+      "path": "assets/readme/demo-pop-comic-en.png",
+      "bytes": 717149,
+      "sha256": "8606828214f7ddee5639abb616a3f9848402d9548ffba083fe16917bbbe0878b"
+    },
+    {
+      "path": "assets/readme/demo-pop-comic.png",
+      "bytes": 731462,
+      "sha256": "1a9a3e679336b2b3d77cb9f7b5769c8730a45d81457e77e75803faabfb3cbadf"
+    },
+    {
+      "path": "assets/readme/hero-preview-en.png",
+      "bytes": 512307,
+      "sha256": "527b273630a223410fa0d75e101e7d3aa989689b87643a5768d66ac311749df3"
+    },
+    {
+      "path": "assets/readme/hero-preview.png",
+      "bytes": 530496,
+      "sha256": "3727c364e12c095b0664e8855682e79e4faaaba2b616b7c5e19ad0466ecf2af7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12788,
+      "sha256": "9cfdd685aeffb110df482fa6c7aac0190fad7c39f8988a532a5c78cb904a0c73"
+    },
+    {
+      "path": "README_en.md",
+      "bytes": 11101,
+      "sha256": "2d06faa1420caa1b2b368ce151c9a7a9ccbdc03f0f2d2a3626993afcc977a4b0"
+    },
+    {
+      "path": "演示截图/1/参考图.webp",
+      "bytes": 420764,
+      "sha256": "d1b244865f6dbacb823c114e3a3ef9bc4f47fdd249306b2134d648f6b89e90a7"
+    },
+    {
+      "path": "演示截图/1/生成的ppt (1).png",
+      "bytes": 278792,
+      "sha256": "d716b5c72de56783398d0a920f7d7f1bdbf9eb81893c54cf15dafccd515b9834"
+    },
+    {
+      "path": "演示截图/1/生成的ppt (2).png",
+      "bytes": 273450,
+      "sha256": "9a8e60911c42fee209a069d23373d8111ee33491aefbf7d3cb2fc2860354613e"
+    },
+    {
+      "path": "演示截图/2/参考图 (1).webp",
+      "bytes": 301730,
+      "sha256": "a3fecaf7687bdfaf55cad20afd251902dcce9b4ec370e2a6776d9b7d4be3eef2"
+    },
+    {
+      "path": "演示截图/2/参考图 (2).webp",
+      "bytes": 457480,
+      "sha256": "3c87dcfc7ca159415a004f5c75bbd967e794a4f00d9b5c5f003c32450b6bd23e"
+    },
+    {
+      "path": "演示截图/2/生成的ppt (1).png",
+      "bytes": 593545,
+      "sha256": "ffc8c83eb4e8c459125281c52d0e0dd32052f9425f9a8ccc8c9839398059d5e8"
+    },
+    {
+      "path": "演示截图/2/生成的ppt (2).png",
+      "bytes": 654650,
+      "sha256": "cb1145fb7c019dc0028dd398d811c60418bb91b457b5f3f821f47c8661f93c13"
+    },
+    {
+      "path": "演示截图/2/生成的ppt (3).png",
+      "bytes": 1268503,
+      "sha256": "5c852d20bbe904f16f582996053e51af91fe1aa37de54449ca0cd0a5ec38a797"
+    }
+  ],
+  "reference_closure": "All fourteen local references and sole script present and read completely. Two project READMEs and fourteen marketing/demo images are not runtime dependencies and were inventoried, not manually reviewed.",
+  "source_archive_sha256": "a3b6493510033e2e24685f55fed2128282a2c46764db02531a3fc57754a33555",
+  "upstream_preserved": true,
+  "verification": [
+    "18 staged files are exact-byte copies of pinned source; SHA-256 recorded for all 34 source files",
+    "No upstream code executed"
+  ],
+  "script_execution": [],
+  "skill_application": false,
+  "installation": false,
+  "chinese_support": "Explicit Chinese/mixed-script headline line-height, tracking, semantic line breaks and density rules. No bundled CJK fonts; actual Traditional Chinese or bilingual render not tested.",
+  "style_scope": {
+    "engines": 1,
+    "fixed_named_styles": null,
+    "layout_archetypes": 14,
+    "motion_groups": 5,
+    "scenario_adapters": 9,
+    "note": "These are reusable guidance, not 28 distinct installable styles. Skill explicitly avoids fixed templates."
+  },
+  "fit": "HTML presentation design engine with fixed 1920x1080 uniformly scaled stage; not native responsive website engine. Label any website adaptation or deck demonstration accurately.",
+  "review_findings": [
+    {
+      "severity": "behavior-limitation",
+      "file": "scripts/ppt-layout-guard.js",
+      "finding": "Regex extraction consumes outer div text and can skip nested heading/paragraph budgets and heading checks. Open PR3 independently describes this issue; source reasoning only, no reproduction run."
+    },
+    {
+      "severity": "behavior-limitation",
+      "file": "scripts/ppt-layout-guard.js",
+      "finding": "Static heuristic inspects inline styles and regex HTML rather than browser layout; layout_box_budget presence is a global string check, not numeric budget validation. Nested slide tags can truncate extraction. PASS cannot establish visual fit, contrast or accessibility."
+    },
+    {
+      "severity": "io-boundary",
+      "file": "scripts/ppt-layout-guard.js",
+      "finding": "Uses only fs/path; no network, child process, eval or credential access. Reads supplied HTML; optional --report writes supplied path without backup. Caller must scope paths and preserve existing files."
+    },
+    {
+      "severity": "workflow-compatibility",
+      "file": "SKILL.md",
+      "finding": "Contains repeated decision gates and default no-browser rules; approved user/project scope and required real-browser checks take priority. Preserve upstream text."
+    },
+    {
+      "severity": "native-discovery-unverified",
+      "file": "SKILL.md",
+      "finding": "Upstream name PPT-Design-DNA uses uppercase. Catalog identifier ppt-design-dna differs only for registry format; preserve upstream frontmatter and verify native discovery separately."
+    }
+  ],
+  "limits": [
+    "Source review is not successful invocation, installation, native discovery, browser QA or comparative benefit.",
+    "Nonruntime README screenshots were not inspected.",
+    "No independent verification of external PR quality/test claims."
+  ],
+  "adoption_evidence": [
+    "https://github.com/dakjdakd/PPT-Design-DNA/pull/2",
+    "https://www.skills.sh/dakjdakd/ppt-design-dna/ppt-design-dna"
+  ]
+}

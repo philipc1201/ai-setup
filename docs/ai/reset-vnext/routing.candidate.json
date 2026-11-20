@@ -1,0 +1,42 @@
+{
+  "status": "CANDIDATE_NOT_DEPLOYED",
+  "subscriptions_user_reported": {
+    "chatgpt": "Pro20, one account",
+    "claude": "Max20",
+    "cursor": "Pro+",
+    "google": "AI Pro"
+  },
+  "billing_changes": false,
+  "fixed_model_effort_floor": "high",
+  "codex": {
+    "high_work": "gpt-6-astra",
+    "ordinary_candidates": [
+      "gpt-5.6-terra",
+      "gpt-5.6-luna"
+    ],
+    "excluded": [
+      "gpt-5.6-sol"
+    ],
+    "actual_availability_required": true
+  },
+  "claude": {
+    "preferred_lead_reviewer": "claude-fable-5-1",
+    "previously_approved_availability_alternative": "claude-opus-5",
+    "ordinary_candidate": "claude-sonnet-5",
+    "fallback_automatic": false,
+    "alternative_allowed_only_for": "observed quota or availability limit"
+  },
+  "cursor": {
+    "selector": "auto",
+    "adapter_model": "inherit",
+    "fixed_backend_claim": false
+  },
+  "antigravity": {
+    "status": "NATIVE_NOT_RUN",
+    "model": null,
+    "dispatch_enabled": false
+  },
+  "refusal_policy": "Stop on safety, permissions, auth or data-policy denial; no provider hopping",
+  "mythos_enabled": false,
+  "api_billing_enabled": false
+}

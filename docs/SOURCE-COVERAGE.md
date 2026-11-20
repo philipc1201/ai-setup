@@ -1,3 +1,5 @@
+> Historical v3 record. For current native-first operation read [WORKFLOW-GUIDE.md](WORKFLOW-GUIDE.md) and [RESET-STATUS.md](RESET-STATUS.md). Do not execute old bootstrap/promotion procedures.
+
 # Source coverage — 2026-09-05
 
 **誠實界線：本輪（2026-09-09）喺本機定位到用戶提供嘅System Card PDF，但仍未做逐頁分析，亦未引用其中表格/benchmark。** 檔案：`C:/Users/phili/Downloads/Claude Fable 5.pdf`，16,397,488 bytes，SHA-256 `b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39`，mtime 2026-09-05T11:59:28。封面經 Claude 直接讀取核實為《System Card: Claude Fable 5.1 & Claude Mythos 5.1》（Anthropic，2026-09-01）——即係之前記錄「下載失敗」嗰份文件本身，Philip 唔需要再下載一次。只核實咗身分（封面頁），未讀全文；任何 benchmark、ranking 或數據保留結論仍然未有依據。原下載與 web fetch 失敗屬歷史事實，精確PDF網址保留在sources.json。Mythos 維持 disabled，定位到文件唔改變呢一點。

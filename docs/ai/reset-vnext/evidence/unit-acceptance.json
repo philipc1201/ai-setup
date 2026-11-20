@@ -1,0 +1,19 @@
+{
+  "status": "COMMANDS_PASSED",
+  "bundle_digest": "9273ae048724c66295d8a72505462bece2f6be12873d9b3b24f359e0d81b3bbe",
+  "checked_head": "105c119d890d1b9bf6cbac489732a24961f99cdd",
+  "cwd": "C:\\Users\\phili\\AppData\\Local\\Temp\\ai-workflow-reset-vnext-20260919\\worktree",
+  "created_at": "2026-09-19T11:07:49.961487+00:00",
+  "results": [
+    {
+      "id": "canary-behavior",
+      "status": "EXIT_ZERO",
+      "exit_code": 0,
+      "stdout": "✔ adding a Chinese title preserves text and normalizes outer whitespace (6.9408ms)\n✔ invalid or empty input cannot silently become a scheduled post (1.1422ms)\n✔ platform and status filters combine rather than showing either condition (0.4006ms)\n✔ all posts are ordered by planned date without mutating the source list (18.1172ms)\nℹ tests 4\nℹ suites 0\nℹ pass 4\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 43.7169\n",
+      "stderr": ""
+    }
+  ],
+  "scope": null,
+  "projection": null,
+  "release": "NOT_AUTOMATICALLY_APPROVED"
+}

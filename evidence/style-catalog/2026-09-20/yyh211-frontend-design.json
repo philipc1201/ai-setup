@@ -1,0 +1,44 @@
+{
+  "id": "yyh211-frontend-design",
+  "display_name": "Frontend Design (YYH211)",
+  "repository": "YYH211/Claude-meta-skill",
+  "commit": "ba6f50c5724d88130ecb3a3685d0d947dc026454",
+  "skill_path": "frontend-design/SKILL.md",
+  "install_root": "frontend-design",
+  "license": "MIT",
+  "identity_status": "PINNED",
+  "source_review_status": "PACKAGE_REVIEWED",
+  "reviewed_files": [
+    "frontend-design/SKILL.md",
+    "LICENSE"
+  ],
+  "review_limits": "The complete frontend-design package is one SKILL.md; root MIT license also reviewed. Other independent skills in this multi-skill repository were not reviewed and are outside the install boundary.",
+  "chinese_support": {
+    "classification": "CHINESE_INSTRUCTIONS_ONLY_LAYOUT_UNVERIFIED",
+    "evidence": "The complete SKILL.md is Chinese-authored frontend design guidance with 13 aesthetic directions and CSS examples.",
+    "limitations": "No Chinese/CJK font stack, script-specific line breaking, punctuation, or bilingual layout rules found. Latin-font examples are not evidence of Chinese typography support. No browser Chinese demo tested."
+  },
+  "distinctive_scope": "Chinese-language general frontend guidance: typography, palettes, composition, motion and anti-template review.",
+  "risks": [
+    "Same upstream skill name frontend-design as the existing GED skill; must use a distinct catalog identity.",
+    "Blanket system-font restriction needs project-specific Chinese fallback adaptation.",
+    "Animation examples and reduced-motion recommendations require implementation review; no runtime tests supplied."
+  ],
+  "recommended_catalog_state": "REVIEWED_DORMANT_CHINESE_LAYOUT_UNVERIFIED",
+  "ready_for_source_install": true,
+  "demo_chinese_acceptance": "UNVERIFIED",
+  "source_url": "https://github.com/YYH211/Claude-meta-skill/blob/ba6f50c5724d88130ecb3a3685d0d947dc026454/frontend-design/SKILL.md",
+  "source_copy": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-web\\YYH211__Claude-meta-skill",
+  "actual_skill_application": false,
+  "upstream_execution": false,
+  "preserved_files": [
+    "frontend-design/SKILL.md",
+    "LICENSE"
+  ],
+  "unreviewed_preserved_files": [],
+  "pinned_tree_blob_count": 95,
+  "file_hashes": {
+    "LICENSE": "4f98f5923675ecb0ce58c2bf97d51bb82f16835ad01ca8891debbc697894723c",
+    "SKILL.md": "b187dcdfbbd90f5269ba12e1b1c549e987c79ee606e54e5822464d7f9f29e853"
+  }
+}

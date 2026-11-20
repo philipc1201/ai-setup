@@ -1,0 +1,2601 @@
+{
+  "date": "2026-09-20",
+  "scope": "Public Chinese-related visual/style research; no claim of internet completeness",
+  "packages": [
+    {
+      "id": "editorial-card-screenshot",
+      "repo": "https://github.com/shaom/infocard-skills",
+      "commit": "e1121078dc305e62316221c4bc8a445a9ea14cc5",
+      "resolved_path": "skills/editorial-card-screenshot",
+      "stage": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-main\\packages\\editorial-card-screenshot",
+      "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-main\\editorial-card-screenshot-review.json",
+      "purpose": "Chinese SC fonts and editorial reference explicit; Hybrid/Bold/Refined.",
+      "chinese_support": "Chinese SC fonts and editorial reference explicit; Hybrid/Bold/Refined.",
+      "dependencies": [
+        "local-browser-on-use",
+        "Google-Fonts-on-use"
+      ],
+      "domain": "editorial-design",
+      "trigger": "On explicit task need; dormant catalog; verify intended medium and Chinese output before use"
+    },
+    {
+      "id": "analyze-skill",
+      "repo": "https://github.com/A-Min-Z/analyze-skill",
+      "commit": "703f7eed21ebebf2ad9deb5c58bb4fc2374bcbfd",
+      "resolved_path": ".",
+      "stage": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-main\\packages\\analyze-skill",
+      "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-main\\analyze-skill-review.json",
+      "purpose": "Explicit Noto Sans SC Chinese body, financial-editorial visual style for skill explanation; not general corporate website engine.",
+      "chinese_support": "Explicit Noto Sans SC Chinese body, financial-editorial visual style for skill explanation; not general corporate website engine.",
+      "dependencies": [
+        "local-browser-on-use",
+        "Google-Fonts-on-use"
+      ],
+      "domain": "editorial-design",
+      "trigger": "On explicit task need; dormant catalog; verify intended medium and Chinese output before use"
+    },
+    {
+      "id": "gzh-design",
+      "repo": "https://github.com/isjiamu/gzh-design-skill",
+      "commit": "ba1f4175519b481cb3566616c9e5178705067904",
+      "resolved_path": ".",
+      "stage": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-manus\\packages\\gzh-design",
+      "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-manus\\gzh-design-REVIEW.json",
+      "purpose": "Chinese WeChat article typography; six current editorial themes; AGPL-3.0-or-later; catalog-only, explicitly not generic website engine",
+      "upstream_name": "gzh-design",
+      "dependencies": [],
+      "chinese_support": "Explicit Chinese text/layout/font instructions; six registered themes; source-reviewed only, Traditional Chinese and bilingual rendering not validated.",
+      "behavior": "SOURCE_REVIEW_ONLY_NOT_EXECUTED",
+      "domain": "editorial-design",
+      "trigger": "On explicit task need; dormant catalog; verify intended medium and Chinese output before use"
+    },
+    {
+      "id": "yyh211-frontend-design",
+      "repo": "https://github.com/YYH211/Claude-meta-skill",
+      "commit": "ba6f50c5724d88130ecb3a3685d0d947dc026454",
+      "resolved_path": "frontend-design",
+      "stage": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-main\\packages\\yyh211-frontend-design",
+      "review": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-main\\yyh211-frontend-design-review.json",
+      "purpose": "Chinese-language general frontend guidance: typography, palettes, composition, motion and anti-template review.",
+      "chinese_support": "CHINESE_INSTRUCTIONS_ONLY_LAYOUT_UNVERIFIED; No Chinese/CJK font stack, script-specific line breaking, punctuation, or bilingual layout rules found. Latin-font examples are not evidence of Chinese typography support. No browser Chinese demo tested.",
+      "upstream_name": "frontend-design",
+      "domain": "frontend-design",
+      "trigger": "On explicit task need; dormant catalog; verify intended medium and Chinese output before use"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "design-md",
+      "repo": "https://github.com/arumwu/design-md-skill",
+      "commit": "a2c267673ec9dc166a8b769f3dae391f8640894f",
+      "path_hint": "SKILL.md",
+      "purpose": "website-brand-style-index; 74 brands; CJK implementation unverified",
+      "chinese_support": "Traditional Chinese quickstart only; entrypoint lacks Chinese typography; external voltagent/awesome-design-md dependency not reviewed.",
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "license_identified": "MIT",
+      "catalog_note": "Discovery entry only; not installed or executed; preserve for future use.",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "printable-docs",
+      "repo": "https://github.com/sam33339999/printable-docs-skill",
+      "commit": "c28965369102d80758c35c1d4bb70e287b09b174",
+      "path_hint": "SKILL.md",
+      "purpose": "Traditional-Chinese-print-editorial-layout; 39 A4 templates",
+      "chinese_support": "Explicit TC embedded font fallback in SKILL; full package not reviewed; no root license or GitHub license identified.",
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "license_identified": null,
+      "catalog_note": "Discovery entry only; not installed or executed; preserve for future use.",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "stem-illustration",
+      "repo": "https://github.com/liangdabiao/stem-illustration-skill",
+      "commit": "80bc2bb1919db51f3afe67cd5921ccdfc850e733",
+      "path_hint": "SKILL.md",
+      "purpose": "Chinese-bilingual-scientific-illustration-style; 24 templates",
+      "chinese_support": "Explicit SC fonts and bilingual typography; scripts/API dependency not audited/executed; no root license identified.",
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "license_identified": null,
+      "catalog_note": "Discovery entry only; not installed or executed; preserve for future use.",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "ppt-design-dna",
+      "repo": "https://github.com/dakjdakd/PPT-Design-DNA",
+      "commit": "5d1d84cf952f16920d893b6c04bd7cb7cff9d155",
+      "path_hint": "SKILL.md",
+      "purpose": "Chinese-bilingual-HTML-slide-visual-system",
+      "chinese_support": "Explicit CJK title leading/zero tracking/semantic line breaks in SKILL; Apache-2.0 identified; full scripts/references pending.",
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "license_identified": "Apache-2.0",
+      "catalog_note": "Discovery entry only; not installed or executed; preserve for future use.",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "open-design-style-library",
+      "repo": "https://github.com/nexu-io/open-design",
+      "commit": "7413c6daa10e9c038752ddd4910fc0c684eca38e",
+      "path_hint": "skills/design-brief/SKILL.md",
+      "purpose": "design-workbench-and-style-template-library; discovery umbrella not 537 qualified skills",
+      "chinese_support": "Traditional Chinese documentation; skill/template tree enumerated; individual Chinese typography support and full dependency review pending.",
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "license_identified": "Apache-2.0",
+      "catalog_note": "Discovery entry only; not installed or executed; preserve for future use.",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "manus-ui-style",
+      "name": "manus-ui-style",
+      "repo": "https://github.com/cicia-night/manus-ui-style",
+      "commit": "aae881cbf423df0b8a40f240a9be3a1df2096cb0",
+      "path_hint": ".",
+      "purpose": "Six Manus style archetypes with CJK font intent; missing LICENSE; metadata only, brand-specific and not installable",
+      "chinese_support": "SKILL font table explicitly names Noto Serif / Noto Sans for Asian scripts; conflicts with strict only Libre Baskerville/DM Sans rule. Source intent only, no rendered proof.",
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "license_status": "NO_LICENSE_FOUND",
+      "source_review": "SKILL and style-archetypes read; entire tree inventoried; remainder not installation-reviewed",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "acid-depth-poster",
+      "name": "acid-depth-poster",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "acid-depth-poster/SKILL.md",
+      "purpose": "酸性實驗海報; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "acid-depth-poster/SKILL.md",
+          "line": 33,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/acid-depth-poster/SKILL.md#L33",
+          "text": "| 文字语言 | 默认中文为主；用户要英文版才改 |"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "bauhaus-visual",
+      "name": "bauhaus-visual",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "bauhaus-visual/SKILL.md",
+      "purpose": "包豪斯視覺; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "bauhaus-visual/references/presets.md",
+          "line": 13,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/bauhaus-visual/references/presets.md#L13",
+          "text": "TYPOGRAPHY / TEXT — bold modernist sans-serif for the Latin, a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) for the Chinese, with clear hierarchy; render exactly \"<LATIN>\" as the dominant visual title and 「<中文标题>」 as a smaller supporting line; no long body text."
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "brand-icon-banner",
+      "name": "brand-icon-banner",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "brand-icon-banner/SKILL.md",
+      "purpose": "立體品牌圖標橫幅; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "brand-icon-banner/SKILL.md",
+          "line": 8,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/brand-icon-banner/SKILL.md#L8",
+          "text": "把**一条关于某个平台/产品的判断**编译成**一条**可直接交给图像模型的提示词。风格锁死：近白影棚虚空，右侧悬一枚厚圆角立体 App 图标载着真实品牌 logo，左侧三层中文文字压在同一条水平轴上。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "craft-diorama-still-life",
+      "name": "craft-diorama-still-life",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "craft-diorama-still-life/SKILL.md",
+      "purpose": "手作擬物靜物; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "craft-diorama-still-life/SKILL.md",
+          "line": 24,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/craft-diorama-still-life/SKILL.md#L24",
+          "text": "从文章或主题本身推断标题语言——中文标题就配中文标题和副标题。用一句话说明选了哪种，让用户能翻，**不要停下来等回答**；只有源头真的没给出任何语言信号时才问。印在道具上的字串一律英文。章节图永远不带大标题。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+        "Chinese cover titles are supported, but chapter images and text on props are explicitly English-only upstream."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "cyber-terminal-schematic",
+      "name": "cyber-terminal-schematic",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "cyber-terminal-schematic/SKILL.md",
+      "purpose": "賽博終端示意圖; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "cyber-terminal-schematic/SKILL.md",
+          "line": 81,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/cyber-terminal-schematic/SKILL.md#L81",
+          "text": "## 标签语言（中文可用，受控）"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+        "Short Chinese node/axis labels are allowed; HUD text remains Latin and numerals upstream."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "duotone-press-collage",
+      "name": "duotone-press-collage",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "duotone-press-collage/SKILL.md",
+      "purpose": "雙色套印拼貼; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "duotone-press-collage/SKILL.md",
+          "line": 33,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/duotone-press-collage/SKILL.md#L33",
+          "text": "7. **标签块规格固定**：黑色实心矩形 + 左缘一条专色竖条 + 右上角切角 + 白色重量级中文，2–4 字。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+        "gpt-image-prompt-spec is referenced but not packaged. Visual identity prompt-contract repeats core rules; upstream identity/version remains unresolved."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "engineering-blueprint-sheet",
+      "name": "engineering-blueprint-sheet",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "engineering-blueprint-sheet/SKILL.md",
+      "purpose": "工程圖紙; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "engineering-blueprint-sheet/SKILL.md",
+          "line": 69,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/engineering-blueprint-sheet/SKILL.md#L69",
+          "text": "5. **主标题**：用户原文照抄，不翻译不润色；中文主标建议 2-8 字。只有封面渲染大标题。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "flat-field-cover-poster",
+      "name": "flat-field-cover-poster",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "flat-field-cover-poster/SKILL.md",
+      "purpose": "平塗色場封面海報; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "flat-field-cover-poster/references/compile-contract.md",
+          "line": 88,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/flat-field-cover-poster/references/compile-contract.md#L88",
+          "text": "**中文标题未实测**：四条实测全是拉丁字母，`tall condensed capitals` 是拉丁字形特征，中文没有对应物。用户要中文时，把 Composition 和 Text 里的 `tall condensed capitals` 整体换成 `an oversized headline in a heavy condensed Chinese sans (思源黑体 / Source Han Sans, Heavy)`，删掉 `capitals`。字形逐字核对；笔画多的字偶尔会糊，多生成两张挑，不要退回后期排字。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+        "Upstream explicitly says Chinese rendering was not tested in its cited sample run."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "grainy-plane-style",
+      "name": "grainy-plane-style",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "grainy-plane-style/SKILL.md",
+      "purpose": "顆粒棱面插畫; raster prompt, not website engine",
+      "chinese_support": "CHINESE_RELATED_TEXT_FREE_VISUAL_NOT_TYPOGRAPHY_VALIDATION",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "grainy-plane-style/references/from-scratch.md",
+          "line": 41,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/grainy-plane-style/references/from-scratch.md#L41",
+          "text": "Text in image: no text."
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+        "Default output is text-free; Chinese-language instructions or Chinese cultural style do not prove Chinese glyph rendering.",
+        "references/test-log.md is referenced but absent; .gitignore identifies it as private internal test history."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "halftone-ui-collage",
+      "name": "halftone-ui-collage",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "halftone-ui-collage/SKILL.md",
+      "purpose": "網點 UI 拼貼; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "halftone-ui-collage/SKILL.md",
+          "line": 32,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/halftone-ui-collage/SKILL.md#L32",
+          "text": "**标题语言规则：**严格继承用户的标题语言。中文输入就输出中文 kicker、标题和卡片标签；英文输入就输出英文。单张图内所有可读文字只能用同一种语言，绝不自行中英混排。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+        "One language per image upstream; separate EN and Chinese outputs rather than simultaneous bilingual text."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "ink-satire-figures",
+      "name": "ink-satire-figures",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "ink-satire-figures/SKILL.md",
+      "purpose": "白描諷刺人物; raster prompt, not website engine",
+      "chinese_support": "CHINESE_RELATED_TEXT_FREE_VISUAL_NOT_TYPOGRAPHY_VALIDATION",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "ink-satire-figures/SKILL.md",
+          "line": 134,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/ink-satire-figures/SKILL.md#L134",
+          "text": "- **画面零文字**：无标题、说明、对白框、标签、签名、印章、标志、水印。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+        "Default output is text-free; Chinese-language instructions or Chinese cultural style do not prove Chinese glyph rendering."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "mono-editorial-banner",
+      "name": "mono-editorial-banner",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "mono-editorial-banner/SKILL.md",
+      "purpose": "黑白編輯橫幅; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "mono-editorial-banner/SKILL.md",
+          "line": 32,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/mono-editorial-banner/SKILL.md#L32",
+          "text": "一次选一个，整组统一。两个寄存器**地位对等**，中文不是英文的降级版。**所有渲染文字都是衬线体**，这是本风格的身份特征。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "neo-brutalist-poster",
+      "name": "neo-brutalist-poster",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "neo-brutalist-poster/SKILL.md",
+      "purpose": "新粗野主義海報; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "neo-brutalist-poster/SKILL.md",
+          "line": 22,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/neo-brutalist-poster/SKILL.md#L22",
+          "text": "2. **主标题**：用户给了原文照抄，不翻译不润色；中文标题建议 2-4 字，最多一行小副标题。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "outline-figure-explainer",
+      "name": "outline-figure-explainer",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "outline-figure-explainer/SKILL.md",
+      "purpose": "簡筆人物說明插圖; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "outline-figure-explainer/SKILL.md",
+          "line": 81,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/outline-figure-explainer/SKILL.md#L81",
+          "text": "2. **标签文字**：色块下方的小字。**中英文都可以直接写**，中文按原样渲染，不要因为怕出错就改成英文或改成留白后期加。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+        "gpt-image-prompt-spec is referenced but not packaged. Visual identity prompt-contract repeats core rules; upstream identity/version remains unresolved."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "paper-workflow-hero",
+      "name": "paper-workflow-hero",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "paper-workflow-hero/SKILL.md",
+      "purpose": "暖紙流程主視覺; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "paper-workflow-hero/SKILL.md",
+          "line": 55,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/paper-workflow-hero/SKILL.md#L55",
+          "text": "| 中文字形 | **未验证**——首轮五张全走英文。真要用中文按 evals 里那条测，崩了先缩标题字数 |"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+        "Upstream explicitly says Chinese rendering was not tested in its cited sample run."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "plakatstil-object-poster",
+      "name": "plakatstil-object-poster",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "plakatstil-object-poster/SKILL.md",
+      "purpose": "實物廣告海報; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "plakatstil-object-poster/SKILL.md",
+          "line": 10,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/plakatstil-object-poster/SKILL.md#L10",
+          "text": "核心原则：**风格锁死，方案放开；默认输出已决策的成品 prompt；用户要模板时，输出中文可改字段在前、英文固定风格在后的复制即用结构。**"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "quiet-paper-specimen",
+      "name": "quiet-paper-specimen",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "quiet-paper-specimen/SKILL.md",
+      "purpose": "安靜紙面標本; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "quiet-paper-specimen/SKILL.md",
+          "line": 12,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/quiet-paper-specimen/SKILL.md#L12",
+          "text": "核心原则：**风格锁死，方案放开；默认输出已决策的成品 prompt；用户要模板时，输出中文可改字段在前、英文固定风格在后的复制即用结构。**"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "swiss-typographic-poster",
+      "name": "swiss-typographic-poster",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "swiss-typographic-poster/SKILL.md",
+      "purpose": "瑞士字體海報; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "swiss-typographic-poster/SKILL.md",
+          "line": 25,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/swiss-typographic-poster/SKILL.md#L25",
+          "text": "1. **标题**（必需）——中文主题词或一句短标题。缺失时只问这一个问题。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "travel-collage-postcard",
+      "name": "travel-collage-postcard",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "travel-collage-postcard/SKILL.md",
+      "purpose": "旅行拼貼明信片; raster prompt, not website engine",
+      "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "travel-collage-postcard/SKILL.md",
+          "line": 80,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/travel-collage-postcard/SKILL.md#L80",
+          "text": "- 中文城市默认不出现拼音、英文和拉丁字母，方向写作“北纬、南纬、东经、西经”；"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "visual-identity-expander",
+      "name": "visual-identity-expander",
+      "repo": "https://github.com/FANzR-arch/Phil-design-skills",
+      "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+      "path_hint": "visual-identity-expander/SKILL.md",
+      "purpose": "視覺身份延展; raster prompt, not website engine",
+      "chinese_support": "SHARED_CHINESE_GUIDE_AND_USER_LANGUAGE_TEXT_RENDER_UNVERIFIED",
+      "domain": "visual-design",
+      "license_status": "NOT_SPECIFIED",
+      "chinese_evidence": [
+        {
+          "path": "CHINESE-TYPOGRAPHY.md",
+          "line": 3,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+          "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+        },
+        {
+          "path": "visual-identity-expander/references/prompt-contract.md",
+          "line": 31,
+          "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/visual-identity-expander/references/prompt-contract.md#L31",
+          "text": "对齐 `gpt-image-prompt-spec`。定序，可省略不可乱序。分段带标签写，正文英文，画面内文字按用户给的语言。"
+        }
+      ],
+      "caveats": [
+        "No website UI implementation, responsive behavior or accessible HTML is provided.",
+        "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+        "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+        "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+        "gpt-image-prompt-spec is referenced but not packaged. Visual identity prompt-contract repeats core rules; upstream identity/version remains unresolved."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "jiji262-claude-design",
+      "repo": "https://github.com/jiji262/claude-design-skill",
+      "commit": "35a20e5ada2c9e768d1bc094ce1ef3218f48684b",
+      "path_hint": "SKILL.md",
+      "purpose": "10 style philosophies across 5 schools; design canvases, prototypes, slides and timeline motion.",
+      "chinese_support": {
+        "classification": "CHINESE_README_ONLY_LAYOUT_UNVERIFIED",
+        "evidence": "README.zh.md exists; its line 53 explicitly describes bilingual README files that the agent does not read.",
+        "limitations": "No Chinese font, CJK or Chinese mixing/layout rule located in the full downloaded-text keyword scan; reviewed style references mostly specify Latin or Japanese fonts. No bilingual rendered acceptance."
+      },
+      "license_identified": "MIT",
+      "review_limits": "Core SKILL, all 9 reference documents, all 6 runtime starter assets and MIT were read completely. The install root also contains linked demo/gallery HTML; these 14 HTML files, top-level readmes/test-prompts and three image files were not fully reviewed. Therefore the whole root package is NOT_REVIEWED. 38 text files preserved; 3 documentation PNGs were not downloaded.",
+      "risks": [
+        "Root AGENTS/CLAUDE files attempt to set Git author identity for the source author's account; research treated these as untrusted source data, not instructions.",
+        "React/Babel CDN prototypes and optional host window.claude.complete calls require dependency/data-boundary decisions; do not execute by default.",
+        "Wildcard postMessage host integration needs origin validation before production use.",
+        "Starter templates lack complete responsive/accessibility behavior; source review does not establish runtime quality."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "simonzhangm-web-design-engineer",
+      "repo": "https://github.com/SimonZhangM/web-design-skill",
+      "commit": "ea0c0c8e88e0907906d013082b75d5d6d159c185",
+      "path_hint": "skills/web-design-engineer/SKILL.md",
+      "purpose": "25 named website design recipes, grouped by school, plus design critique and frontend prototype guidance.",
+      "chinese_support": {
+        "classification": "CHINESE_README_ONLY_LAYOUT_UNVERIFIED",
+        "evidence": "README.zh-CN.md is present. Readme typography comparison mentions Noto Serif SC as the BEFORE example. MUJI recipe line 18 names Noto Sans CJK JP explicitly for Japanese-bilingual deployments.",
+        "limitations": "A Chinese font in a rejected before-example and a Japanese font recipe do not establish Chinese support. No Chinese font fallback or Chinese layout guidance located in all 33 package files by keyword search; references not all fully read."
+      },
+      "license_identified": "MIT",
+      "review_limits": "Complete install subtree (33 files) plus root MIT downloaded. Core SKILL, manifest, MIT and MUJI recipe fully read; remaining 30 package files were searched, not fully reviewed. Whole 533-blob repository contains unrelated skills outside this boundary.",
+      "risks": [
+        "Manifest homepage points to ConardLi/garden-skills; this pin identifies the SimonZhangM repository copy, not an independently verified canonical upstream.",
+        "Prototype guidance allows CDN resources and real asset download; neither run during research.",
+        "Multiple procedural checkpoints are subordinate to the user's already approved scope."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "cinematic-ui",
+      "repo": "https://github.com/akseolabs-seo/cinematic-ui",
+      "commit": "24a66c1d6140c21ec0d0e4d9ef663a97264003de",
+      "path_hint": "SKILL.md",
+      "purpose": "Film/director-derived site composition, storyboards, cinematic typography and restrained motion libraries.",
+      "chinese_support": {
+        "classification": "EXPLICIT_CHINESE_PROMPT_SUPPORT_LAYOUT_UNVERIFIED",
+        "evidence": "SKILL.md description explicitly includes requests phrased in Chinese; Start requires mirroring the user's language in questions and deliverables. Repository has both README.zh-TW.md and README.zh-CN.md.",
+        "limitations": "Selected typography files name general Noto Sans/Serif and Japanese Noto Sans JP but no SC/TC font policy. Whole library not reviewed, so Chinese layout support remains unverified. No bilingual rendered acceptance."
+      },
+      "license_identified": "MIT",
+      "review_limits": "Pinned recursive tree has 51 blobs. Seven selected files downloaded; four fully reviewed, two typography references only keyword-searched and Traditional Chinese README only discovery-inspected. Large linked library including 2.37 MB design-dna-db.txt and adapters remains unreviewed. Cannot install or activate whole package on this review.",
+      "risks": [
+        "Large reference library and cross-tool auto-loading adapters must be fully reviewed before installation.",
+        "Research-first workflow can trigger external site research; all company material stays local unless separately authorized.",
+        "Heavy effects require responsive, reduced-motion and real browser verification; no effect was executed in research."
+      ],
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "diagram-design",
+      "repo": "https://github.com/cathrynlavery/diagram-design",
+      "commit": "dc1ace47b99a419e42d01a03cb6ace5346efa8ae",
+      "path_hint": "skills/diagram-design/SKILL.md",
+      "purpose": "Editorial diagrams with optional sketchy variant",
+      "chinese_support": "Explicit Noto Sans TC and Noto Serif TC link and Traditional Chinese reference in entrypoint; references/scripts not fully reviewed.",
+      "license_identified": "MIT",
+      "domain": "visual-design",
+      "identity_status": "PINNED",
+      "identity_limit": null,
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "qiaomu-epub-book-generator",
+      "repo": "https://github.com/joeseesun/qiaomu-epub-book-generator",
+      "commit": "c558598bc41873f559ee61f0cfbd8473e89db856",
+      "path_hint": "SKILL.md",
+      "purpose": "EPUB book typography: minimal/classic/modern; six thematic palettes",
+      "chinese_support": "Explicit Chinese font optimization claim; runtime scripts unreviewed; not a website engine.",
+      "license_identified": null,
+      "domain": "visual-design",
+      "identity_status": "PINNED",
+      "identity_limit": null,
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "qiaomu-ppt",
+      "repo": "https://github.com/joeseesun/qiaomu-ppt",
+      "commit": null,
+      "path_hint": "SKILL.md",
+      "purpose": "Chinese-first presentation style and template routes",
+      "chinese_support": "Chinese-first PPT/PPTX guidance verified on public entrypoint; full package and pin pending.",
+      "license_identified": "AGPL-3.0-only declared in entrypoint",
+      "domain": "visual-design",
+      "identity_status": "UNPINNED_PUBLIC_PAGE_ONLY",
+      "identity_limit": "GitHub anonymous API returned HTTP 403 rate limit; public webpage inspected; no credentials or retries used to bypass.",
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "codex-comic",
+      "repo": "https://github.com/SyMind/codex-comic",
+      "commit": null,
+      "path_hint": "SKILL.md",
+      "purpose": "Chinese hand-drawn educational comic style",
+      "chinese_support": "Chinese hand-drawn comic intent in primary repository description; full package, pin and rendering unverified.",
+      "license_identified": null,
+      "domain": "visual-design",
+      "identity_status": "UNPINNED_PUBLIC_PAGE_ONLY",
+      "identity_limit": "GitHub anonymous API returned HTTP 403 rate limit; public webpage inspected; no credentials or retries used to bypass.",
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    },
+    {
+      "id": "nuyoah-xiezhen-prompt",
+      "repo": "https://github.com/nuyoah-ai-works/nuyoah-xiezhen-prompt",
+      "commit": null,
+      "path_hint": "SKILL.md",
+      "purpose": "Chinese-authored portrait/editorial photography prompt styles",
+      "chinese_support": "Chinese prompt authoring only; no Chinese lettering/layout proof; full package and pin unverified.",
+      "license_identified": null,
+      "domain": "visual-design",
+      "identity_status": "UNPINNED_PUBLIC_PAGE_ONLY",
+      "identity_limit": "GitHub anonymous API returned HTTP 403 rate limit; public webpage inspected; no credentials or retries used to bypass.",
+      "identity_evidence": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\evidence\\style-catalog\\2026-09-20\\expansion-candidates.json",
+      "behavior_evaluation": "NOT_EXECUTED",
+      "demo_status": "NOT_CREATED"
+    }
+  ],
+  "phil_complete_records": {
+    "schema": "public-skill-candidate-records-v1",
+    "repository": "https://github.com/FANzR-arch/Phil-design-skills",
+    "commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+    "records": [
+      {
+        "catalog_id": "acid-depth-poster",
+        "name": "acid-depth-poster",
+        "label_zh_HK": "酸性實驗海報",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "acid-depth-poster/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/acid-depth-poster/SKILL.md",
+        "description_upstream": "把主题、文章或标题编译成「前进色×后退色」实验海报提示词：清晰前景层＋模糊后景层的双层空间结构，介于实验杂志封面、青年文化海报、地下传单、Y2K 视觉与 Acid Graphics 酸性设计之间。用户提到前进色、后退色、酸性设计、酸性海报、Acid Graphics、Y2K海报、实验海报、地下传单风、青年文化海报、夜晚城市感封面，或要求做一张躁动/粗粝/夜感的实验视觉时使用。先填输入区，再输出一条完整可直接生图的提示词。",
+        "scope": "poster-cover",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "acid-depth-poster/SKILL.md",
+            "line": 33,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/acid-depth-poster/SKILL.md#L33",
+            "text": "| 文字语言 | 默认中文为主；用户要英文版才改 |"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "acid-depth-poster/ARTICLE-COPY.md",
+          "acid-depth-poster/references/master-template.md",
+          "acid-depth-poster/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "bc1a9e430b1d4f2439c3a3b816bbd7b6eeab37a0b71980a72c1f65070c18850a",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+        ]
+      },
+      {
+        "catalog_id": "bauhaus-visual",
+        "name": "bauhaus-visual",
+        "label_zh_HK": "包豪斯視覺",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "bauhaus-visual/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/bauhaus-visual/SKILL.md",
+        "description_upstream": "把包豪斯（Bauhaus）视觉语言拆成媒介模块，识别用户意图后编译成一条确定性、可直接用于图像模型的提示词。用户提到包豪斯风格封面、文章配图、栏目/活动海报、Bauhaus prompt、包豪斯视觉主图，或上传室内照片要求改成包豪斯风格工作室/空间时使用。只输出一条成品提示词，不展示模块菜单。不用于普通设计史问答或其他设计流派。",
+        "scope": "poster-cover-illustration-interior-restyle",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "bauhaus-visual/references/presets.md",
+            "line": 13,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/bauhaus-visual/references/presets.md#L13",
+            "text": "TYPOGRAPHY / TEXT — bold modernist sans-serif for the Latin, a heavy Chinese sans (思源黑体 / Source Han Sans, Heavy) for the Chinese, with clear hierarchy; render exactly \"<LATIN>\" as the dominant visual title and 「<中文标题>」 as a smaller supporting line; no long body text."
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "bauhaus-visual/ARTICLE-COPY.md",
+          "bauhaus-visual/references/compile-contract.md",
+          "bauhaus-visual/references/module-library.md",
+          "bauhaus-visual/references/presets.md",
+          "bauhaus-visual/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "873b30acf28c9be3eb8be1f910150b5ab69ca48c4fa1c684509cba550a53a67e",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+        ]
+      },
+      {
+        "catalog_id": "brand-icon-banner",
+        "name": "brand-icon-banner",
+        "label_zh_HK": "立體品牌圖標橫幅",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "brand-icon-banner/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/brand-icon-banner/SKILL.md",
+        "description_upstream": "把一条平台观察、政策解读或产品判断编译成「立体品牌图标横幅」生图提示词：近白影棚虚空里悬一枚厚圆角立体 App 图标，图标上是真实品牌 logo，左侧压三层中文文字（小标签 / 反白块大标题 / 灰副标题），5:2 超宽横板。用户提到品牌图标封面、平台观察封面、3D App 图标横幅、logo 立体封面、政策解读头图、brand icon banner，或要给一组平台/产品文章成套做同骨架换品牌的横幅时使用。先调研品牌当前 logo 版本，再编译单条确定性提示词。不用于插画风格、写实摄影、信息图或纯字体海报。",
+        "scope": "brand-editorial-banner",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "brand-icon-banner/SKILL.md",
+            "line": 8,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/brand-icon-banner/SKILL.md#L8",
+            "text": "把**一条关于某个平台/产品的判断**编译成**一条**可直接交给图像模型的提示词。风格锁死：近白影棚虚空，右侧悬一枚厚圆角立体 App 图标载着真实品牌 logo，左侧三层中文文字压在同一条水平轴上。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "brand-icon-banner/references/compile-contract.md",
+          "brand-icon-banner/references/examples.md",
+          "brand-icon-banner/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "ae5abc36916e187d326d2f685bfb6561bdcea9e78e1c69be6136f62766ad31d6",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+        ]
+      },
+      {
+        "catalog_id": "craft-diorama-still-life",
+        "name": "craft-diorama-still-life",
+        "label_zh_HK": "手作擬物靜物",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "craft-diorama-still-life/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/craft-diorama-still-life/SKILL.md",
+        "description_upstream": "把文章、观点或产品主张编译成「一个实物替一句判断」的手作拟物静物提示词——剪纸质感、微缩场景、轻拟物、克制静物摄影感。用户提到拟物风封面、拟物风章节图、剪纸质感、微缩静物、实物隐喻配图、craft diorama、cut-paper still life、object metaphor cover、diorama illustration，或要为一篇内容做封面加逐章配图时使用。默认输出封面 5:2、章节图 16:9 的完整可直接生图提示词；调色板由用户自填或按内置预设映射。不用于摄影写实、3D 渲染或人物场景插画。",
+        "scope": "cover-and-chapter-illustration",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "craft-diorama-still-life/SKILL.md",
+            "line": 24,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/craft-diorama-still-life/SKILL.md#L24",
+            "text": "从文章或主题本身推断标题语言——中文标题就配中文标题和副标题。用一句话说明选了哪种，让用户能翻，**不要停下来等回答**；只有源头真的没给出任何语言信号时才问。印在道具上的字串一律英文。章节图永远不带大标题。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "craft-diorama-still-life/ARTICLE-COPY.md",
+          "craft-diorama-still-life/references/object-domains.md",
+          "craft-diorama-still-life/references/palette-contract.md",
+          "craft-diorama-still-life/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "5e38a9bece689c8cb9d8876d70537669c7b5e324b99e21a4388aee9144521b57",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+          "Chinese cover titles are supported, but chapter images and text on props are explicitly English-only upstream."
+        ]
+      },
+      {
+        "catalog_id": "cyber-terminal-schematic",
+        "name": "cyber-terminal-schematic",
+        "label_zh_HK": "賽博終端示意圖",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "cyber-terminal-schematic/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/cyber-terminal-schematic/SKILL.md",
+        "description_upstream": "把文章主题、AI/技术概念、Agent 工作流、数据判断编译成「赛博终端示意图」风格生图提示词：纯黑底 + 单一霓虹绿荧光，八族终端原生图面（节点拓扑 / 条形排行 / 时序折线 / 矩阵网格 / 层级堆叠 / 时间轴 / 巨型指标 / 左右对照）任选一族作主视觉，可配置 HUD 边框（角落数据面板、图例、标尺、系统状态行），等宽字巨型标题，节点标签支持短中文，外加一层可调强度的 CRT 屏幕质感（横向扫描线、荧光颗粒、辉光溢出、屏幕弧度、刷新条、烧屏残影）。用户提到终端风、赛博终端、HUD、拓扑图、节点图、schematic、示意图海报、排行图、时序图、数据面板、扫描线、CRT、显像管、老屏幕质感、荧光屏、绿色终端，或要按这个风格批量产文章封面和插图时使用。封面锁 5:2 横板，插图锁 16:9。先判封面/插图 + 图面族 + HUD 预设 + 质感强度档，再编译单条确定性提示词。要蓝底白线的工程图纸、三视图、爆炸图、标题栏那一套，用 engineering-blueprint-sheet，不用本 skill。",
+        "scope": "diagram-cover-illustration",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "cyber-terminal-schematic/SKILL.md",
+            "line": 81,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/cyber-terminal-schematic/SKILL.md#L81",
+            "text": "## 标签语言（中文可用，受控）"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "cyber-terminal-schematic/references/compile-contract.md",
+          "cyber-terminal-schematic/references/examples.md",
+          "cyber-terminal-schematic/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "c530308757ec946be05ac058e262a6374b6b87adc533aed7a4b4cb3620c3cb1b",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+          "Short Chinese node/axis labels are allowed; HUD text remains Latin and numerals upstream."
+        ]
+      },
+      {
+        "catalog_id": "duotone-press-collage",
+        "name": "duotone-press-collage",
+        "label_zh_HK": "雙色套印拼貼",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "duotone-press-collage/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/duotone-press-collage/SKILL.md",
+        "description_upstream": "把文章主题、判断句或工作流小节编译成「双色套印拼贴」提示词——纯色平涂底上，实物被处理成粗网点双色套印剪影、带白色刀切描边贴上去，画面里必须有一件可见的连接物把关系画出来，角上配裁切线、套版十字线和色条，右下挂一个黑底白字的中文标签块。用户提到套印拼贴、双色套印、印厂拼贴、网点剪贴、撕纸拼贴封面、复古印刷拼贴、letterpress collage、duotone halftone collage，或要给一篇文章做「一张封面 + 若干章节配图」的成套配图时使用。先定连接物再选器物和色寄存器，然后编译单条确定性提示词。不用于写实摄影、3D 渲染、扁平矢量插画或纯字体海报。",
+        "scope": "cover-and-chapter-illustration",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "duotone-press-collage/SKILL.md",
+            "line": 33,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/duotone-press-collage/SKILL.md#L33",
+            "text": "7. **标签块规格固定**：黑色实心矩形 + 左缘一条专色竖条 + 右上角切角 + 白色重量级中文，2–4 字。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "duotone-press-collage/references/compile-contract.md",
+          "duotone-press-collage/references/examples.md",
+          "duotone-press-collage/references/module-library.md",
+          "duotone-press-collage/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "5559e8a20656d48b32377d43c35517fc2597b9de4af397bde7629e4b6b0a1e61",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+          "gpt-image-prompt-spec is referenced but not packaged. Visual identity prompt-contract repeats core rules; upstream identity/version remains unresolved."
+        ]
+      },
+      {
+        "catalog_id": "engineering-blueprint-sheet",
+        "name": "engineering-blueprint-sheet",
+        "label_zh_HK": "工程圖紙",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "engineering-blueprint-sheet/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/engineering-blueprint-sheet/SKILL.md",
+        "description_upstream": "把产品、流程、概念或文章主题编译成「工程图纸」风格生图提示词：晒图蓝底白线（默认）／白纸蓝线／陈年棕黄三种纸张寄存器，四种图面模式（流程拓扑 / 三视图 / 爆炸图 / 详图剖面），配全套制图装置——图框分区、右下标题栏、修订表、尺寸标注与箭头、气泡编号、中心线与隐藏线、比例尺，外加三档纸张质感（纸纹、压印条带、折痕、水渍、图钉孔、手写批注）。用户提到蓝图、工程图、图纸风、施工图、晒图、cyanotype、blueprint、技术图纸封面、三视图、爆炸图、剖面图、标题栏、制图风格时使用。封面锁 5:2，插图锁 16:9，纯图纸锁 3:2。先判图面模式 + 纸张寄存器 + 质感档，再编译单条确定性提示词。",
+        "scope": "diagram-cover-illustration",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "engineering-blueprint-sheet/SKILL.md",
+            "line": 69,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/engineering-blueprint-sheet/SKILL.md#L69",
+            "text": "5. **主标题**：用户原文照抄，不翻译不润色；中文主标建议 2-8 字。只有封面渲染大标题。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "engineering-blueprint-sheet/references/compile-contract.md",
+          "engineering-blueprint-sheet/references/examples.md",
+          "engineering-blueprint-sheet/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "460e6b613ff2ef9628314648bbe21187e5672b885b6d3fa94c81e74999dff184",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+        ]
+      },
+      {
+        "catalog_id": "flat-field-cover-poster",
+        "name": "flat-field-cover-poster",
+        "label_zh_HK": "平塗色場封面海報",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "flat-field-cover-poster/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/flat-field-cover-poster/SKILL.md",
+        "description_upstream": "把主题、标题或人物概念编译成「平涂色场封面海报」提示词：单一纯平色底 + 写实人像摄影，超大压缩体大写标题横跨上三分之一、第二行穿过头肩被部分遮挡，一个手绘元素压在前景下角桥接照片层与图形层，四周环绕杂志编辑排版系统，2:3 竖版。用户提到色场封面、平涂底封面、杂志封面海报、大标题被遮挡、刊头压人像、写实人像配超大标题、flat field cover、magazine cover poster，或要给一组主题成套做同骨架换色底的竖版封面时使用。先选色场寄存器与桥接元素再编译单条确定性提示词。不用于黑白极简横幅、插画风格、纯字体海报或产品图。",
+        "scope": "portrait-magazine-cover",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "flat-field-cover-poster/references/compile-contract.md",
+            "line": 88,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/flat-field-cover-poster/references/compile-contract.md#L88",
+            "text": "**中文标题未实测**：四条实测全是拉丁字母，`tall condensed capitals` 是拉丁字形特征，中文没有对应物。用户要中文时，把 Composition 和 Text 里的 `tall condensed capitals` 整体换成 `an oversized headline in a heavy condensed Chinese sans (思源黑体 / Source Han Sans, Heavy)`，删掉 `capitals`。字形逐字核对；笔画多的字偶尔会糊，多生成两张挑，不要退回后期排字。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "flat-field-cover-poster/references/compile-contract.md",
+          "flat-field-cover-poster/references/examples.md",
+          "flat-field-cover-poster/references/registers.md",
+          "flat-field-cover-poster/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "0cd8dc589f0026979ad6f57862b5784291bc35c9e6ba4f833156c0df8816ba0f",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+          "Upstream explicitly says Chinese rendering was not tested in its cited sample run."
+        ]
+      },
+      {
+        "catalog_id": "grainy-plane-style",
+        "name": "grainy-plane-style",
+        "label_zh_HK": "顆粒棱面插畫",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "grainy-plane-style/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/grainy-plane-style/SKILL.md",
+        "description_upstream": "把照片或主题编译成「颗粒棱面」风格的生图提示词——平涂大色块、主体细密颗粒、背景绝对干净、造型强化夸张。用户要把照片改成这种插画风（自拍、宠物、器物、食物都可）、要用这套风格做封面或插图、或提到颗粒棱面、颗粒质感插画、照片改插画风、把这张照片做成插画、grainy plane、stipple portrait、flat plane portrait 时使用。两种模式：照片改风格（已实测定稿，整段复制即可）、从零生成（母版 + 配色/机位模块库）。不用于写实摄影、3D 渲染或线稿插画。",
+        "scope": "photo-restyle-and-text-free-illustration",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "CHINESE_RELATED_TEXT_FREE_VISUAL_NOT_TYPOGRAPHY_VALIDATION",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "grainy-plane-style/references/from-scratch.md",
+            "line": 41,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/grainy-plane-style/references/from-scratch.md#L41",
+            "text": "Text in image: no text."
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "grainy-plane-style/ARTICLE-COPY.md",
+          "grainy-plane-style/references/examples.md",
+          "grainy-plane-style/references/from-scratch.md",
+          "grainy-plane-style/references/photo-restyle.md",
+          "grainy-plane-style/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "3c50dfb91395a99e2071d1a0f6d8ec01cd889eef15597caf9a24ff62a61ad3a1",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+          "Default output is text-free; Chinese-language instructions or Chinese cultural style do not prove Chinese glyph rendering.",
+          "references/test-log.md is referenced but absent; .gitignore identifies it as private internal test history."
+        ]
+      },
+      {
+        "catalog_id": "halftone-ui-collage",
+        "name": "halftone-ui-collage",
+        "label_zh_HK": "網點 UI 拼貼",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "halftone-ui-collage/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/halftone-ui-collage/SKILL.md",
+        "description_upstream": "把文章、产品或工作流主题编译成网点 UI 拼贴横幅提示词：前景坐姿人物、肩后桌面显示器、左侧大标题、右侧扁平 UI 卡片。用于 5:2 editorial collage banner。",
+        "scope": "editorial-banner",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "halftone-ui-collage/SKILL.md",
+            "line": 32,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/halftone-ui-collage/SKILL.md#L32",
+            "text": "**标题语言规则：**严格继承用户的标题语言。中文输入就输出中文 kicker、标题和卡片标签；英文输入就输出英文。单张图内所有可读文字只能用同一种语言，绝不自行中英混排。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "halftone-ui-collage/references/compile-contract.md",
+          "halftone-ui-collage/references/examples.md",
+          "halftone-ui-collage/references/module-library.md",
+          "halftone-ui-collage/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "3a573eb01a4c07e93f530eb16659bf0b9ebb92f9df3f666080167f483b5451ce",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+          "One language per image upstream; separate EN and Chinese outputs rather than simultaneous bilingual text."
+        ]
+      },
+      {
+        "catalog_id": "ink-satire-figures",
+        "name": "ink-satire-figures",
+        "label_zh_HK": "白描諷刺人物",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "ink-satire-figures/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/ink-satire-figures/SKILL.md",
+        "description_upstream": "把主题、标题、判断或情节编译成「黑白讽刺画」生图提示词——传统中国连环画、小人书式单线白描，纯白纸面、纯黑墨线、严格九十度侧视、抽象符号化表情，朴拙幽默的市井人物。主题只决定人物身份、动作、道具和情节。用户提到黑白讽刺画、连环画风、小人书、白描人物、单线白描、市井漫画、讽刺漫画配图、传统中国人物漫画，或要为文章或社媒配一张传统中国人物漫画时使用。先转译核心动作再编译单条确定性提示词。不用于彩色插画、日式漫画、美式漫画、写实肖像、铅笔素描或照片。",
+        "scope": "text-free-Chinese-cultural-illustration",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "CHINESE_RELATED_TEXT_FREE_VISUAL_NOT_TYPOGRAPHY_VALIDATION",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "ink-satire-figures/SKILL.md",
+            "line": 134,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/ink-satire-figures/SKILL.md#L134",
+            "text": "- **画面零文字**：无标题、说明、对白框、标签、签名、印章、标志、水印。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "ink-satire-figures/ARTICLE-COPY.md",
+          "ink-satire-figures/references/compile-contract.md",
+          "ink-satire-figures/references/examples.md",
+          "ink-satire-figures/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "e1962254866c700b664628947598ff85058b280b117ea67250fcdd54934fbf4c",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+          "Default output is text-free; Chinese-language instructions or Chinese cultural style do not prove Chinese glyph rendering."
+        ]
+      },
+      {
+        "catalog_id": "mono-editorial-banner",
+        "name": "mono-editorial-banner",
+        "label_zh_HK": "黑白編輯橫幅",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "mono-editorial-banner/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/mono-editorial-banner/SKILL.md",
+        "description_upstream": "把一句判断、观点或标题编译成「黑白编辑横幅」生图提示词：白色虚空罩一层极浅的一点透视网格衬底（地面 / 顶面 / 两侧墙面收进画面中心的消失点），里面放一个自带纯黑锚点的写实主体，超大高反差衬线主标题压在上方，5:2 超宽横板。中英文标题对等，都走衬线——拉丁用 Didone，中文用高对比宋体（思源宋体 / Source Han Serif）。用户提到黑白封面、极简黑白横幅、编辑感封面、透视网格背景、Didone 大标题、高级黑白、黑白 banner、mono editorial，或要给一批判断句成套做黑白封面时使用。先定主体装置再编译单条确定性提示词。不用于彩色海报、插画风格或信息图。",
+        "scope": "editorial-banner",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "mono-editorial-banner/SKILL.md",
+            "line": 32,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/mono-editorial-banner/SKILL.md#L32",
+            "text": "一次选一个，整组统一。两个寄存器**地位对等**，中文不是英文的降级版。**所有渲染文字都是衬线体**，这是本风格的身份特征。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "mono-editorial-banner/ARTICLE-COPY.md",
+          "mono-editorial-banner/references/compile-contract.md",
+          "mono-editorial-banner/references/examples.md",
+          "mono-editorial-banner/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "5f2579f4f2429c87ccfdfceb2e7c8f7cfa4511f6ca4a6342fea0e93bd7693464",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+        ]
+      },
+      {
+        "catalog_id": "neo-brutalist-poster",
+        "name": "neo-brutalist-poster",
+        "label_zh_HK": "新粗野主義海報",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "neo-brutalist-poster/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/neo-brutalist-poster/SKILL.md",
+        "description_upstream": "把文章主题、产品介绍或技术项目编译成新粗野主义（Neubrutalism）风格生图提示词：粗黑边框、硬偏移阴影、扁平撞色块、超大标题字、组件感构图。用户提到新粗野主义、粗野主义风格封面、Neubrutalism、neo-brutalism、Gumroad风格、粗黑边框、硬阴影、反精致设计、组件感封面时使用。先判断三个方向（文章封面/产品视觉/开发者视觉）再编译单条确定性提示词；产品和开发者方向默认提醒优先引用真实案例。",
+        "scope": "poster-cover",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "neo-brutalist-poster/SKILL.md",
+            "line": 22,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/neo-brutalist-poster/SKILL.md#L22",
+            "text": "2. **主标题**：用户给了原文照抄，不翻译不润色；中文标题建议 2-4 字，最多一行小副标题。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "neo-brutalist-poster/ARTICLE-COPY.md",
+          "neo-brutalist-poster/references/compile-templates.md",
+          "neo-brutalist-poster/references/examples.md",
+          "neo-brutalist-poster/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "7637a774d5fd139d581133447af4f78b8cff6c4a797eba616ab128b11c14d3ed",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+        ]
+      },
+      {
+        "catalog_id": "outline-figure-explainer",
+        "name": "outline-figure-explainer",
+        "label_zh_HK": "簡筆人物說明插圖",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "outline-figure-explainer/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/outline-figure-explainer/SKILL.md",
+        "description_upstream": "把一个概念、流程或对比编译成「粗黑描边简笔人 + 扁平撞色块」风格的说明插图提示词——纯白底、圆头无五官的黑线小人、无描边的饱和色块、块内白色细线图标、细黑连接线与箭头。用户提到说明插图、概念图、流程图配图、扁平插画、简笔小人插图、白底扁平风、explainer illustration、flat vector diagram，或要给一篇文章配一组解释性插图时使用。可单张也可成组，成组时风格基座逐条重复保证一致。不用于写实摄影、拟物质感、纯字体海报或黑白编辑封面（后者走 mono-editorial-banner）。",
+        "scope": "explainer-illustration",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "outline-figure-explainer/SKILL.md",
+            "line": 81,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/outline-figure-explainer/SKILL.md#L81",
+            "text": "2. **标签文字**：色块下方的小字。**中英文都可以直接写**，中文按原样渲染，不要因为怕出错就改成英文或改成留白后期加。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "outline-figure-explainer/references/examples.md",
+          "outline-figure-explainer/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "8ada59bb8b3b35b3e10e4962b86baa56d57aa35dce415390e85cb508848fa662",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+          "gpt-image-prompt-spec is referenced but not packaged. Visual identity prompt-contract repeats core rules; upstream identity/version remains unresolved."
+        ]
+      },
+      {
+        "catalog_id": "paper-workflow-hero",
+        "name": "paper-workflow-hero",
+        "label_zh_HK": "暖紙流程主視覺",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "paper-workflow-hero/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/paper-workflow-hero/SKILL.md",
+        "description_upstream": "把产品、服务或工作流主题编译成「暖纸流程主视觉」提示词——奶油纸底上，扁平UI卡片 + 写实拟物道具 + 半写实绘画人物三种质感共存，用左→右流程图讲一个\"输入→核心→标准→交付→回流\"的叙事，配衬线大标题。用户提到拟物流程图、纸感hero图、官网主视觉、营销主图、SaaS hero、拟物UI配真人、产品叙事图、landing page key visual、workflow hero，或给出一张同风格参考图要求做同款时使用。不用于纯扁平图标风、写实摄影、3D渲染或产品UI截图。",
+        "scope": "website-hero-image-not-website-code",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "paper-workflow-hero/SKILL.md",
+            "line": 55,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/paper-workflow-hero/SKILL.md#L55",
+            "text": "| 中文字形 | **未验证**——首轮五张全走英文。真要用中文按 evals 里那条测，崩了先缩标题字数 |"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "paper-workflow-hero/ARTICLE-COPY.md",
+          "paper-workflow-hero/evals/test-prompts-round2.md",
+          "paper-workflow-hero/evals/test-prompts.md",
+          "paper-workflow-hero/references/from-scratch.md",
+          "paper-workflow-hero/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "8bc33dca255943f46f38169273bc7ca49e50b3f2c0c16783568dd65e87a12d5f",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+          "Upstream explicitly says Chinese rendering was not tested in its cited sample run."
+        ]
+      },
+      {
+        "catalog_id": "plakatstil-object-poster",
+        "name": "plakatstil-object-poster",
+        "label_zh_HK": "實物廣告海報",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "plakatstil-object-poster/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/plakatstil-object-poster/SKILL.md",
+        "description_upstream": "把文字主题、商品照片、包装照片、物品照片或人物服务主题编译成 Plakatstil / Sachplakat 风格提示词。用户提到 Plakatstil、Sachplakat、德国广告海报、物体海报、商品广告海报、复古广告、拍照重绘成广告海报，或要求判断图片像不像 Plakatstil 时使用。先内部选择模块，再输出一条确定性提示词，不展示模块菜单。",
+        "scope": "product-poster",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "plakatstil-object-poster/SKILL.md",
+            "line": 10,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/plakatstil-object-poster/SKILL.md#L10",
+            "text": "核心原则：**风格锁死，方案放开；默认输出已决策的成品 prompt；用户要模板时，输出中文可改字段在前、英文固定风格在后的复制即用结构。**"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "plakatstil-object-poster/ARTICLE-COPY.md",
+          "plakatstil-object-poster/references/compile-contract.md",
+          "plakatstil-object-poster/references/evaluation-rubric.md",
+          "plakatstil-object-poster/references/examples.md",
+          "plakatstil-object-poster/references/module-library.md",
+          "plakatstil-object-poster/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "213f1433b63b8fcfde67b8fbdbc54c688ee2ca168355aaabe2769ed2281f9d5c",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+        ]
+      },
+      {
+        "catalog_id": "quiet-paper-specimen",
+        "name": "quiet-paper-specimen",
+        "label_zh_HK": "安靜紙面標本",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "quiet-paper-specimen/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/quiet-paper-specimen/SKILL.md",
+        "description_upstream": "把主题、句子、物件、情绪或文章摘要编译成「安静纸面标本」封面提示词：大留白陈纸背景、单一可想象的主体（十大意象家族任选）、中文手写大标题、一个落在主体上的高饱和色点、复印/网点/铅笔/凸版/扫描纸质感。用户提到纸面标本、留白封面、陈纸封面、单物件封面、手写标题封面、极简纸感海报、安静编辑设计、quiet paper specimen，或要把随笔、情绪、记忆向主题做成安静留白封面时使用。先内部选模块，再输出一条确定性提示词，不展示模块菜单。不用于满版商业海报、信息密集封面或其他设计流派。",
+        "scope": "editorial-cover",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "quiet-paper-specimen/SKILL.md",
+            "line": 12,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/quiet-paper-specimen/SKILL.md#L12",
+            "text": "核心原则：**风格锁死，方案放开；默认输出已决策的成品 prompt；用户要模板时，输出中文可改字段在前、英文固定风格在后的复制即用结构。**"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "quiet-paper-specimen/references/compile-contract.md",
+          "quiet-paper-specimen/references/module-library.md",
+          "quiet-paper-specimen/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "cd0aa3925bac376dd08749b1dba4e385425c5022ba232fe2323137fa2e73ba5d",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+        ]
+      },
+      {
+        "catalog_id": "swiss-typographic-poster",
+        "name": "swiss-typographic-poster",
+        "label_zh_HK": "瑞士字體海報",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "swiss-typographic-poster/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/swiss-typographic-poster/SKILL.md",
+        "description_upstream": "把瑞士国际主义（Swiss International Typographic Style / Swiss Design）海报封面拆成可选配的设计模块，识别用户意图后自动选配并编译成一条确定性、可直接用于图像模型（gpt-image-2 等）的提示词。用户提到瑞士风格/国际主义/Swiss design 海报、文章封面、视觉主图、字体海报，或在视觉创作上下文给出一个标题/主题要做成瑞士风时使用。只输出一条成品提示词，不展示模块菜单。不用于其他设计风格、排版本身、或普通设计史问答。",
+        "scope": "typographic-poster-cover",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "swiss-typographic-poster/SKILL.md",
+            "line": 25,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/swiss-typographic-poster/SKILL.md#L25",
+            "text": "1. **标题**（必需）——中文主题词或一句短标题。缺失时只问这一个问题。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "swiss-typographic-poster/ARTICLE-COPY.md",
+          "swiss-typographic-poster/references/compile-contract.md",
+          "swiss-typographic-poster/references/module-library.md",
+          "swiss-typographic-poster/references/presets.md",
+          "swiss-typographic-poster/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "9b21c1f7f08bd533640df813a612e69f3c235699f328cc412c42e4e5c8a43154",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+        ]
+      },
+      {
+        "catalog_id": "travel-collage-postcard",
+        "name": "travel-collage-postcard",
+        "label_zh_HK": "旅行拼貼明信片",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "travel-collage-postcard/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/travel-collage-postcard/SKILL.md",
+        "description_upstream": "为城市旅行明信片、城市拼贴海报生成可直接用于图像模型的完整提示词。用户提到城市明信片、旅行拼贴、城市视觉海报、生图提示词，或在视觉创作上下文中输入城市、城市+国家、节日、季节、活动时，应使用本 skill；即使用户只给出城市名，也要在上下文明确为视觉创作时使用。不用于旅游攻略、行程规划或普通城市事实问答。",
+        "scope": "postcard-city-poster",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "EXPLICIT_CHINESE_PROMPT_GUIDANCE_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "travel-collage-postcard/SKILL.md",
+            "line": 80,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/travel-collage-postcard/SKILL.md#L80",
+            "text": "- 中文城市默认不出现拼音、英文和拉丁字母，方向写作“北纬、南纬、东经、西经”；"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "travel-collage-postcard/ARTICLE-COPY.md",
+          "travel-collage-postcard/evals/evals.json",
+          "travel-collage-postcard/references/examples.md",
+          "travel-collage-postcard/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "f8b6f0bc8fe4f1355c54f150bf55b3be5fe4847f148f0df71ab63b3e6f546ea3",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically."
+        ]
+      },
+      {
+        "catalog_id": "visual-identity-expander",
+        "name": "visual-identity-expander",
+        "label_zh_HK": "視覺身份延展",
+        "source_repository": "https://github.com/FANzR-arch/Phil-design-skills",
+        "source_commit": "c4d74a0c731aeac2a87ade7832293adfcebd03ed",
+        "source_path": "visual-identity-expander/SKILL.md",
+        "source_url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/visual-identity-expander/SKILL.md",
+        "description_upstream": "把用户上传的 Logo、人物头像、个人形象、IP 角色、插画、产品照片或标志性物件，扩展成一套统一的视觉身份提示词。用户提到一张图做品牌全案、个人品牌视觉、头像延展、IP 设定、品牌主视觉、包装周边、社交媒体视觉，或要求保持参考图一致性生成多场景图片时使用。默认输出视觉 DNA 卡和一组可直接生图的完整提示词；有生图工具且用户明确要求时可继续生成图片。",
+        "scope": "brand-identity-prompt-kit",
+        "output_kind": "raster-image-prompt",
+        "website_engine": false,
+        "chinese_support": "SHARED_CHINESE_GUIDE_AND_USER_LANGUAGE_TEXT_RENDER_UNVERIFIED",
+        "chinese_evidence": [
+          {
+            "path": "CHINESE-TYPOGRAPHY.md",
+            "line": 3,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/CHINESE-TYPOGRAPHY.md#L3",
+            "summary": "Shared guide explicitly applies to every skill; distinguishes Chinese serif/sans/handwritten, Source Han families and mixed Chinese/Latin instructions."
+          },
+          {
+            "path": "visual-identity-expander/references/prompt-contract.md",
+            "line": 31,
+            "url": "https://github.com/FANzR-arch/Phil-design-skills/blob/c4d74a0c731aeac2a87ade7832293adfcebd03ed/visual-identity-expander/references/prompt-contract.md#L31",
+            "text": "对齐 `gpt-image-prompt-spec`。定序，可省略不可乱序。分段带标签写，正文英文，画面内文字按用户给的语言。"
+          }
+        ],
+        "license": {
+          "status": "NOT_SPECIFIED",
+          "spdx": null,
+          "evidence": "No license filename in complete non-truncated pinned tree; GitHub repo API license:null; no grant found by full text scan."
+        },
+        "identity": "VERIFIED_PINNED",
+        "review_status": "NOT_REVIEWED",
+        "review_detail": "85 repository text files complete-content scanned and pinned-blob matched; selected core files manually read; not complete per-skill source review.",
+        "proposed_placement": "catalog_candidate_only",
+        "installation_status": "NOT_INSTALLED",
+        "activation": "DORMANT",
+        "prohibited_catalog_match": false,
+        "package_text_paths": [
+          "visual-identity-expander/agents/openai.yaml",
+          "visual-identity-expander/ARTICLE-COPY.md",
+          "visual-identity-expander/references/deliverables.md",
+          "visual-identity-expander/references/examples.md",
+          "visual-identity-expander/references/prompt-contract.md",
+          "visual-identity-expander/references/visual-dna.md",
+          "visual-identity-expander/SKILL.md"
+        ],
+        "shared_required_source": [
+          "CHINESE-TYPOGRAPHY.md"
+        ],
+        "skill_sha256": "a602b350d0778889176a82f80edae2bc1895788b349f223ab6e745122afcbdd9",
+        "caveats": [
+          "No website UI implementation, responsive behavior or accessible HTML is provided.",
+          "No local image generation or rendering tested; SC/TC/HK glyph accuracy is not established.",
+          "No LICENSE/COPYING or SPDX license detected; GitHub API license is null. README invites installation, but standardized reuse terms remain unspecified.",
+          "Full package manual review remains incomplete; do not promote to PACKAGE_REVIEWED or activate automatically.",
+          "gpt-image-prompt-spec is referenced but not packaged. Visual identity prompt-contract repeats core rules; upstream identity/version remains unresolved."
+        ]
+      }
+    ]
+  },
+  "web_complete_records": {
+    "review_date": "2026-09-20",
+    "scope": "Public website style skill candidates; catalog records are discovery metadata, not activation. Do not equate Chinese docs/prompts with verified Chinese UI.",
+    "records": [
+      {
+        "id": "yyh211-frontend-design",
+        "display_name": "Frontend Design (YYH211)",
+        "repository": "YYH211/Claude-meta-skill",
+        "commit": "ba6f50c5724d88130ecb3a3685d0d947dc026454",
+        "skill_path": "frontend-design/SKILL.md",
+        "install_root": "frontend-design",
+        "license": "MIT",
+        "identity_status": "PINNED",
+        "source_review_status": "PACKAGE_REVIEWED",
+        "reviewed_files": [
+          "frontend-design/SKILL.md",
+          "LICENSE"
+        ],
+        "review_limits": "The complete frontend-design package is one SKILL.md; root MIT license also reviewed. Other independent skills in this multi-skill repository were not reviewed and are outside the install boundary.",
+        "chinese_support": {
+          "classification": "CHINESE_INSTRUCTIONS_ONLY_LAYOUT_UNVERIFIED",
+          "evidence": "The complete SKILL.md is Chinese-authored frontend design guidance with 13 aesthetic directions and CSS examples.",
+          "limitations": "No Chinese/CJK font stack, script-specific line breaking, punctuation, or bilingual layout rules found. Latin-font examples are not evidence of Chinese typography support. No browser Chinese demo tested."
+        },
+        "distinctive_scope": "Chinese-language general frontend guidance: typography, palettes, composition, motion and anti-template review.",
+        "risks": [
+          "Same upstream skill name frontend-design as the existing GED skill; must use a distinct catalog identity.",
+          "Blanket system-font restriction needs project-specific Chinese fallback adaptation.",
+          "Animation examples and reduced-motion recommendations require implementation review; no runtime tests supplied."
+        ],
+        "recommended_catalog_state": "REVIEWED_DORMANT_CHINESE_LAYOUT_UNVERIFIED",
+        "ready_for_source_install": true,
+        "demo_chinese_acceptance": "UNVERIFIED",
+        "source_url": "https://github.com/YYH211/Claude-meta-skill/blob/ba6f50c5724d88130ecb3a3685d0d947dc026454/frontend-design/SKILL.md",
+        "source_copy": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-web\\YYH211__Claude-meta-skill",
+        "actual_skill_application": false,
+        "upstream_execution": false,
+        "preserved_files": [
+          "frontend-design/SKILL.md",
+          "LICENSE"
+        ],
+        "unreviewed_preserved_files": [],
+        "pinned_tree_blob_count": 95
+      },
+      {
+        "id": "jiji262-claude-design",
+        "display_name": "Claude Design (jiji262)",
+        "repository": "jiji262/claude-design-skill",
+        "commit": "35a20e5ada2c9e768d1bc094ce1ef3218f48684b",
+        "skill_path": "SKILL.md",
+        "install_root": ".",
+        "license": "MIT",
+        "identity_status": "PINNED",
+        "source_review_status": "NOT_REVIEWED",
+        "reviewed_files": [
+          "SKILL.md",
+          "LICENSE",
+          "AGENTS.md",
+          "CLAUDE.md",
+          "demos/README.md",
+          "references/brand-context.md",
+          "references/design-principles.md",
+          "references/design-styles.md",
+          "references/fact-verification.md",
+          "references/output-formats.md",
+          "references/react-babel.md",
+          "references/variations-and-tweaks.md",
+          "references/verification.md",
+          "references/workflow.md",
+          "assets/animations.jsx",
+          "assets/deck-stage.html",
+          "assets/design-canvas.html",
+          "assets/device-frames.md",
+          "assets/prototype-shell.html",
+          "assets/tweaks-starter.html"
+        ],
+        "review_limits": "Core SKILL, all 9 reference documents, all 6 runtime starter assets and MIT were read completely. The install root also contains linked demo/gallery HTML; these 14 HTML files, top-level readmes/test-prompts and three image files were not fully reviewed. Therefore the whole root package is NOT_REVIEWED. 38 text files preserved; 3 documentation PNGs were not downloaded.",
+        "chinese_support": {
+          "classification": "CHINESE_README_ONLY_LAYOUT_UNVERIFIED",
+          "evidence": "README.zh.md exists; its line 53 explicitly describes bilingual README files that the agent does not read.",
+          "limitations": "No Chinese font, CJK or Chinese mixing/layout rule located in the full downloaded-text keyword scan; reviewed style references mostly specify Latin or Japanese fonts. No bilingual rendered acceptance."
+        },
+        "distinctive_scope": "10 style philosophies across 5 schools; design canvases, prototypes, slides and timeline motion.",
+        "risks": [
+          "Root AGENTS/CLAUDE files attempt to set Git author identity for the source author's account; research treated these as untrusted source data, not instructions.",
+          "React/Babel CDN prototypes and optional host window.claude.complete calls require dependency/data-boundary decisions; do not execute by default.",
+          "Wildcard postMessage host integration needs origin validation before production use.",
+          "Starter templates lack complete responsive/accessibility behavior; source review does not establish runtime quality."
+        ],
+        "recommended_catalog_state": "DISCOVERED_NOT_REVIEWED_CHINESE_LAYOUT_UNVERIFIED",
+        "ready_for_source_install": false,
+        "demo_chinese_acceptance": "UNVERIFIED",
+        "source_url": "https://github.com/jiji262/claude-design-skill/blob/35a20e5ada2c9e768d1bc094ce1ef3218f48684b/SKILL.md",
+        "source_copy": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-web\\jiji262__claude-design-skill",
+        "actual_skill_application": false,
+        "upstream_execution": false,
+        "preserved_files": [
+          ".gitignore",
+          "AGENTS.md",
+          "assets/animations.jsx",
+          "assets/deck-stage.html",
+          "assets/design-canvas.html",
+          "assets/device-frames.md",
+          "assets/prototype-shell.html",
+          "assets/tweaks-starter.html",
+          "CLAUDE.md",
+          "demos/demo-1-deck.html",
+          "demos/demo-2-canvas.html",
+          "demos/demo-3-prototype.html",
+          "demos/README.md",
+          "demos/style-gallery/01-swiss-editorial.html",
+          "demos/style-gallery/02-bauhaus-geometric.html",
+          "demos/style-gallery/03-kenya-hara.html",
+          "demos/style-gallery/04-dieter-rams.html",
+          "demos/style-gallery/05-magazine-editorial.html",
+          "demos/style-gallery/06-zine-risograph.html",
+          "demos/style-gallery/07-field-io.html",
+          "demos/style-gallery/08-brutalist-web.html",
+          "demos/style-gallery/09-sagmeister.html",
+          "demos/style-gallery/10-y2k-futurist.html",
+          "demos/style-gallery/index.html",
+          "LICENSE",
+          "README.md",
+          "README.zh.md",
+          "references/brand-context.md",
+          "references/design-principles.md",
+          "references/design-styles.md",
+          "references/fact-verification.md",
+          "references/output-formats.md",
+          "references/react-babel.md",
+          "references/variations-and-tweaks.md",
+          "references/verification.md",
+          "references/workflow.md",
+          "SKILL.md",
+          "test-prompts.json"
+        ],
+        "unreviewed_preserved_files": [
+          ".gitignore",
+          "README.md",
+          "README.zh.md",
+          "demos/demo-1-deck.html",
+          "demos/demo-2-canvas.html",
+          "demos/demo-3-prototype.html",
+          "demos/style-gallery/01-swiss-editorial.html",
+          "demos/style-gallery/02-bauhaus-geometric.html",
+          "demos/style-gallery/03-kenya-hara.html",
+          "demos/style-gallery/04-dieter-rams.html",
+          "demos/style-gallery/05-magazine-editorial.html",
+          "demos/style-gallery/06-zine-risograph.html",
+          "demos/style-gallery/07-field-io.html",
+          "demos/style-gallery/08-brutalist-web.html",
+          "demos/style-gallery/09-sagmeister.html",
+          "demos/style-gallery/10-y2k-futurist.html",
+          "demos/style-gallery/index.html",
+          "test-prompts.json"
+        ],
+        "pinned_tree_blob_count": 41
+      },
+      {
+        "id": "simonzhangm-web-design-engineer",
+        "display_name": "Web Design Engineer (SimonZhangM)",
+        "repository": "SimonZhangM/web-design-skill",
+        "commit": "ea0c0c8e88e0907906d013082b75d5d6d159c185",
+        "skill_path": "skills/web-design-engineer/SKILL.md",
+        "install_root": "skills/web-design-engineer",
+        "license": "MIT",
+        "identity_status": "PINNED",
+        "source_review_status": "NOT_REVIEWED",
+        "reviewed_files": [
+          "skills/web-design-engineer/SKILL.md",
+          "skills/web-design-engineer/manifest.json",
+          "skills/web-design-engineer/references/style-recipes/muji-kenya-hara.md",
+          "LICENSE"
+        ],
+        "review_limits": "Complete install subtree (33 files) plus root MIT downloaded. Core SKILL, manifest, MIT and MUJI recipe fully read; remaining 30 package files were searched, not fully reviewed. Whole 533-blob repository contains unrelated skills outside this boundary.",
+        "chinese_support": {
+          "classification": "CHINESE_README_ONLY_LAYOUT_UNVERIFIED",
+          "evidence": "README.zh-CN.md is present. Readme typography comparison mentions Noto Serif SC as the BEFORE example. MUJI recipe line 18 names Noto Sans CJK JP explicitly for Japanese-bilingual deployments.",
+          "limitations": "A Chinese font in a rejected before-example and a Japanese font recipe do not establish Chinese support. No Chinese font fallback or Chinese layout guidance located in all 33 package files by keyword search; references not all fully read."
+        },
+        "distinctive_scope": "25 named website design recipes, grouped by school, plus design critique and frontend prototype guidance.",
+        "risks": [
+          "Manifest homepage points to ConardLi/garden-skills; this pin identifies the SimonZhangM repository copy, not an independently verified canonical upstream.",
+          "Prototype guidance allows CDN resources and real asset download; neither run during research.",
+          "Multiple procedural checkpoints are subordinate to the user's already approved scope."
+        ],
+        "recommended_catalog_state": "DISCOVERED_NOT_REVIEWED_CHINESE_LAYOUT_UNVERIFIED",
+        "ready_for_source_install": false,
+        "demo_chinese_acceptance": "UNVERIFIED",
+        "source_url": "https://github.com/SimonZhangM/web-design-skill/blob/ea0c0c8e88e0907906d013082b75d5d6d159c185/skills/web-design-engineer/SKILL.md",
+        "source_copy": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-web\\SimonZhangM__web-design-skill",
+        "actual_skill_application": false,
+        "upstream_execution": false,
+        "preserved_files": [
+          "LICENSE",
+          "skills/web-design-engineer/manifest.json",
+          "skills/web-design-engineer/README.md",
+          "skills/web-design-engineer/README.zh-CN.md",
+          "skills/web-design-engineer/references/advanced-patterns.md",
+          "skills/web-design-engineer/references/critique-guide.md",
+          "skills/web-design-engineer/references/design-directions.md",
+          "skills/web-design-engineer/references/style-recipes/active-theory.md",
+          "skills/web-design-engineer/references/style-recipes/aesop.md",
+          "skills/web-design-engineer/references/style-recipes/apple-hig.md",
+          "skills/web-design-engineer/references/style-recipes/are-na.md",
+          "skills/web-design-engineer/references/style-recipes/balenciaga-post-2017.md",
+          "skills/web-design-engineer/references/style-recipes/bloomberg-businessweek-turley.md",
+          "skills/web-design-engineer/references/style-recipes/bloomberg-terminal.md",
+          "skills/web-design-engineer/references/style-recipes/dieter-rams-braun.md",
+          "skills/web-design-engineer/references/style-recipes/field-io.md",
+          "skills/web-design-engineer/references/style-recipes/headspace-meditation.md",
+          "skills/web-design-engineer/references/style-recipes/INDEX.md",
+          "skills/web-design-engineer/references/style-recipes/linear.md",
+          "skills/web-design-engineer/references/style-recipes/mailchimp-freddie.md",
+          "skills/web-design-engineer/references/style-recipes/mid-century-modern.md",
+          "skills/web-design-engineer/references/style-recipes/monocle-magazine.md",
+          "skills/web-design-engineer/references/style-recipes/muji-kenya-hara.md",
+          "skills/web-design-engineer/references/style-recipes/notion-pre-ai.md",
+          "skills/web-design-engineer/references/style-recipes/nyt-the-daily.md",
+          "skills/web-design-engineer/references/style-recipes/pentagram.md",
+          "skills/web-design-engineer/references/style-recipes/raycast.md",
+          "skills/web-design-engineer/references/style-recipes/resn-storytelling.md",
+          "skills/web-design-engineer/references/style-recipes/stripe-press.md",
+          "skills/web-design-engineer/references/style-recipes/tufte-dataink.md",
+          "skills/web-design-engineer/references/style-recipes/vercel-mesh.md",
+          "skills/web-design-engineer/references/style-recipes/vignelli-swiss-helvetica.md",
+          "skills/web-design-engineer/references/style-recipes/y2k-retrofuturism.md",
+          "skills/web-design-engineer/SKILL.md"
+        ],
+        "unreviewed_preserved_files": [
+          "skills/web-design-engineer/README.md",
+          "skills/web-design-engineer/README.zh-CN.md",
+          "skills/web-design-engineer/references/advanced-patterns.md",
+          "skills/web-design-engineer/references/critique-guide.md",
+          "skills/web-design-engineer/references/design-directions.md",
+          "skills/web-design-engineer/references/style-recipes/INDEX.md",
+          "skills/web-design-engineer/references/style-recipes/active-theory.md",
+          "skills/web-design-engineer/references/style-recipes/aesop.md",
+          "skills/web-design-engineer/references/style-recipes/apple-hig.md",
+          "skills/web-design-engineer/references/style-recipes/are-na.md",
+          "skills/web-design-engineer/references/style-recipes/balenciaga-post-2017.md",
+          "skills/web-design-engineer/references/style-recipes/bloomberg-businessweek-turley.md",
+          "skills/web-design-engineer/references/style-recipes/bloomberg-terminal.md",
+          "skills/web-design-engineer/references/style-recipes/dieter-rams-braun.md",
+          "skills/web-design-engineer/references/style-recipes/field-io.md",
+          "skills/web-design-engineer/references/style-recipes/headspace-meditation.md",
+          "skills/web-design-engineer/references/style-recipes/linear.md",
+          "skills/web-design-engineer/references/style-recipes/mailchimp-freddie.md",
+          "skills/web-design-engineer/references/style-recipes/mid-century-modern.md",
+          "skills/web-design-engineer/references/style-recipes/monocle-magazine.md",
+          "skills/web-design-engineer/references/style-recipes/notion-pre-ai.md",
+          "skills/web-design-engineer/references/style-recipes/nyt-the-daily.md",
+          "skills/web-design-engineer/references/style-recipes/pentagram.md",
+          "skills/web-design-engineer/references/style-recipes/raycast.md",
+          "skills/web-design-engineer/references/style-recipes/resn-storytelling.md",
+          "skills/web-design-engineer/references/style-recipes/stripe-press.md",
+          "skills/web-design-engineer/references/style-recipes/tufte-dataink.md",
+          "skills/web-design-engineer/references/style-recipes/vercel-mesh.md",
+          "skills/web-design-engineer/references/style-recipes/vignelli-swiss-helvetica.md",
+          "skills/web-design-engineer/references/style-recipes/y2k-retrofuturism.md"
+        ],
+        "pinned_tree_blob_count": 533
+      },
+      {
+        "id": "cinematic-ui",
+        "display_name": "Cinematic UI",
+        "repository": "akseolabs-seo/cinematic-ui",
+        "commit": "24a66c1d6140c21ec0d0e4d9ef663a97264003de",
+        "skill_path": "SKILL.md",
+        "install_root": ".",
+        "license": "MIT",
+        "identity_status": "PINNED",
+        "source_review_status": "NOT_REVIEWED",
+        "reviewed_files": [
+          "SKILL.md",
+          "LICENSE",
+          "skill.json",
+          "references/implementation-guardrails.md"
+        ],
+        "review_limits": "Pinned recursive tree has 51 blobs. Seven selected files downloaded; four fully reviewed, two typography references only keyword-searched and Traditional Chinese README only discovery-inspected. Large linked library including 2.37 MB design-dna-db.txt and adapters remains unreviewed. Cannot install or activate whole package on this review.",
+        "discovery_urls": [
+          "https://skillsllm.com/skill/cinematic-ui"
+        ],
+        "chinese_support": {
+          "classification": "EXPLICIT_CHINESE_PROMPT_SUPPORT_LAYOUT_UNVERIFIED",
+          "evidence": "SKILL.md description explicitly includes requests phrased in Chinese; Start requires mirroring the user's language in questions and deliverables. Repository has both README.zh-TW.md and README.zh-CN.md.",
+          "limitations": "Selected typography files name general Noto Sans/Serif and Japanese Noto Sans JP but no SC/TC font policy. Whole library not reviewed, so Chinese layout support remains unverified. No bilingual rendered acceptance."
+        },
+        "distinctive_scope": "Film/director-derived site composition, storyboards, cinematic typography and restrained motion libraries.",
+        "risks": [
+          "Large reference library and cross-tool auto-loading adapters must be fully reviewed before installation.",
+          "Research-first workflow can trigger external site research; all company material stays local unless separately authorized.",
+          "Heavy effects require responsive, reduced-motion and real browser verification; no effect was executed in research."
+        ],
+        "recommended_catalog_state": "DISCOVERED_NOT_REVIEWED_CHINESE_LAYOUT_UNVERIFIED",
+        "ready_for_source_install": false,
+        "demo_chinese_acceptance": "UNVERIFIED",
+        "source_url": "https://github.com/akseolabs-seo/cinematic-ui/blob/24a66c1d6140c21ec0d0e4d9ef663a97264003de/SKILL.md",
+        "source_copy": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\GED Website\\tmp\\style-expansion-web\\akseolabs-seo__cinematic-ui",
+        "actual_skill_application": false,
+        "upstream_execution": false,
+        "preserved_files": [
+          "LICENSE",
+          "README.zh-TW.md",
+          "references/data/font-moods.md",
+          "references/data/typography-cinema.md",
+          "references/implementation-guardrails.md",
+          "skill.json",
+          "SKILL.md"
+        ],
+        "unreviewed_preserved_files": [
+          "README.zh-TW.md",
+          "references/data/font-moods.md",
+          "references/data/typography-cinema.md"
+        ],
+        "pinned_tree_blob_count": 51
+      }
+    ]
+  },
+  "manus_review": {
+    "id": "manus-ui-style",
+    "repo": "https://github.com/cicia-night/manus-ui-style",
+    "commit": "aae881cbf423df0b8a40f240a9be3a1df2096cb0",
+    "resolved_path": ".",
+    "status": "DISCOVERED; NO_LICENSE_FOUND; NOT_INSTALLABLE_AS_VERIFIED",
+    "manual_read": [
+      "SKILL.md",
+      "references/style-archetypes.md"
+    ],
+    "chinese_evidence": "SKILL font table explicitly names Noto Serif / Noto Sans for Asian scripts; conflicts with strict only Libre Baskerville/DM Sans rule. Source intent only, no rendered proof.",
+    "archetypes": [
+      "Soft Editorial Minimalism",
+      "Premium SaaS Polish",
+      "Quiet Product Precision",
+      "Crisp Enterprise Console",
+      "Dark Luminous Control",
+      "Restrained Futuristic Interface"
+    ],
+    "native_skill_count": 1,
+    "findings": [
+      "Complete repository has no LICENSE file; GitHub license metadata null. Candidate metadata only, no staged runtime package.",
+      "SKILL mandates Manus logo assets and Meta footer identity. These cannot be carried into GED/company branding merely as style.",
+      "Markdown examples reference Google Fonts and unpkg Lucide; no execution/download of these example dependencies."
+    ],
+    "source_inventory": [
+      {
+        "path": "logos/Manus-Glyph-Black.png",
+        "bytes": 44304,
+        "sha256": "afa81eab5dfa0b8ec46c1e411f0567524bb223ecce3209e6851c9b11703f71d6",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "logos/Manus-Glyph-Black.svg",
+        "bytes": 5594,
+        "sha256": "db3a1852c7be2b3e5773e8828f846c8938fbcfafcc9f9ec0df1734120f77a9b4",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "logos/Manus-Glyph-White.svg",
+        "bytes": 5576,
+        "sha256": "41f76d46da04c4ef76e9ae1df962e2df25a04d72b20b6e41358482ac6ea252bc",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "logos/Manus-Icon.png",
+        "bytes": 32521,
+        "sha256": "636563ef9107c43d983a7f855a94f1760f1ac86ee4171907c83957ab31cbd1f4",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "logos/Manus-Icon.svg",
+        "bytes": 5627,
+        "sha256": "ecf491ca9a0df59a95fb84f94baeda4795a4d637e72743e957c4ed4607f9e218",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "logos/Manus-Logo-Black.svg",
+        "bytes": 14732,
+        "sha256": "f8933bac461041bb62484d07dd8e158cf695fd0f3ab6b31f6c011c786962e22c",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "logos/Manus-Logo-Black.webp",
+        "bytes": 40622,
+        "sha256": "d28cb8fe22bebaa93c827ef638428ed83d441f593e934281cde933e9ac57f268",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "logos/Manus-Logo-White.svg",
+        "bytes": 14659,
+        "sha256": "3be7e11c29a048138fe3009c377baa7975a99f6d97fa68c30de19e6815b296ee",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "logos/Manus-Logo-White.webp",
+        "bytes": 34948,
+        "sha256": "b7896f98b7162cac41d83857b7fd4ed0a2c7d4842f64949aebad162e52edf178",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "references/brand-guidelines.md",
+        "bytes": 8044,
+        "sha256": "d59ddc5d8c5fbccc9ab2fb2a80d4690fab8e8ca4dae656630c052e20bf8bc2a1",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "references/component-quality.md",
+        "bytes": 10357,
+        "sha256": "3519b3026c25ae62cd532fa9627b13aafcdf91dacaf23f69f707184c1c39f4fc",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "references/components.md",
+        "bytes": 29891,
+        "sha256": "6e8ece4950b77f2a78a2ceac1464b4123d7e3f4f40d313688cfd568cb688db00",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "references/copywriting-patterns.md",
+        "bytes": 8691,
+        "sha256": "fa4665bd04aa24756259c464d68ff516b03070dec84fee16ba8db572f1c6b0bf",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "references/depth-lighting.md",
+        "bytes": 5796,
+        "sha256": "4286b460e659bb6824bb7f59d49eb41119abbbab41d61261977afc399b90c054",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "references/design-tokens.md",
+        "bytes": 16582,
+        "sha256": "a36272df3752952d378f7e90fd2bc9369433c0351f8b4108082bde6eee9edab2",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "references/hero-patterns.md",
+        "bytes": 12007,
+        "sha256": "4d34e8ee52395d42e9f003d5f529621ff39bfa124ef831cff9bf969cadc0dc82",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "references/interaction-states.md",
+        "bytes": 8999,
+        "sha256": "37d1eeb9dc8e4f185deb1de9b0b5bd0ddc8dc562b8f2fb552cb504d6bb24df6c",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "references/review-rubric.md",
+        "bytes": 2981,
+        "sha256": "2d2a3e7d3ad9feb448fdbe2c77657150ad1cda897ea0ff85220dd590be5b0b44",
+        "review": "ENUMERATED_AND_HASHED_ONLY"
+      },
+      {
+        "path": "references/style-archetypes.md",
+        "bytes": 4871,
+        "sha256": "bfd417b3a198791b46418490ac4062b50361e03c7bbd102d6f378ff526bfdc59",
+        "review": "COMPLETE_MANUAL_SOURCE_READ"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 34553,
+        "sha256": "41a234b53f536c2e48ac9f00c556ac2689c42e10e9a3e03a5241acb080f2450c",
+        "review": "COMPLETE_MANUAL_SOURCE_READ"
+      }
+    ],
+    "limits": [
+      "Other nine references not fully reviewed because license missing prevents verified installation.",
+      "Nine bundled logo assets enumerated/hashed, not visually reviewed.",
+      "No scripts, browser render, installation, native discovery or behavior evaluation."
+    ],
+    "executed_upstream_scripts": [],
+    "installation": "NOT_STAGED_NOT_APPLIED"
+  },
+  "source_review_only": true,
+  "new_demos_created": 0,
+  "skillsllm_discovery": [
+    "https://skillsllm.com/skill/gzh-design-skill",
+    "https://skillsllm.com/skill/cinematic-ui"
+  ],
+  "limits": "Catalog entries distinguish explicit Chinese typography, Chinese prompts/docs only, and text-free visual styles; none has newly rendered Chinese acceptance."
+}

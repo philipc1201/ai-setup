@@ -1,0 +1,791 @@
+{
+  "id": "gzh-design",
+  "repo": "https://github.com/isjiamu/gzh-design-skill",
+  "commit": "ba1f4175519b481cb3566616c9e5178705067904",
+  "resolved_path": ".",
+  "review_date": "2026-09-20",
+  "reviewer": "same-platform read-only source audit /root/xdx_audit",
+  "status": "RUNTIME_SOURCE_REVIEW_COMPLETE; CATALOG_ONLY; NOT_EXECUTED",
+  "scope": "19 unchanged runtime files: SKILL.md, LICENSE, all 11 references, all 4 scripts, required preview-template and eval sample. Full repository enumerated and hashed; archive/gallery/generated output excluded, not claimed fully reviewed.",
+  "license": {
+    "identifier": "AGPL-3.0-or-later",
+    "source": "LICENSE author preamble plus complete AGPL text read",
+    "copyright": "2026 甲木 (Jiamu) × 摸鱼小李 (MoyuXiaoli)",
+    "copied_unchanged": true
+  },
+  "source_fetch": "GitHub public API branch pin and pinned codeload ZIP. No private/company files sent.",
+  "chinese_evidence": [
+    "Chinese SKILL and all six registered theme component libraries.",
+    "PingFang SC, Hiragino Sans GB and Microsoft YaHei stacks; Zen additionally Noto Serif SC; olive IBM Plex Sans with Chinese fallback.",
+    "Chinese punctuation and leaf-span handling in validators and normalization reference."
+  ],
+  "applicability": "WeChat article typography. Upstream explicitly excludes generic websites, landing pages and PPT. Catalog only; not activated in GED. Traditional Chinese and English website behavior not proven.",
+  "current_themes": [
+    {
+      "id": "moyu-green",
+      "name": "摸魚綠 / 摸鱼绿",
+      "path": "references/theme-moyu-green.md"
+    },
+    {
+      "id": "red-white",
+      "name": "紅白色系 / 红白色系",
+      "path": "references/theme-red-white.md"
+    },
+    {
+      "id": "graphite-minimal",
+      "name": "石墨極簡風 / 石墨极简风",
+      "path": "references/theme-graphite-minimal.md"
+    },
+    {
+      "id": "zen-whitespace",
+      "name": "留白禪意風 / 留白禅意风",
+      "path": "references/theme-zen-whitespace.md"
+    },
+    {
+      "id": "moyu-ticket",
+      "name": "摸魚票據風 / 摸鱼票据风",
+      "path": "references/theme-moyu-ticket.md"
+    },
+    {
+      "id": "olive-journal",
+      "name": "橄欖手記 / 橄榄手记",
+      "path": "references/theme-olive-journal.md"
+    }
+  ],
+  "unregistered_generated_preview": [
+    {
+      "id": "mono-blue-editorial",
+      "name": "墨藍刊讀風 / 墨蓝刊读风",
+      "path": "assets/theme-previews/theme-mono-blue-editorial.html",
+      "review": "FIRST_20_LINES_AND_HASH_ONLY; generated output, not theme-index entry"
+    }
+  ],
+  "archived_themes": [
+    {
+      "id": "amber-orange",
+      "path": "archive/themes-v1/theme-amber-orange.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 琥珀橘色系",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "caramel-brown",
+      "path": "archive/themes-v1/theme-caramel-brown.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 焦糖棕知性风",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "card-notes",
+      "path": "archive/themes-v1/theme-card-notes.md",
+      "source_heading": "# 公众号排版组件库 —— 卡片笔记风（Card Flow）",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "cream-warmth",
+      "path": "archive/themes-v1/theme-cream-warmth.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 奶油暖阳风（Cream）",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "data-infographic",
+      "path": "archive/themes-v1/theme-data-infographic.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 数据信息图风（Infographic / Report）",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "editorial-feature",
+      "path": "archive/themes-v1/theme-editorial-feature.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 杂志特稿风（Editorial）",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "elegant-purple",
+      "path": "archive/themes-v1/theme-elegant-purple.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 紫色优雅风",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "emerald-tech",
+      "path": "archive/themes-v1/theme-emerald-tech.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 绿色科技风",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "indigo-business",
+      "path": "archive/themes-v1/theme-indigo-business.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 靛蓝商务风",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "mist-blue",
+      "path": "archive/themes-v1/theme-mist-blue.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 雾蓝晴空风（Mist Blue）",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "mono-black",
+      "path": "archive/themes-v1/theme-mono-black.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 黑白灰色系",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "morandi",
+      "path": "archive/themes-v1/theme-morandi.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 莫兰迪温柔风",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "rose-pink",
+      "path": "archive/themes-v1/theme-rose-pink.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 玫瑰粉色系",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "sky-blue",
+      "path": "archive/themes-v1/theme-sky-blue.md",
+      "source_heading": "# 甲木公众号排版组件库",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "slate-minimal",
+      "path": "archive/themes-v1/theme-slate-minimal.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 青石板极简风",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "terminal",
+      "path": "archive/themes-v1/theme-terminal.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 终端极客风（Terminal / Dark）",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    },
+    {
+      "id": "terracotta-tech",
+      "path": "archive/themes-v1/theme-terracotta-tech.md",
+      "source_heading": "# 甲木公众号排版组件库 —— 黑白灰科技风",
+      "review": "HEADING_AND_HASH_ONLY; archived, not current runtime"
+    }
+  ],
+  "manual_read": [
+    "SKILL.md",
+    "LICENSE",
+    "references/common-components.md",
+    "references/eval-cases.md",
+    "references/format-normalize.md",
+    "references/theme-generator.md",
+    "references/theme-graphite-minimal.md",
+    "references/theme-index.md",
+    "references/theme-moyu-green.md",
+    "references/theme-moyu-ticket.md",
+    "references/theme-olive-journal.md",
+    "references/theme-red-white.md",
+    "references/theme-zen-whitespace.md",
+    "scripts/component_lint.py",
+    "scripts/extract_docx.py",
+    "scripts/validate_gzh_html.py",
+    "scripts/wrap_preview.py",
+    "assets/preview-template.html",
+    "assets/sample-article.md"
+  ],
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 18593,
+      "sha256": "c6f77f9ee5d351ef519b4e4c5238614a77427ff7bb442d251bbff29347af3580",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 34992,
+      "sha256": "50a026dd82963794599f540477cd913345a42eb1028c53c1b53f772abec4c191",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/common-components.md",
+      "bytes": 11620,
+      "sha256": "6daf8125af6d11ad955df4090f58f6f0c2518b8d745c28093429ab1b8d5b322c",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/eval-cases.md",
+      "bytes": 5690,
+      "sha256": "626067b3e746fa6b97073ffc7ea7143ccfaa0ec620ecb9fc3894b05830151337",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/format-normalize.md",
+      "bytes": 4497,
+      "sha256": "b9ac42e90970155c4654ee765ad6ac483562c34e80cf962be117e8c6ab7bf421",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/theme-generator.md",
+      "bytes": 25935,
+      "sha256": "a42f0d9e5aab15346ce7c12d160c6fd903d8ac1ff2f501a01b86b10b5befb39a",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/theme-graphite-minimal.md",
+      "bytes": 33530,
+      "sha256": "8c0a7a99961d9a9cba62d5fe9da29309c515540b1eeed88584da2e3dbf15de96",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/theme-index.md",
+      "bytes": 3218,
+      "sha256": "b865d0abd50c346d11b643f749ef2b4292d907913a6c7ad899b74c59e2e2c0e8",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/theme-moyu-green.md",
+      "bytes": 44166,
+      "sha256": "88c3661d8b42d83126793ee693b20e1946d38a23da568accedd8a4aea83186f8",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/theme-moyu-ticket.md",
+      "bytes": 24054,
+      "sha256": "1272ca6739d26110d56e6909eed46f498b0132daa3b35354f908986776866da4",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/theme-olive-journal.md",
+      "bytes": 56689,
+      "sha256": "aa7effb32d595b0768a05734c541f1059703860cec00ac699fa4d2bde43b0ee3",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/theme-red-white.md",
+      "bytes": 29053,
+      "sha256": "109107819c450de517d6ddc91bb00335fd249f0b8befddb54fded1cdf9c19837",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "references/theme-zen-whitespace.md",
+      "bytes": 23833,
+      "sha256": "e186e9ba6843871d7ff9921a8d3d03531cf6284eb16bdc86fbf06d777de98929",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "scripts/component_lint.py",
+      "bytes": 3864,
+      "sha256": "75acb18c8620b61d452d629c09d939c9bdca4aee24e05f4f291e06998bc4fdd8",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "scripts/extract_docx.py",
+      "bytes": 6304,
+      "sha256": "6e8911372006913770eb6279c1a9e3dd3d204bc79d64e68872ccbf65aecb0707",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "scripts/validate_gzh_html.py",
+      "bytes": 7190,
+      "sha256": "de21aa3decac10c6ef89040bdc4e19930dbed33d6ccf7bc963b744c53da01185",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "scripts/wrap_preview.py",
+      "bytes": 1775,
+      "sha256": "c7285a691ced3a914bd09812f31d012c55d244cad52373f2fdcf357dc642cc8b",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "assets/preview-template.html",
+      "bytes": 2938,
+      "sha256": "b874a29c270c76388edac170da91b464bcdb5706231ecb5f0fd09d15eeaa2b9f",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    },
+    {
+      "path": "assets/sample-article.md",
+      "bytes": 2815,
+      "sha256": "773c642ca26fba3b7e40afaeee561c514d49caee7e6bc086e88a586e329128d3",
+      "review": "COMPLETE_MANUAL_SOURCE_READ; EXACT_BYTE_STAGED"
+    }
+  ],
+  "source_inventory": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "bytes": 635,
+      "sha256": "0bfb69aaa92c974446418ea2c00ca6c9de0a2ffb217a337764eb0fa741b7a027",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/theme_request.md",
+      "bytes": 564,
+      "sha256": "e12de401e137b23932c4a02fe88ac3beb2117a453389cab0ec05405318c2a464",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "bytes": 493,
+      "sha256": "2464754764574ab12102aee8fc5f74176fed183beb0af21e884cf2447529fd25",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 305,
+      "sha256": "768f6acbde7ae462a068a94698fd01a76facaaa871a91ef87be32de83b585fe9",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/cardnote.html",
+      "bytes": 19138,
+      "sha256": "a65bfce9a29c31b72cd3fc0e865a6fc3b92c002298fbd893cb2b2a59255da74c",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/cream.html",
+      "bytes": 18675,
+      "sha256": "61c5a1f4906fe670da65c72e80328b0916f7a50b7cf247320053edb08860276b",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/datainfo.html",
+      "bytes": 30526,
+      "sha256": "9c3188fe5baf9d82b490f0eec005a9856239c50dc7ff5ca856d201d2215f8bba",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/dianlan.html",
+      "bytes": 18164,
+      "sha256": "772422d2c7ac39bad5fe6f8f5bcea1fee42d8f4e4c546bef70c17930e55dc20b",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/graphite.html",
+      "bytes": 20185,
+      "sha256": "6969c528dba008d2b7f661b6a4b8c6a2eaaa8cb7a03e014eb1a5ee2921e8b6d3",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/heibaihui.html",
+      "bytes": 18006,
+      "sha256": "6a738ba2f1741fbfcff8fe3bd4bfd12cd54fc102a6c761ec7eadd7d0821e39d0",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/heikeji.html",
+      "bytes": 23529,
+      "sha256": "4abbc38c60286ef16e787972009a14798fc24cf83841c99a9f5f3e9935627f33",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/hongbai.html",
+      "bytes": 17605,
+      "sha256": "4c588a5d802ccc758b30b77298adc3df98454710caee99753118f386b8d31484",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/hupo.html",
+      "bytes": 17546,
+      "sha256": "0448dea30353d0c19a4ba404b3d560f36383d865641ff95fa8457a04ef19b44d",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/jiaotang.html",
+      "bytes": 18063,
+      "sha256": "5bf236ed701c7fefb18a4bd5a58f2145db8a9fee398b62a0349e228b1329c55b",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/lvkeji.html",
+      "bytes": 21528,
+      "sha256": "e52ec8ec7303f16ff29fe34dc56ede2d35df1c864401c6e776d47b715e282380",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/magfeature.html",
+      "bytes": 23002,
+      "sha256": "67cbe56b052db987a67432e378b7c67d8a34f666dcd3f0b7b65a2671f28a0dd0",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/meigui.html",
+      "bytes": 17629,
+      "sha256": "c4a0a8e3a5c7978f49b2bcc41933ddfd76ce1544f6783bc9659ef357a866cdd9",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/mistblue.html",
+      "bytes": 20852,
+      "sha256": "f2daa8ff8c4e20d5ddcbddad8a5d039aac0b80331d76e3a08b8ba08ea269058a",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/qingshiban.html",
+      "bytes": 17373,
+      "sha256": "fecad04da1dab4fba950e657551a66c0002038680bd9e88acc554a2af05da98d",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/rich_hongbai.html",
+      "bytes": 14810,
+      "sha256": "f0687f01ea3a139089cbb82c1e8a87defecd38435f666f47e90d954318df1753",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/rich_morandi.html",
+      "bytes": 15611,
+      "sha256": "18d9d3eaee58dd9d152a17b051a388100ba9d8b72b3b65fb6e012101edf1b38e",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/rich_terminal.html",
+      "bytes": 17944,
+      "sha256": "f82f0ce32e7d54e446a2c74d3ab2d30e8d40478a0cb171c5eeba7aa2f9d917c7",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/rich_zen.html",
+      "bytes": 13618,
+      "sha256": "b809c5900de66e56894f04f28f99da69854028bd3eea5377276c027adec21b15",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/tianlan.html",
+      "bytes": 16665,
+      "sha256": "afafa635aaeb86ec6879973cdb5cd9b8e40938c4cf47dcd3817f7a400a697499",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/gallery-v1/zise.html",
+      "bytes": 18127,
+      "sha256": "97f0a9a37b0ea2440d4a38df4cadc3ff340aaaaee2abc9194f5c978124e68311",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-amber-orange.md",
+      "bytes": 22560,
+      "sha256": "71bc790a7ad68eb7ffc0bea737cdab4deb2703c69ebec2d9eed8d97a63de216e",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-caramel-brown.md",
+      "bytes": 23700,
+      "sha256": "871e5720f5d6b53c9d25ac4e83d9b4019b5b53da46ab60cf658ac8bec8158a58",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-card-notes.md",
+      "bytes": 34743,
+      "sha256": "a30bec1f43df5bb781efb91065291c99954aaecdf9f07927f6800b4c3eba40cb",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-cream-warmth.md",
+      "bytes": 22614,
+      "sha256": "a3f3543f28dc6043808321a387270d5afd99ce1f3d8d0c39192b2b95dfff7100",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-data-infographic.md",
+      "bytes": 35687,
+      "sha256": "d7d2506121fa545bec6d4b2a26c9302cceaa46eb436a9d2c39cf16d56cbc6c74",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-editorial-feature.md",
+      "bytes": 26317,
+      "sha256": "1ab80621607bb477d2cd0d3b959dd0465474f1d01510b6cc866e8988f61c4c13",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-elegant-purple.md",
+      "bytes": 21386,
+      "sha256": "44211d5b6ff0acd3d787f8fe5c92b461616637e737ec383b731a3b2fa0b48d95",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-emerald-tech.md",
+      "bytes": 24307,
+      "sha256": "8a70cd2ad942527136daffbfe575028bf04970b75b26520b5500ea4ffa47da9b",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-indigo-business.md",
+      "bytes": 21397,
+      "sha256": "9c538bb36396b005a0f896f08c0b375aa3b7aca4fe96ff3e9501b14d61b27460",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-mist-blue.md",
+      "bytes": 26108,
+      "sha256": "d421ef12fe48d822d7f87edf765bed0f8556331eea50c1d79c2c6bfda7413213",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-mono-black.md",
+      "bytes": 20191,
+      "sha256": "6d3d01890710bebb13b6c089a57177de0fdcc8793d93c85eb432830bbe62cfe4",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-morandi.md",
+      "bytes": 25651,
+      "sha256": "20b2a1d78aa959747dce216a2b928aac0bdc2f0a2a4b49c875052669f868f339",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-rose-pink.md",
+      "bytes": 24005,
+      "sha256": "06ff00e5aafbf19dde876ad0912ded7402fcd71db1af92cc6601b5dcea36445f",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-sky-blue.md",
+      "bytes": 14318,
+      "sha256": "1c40b7a5155495f1bae678733c08354d8e0f570cd8b995776ce8afd1cbeff767",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-slate-minimal.md",
+      "bytes": 22766,
+      "sha256": "ff34dcea37e7464941e2f9a14dab70b24f583f0c8c8291709e0c2e1e78a35ce0",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-terminal.md",
+      "bytes": 28270,
+      "sha256": "f20c2c7ed2c10558532b4ed7f649fe7466165da268b9f47b5c4cdc2415bb01ac",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "archive/themes-v1/theme-terracotta-tech.md",
+      "bytes": 21739,
+      "sha256": "98270bd442cba29625019e6024dfcfeb17686517234bba67865ea77f9b2611a9",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "assets/preview-template.html",
+      "bytes": 2938,
+      "sha256": "b874a29c270c76388edac170da91b464bcdb5706231ecb5f0fd09d15eeaa2b9f",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "assets/sample-article.md",
+      "bytes": 2815,
+      "sha256": "773c642ca26fba3b7e40afaeee561c514d49caee7e6bc086e88a586e329128d3",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "assets/theme-previews/theme-mono-blue-editorial.html",
+      "bytes": 46103,
+      "sha256": "a5a121f5fe04265a1dc0cf7e9ba563f7f080c7e6359252e32ccb341e79e123b2",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 2082,
+      "sha256": "b3e68fac545a3e186e8e3642501967296944792c91a679fefcba9a1e0610a620",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "docs/all-themes.md",
+      "bytes": 1991,
+      "sha256": "9ca222de680f1f76b5035a914b760a1cbcbd5eda79fec943dae33a1f597dc131",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "docs/gallery/graphite-minimal.html",
+      "bytes": 18835,
+      "sha256": "73c6022f962e12d7f2fdf7a6b90c5c7f55742be6f083537d5c2a50e76dcd9231",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "docs/gallery/index.html",
+      "bytes": 3007,
+      "sha256": "0d681fc82770a11199d0477b6113b55d1caf94e9e9a403be983ffc9d7a0cd5d2",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "docs/gallery/moyu-green.html",
+      "bytes": 25429,
+      "sha256": "9cd780507f349a9d50257a13ed965e49cdad87d03a763b9aa96c82436b42e1e9",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "docs/gallery/moyu-ticket.html",
+      "bytes": 22893,
+      "sha256": "471f661f5aef2d4800fcfbeeb9b3bce59c0d998e5798ae025f70796ad647f037",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "docs/gallery/olive-journal.html",
+      "bytes": 26967,
+      "sha256": "2b628bba4f806f7ae8a537495121284f3f84237a124cbb5db62f21ed6f7ad27d",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "docs/gallery/red-white.html",
+      "bytes": 19183,
+      "sha256": "8a55fc97a5f1580e809c132e061fd26acf12a438c3053154b10d2db7c2cea3d5",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "docs/gallery/sample-article.md",
+      "bytes": 2815,
+      "sha256": "773c642ca26fba3b7e40afaeee561c514d49caee7e6bc086e88a586e329128d3",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "docs/gallery/zen-whitespace.html",
+      "bytes": 17321,
+      "sha256": "95e032fe85996881eb588617d30ee0634dd4ca98fdcd0eb43c47711f3984886c",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 34992,
+      "sha256": "50a026dd82963794599f540477cd913345a42eb1028c53c1b53f772abec4c191",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "README.en.md",
+      "bytes": 15943,
+      "sha256": "10f3398b97738daa1baea052fcaf52c3083691f2502d8949e8376fc7eaa7fe63",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "README.md",
+      "bytes": 20234,
+      "sha256": "0bbc4d1e49c7d97729997e633e0528fbb8d628abe4d8d9de476a255b3559ab45",
+      "review": "ENUMERATED_AND_HASHED_ONLY; NOT_STAGED"
+    },
+    {
+      "path": "references/common-components.md",
+      "bytes": 11620,
+      "sha256": "6daf8125af6d11ad955df4090f58f6f0c2518b8d745c28093429ab1b8d5b322c",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "references/eval-cases.md",
+      "bytes": 5690,
+      "sha256": "626067b3e746fa6b97073ffc7ea7143ccfaa0ec620ecb9fc3894b05830151337",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "references/format-normalize.md",
+      "bytes": 4497,
+      "sha256": "b9ac42e90970155c4654ee765ad6ac483562c34e80cf962be117e8c6ab7bf421",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "references/theme-generator.md",
+      "bytes": 25935,
+      "sha256": "a42f0d9e5aab15346ce7c12d160c6fd903d8ac1ff2f501a01b86b10b5befb39a",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "references/theme-graphite-minimal.md",
+      "bytes": 33530,
+      "sha256": "8c0a7a99961d9a9cba62d5fe9da29309c515540b1eeed88584da2e3dbf15de96",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "references/theme-index.md",
+      "bytes": 3218,
+      "sha256": "b865d0abd50c346d11b643f749ef2b4292d907913a6c7ad899b74c59e2e2c0e8",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "references/theme-moyu-green.md",
+      "bytes": 44166,
+      "sha256": "88c3661d8b42d83126793ee693b20e1946d38a23da568accedd8a4aea83186f8",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "references/theme-moyu-ticket.md",
+      "bytes": 24054,
+      "sha256": "1272ca6739d26110d56e6909eed46f498b0132daa3b35354f908986776866da4",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "references/theme-olive-journal.md",
+      "bytes": 56689,
+      "sha256": "aa7effb32d595b0768a05734c541f1059703860cec00ac699fa4d2bde43b0ee3",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "references/theme-red-white.md",
+      "bytes": 29053,
+      "sha256": "109107819c450de517d6ddc91bb00335fd249f0b8befddb54fded1cdf9c19837",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "references/theme-zen-whitespace.md",
+      "bytes": 23833,
+      "sha256": "e186e9ba6843871d7ff9921a8d3d03531cf6284eb16bdc86fbf06d777de98929",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "scripts/component_lint.py",
+      "bytes": 3864,
+      "sha256": "75acb18c8620b61d452d629c09d939c9bdca4aee24e05f4f291e06998bc4fdd8",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "scripts/extract_docx.py",
+      "bytes": 6304,
+      "sha256": "6e8911372006913770eb6279c1a9e3dd3d204bc79d64e68872ccbf65aecb0707",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "scripts/validate_gzh_html.py",
+      "bytes": 7190,
+      "sha256": "de21aa3decac10c6ef89040bdc4e19930dbed33d6ccf7bc963b744c53da01185",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "scripts/wrap_preview.py",
+      "bytes": 1775,
+      "sha256": "c7285a691ced3a914bd09812f31d012c55d244cad52373f2fdcf357dc642cc8b",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 18593,
+      "sha256": "c6f77f9ee5d351ef519b4e4c5238614a77427ff7bb442d251bbff29347af3580",
+      "review": "COMPLETE_MANUAL_SOURCE_READ"
+    }
+  ],
+  "script_review": [
+    {
+      "path": "scripts/component_lint.py",
+      "behavior": "Read-only regex inspection of Markdown HTML code fences; stdlib; no network/shell/eval; never executed."
+    },
+    {
+      "path": "scripts/validate_gzh_html.py",
+      "behavior": "Read-only HTMLParser/regex checks; stdlib; no network/shell/eval; never executed. This is not an HTML sanitizer or browser/platform proof."
+    },
+    {
+      "path": "scripts/extract_docx.py",
+      "behavior": "Local DOCX ZIP/XML extraction; writes Markdown and numbered basename images to chosen output directory; overwrites existing targets without backup. No network/shell/eval; never executed."
+    },
+    {
+      "path": "scripts/wrap_preview.py",
+      "behavior": "Local raw HTML interpolation into preview template; filename-derived TITLE not escaped; overwrites requested output. Trusted input required; no network/shell/eval; never executed."
+    },
+    {
+      "path": "assets/preview-template.html",
+      "behavior": "Inline JavaScript selects article and invokes clipboard copy only on button click. No outbound request. Read as text only; not browser executed."
+    }
+  ],
+  "findings": [
+    "Source is specialized WeChat editorial layout, not a bilingual public website engine.",
+    "Current theme examples contradict upstream 24px cap: graphite 32/48px, red-white 28/42px, moyu-green 28px, zen 32px. Preserve source; correct/adapt output when deliberately used.",
+    "Olive theme puts border-bottom on strong despite shared prohibition; themes and generator also differ on SVG allowances. Validator success alone cannot certify platform fidelity.",
+    "HTML validator does not sanitize event handlers, script URLs or arbitrary original image/video HTML; preview wrapper inserts raw content and unescaped filename TITLE. Use only inspected trusted input, and keep overwrite/backups under caller control.",
+    "Generated custom-theme flow writes into skill references/theme-index, which would alter pinned catalog contents. Future customization should use project-local copies and explicit source tracking.",
+    "Generator suggests third-party placeholder images at placehold.orence.net; source mention only, no fetch. Local assets preferred for private work.",
+    "The source claims WeChat compatibility; this audit did not verify it. No claim that source samples are error-free.",
+    "Default-theme wording differs between format-normalize (red-white) and theme-index/SKILL (moyu-green). User choice takes precedence."
+  ],
+  "executed_upstream_scripts": [],
+  "rendered_pages": [],
+  "installation": "NOT_APPLIED; staged under allowed scratch only",
+  "limits": [
+    "No native discovery, invocation, browser render, clipboard, DOCX output, WeChat paste or bilingual end-to-end testing.",
+    "Excluded archive/gallery and unregistered generated preview remain inventoried, not manually reviewed in full.",
+    "License preserved and identified from source; no claim about automatic licensing of generated output."
+  ],
+  "policy_check": "Personal catalog consulted; gzh-design and manus-ui-style absent from prohibited list. No new skill applied; source inspection is not skill activation."
+}

@@ -1,0 +1,31 @@
+{
+  "codex": {
+    "initialized": true,
+    "signai": [
+      {
+        "name": "signai",
+        "authStatus": "bearerToken",
+        "runtimeStatus": null,
+        "serverInfo": {
+          "name": "signai",
+          "title": null,
+          "version": "0.1.0",
+          "description": null,
+          "icons": null,
+          "websiteUrl": null
+        },
+        "tool_names": [
+          "get_prompt",
+          "get_scaffold",
+          "fetch_blocks",
+          "search_prompts"
+        ]
+      }
+    ]
+  },
+  "claude": {
+    "exit_code": 0,
+    "output": "signai:\n  Scope: User config (available in all your projects)\n  Status: √ Connected\n  Type: http\n  URL: https://motionsites.dev/api/mcp\n  Headers:\n    Authorization: Bearer ${SIGNAI_MCP_TOKEN}\n\nTo remove this server, run: claude mcp remove signai -s user\n",
+    "stderr": ""
+  }
+}

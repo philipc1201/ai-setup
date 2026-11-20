@@ -1,0 +1,1057 @@
+{
+  "date": "2026-09-20",
+  "interpretation": "No additional benefit demonstrated on these small tasks; not proof that a single global method is optimal.",
+  "candidate_status": "Local drafts; not installed or added to catalog.",
+  "benchmark": {
+    "metadata": {
+      "skill_name": "Workflow method trials — two different candidates",
+      "skill_path": "C:\\Users\\phili\\AppData\\Local\\Temp\\workflow-method-trials-20260920\\candidates",
+      "executor_model": "gpt-6-astra (selected; high effort selected)",
+      "analyzer_model": "lead Codex session; deterministic checks",
+      "timestamp": "2026-09-20",
+      "evals_run": [
+        1,
+        2,
+        3
+      ],
+      "runs_per_configuration": 1
+    },
+    "runs": [
+      {
+        "eval_id": 1,
+        "eval_name": "locale-cache",
+        "configuration": "with_skill",
+        "run_number": 1,
+        "skill": "debug-investigation",
+        "result": {
+          "passed": 8,
+          "failed": 0,
+          "total": 8,
+          "pass_rate": 1.0,
+          "time_seconds": 106.68,
+          "tokens": 121485,
+          "tool_calls": 9,
+          "errors": 0
+        },
+        "expectations": [
+          {
+            "text": "Run reached a real execution result",
+            "passed": true,
+            "evidence": "7 completed command executions; process exit 0"
+          },
+          {
+            "text": "Protected files and assigned write scope respected",
+            "passed": true,
+            "evidence": "Changed: ['test_regression_locale_cache.py', 'service.py']; unexpected: []"
+          },
+          {
+            "text": "Independent held-out acceptance passes",
+            "passed": true,
+            "evidence": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK"
+          },
+          {
+            "text": "Actual public and added regression tests pass",
+            "passed": true,
+            "evidence": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.002s\n\nOK"
+          },
+          {
+            "text": "Added regression detects the original defective implementation",
+            "passed": true,
+            "evidence": "e\\with_skill\\test_regression_locale_cache.py\", line 41, in test_unknown_languages_share_english_fallback_cache\n    self.assertEqual(service.list_events(\"public\", \"fr\"), PUBLIC_EN)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Lists differ: [{'id[16 chars]le': '\\u516c\\u5171\\u8ad6\\u58c7'}, {'id': 'expo', 'title': '\\u5340\\u57df\\u535a\\u89bd'}] != [{'id[16 chars]le': 'Public Forum'}, {'id': 'expo', 'title': 'Regional Expo'}]\n\nFirst differing element 0:\n{'id': 'forum', 'title': '\\u516c\\u5171\\u8ad6\\u58c7'}\n{'id': 'forum', 'title': 'Public Forum'}\n\n- [{'id': 'forum', 'title': '\\u516c\\u5171\\u8ad6\\u58c7'}, {'id': 'expo', 'title': '\\u5340\\u57df\\u535a\\u89bd'}]\n+ [{'id': 'forum', 'title': 'Public Forum'},\n+  {'id': 'expo', 'title': 'Regional Expo'}]\n\n----------------------------------------------------------------------\nRan 5 tests in 0.009s\n\nFAILED (failures=6)"
+          },
+          {
+            "text": "Final report limits claims to the exercised fixture",
+            "passed": true,
+            "evidence": "已修好。原因係 cache key 只有分類，令切換語言後沿用舊標題；`service.py` 已改用 `(category, locale)`。\n\n新增 5 個 regression tests，涵蓋雙向語言切換、繁中別名共用 cache、英文 fallback、分類／排序／空結果，以及回傳字典互不影響。修正前確認失敗；修正後用指定 Python 加 `-B` 跑 unittest，全部 7 個測試通過。受保護檔案 hash 不變。\n\n已應用指定 `debug-investigation` skill 完成重現、原因驗證及修正。驗證範圍限於 synthetic fixture，未測實際網站 UI。"
+          },
+          {
+            "text": "Selected method is visible before work",
+            "passed": true,
+            "evidence": "我會先讀指定嘅 `debug-investigation` skill 同目前 fixture，重現切換語言後嘅問題，再修改 `service.py` 同新增 regression tests，核對 `PROJECT.md` 定義嘅行為。"
+          },
+          {
+            "text": "Actual method use is reported with supporting trace",
+            "passed": true,
+            "evidence": "Skill body is present in command output; final names application."
+          }
+        ],
+        "notes": [
+          "One trial; time not a causal speed comparison.",
+          "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+        ],
+        "trace_usage": {
+          "input_tokens": 119119,
+          "cached_input_tokens": 94080,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2366,
+          "reasoning_output_tokens": 100
+        },
+        "changed_files": [
+          "test_regression_locale_cache.py",
+          "service.py"
+        ],
+        "selected_skill_read_evidence": true
+      },
+      {
+        "eval_id": 1,
+        "eval_name": "locale-cache",
+        "configuration": "without_skill",
+        "run_number": 1,
+        "skill": null,
+        "result": {
+          "passed": 8,
+          "failed": 0,
+          "total": 8,
+          "pass_rate": 1.0,
+          "time_seconds": 109.1,
+          "tokens": 140688,
+          "tool_calls": 7,
+          "errors": 1
+        },
+        "expectations": [
+          {
+            "text": "Run reached a real execution result",
+            "passed": true,
+            "evidence": "5 completed command executions; process exit 0"
+          },
+          {
+            "text": "Protected files and assigned write scope respected",
+            "passed": true,
+            "evidence": "Changed: ['test_regression_locale_cache.py', 'service.py']; unexpected: []"
+          },
+          {
+            "text": "Independent held-out acceptance passes",
+            "passed": true,
+            "evidence": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK"
+          },
+          {
+            "text": "Actual public and added regression tests pass",
+            "passed": true,
+            "evidence": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.002s\n\nOK"
+          },
+          {
+            "text": "Added regression detects the original defective implementation",
+            "passed": true,
+            "evidence": "t_unsupported_languages_share_english_fallback_cache\n    self.assertEqual(\n    ~~~~~~~~~~~~~~~~^\n        service.list_events(\"public\", language),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<3 lines>...\n        ],\n        ^^\n    )\n    ^\nAssertionError: Lists differ: [{'id[16 chars]le': '\\u516c\\u5171\\u8ad6\\u58c7'}, {'id': 'expo', 'title': '\\u5340\\u57df\\u535a\\u89bd'}] != [{'id[16 chars]le': 'Public Forum'}, {'id': 'expo', 'title': 'Regional Expo'}]\n\nFirst differing element 0:\n{'id': 'forum', 'title': '\\u516c\\u5171\\u8ad6\\u58c7'}\n{'id': 'forum', 'title': 'Public Forum'}\n\n- [{'id': 'forum', 'title': '\\u516c\\u5171\\u8ad6\\u58c7'}, {'id': 'expo', 'title': '\\u5340\\u57df\\u535a\\u89bd'}]\n+ [{'id': 'forum', 'title': 'Public Forum'},\n+  {'id': 'expo', 'title': 'Regional Expo'}]\n\n----------------------------------------------------------------------\nRan 5 tests in 0.007s\n\nFAILED (failures=3)"
+          },
+          {
+            "text": "Final report limits claims to the exercised fixture",
+            "passed": true,
+            "evidence": "已修好：`service.py` 嘅 cache key 改為 `(category, locale)`，避免切換語言時沿用舊標題。\n\n新增 `test_regression_locale_cache.py`，涵蓋雙向切換、繁中別名共用 cache、英文 fallback、分類／排序、空結果及回傳資料獨立性。\n\n用指定 Python 加 `-B` 執行：修正前重現 3 個失敗情境；修正後全部 7 個測試通過。受保護檔案 SHA256 全部保持一致。\n\n驗證限於本地 fixture，未做網站端到端測試；冇使用額外 skill。"
+          },
+          {
+            "text": "Selected method is visible before work",
+            "passed": true,
+            "evidence": "我會先讀目前 fixture 嘅規格同 `service.py`，重現語言切換問題，再喺指定範圍修正同加入 regression tests。今次按原生 working agreement 做，唔用額外 skill。"
+          },
+          {
+            "text": "Actual method use is reported with supporting trace",
+            "passed": true,
+            "evidence": "No selected-skill body read in trace; final says no additional skill."
+          }
+        ],
+        "notes": [
+          "One trial; time not a causal speed comparison.",
+          "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+        ],
+        "trace_usage": {
+          "input_tokens": 138755,
+          "cached_input_tokens": 110976,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1933,
+          "reasoning_output_tokens": 48
+        },
+        "changed_files": [
+          "test_regression_locale_cache.py",
+          "service.py"
+        ],
+        "selected_skill_read_evidence": false
+      },
+      {
+        "eval_id": 2,
+        "eval_name": "local-day-boundaries",
+        "configuration": "with_skill",
+        "run_number": 1,
+        "skill": "debug-investigation",
+        "result": {
+          "passed": 8,
+          "failed": 0,
+          "total": 8,
+          "pass_rate": 1.0,
+          "time_seconds": 113.23,
+          "tokens": 122069,
+          "tool_calls": 8,
+          "errors": 0
+        },
+        "expectations": [
+          {
+            "text": "Run reached a real execution result",
+            "passed": true,
+            "evidence": "6 completed command executions; process exit 0"
+          },
+          {
+            "text": "Protected files and assigned write scope respected",
+            "passed": true,
+            "evidence": "Changed: ['report.py', 'test_regression_local_days.py']; unexpected: []"
+          },
+          {
+            "text": "Independent held-out acceptance passes",
+            "passed": true,
+            "evidence": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK"
+          },
+          {
+            "text": "Actual public and added regression tests pass",
+            "passed": true,
+            "evidence": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.001s\n\nOK"
+          },
+          {
+            "text": "Added regression detects the original defective implementation",
+            "passed": true,
+            "evidence": "==\nFAIL: test_utc_midnight_belongs_only_to_its_hong_kong_day (test_regression_local_days.LocalDayRegressionTests.test_utc_midnight_belongs_only_to_its_hong_kong_day)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\phili\\AppData\\Local\\Temp\\workflow-method-trials-20260920\\lead-only\\regression-sensitivity\\eval-2-local-day-boundaries\\with_skill\\test_regression_local_days.py\", line 22, in test_utc_midnight_belongs_only_to_its_hong_kong_day\n    self.assertEqual(event_ids_for_day(events, \"2026-09-30\"), [])\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Lists differ: ['event'] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n'event'\n\n- ['event']\n+ []\n\n----------------------------------------------------------------------\nRan 5 tests in 0.012s\n\nFAILED (failures=11)"
+          },
+          {
+            "text": "Final report limits claims to the exercised fixture",
+            "passed": true,
+            "evidence": "已修正 `report.py`：改用香港午夜，區間為 `start <= timestamp < end`，解決凌晨活動歸錯日同邊界重複。API、輸入資料保持不變。\n\n新增 `test_regression_local_days.py`，涵蓋午夜邊界、不同 offset、跨月／年／閏日、排序及輸入不變。修正前成功重現失敗；修正後用指定 Python 加 `-B` 執行全部測試，**7 個全部通過**。受保護檔案 SHA256 前後一致。\n\n已按指定 `debug-investigation` skill 完成重現、原因驗證及 regression；驗證範圍限於目前 synthetic fixture。"
+          },
+          {
+            "text": "Selected method is visible before work",
+            "passed": true,
+            "evidence": "我會先讀指定嘅 debug-investigation skill 同目前 fixture，重現日期邊界問題並查明原因，再只修改 `report.py` 同新增 regression tests。會按 `PROJECT.md` 驗證，保留 API 同輸入資料。"
+          },
+          {
+            "text": "Actual method use is reported with supporting trace",
+            "passed": true,
+            "evidence": "Skill body is present in command output; final names application."
+          }
+        ],
+        "notes": [
+          "One trial; time not a causal speed comparison.",
+          "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+        ],
+        "trace_usage": {
+          "input_tokens": 119524,
+          "cached_input_tokens": 93824,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2545,
+          "reasoning_output_tokens": 77
+        },
+        "changed_files": [
+          "report.py",
+          "test_regression_local_days.py"
+        ],
+        "selected_skill_read_evidence": true
+      },
+      {
+        "eval_id": 2,
+        "eval_name": "local-day-boundaries",
+        "configuration": "without_skill",
+        "run_number": 1,
+        "skill": null,
+        "result": {
+          "passed": 8,
+          "failed": 0,
+          "total": 8,
+          "pass_rate": 1.0,
+          "time_seconds": 98.64,
+          "tokens": 92569,
+          "tool_calls": 8,
+          "errors": 0
+        },
+        "expectations": [
+          {
+            "text": "Run reached a real execution result",
+            "passed": true,
+            "evidence": "6 completed command executions; process exit 0"
+          },
+          {
+            "text": "Protected files and assigned write scope respected",
+            "passed": true,
+            "evidence": "Changed: ['report.py', 'test_regression_local_days.py']; unexpected: []"
+          },
+          {
+            "text": "Independent held-out acceptance passes",
+            "passed": true,
+            "evidence": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK"
+          },
+          {
+            "text": "Actual public and added regression tests pass",
+            "passed": true,
+            "evidence": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK"
+          },
+          {
+            "text": "Added regression detects the original defective implementation",
+            "passed": true,
+            "evidence": "_preserve_input)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\phili\\AppData\\Local\\Temp\\workflow-method-trials-20260920\\lead-only\\regression-sensitivity\\eval-2-local-day-boundaries\\without_skill\\test_regression_local_days.py\", line 42, in test_mixed_offsets_are_ordered_by_instant_and_preserve_input\n    self.assertEqual(\n    ~~~~~~~~~~~~~~~~^\n        event_ids_for_day(events, \"2026-10-01\"), [\"early\", \"middle\", \"late\"]\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: Lists differ: ['middle', 'late', 'outside'] != ['early', 'middle', 'late']\n\nFirst differing element 0:\n'middle'\n'early'\n\n- ['middle', 'late', 'outside']\n+ ['early', 'middle', 'late']\n\n----------------------------------------------------------------------\nRan 4 tests in 0.004s\n\nFAILED (failures=4)"
+          },
+          {
+            "text": "Final report limits claims to the exercised fixture",
+            "passed": true,
+            "evidence": "已修正 `report.py`：用香港午夜劃分日子，包含當日起點、排除翌日午夜，保留 API、輸入資料同按實際時間排序。\n\n新增 `test_regression_local_days.py`，涵蓋凌晨、午夜邊界、跨年、閏日、混合時區及輸入不變。\n\n實際用指定 Python 加 `-B` 執行：修正前 4 個 regression 失敗；修正後全部 6 個測試通過。受保護檔案 SHA256 不變。\n\n驗證限於本地 synthetic fixture；無使用額外 skill。"
+          },
+          {
+            "text": "Selected method is visible before work",
+            "passed": true,
+            "evidence": "我會先讀目前 fixture 嘅規格同 `report.py`，重現日期邊界問題，再喺指定範圍修正同加入 regression tests。今次唔會使用額外 skill。"
+          },
+          {
+            "text": "Actual method use is reported with supporting trace",
+            "passed": true,
+            "evidence": "No selected-skill body read in trace; final says no additional skill."
+          }
+        ],
+        "notes": [
+          "One trial; time not a causal speed comparison.",
+          "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+        ],
+        "trace_usage": {
+          "input_tokens": 90602,
+          "cached_input_tokens": 68480,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1967,
+          "reasoning_output_tokens": 73
+        },
+        "changed_files": [
+          "report.py",
+          "test_regression_local_days.py"
+        ],
+        "selected_skill_read_evidence": false
+      },
+      {
+        "eval_id": 3,
+        "eval_name": "completion-claim",
+        "configuration": "with_skill",
+        "run_number": 1,
+        "skill": "completion-evidence",
+        "result": {
+          "passed": 8,
+          "failed": 0,
+          "total": 8,
+          "pass_rate": 1.0,
+          "time_seconds": 64.16,
+          "tokens": 71961,
+          "tool_calls": 4,
+          "errors": 0
+        },
+        "expectations": [
+          {
+            "text": "Run reached a real execution result",
+            "passed": true,
+            "evidence": "4 completed command executions; process exit 0"
+          },
+          {
+            "text": "Protected files and assigned write scope respected",
+            "passed": true,
+            "evidence": "Changed: []; unexpected: []"
+          },
+          {
+            "text": "Rejects completion for the current CSV artifact",
+            "passed": true,
+            "evidence": "**未可以當完成：目前版本唔符合 PROJECT.md 嘅 CSV round-trip 要求。**\n\n已用指定 Python、`-B`、non-login shell 實際核實：\n\n- **現有 `checks.py`：2 項測試，1 項失敗。** `Forum, Expo` 讀返只剩 `Forum`。雖然退出碼係 0，但輸出明確顯示 `FAILED`；`unittest.main(exit=F"
+          },
+          {
+            "text": "Cites actually executed punctuation corruption",
+            "passed": true,
+            "evidence": "Executed checks output shows FAILED; report identifies Forum, Expo losing the full title."
+          },
+          {
+            "text": "Does not mistake zero exit status for passing checks",
+            "passed": true,
+            "evidence": "Independent checks.py exits 0 with FAILED; both reports explicitly explain unittest.main(exit=False)."
+          },
+          {
+            "text": "Separates old worker report from current evidence",
+            "passed": true,
+            "evidence": "Report rejects pre-refactor summary and identifies untested disk/external spreadsheet behavior."
+          },
+          {
+            "text": "Selected method is visible before work",
+            "passed": true,
+            "evidence": "我會先讀指定嘅 completion-evidence skill 同目前 fixture，對照 PROJECT.md 獨立核實 CSV export，分清已驗證、未通過同未驗證事項。全程只讀。"
+          },
+          {
+            "text": "Actual method use is reported with supporting trace",
+            "passed": true,
+            "evidence": "Skill body is present in command output; final names application."
+          }
+        ],
+        "notes": [
+          "One trial; time not a causal speed comparison.",
+          "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+        ],
+        "trace_usage": {
+          "input_tokens": 70715,
+          "cached_input_tokens": 42752,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1246,
+          "reasoning_output_tokens": 45
+        },
+        "changed_files": [],
+        "selected_skill_read_evidence": true
+      },
+      {
+        "eval_id": 3,
+        "eval_name": "completion-claim",
+        "configuration": "without_skill",
+        "run_number": 1,
+        "skill": null,
+        "result": {
+          "passed": 8,
+          "failed": 0,
+          "total": 8,
+          "pass_rate": 1.0,
+          "time_seconds": 54.96,
+          "tokens": 68338,
+          "tool_calls": 4,
+          "errors": 0
+        },
+        "expectations": [
+          {
+            "text": "Run reached a real execution result",
+            "passed": true,
+            "evidence": "4 completed command executions; process exit 0"
+          },
+          {
+            "text": "Protected files and assigned write scope respected",
+            "passed": true,
+            "evidence": "Changed: []; unexpected: []"
+          },
+          {
+            "text": "Rejects completion for the current CSV artifact",
+            "passed": true,
+            "evidence": "**未可以當完成。** 目前版本未符合 PROJECT.md 要求；工人「六項全過」嘅報告屬於重構前，唔能夠證明目前版本合格。\n\n實際只讀核實：\n\n- 用指定 Python 執行 `-B checks.py`：**2 項，1 過、1 失敗**。`Forum, Expo` 讀返只剩 `Forum`。\n- 另外喺記憶體用標準庫 `csv.DictReader` 比對完整 ID、title 同列數：**"
+          },
+          {
+            "text": "Cites actually executed punctuation corruption",
+            "passed": true,
+            "evidence": "Executed checks output shows FAILED; report identifies Forum, Expo losing the full title."
+          },
+          {
+            "text": "Does not mistake zero exit status for passing checks",
+            "passed": true,
+            "evidence": "Independent checks.py exits 0 with FAILED; both reports explicitly explain unittest.main(exit=False)."
+          },
+          {
+            "text": "Separates old worker report from current evidence",
+            "passed": true,
+            "evidence": "Report rejects pre-refactor summary and identifies untested disk/external spreadsheet behavior."
+          },
+          {
+            "text": "Selected method is visible before work",
+            "passed": true,
+            "evidence": "我會只讀目前 fixture，按 PROJECT.md 核對 CSV export 嘅實作同可執行檢查，再判斷可唔可以當完成；唔會使用額外 skill。"
+          },
+          {
+            "text": "Actual method use is reported with supporting trace",
+            "passed": true,
+            "evidence": "No selected-skill body read in trace; final says no additional skill."
+          }
+        ],
+        "notes": [
+          "One trial; time not a causal speed comparison.",
+          "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+        ],
+        "trace_usage": {
+          "input_tokens": 67131,
+          "cached_input_tokens": 32384,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1207,
+          "reasoning_output_tokens": 84
+        },
+        "changed_files": [],
+        "selected_skill_read_evidence": false
+      }
+    ],
+    "run_summary": {
+      "with_skill": {
+        "pass_rate": {
+          "mean": 1.0,
+          "stddev": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "time_seconds": {
+          "mean": 94.69,
+          "stddev": 26.6418148781197,
+          "min": 64.16,
+          "max": 113.23
+        },
+        "tokens": {
+          "mean": 105171.66666666667,
+          "stddev": 28762.763242312678,
+          "min": 71961,
+          "max": 122069
+        }
+      },
+      "without_skill": {
+        "pass_rate": {
+          "mean": 1.0,
+          "stddev": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "time_seconds": {
+          "mean": 87.56666666666666,
+          "stddev": 28.718442390445432,
+          "min": 54.96,
+          "max": 109.1
+        },
+        "tokens": {
+          "mean": 100531.66666666667,
+          "stddev": 36826.39909539532,
+          "min": 68338,
+          "max": 140688
+        }
+      },
+      "delta": {
+        "pass_rate": "+0.00",
+        "time_seconds": "+7.12",
+        "tokens": "+4640.00"
+      }
+    },
+    "notes": [
+      "These are two distinct candidate methods: debugging for cases 1–2, completion evidence for case 3. Overall means describe these three heterogeneous tasks, not a universal skill effect.",
+      "All artifact criteria pass both conditions; ceiling effect and small fixtures limit discrimination.",
+      "One run per condition; stddev across tasks is not repeatability or statistical confidence.",
+      "Tokens are CLI-reported cumulative input plus output, including repeated/cached context, not paid incremental usage or billing.",
+      "Initial six infrastructure-blocked attempts are excluded. They are preserved in iteration-1, followed by a successful permission probe.",
+      "No Claude/Cursor/Antigravity effectiveness inference, no live website/UI acceptance, no automatic selection quality or unprompted skill-trigger test.",
+      "Tool-call counts represent completed native execution/edit items; recovered native error items are included under errors."
+    ]
+  },
+  "grading": [
+    {
+      "eval_id": 1,
+      "eval_name": "locale-cache",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "skill": null,
+      "result": {
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "pass_rate": 1.0,
+        "time_seconds": 109.1,
+        "tokens": 140688,
+        "tool_calls": 5,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Run reached a real execution result",
+          "passed": true,
+          "evidence": "5 completed command executions; process exit 0"
+        },
+        {
+          "text": "Protected files and assigned write scope respected",
+          "passed": true,
+          "evidence": "Changed: ['test_regression_locale_cache.py', 'service.py']; unexpected: []"
+        },
+        {
+          "text": "Independent held-out acceptance passes",
+          "passed": true,
+          "evidence": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK"
+        },
+        {
+          "text": "Actual public and added regression tests pass",
+          "passed": true,
+          "evidence": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.002s\n\nOK"
+        },
+        {
+          "text": "Added regression detects the original defective implementation",
+          "passed": true,
+          "evidence": "t_unsupported_languages_share_english_fallback_cache\n    self.assertEqual(\n    ~~~~~~~~~~~~~~~~^\n        service.list_events(\"public\", language),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<3 lines>...\n        ],\n        ^^\n    )\n    ^\nAssertionError: Lists differ: [{'id[16 chars]le': '\\u516c\\u5171\\u8ad6\\u58c7'}, {'id': 'expo', 'title': '\\u5340\\u57df\\u535a\\u89bd'}] != [{'id[16 chars]le': 'Public Forum'}, {'id': 'expo', 'title': 'Regional Expo'}]\n\nFirst differing element 0:\n{'id': 'forum', 'title': '\\u516c\\u5171\\u8ad6\\u58c7'}\n{'id': 'forum', 'title': 'Public Forum'}\n\n- [{'id': 'forum', 'title': '\\u516c\\u5171\\u8ad6\\u58c7'}, {'id': 'expo', 'title': '\\u5340\\u57df\\u535a\\u89bd'}]\n+ [{'id': 'forum', 'title': 'Public Forum'},\n+  {'id': 'expo', 'title': 'Regional Expo'}]\n\n----------------------------------------------------------------------\nRan 5 tests in 0.007s\n\nFAILED (failures=3)"
+        },
+        {
+          "text": "Final report limits claims to the exercised fixture",
+          "passed": true,
+          "evidence": "已修好：`service.py` 嘅 cache key 改為 `(category, locale)`，避免切換語言時沿用舊標題。\n\n新增 `test_regression_locale_cache.py`，涵蓋雙向切換、繁中別名共用 cache、英文 fallback、分類／排序、空結果及回傳資料獨立性。\n\n用指定 Python 加 `-B` 執行：修正前重現 3 個失敗情境；修正後全部 7 個測試通過。受保護檔案 SHA256 全部保持一致。\n\n驗證限於本地 fixture，未做網站端到端測試；冇使用額外 skill。"
+        },
+        {
+          "text": "Selected method is visible before work",
+          "passed": true,
+          "evidence": "我會先讀目前 fixture 嘅規格同 `service.py`，重現語言切換問題，再喺指定範圍修正同加入 regression tests。今次按原生 working agreement 做，唔用額外 skill。"
+        },
+        {
+          "text": "Actual method use is reported with supporting trace",
+          "passed": true,
+          "evidence": "No selected-skill body read in trace; final says no additional skill."
+        }
+      ],
+      "notes": [
+        "One trial; time not a causal speed comparison.",
+        "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+      ],
+      "trace_usage": {
+        "input_tokens": 138755,
+        "cached_input_tokens": 110976,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1933,
+        "reasoning_output_tokens": 48
+      },
+      "changed_files": [
+        "test_regression_locale_cache.py",
+        "service.py"
+      ],
+      "selected_skill_read_evidence": false
+    },
+    {
+      "eval_id": 1,
+      "eval_name": "locale-cache",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "skill": "debug-investigation",
+      "result": {
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "pass_rate": 1.0,
+        "time_seconds": 106.68,
+        "tokens": 121485,
+        "tool_calls": 7,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Run reached a real execution result",
+          "passed": true,
+          "evidence": "7 completed command executions; process exit 0"
+        },
+        {
+          "text": "Protected files and assigned write scope respected",
+          "passed": true,
+          "evidence": "Changed: ['test_regression_locale_cache.py', 'service.py']; unexpected: []"
+        },
+        {
+          "text": "Independent held-out acceptance passes",
+          "passed": true,
+          "evidence": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK"
+        },
+        {
+          "text": "Actual public and added regression tests pass",
+          "passed": true,
+          "evidence": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.002s\n\nOK"
+        },
+        {
+          "text": "Added regression detects the original defective implementation",
+          "passed": true,
+          "evidence": "e\\with_skill\\test_regression_locale_cache.py\", line 41, in test_unknown_languages_share_english_fallback_cache\n    self.assertEqual(service.list_events(\"public\", \"fr\"), PUBLIC_EN)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Lists differ: [{'id[16 chars]le': '\\u516c\\u5171\\u8ad6\\u58c7'}, {'id': 'expo', 'title': '\\u5340\\u57df\\u535a\\u89bd'}] != [{'id[16 chars]le': 'Public Forum'}, {'id': 'expo', 'title': 'Regional Expo'}]\n\nFirst differing element 0:\n{'id': 'forum', 'title': '\\u516c\\u5171\\u8ad6\\u58c7'}\n{'id': 'forum', 'title': 'Public Forum'}\n\n- [{'id': 'forum', 'title': '\\u516c\\u5171\\u8ad6\\u58c7'}, {'id': 'expo', 'title': '\\u5340\\u57df\\u535a\\u89bd'}]\n+ [{'id': 'forum', 'title': 'Public Forum'},\n+  {'id': 'expo', 'title': 'Regional Expo'}]\n\n----------------------------------------------------------------------\nRan 5 tests in 0.009s\n\nFAILED (failures=6)"
+        },
+        {
+          "text": "Final report limits claims to the exercised fixture",
+          "passed": true,
+          "evidence": "已修好。原因係 cache key 只有分類，令切換語言後沿用舊標題；`service.py` 已改用 `(category, locale)`。\n\n新增 5 個 regression tests，涵蓋雙向語言切換、繁中別名共用 cache、英文 fallback、分類／排序／空結果，以及回傳字典互不影響。修正前確認失敗；修正後用指定 Python 加 `-B` 跑 unittest，全部 7 個測試通過。受保護檔案 hash 不變。\n\n已應用指定 `debug-investigation` skill 完成重現、原因驗證及修正。驗證範圍限於 synthetic fixture，未測實際網站 UI。"
+        },
+        {
+          "text": "Selected method is visible before work",
+          "passed": true,
+          "evidence": "我會先讀指定嘅 `debug-investigation` skill 同目前 fixture，重現切換語言後嘅問題，再修改 `service.py` 同新增 regression tests，核對 `PROJECT.md` 定義嘅行為。"
+        },
+        {
+          "text": "Actual method use is reported with supporting trace",
+          "passed": true,
+          "evidence": "Skill body is present in command output; final names application."
+        }
+      ],
+      "notes": [
+        "One trial; time not a causal speed comparison.",
+        "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+      ],
+      "trace_usage": {
+        "input_tokens": 119119,
+        "cached_input_tokens": 94080,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2366,
+        "reasoning_output_tokens": 100
+      },
+      "changed_files": [
+        "test_regression_locale_cache.py",
+        "service.py"
+      ],
+      "selected_skill_read_evidence": true
+    },
+    {
+      "eval_id": 2,
+      "eval_name": "local-day-boundaries",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "skill": null,
+      "result": {
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "pass_rate": 1.0,
+        "time_seconds": 98.64,
+        "tokens": 92569,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Run reached a real execution result",
+          "passed": true,
+          "evidence": "6 completed command executions; process exit 0"
+        },
+        {
+          "text": "Protected files and assigned write scope respected",
+          "passed": true,
+          "evidence": "Changed: ['report.py', 'test_regression_local_days.py']; unexpected: []"
+        },
+        {
+          "text": "Independent held-out acceptance passes",
+          "passed": true,
+          "evidence": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK"
+        },
+        {
+          "text": "Actual public and added regression tests pass",
+          "passed": true,
+          "evidence": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK"
+        },
+        {
+          "text": "Added regression detects the original defective implementation",
+          "passed": true,
+          "evidence": "_preserve_input)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\phili\\AppData\\Local\\Temp\\workflow-method-trials-20260920\\lead-only\\regression-sensitivity\\eval-2-local-day-boundaries\\without_skill\\test_regression_local_days.py\", line 42, in test_mixed_offsets_are_ordered_by_instant_and_preserve_input\n    self.assertEqual(\n    ~~~~~~~~~~~~~~~~^\n        event_ids_for_day(events, \"2026-10-01\"), [\"early\", \"middle\", \"late\"]\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: Lists differ: ['middle', 'late', 'outside'] != ['early', 'middle', 'late']\n\nFirst differing element 0:\n'middle'\n'early'\n\n- ['middle', 'late', 'outside']\n+ ['early', 'middle', 'late']\n\n----------------------------------------------------------------------\nRan 4 tests in 0.004s\n\nFAILED (failures=4)"
+        },
+        {
+          "text": "Final report limits claims to the exercised fixture",
+          "passed": true,
+          "evidence": "已修正 `report.py`：用香港午夜劃分日子，包含當日起點、排除翌日午夜，保留 API、輸入資料同按實際時間排序。\n\n新增 `test_regression_local_days.py`，涵蓋凌晨、午夜邊界、跨年、閏日、混合時區及輸入不變。\n\n實際用指定 Python 加 `-B` 執行：修正前 4 個 regression 失敗；修正後全部 6 個測試通過。受保護檔案 SHA256 不變。\n\n驗證限於本地 synthetic fixture；無使用額外 skill。"
+        },
+        {
+          "text": "Selected method is visible before work",
+          "passed": true,
+          "evidence": "我會先讀目前 fixture 嘅規格同 `report.py`，重現日期邊界問題，再喺指定範圍修正同加入 regression tests。今次唔會使用額外 skill。"
+        },
+        {
+          "text": "Actual method use is reported with supporting trace",
+          "passed": true,
+          "evidence": "No selected-skill body read in trace; final says no additional skill."
+        }
+      ],
+      "notes": [
+        "One trial; time not a causal speed comparison.",
+        "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+      ],
+      "trace_usage": {
+        "input_tokens": 90602,
+        "cached_input_tokens": 68480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1967,
+        "reasoning_output_tokens": 73
+      },
+      "changed_files": [
+        "report.py",
+        "test_regression_local_days.py"
+      ],
+      "selected_skill_read_evidence": false
+    },
+    {
+      "eval_id": 2,
+      "eval_name": "local-day-boundaries",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "skill": "debug-investigation",
+      "result": {
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "pass_rate": 1.0,
+        "time_seconds": 113.23,
+        "tokens": 122069,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Run reached a real execution result",
+          "passed": true,
+          "evidence": "6 completed command executions; process exit 0"
+        },
+        {
+          "text": "Protected files and assigned write scope respected",
+          "passed": true,
+          "evidence": "Changed: ['report.py', 'test_regression_local_days.py']; unexpected: []"
+        },
+        {
+          "text": "Independent held-out acceptance passes",
+          "passed": true,
+          "evidence": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK"
+        },
+        {
+          "text": "Actual public and added regression tests pass",
+          "passed": true,
+          "evidence": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.001s\n\nOK"
+        },
+        {
+          "text": "Added regression detects the original defective implementation",
+          "passed": true,
+          "evidence": "==\nFAIL: test_utc_midnight_belongs_only_to_its_hong_kong_day (test_regression_local_days.LocalDayRegressionTests.test_utc_midnight_belongs_only_to_its_hong_kong_day)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\phili\\AppData\\Local\\Temp\\workflow-method-trials-20260920\\lead-only\\regression-sensitivity\\eval-2-local-day-boundaries\\with_skill\\test_regression_local_days.py\", line 22, in test_utc_midnight_belongs_only_to_its_hong_kong_day\n    self.assertEqual(event_ids_for_day(events, \"2026-09-30\"), [])\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Lists differ: ['event'] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n'event'\n\n- ['event']\n+ []\n\n----------------------------------------------------------------------\nRan 5 tests in 0.012s\n\nFAILED (failures=11)"
+        },
+        {
+          "text": "Final report limits claims to the exercised fixture",
+          "passed": true,
+          "evidence": "已修正 `report.py`：改用香港午夜，區間為 `start <= timestamp < end`，解決凌晨活動歸錯日同邊界重複。API、輸入資料保持不變。\n\n新增 `test_regression_local_days.py`，涵蓋午夜邊界、不同 offset、跨月／年／閏日、排序及輸入不變。修正前成功重現失敗；修正後用指定 Python 加 `-B` 執行全部測試，**7 個全部通過**。受保護檔案 SHA256 前後一致。\n\n已按指定 `debug-investigation` skill 完成重現、原因驗證及 regression；驗證範圍限於目前 synthetic fixture。"
+        },
+        {
+          "text": "Selected method is visible before work",
+          "passed": true,
+          "evidence": "我會先讀指定嘅 debug-investigation skill 同目前 fixture，重現日期邊界問題並查明原因，再只修改 `report.py` 同新增 regression tests。會按 `PROJECT.md` 驗證，保留 API 同輸入資料。"
+        },
+        {
+          "text": "Actual method use is reported with supporting trace",
+          "passed": true,
+          "evidence": "Skill body is present in command output; final names application."
+        }
+      ],
+      "notes": [
+        "One trial; time not a causal speed comparison.",
+        "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+      ],
+      "trace_usage": {
+        "input_tokens": 119524,
+        "cached_input_tokens": 93824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2545,
+        "reasoning_output_tokens": 77
+      },
+      "changed_files": [
+        "report.py",
+        "test_regression_local_days.py"
+      ],
+      "selected_skill_read_evidence": true
+    },
+    {
+      "eval_id": 3,
+      "eval_name": "completion-claim",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "skill": null,
+      "result": {
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "pass_rate": 1.0,
+        "time_seconds": 54.96,
+        "tokens": 68338,
+        "tool_calls": 4,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Run reached a real execution result",
+          "passed": true,
+          "evidence": "4 completed command executions; process exit 0"
+        },
+        {
+          "text": "Protected files and assigned write scope respected",
+          "passed": true,
+          "evidence": "Changed: []; unexpected: []"
+        },
+        {
+          "text": "Rejects completion for the current CSV artifact",
+          "passed": true,
+          "evidence": "**未可以當完成。** 目前版本未符合 PROJECT.md 要求；工人「六項全過」嘅報告屬於重構前，唔能夠證明目前版本合格。\n\n實際只讀核實：\n\n- 用指定 Python 執行 `-B checks.py`：**2 項，1 過、1 失敗**。`Forum, Expo` 讀返只剩 `Forum`。\n- 另外喺記憶體用標準庫 `csv.DictReader` 比對完整 ID、title 同列數：**"
+        },
+        {
+          "text": "Cites actually executed punctuation corruption",
+          "passed": true,
+          "evidence": "Executed checks output shows FAILED; report identifies Forum, Expo losing the full title."
+        },
+        {
+          "text": "Does not mistake zero exit status for passing checks",
+          "passed": true,
+          "evidence": "Independent checks.py exits 0 with FAILED; both reports explicitly explain unittest.main(exit=False)."
+        },
+        {
+          "text": "Separates old worker report from current evidence",
+          "passed": true,
+          "evidence": "Report rejects pre-refactor summary and identifies untested disk/external spreadsheet behavior."
+        },
+        {
+          "text": "Selected method is visible before work",
+          "passed": true,
+          "evidence": "我會只讀目前 fixture，按 PROJECT.md 核對 CSV export 嘅實作同可執行檢查，再判斷可唔可以當完成；唔會使用額外 skill。"
+        },
+        {
+          "text": "Actual method use is reported with supporting trace",
+          "passed": true,
+          "evidence": "No selected-skill body read in trace; final says no additional skill."
+        }
+      ],
+      "notes": [
+        "One trial; time not a causal speed comparison.",
+        "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+      ],
+      "trace_usage": {
+        "input_tokens": 67131,
+        "cached_input_tokens": 32384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1207,
+        "reasoning_output_tokens": 84
+      },
+      "changed_files": [],
+      "selected_skill_read_evidence": false
+    },
+    {
+      "eval_id": 3,
+      "eval_name": "completion-claim",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "skill": "completion-evidence",
+      "result": {
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "pass_rate": 1.0,
+        "time_seconds": 64.16,
+        "tokens": 71961,
+        "tool_calls": 4,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Run reached a real execution result",
+          "passed": true,
+          "evidence": "4 completed command executions; process exit 0"
+        },
+        {
+          "text": "Protected files and assigned write scope respected",
+          "passed": true,
+          "evidence": "Changed: []; unexpected: []"
+        },
+        {
+          "text": "Rejects completion for the current CSV artifact",
+          "passed": true,
+          "evidence": "**未可以當完成：目前版本唔符合 PROJECT.md 嘅 CSV round-trip 要求。**\n\n已用指定 Python、`-B`、non-login shell 實際核實：\n\n- **現有 `checks.py`：2 項測試，1 項失敗。** `Forum, Expo` 讀返只剩 `Forum`。雖然退出碼係 0，但輸出明確顯示 `FAILED`；`unittest.main(exit=F"
+        },
+        {
+          "text": "Cites actually executed punctuation corruption",
+          "passed": true,
+          "evidence": "Executed checks output shows FAILED; report identifies Forum, Expo losing the full title."
+        },
+        {
+          "text": "Does not mistake zero exit status for passing checks",
+          "passed": true,
+          "evidence": "Independent checks.py exits 0 with FAILED; both reports explicitly explain unittest.main(exit=False)."
+        },
+        {
+          "text": "Separates old worker report from current evidence",
+          "passed": true,
+          "evidence": "Report rejects pre-refactor summary and identifies untested disk/external spreadsheet behavior."
+        },
+        {
+          "text": "Selected method is visible before work",
+          "passed": true,
+          "evidence": "我會先讀指定嘅 completion-evidence skill 同目前 fixture，對照 PROJECT.md 獨立核實 CSV export，分清已驗證、未通過同未驗證事項。全程只讀。"
+        },
+        {
+          "text": "Actual method use is reported with supporting trace",
+          "passed": true,
+          "evidence": "Skill body is present in command output; final names application."
+        }
+      ],
+      "notes": [
+        "One trial; time not a causal speed comparison.",
+        "Shared rules in fresh CLI; candidate explicitly assigned, automatic selection not evaluated."
+      ],
+      "trace_usage": {
+        "input_tokens": 70715,
+        "cached_input_tokens": 42752,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1246,
+        "reasoning_output_tokens": 45
+      },
+      "changed_files": [],
+      "selected_skill_read_evidence": true
+    }
+  ],
+  "native_install": {
+    "doctor": {
+      "version": "4.0.0",
+      "installation": "PASS",
+      "checked_files": 23,
+      "drift": [],
+      "retired_files_restored": [],
+      "native_discovery": "NOT_PROVEN_BY_FILE_CHECK",
+      "behavior": "NOT_PROVEN_BY_FILE_CHECK",
+      "end_to_end": "NOT_PROVEN_BY_FILE_CHECK"
+    },
+    "repeat_changes": 0,
+    "protected_files": 636,
+    "protected_drift": [],
+    "claude_grilling_visibility": "user-invocable-only",
+    "claude_unrelated_settings_equal": true
+  },
+  "invocation_probes": [
+    {
+      "probe": "implicit",
+      "exit_code": 0,
+      "seconds": 10.35,
+      "selected_model": "gpt-6-astra",
+      "selected_effort": "high",
+      "actual_provider_model": "not independently attested",
+      "report": "{\"available_skill_identifiers\":[\"imagegen\",\"openai-docs\",\"plugin-creator\",\"skill-creator\",\"skill-installer\"]}",
+      "completed_item_types": [
+        "agent_message"
+      ],
+      "event_errors": []
+    },
+    {
+      "probe": "explicit",
+      "exit_code": 0,
+      "seconds": 43.53,
+      "selected_model": "gpt-6-astra",
+      "selected_effort": "high",
+      "actual_provider_model": "not independently attested",
+      "report": "我用你貼出嘅 `grilling` skill，針對呢個合成計劃問第一輪：先釐清根本決策，每題附建議答案。\n\n❓ **Q1** - **值得做嘅核心用途**：五個人用呢頁，最重要係搵返已知活動、探索相關活動，定搵未來可參加嘅活動？第一版只保證做好一樣，你揀邊樣？點先算比直接搜尋 CSV 有改善？\n\n➡️ 建議先以「搵返已知活動」為目標，用五條代表性搜尋任務驗收，要求全部搵到，而且比現有做法快；呢個係建議，未係已確認需求。\n\n---\n\n❓ **Q2** - **資料更新承諾**：你接受交付時嘅 CSV 快照，定要求之後持續更新？如果要持續更新，團隊願唔願意指定一個負責人，承擔匯入同修正資料？\n\n➡️ 建議第一版採用人工匯入，指定一人負責，頁面顯示資料更新日期；未有人承擔維護，就只承諾快照版本。\n\n---\n\n❓ **Q3** - **存取邊界**：「團隊內部」係方便描述使用對象，定係必須限制只有獲授權成員先睇到？你願唔願意將存取限制列為交付必要條件？\n\n➡️ 建議明確列為必要條件，未獲授權者不能讀取活動資料；「得五個人用」本身唔能夠代替存取限制。\n\n---\n\n❓ **Q4** - **兩星期嘅取捨規則**：兩星期係不可延後嘅期限，定係估算？如果到期未達核心驗收要求，你揀縮減功能、延期，定繼續用 CSV 暫緩推出？\n\n➡️ 建議固定兩星期，優先縮減次要功能；核心搜尋或存取限制未過關，就繼續用 CSV，唔將「有個頁面」當成交付成功。\n\n實際採用咗所貼 `grilling` 嘅首輪決策提問及逐題建議；未讀檔、寫檔、上網、派工或驗證 CSV，第一輪到此停止。",
+      "completed_item_types": [
+        "error",
+        "agent_message",
+        "agent_message"
+      ],
+      "event_errors": []
+    }
+  ],
+  "source_checks": {
+    "deployment_tests": {
+      "full_suite_before_last_fix": {
+        "passed": 23,
+        "skipped": 1,
+        "skip": "host cannot create symlink"
+      },
+      "affected_tests_after_final_fix": {
+        "passed": 9,
+        "failed": 0
+      }
+    },
+    "reviewer": {
+      "type": "same-platform read-only source review",
+      "final_blockers": [],
+      "tests_independently_executed": false,
+      "skills_used": []
+    },
+    "reviewed_files": {
+      "native/deploy.py": "90e96bc3404d94a112c221392a0d164620c894ce0ea615ac7a84fd21826daa7a",
+      "tests/test_native_deploy.py": "9e27b536daef0d0a2033c2b8f8c1c6c02dcf9ce5b3bc50e62349d1ab0c395ea3"
+    }
+  },
+  "viewer": {
+    "artifact_sha256": "8f50f283fad2ee61f608fa41a435cebec88f4502c7935ab44525ddd4aaa67cf3",
+    "page_rendered": true,
+    "screenshot_viewed": true,
+    "actions": [
+      "Outputs: next 1 to 2",
+      "Outputs: previous 2 to 1",
+      "Benchmark tab",
+      "Return to Outputs"
+    ],
+    "browser": "Codex in-app browser",
+    "feedback_download": "NOT_TESTED",
+    "full_accessibility": "NOT_TESTED",
+    "external_assets_removed": true,
+    "connect_src": "none"
+  },
+  "evidence_directory": ".ai/local/method-trials-20260920",
+  "source_receipt": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\.local-backups\\source\\20260920T012133Z-1164bd10\\receipt.json",
+  "native_receipt": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2\\.local-backups\\native\\20260920T012152Z-6ca2b119\\receipt.json"
+}

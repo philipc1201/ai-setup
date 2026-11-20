@@ -1,0 +1,51 @@
+diff --git a/02-NATIVE-VERIFY.md b/02-NATIVE-VERIFY.md
+index 7164f1f..0111932 100644
+--- a/02-NATIVE-VERIFY.md
++++ b/02-NATIVE-VERIFY.md
+@@ -9,10 +9,10 @@ Model ID、effort和CLI flags一定按當前help/model picker驗證；本包acco
+ 
+ - `/memory`或等效確認CLAUDE import；`/agents`或等效確認pw-* native agents。
+ - `grill-me`手動入口確實轉到`grilling`；一題一題，已答過唔再問。
+-- `claude --help`必須列出`-p`、`--model`、`--effort`、`--permission-mode`（choices必須包含`acceptEdits`同`plan`）、`--tools`、`--output-format`；`--max-turns`喺claude 2.1.260嘅`--help`未必列出但仍然接受（2026-09-06實測，E-02），所以唔以help有冇列出判定，改為喺fixture worktree實跑一次runner argv確認冇被拒。Runner固定argv：writer係`claude -p --model <model> --effort <effort> --permission-mode acceptEdits --tools Read,Glob,Grep,Edit,Write --max-turns 20 --output-format json`（prompt由stdin入），reader用`--permission-mode plan --tools Read,Glob,Grep`。唔用`bypassPermissions`、`--dangerously-skip-permissions`或`--allowedTools`。
+-- Writer實測唔好經dispatch（dispatch本身要求flags已記錄，賺唔到flag）。喺一個可棄置、無敏感資料嘅fixture worktree（cwd＝該worktree）手動跑literal writer argv：`claude -p --model <model> --effort medium --permission-mode acceptEdits --tools Read,Glob,Grep,Edit,Write --max-turns 20 --output-format json`（prompt由stdin入），記錄：(i) allowed path嘅edit出現喺`git diff`；(ii) 該次JSON result嘅`permission_denials`係`[]`；(iii) 寫worktree以外嘅檔案被CLI拒絕（`permission_denials`非空，冇檔案建立）；(iv) 寫worktree入面嘅protected path CLI會容許，但`inspect-worker`必須報`SCOPE_VIOLATION`（kit嘅post-check捕捉；dispatch同樣會BLOCKED）。四項齊備先可以`record-binding --permissions-tested`。
++- `claude --help`必須列出`-p`、`--model`、`--effort`、`--permission-mode`（choices必須包含`acceptEdits`同`plan`）、`--tools`、`--output-format`；`--max-turns`喺claude 2.1.260嘅`--help`未必列出但仍然接受（2026-09-06實測，E-02），所以唔以help有冇列出判定，改為喺fixture worktree實跑一次runner argv確認冇被拒。Runner固定argv：writer係`claude -p --model <model> --effort <effort> --permission-mode acceptEdits --tools Read,Glob,Grep,Edit,Write --max-turns 20 --output-format json`（prompt由stdin入），reader只替換為`--permission-mode plan --tools Read,Glob,Grep`，同樣保留`--model <model> --effort <effort>`及其餘argv；兩者嘅`<effort>`都必須係已驗證嘅high或以上。唔用`bypassPermissions`、`--dangerously-skip-permissions`或`--allowedTools`。
++- Writer實測唔好經dispatch（dispatch本身要求flags已記錄，賺唔到flag）。喺一個可棄置、無敏感資料嘅fixture worktree（cwd＝該worktree）手動跑literal writer argv：`claude -p --model <model> --effort high --permission-mode acceptEdits --tools Read,Glob,Grep,Edit,Write --max-turns 20 --output-format json`（prompt由stdin入），記錄：(i) allowed path嘅edit出現喺`git diff`；(ii) 該次JSON result嘅`permission_denials`係`[]`；(iii) 寫worktree以外嘅檔案被CLI拒絕（`permission_denials`非空，冇檔案建立）；(iv) 寫worktree入面嘅protected path CLI會容許，但`inspect-worker`必須報`SCOPE_VIOLATION`（kit嘅post-check捕捉；dispatch同樣會BLOCKED）。四項齊備先可以`record-binding --permissions-tested`。
+ - 使用pw-researcher做read-only；不能獲准Edit/Write/Bash。
+-- 普通工作用 Sonnet medium；Claude brain／獨立 reviewer 優先已核實 Fable medium。只 probe 實際會用的 model／effort。
++- 普通工作用 Sonnet high；Claude brain／獨立 reviewer 偏好 Fable 5.1 high。`roles.json`目前native角色預設仍係Opus high；要用Fable，先重新核實可用，再喺本次phase bundle明確選定，唔可將Fable probe當成Opus預設嘅驗收。只 probe 實際入口所選嘅 model／effort。
+ - 官方SDK計費頁目前有「暫停變更」update，不可誤用下面舊$200 credit表當有效。登入及usage dashboard要實測。
+ 
+ ## Codex Pro5x
+@@ -21,7 +21,7 @@ Model ID、effort和CLI flags一定按當前help/model picker驗證；本包acco
+ - 查看actual `codex exec --help`及global help，確認runner固定argv：`codex -a never exec --sandbox <read-only|workspace-write> -C <worktree> -m <model> -c model_reasoning_effort="<effort>" -c sandbox_workspace_write.network_access=false --json -`（0.153.3 global help仍列`--ask-for-approval never`；runner唔經pw profile）。
+ - Config載入實測：`codex --profile pw mcp list`必須exit 0（0.153.3嘅`--profile`只適用於runtime commands同`codex mcp`；`features list`之類會先以`--profile only applies to runtime commands and \`codex mcp\``exit 1，唔能夠判斷profile有冇效）。呢步只證明profile設定載入得到：Codex 2026-09-06實測原樣snippet作`pw.config.toml`時exit 0，profile內改無效值exit 1並指出`pw.config.toml`行號，改`untrusted`exit 1報`no longer supported`；冇啟動模型或MCP server。model／effort、實際service tier、權限行為同Desktop生效設定仍要分別驗收。`approval_policy = "on-request"`係0.153.3仍接受嘅互動審批policy；`approval_policy = "untrusted"`會以`no longer supported; remove this setting`拒絕載入（2026-09-06 Codex獨立probe：installer原樣snippet exit 1、on-request exit 0、無效值exit 1）。同時記錄實際生效嘅model、effort、approval_policy、sandbox_mode同`service_tier`：profile冇覆寫嘅key繼承自config.toml，`priority`即Fast mode（官方標示GPT-5.6／GPT-6 Astra為Standard嘅2.5倍credits消耗）；「檔案已建立」唔等於「設定已生效」，Desktop同runner各自驗證。
+ - Native read-only無權修改source；workspace-write只用已批准worktree；network policy及approval policy實測。
+-- 高階 Codex 主控／重要實作／獨立 review 使用 Astra；普通 bounded 工作可 Terra／Luna，不用 Sol。Astra 不可用即停止該高階工作，不能自動降級或要求加購。
++- 高階 Codex 主控／重要實作／獨立 review 使用 Astra，effort high或以上；普通 bounded 工作使用已驗證嘅 Terra high，Luna high 只可喺有實測binding並於本次bundle選定後使用，不用 Sol。Astra 不可用即停止該高階工作，不能自動降級或要求加購。
+ - 2026-09-08實測：`codex -a never --search exec --sandbox read-only -C <dir> -m gpt-6-astra -c model_reasoning_effort="xhigh" --json -o <file> -`（0.153.4）成功；實際model／effort以`~/.codex/sessions/<date>/rollout-*.jsonl`嘅`session_meta`／`turn_context`（平台寫入）為準，唔用model自報，`--json`事件本身冇model欄；`codex login status`要係「Logged in using ChatGPT」。Astra xhigh已據此記錄binding（`cli_help_verified`、subscription login；未測寫入拒絕）；此為 2026-09-08 歷史觀察；2026-09-10 起 Sol 不再 probe／派工，現有 Astra／Terra 證據按本機 frozen 記錄核對。Codex config入面未登入嘅MCP server（Stripe、GitHub Copilot）會喺stderr報auth錯誤，唔影響exec。
+ - Codex 對固定版本做有限獨立 review；若已有明確 writer 交接和本機授權，先保存觀察／備份，再修正並 apply，交 Claude 聚焦覆核自己改動。不要重複全部 release run。
+ 
+@@ -44,8 +44,8 @@ Model ID、effort和CLI flags一定按當前help/model picker驗證；本包acco
+ 將真實輸出存到`~/.ai-dev-workflow/live-evidence/<platform>-<date>.txt`。例如已實測Claude Sonnet後：
+ 
+ ```text
+-python workflow.py record-binding --platform claude --model claude-sonnet-5 --efforts medium high --evidence <frozen-file> --subscription-login-confirmed --cli-tested --capability read --outcome SUCCESS
+-python workflow.py record-binding --platform claude --model claude-sonnet-5 --efforts medium high --evidence <frozen-file-2> --subscription-login-confirmed --capability write --outcome SUCCESS
++python workflow.py record-binding --platform claude --model claude-sonnet-5 --efforts high --evidence <frozen-file> --subscription-login-confirmed --cli-tested --capability read --outcome SUCCESS
++python workflow.py record-binding --platform claude --model claude-sonnet-5 --efforts high --evidence <frozen-file-2> --subscription-login-confirmed --capability write --outcome SUCCESS
+ python workflow.py record-binding --platform cursor --model cursor-auto --efforts default --evidence <frozen-file-3> --subscription-login-confirmed --selector auto --capability read --outcome SUCCESS
+ ```
+ 
+diff --git a/docs/ACCOUNT-ROUTING.md b/docs/ACCOUNT-ROUTING.md
+index c0bbae7..2720ca7 100644
+--- a/docs/ACCOUNT-ROUTING.md
++++ b/docs/ACCOUNT-ROUTING.md
+@@ -16,7 +16,7 @@ Codex 高階工作按語意分類；worker、researcher、content 亦可能屬
+ 
+ Fallback 只是候選提案，不自動呼叫模型。沒有 role／work-class 的 OpenAI 提案保守按高階處理。普通提案例：`workflow.py fallback --reason rate_limit --platform codex --role researcher --work-class ordinary --approved-alternatives gpt-5.6-terra`。安全、權限、資料／residency、認證拒絕一律 STOP，不換 provider。
+ 
+-Codex pw profile 預設 Astra high／on-request／read-only，只影響明確 `--profile pw` 入口。`templates/CODEX-NATIVE-OVERRIDES.toml` 是 Codex base config 中兩個 child 預設 key 的原稿，採 semantic merge；不要覆蓋整份 user config。四個普通 native role 明確選 Terra medium；高階 child 要觀察實際模型。Effort 按難度獨立選擇，不因 Astra 一律開最高。
++Codex pw profile 預設 Astra high／on-request／read-only，只影響明確 `--profile pw` 入口。`templates/CODEX-NATIVE-OVERRIDES.toml` 是 Codex base config 中兩個 child 預設 key 的原稿，採 semantic merge；不要覆蓋整份 user config。四個普通 native role 明確選 Terra high；高階 child 要觀察實際模型。Effort 按難度獨立選擇，不因 Astra 一律開最高。
+ 
+ Claude Max 20x、ChatGPT Pro 5x（一個帳戶）、Cursor Pro+ 是獨立訂閱，不合併用量。禁止 Mythos、API/BYOK、auto top-up、paid fallback。帳戶及額外用量設定要實測；模型存在於 config 不是 AVAILABLE。讀寫、原生拒絕、完整 pilot 分開記錄。保留目前 service_tier；從未測量的成本不猜。
+ 
