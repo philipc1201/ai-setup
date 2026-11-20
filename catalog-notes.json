@@ -1316,7 +1316,7 @@
   "source": "https://github.com/obra/superpowers"
  },
  "using-superpowers": {
-  "purpose": "denylisted",
+  "purpose": "Superpowers 套件嘅入門 skill，教 agent 點樣搵同用其他 skills（只有紀錄，本機冇檔案）",
   "source": "https://github.com/obra/superpowers"
  },
  "vercel-composition-patterns": {
