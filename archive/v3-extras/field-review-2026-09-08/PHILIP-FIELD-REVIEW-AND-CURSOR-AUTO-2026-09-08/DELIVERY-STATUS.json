@@ -1,0 +1,25 @@
+{
+  "type": "review-and-host-integration-directive",
+  "not_an_installer": true,
+  "source_material_review": "completed within disclosed coverage",
+  "reference_probes": {
+    "executed": 8,
+    "unmet": 5,
+    "positive_controls": 3,
+    "os": "Linux",
+    "full_suite_run": false
+  },
+  "host_implementation": "NOT_PERFORMED",
+  "host_native_tests": "NOT_PERFORMED",
+  "matrix_changed": false,
+  "original_uploads_modified": false,
+  "reference_zip_integrity": {
+    "crc_bad_member": null,
+    "listed_checksums": 133,
+    "all_checksums_match": true,
+    "member_count": 134,
+    "registry_count": 94,
+    "registry_sha256": "06d5f6e73dadfcf396877eddcc14b16b0360d57f95d680ccdd26b5fc76fbf92e"
+  },
+  "recommended_next": "Hand 01-PASS-TO-CLAUDE.md to current ai-setup2 maintainer; inspect actual state before modifying; Codex delta review; explicit approval before home apply"
+}

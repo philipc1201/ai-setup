@@ -1,0 +1,77 @@
+{
+  "as_of": "2026-09-08",
+  "inputs": [
+    {
+      "name": "conversation.md",
+      "sha256": "e670632a6fd071c026c81148ae90e934fadb83d60c55e6b98bdae9bbce197b19",
+      "bytes": 92390,
+      "role": "Codex可見文字匯出；獨立報告原檔／工具輸出未全部包含"
+    },
+    {
+      "name": "7a27ee0c-ba75-4b35-b083-f67ec925023b.jsonl",
+      "sha256": "303842f8d5bd0f30111776b385a0ec09e2660d89b7b37940ff2a815acb5ed7f8",
+      "bytes": 6930696,
+      "role": "Claude紀錄第一段；包含工具資料及重播訊息"
+    },
+    {
+      "name": "a48105eb-7567-426e-bd4e-54f4565f186d.jsonl",
+      "sha256": "e3693f8860361c424f3cce1d7f6cd90913349169279534d3faefdb325bb1875e",
+      "bytes": 2614492,
+      "role": "Claude紀錄後續；包含3.0.12交付及部分runtime輸出"
+    },
+    {
+      "name": "PHILIP-AI-WORKFLOW-3.2.0.zip",
+      "sha256": "55111248e71a77fb778da8874598bed02b768c6dd07dc54d2d803882c4b824b9",
+      "bytes": 13988738,
+      "role": "ChatGPT reference branch；不是本機3.0.12 source tree"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "name": "conversation.md",
+      "kind": "Codex-visible-transcript",
+      "coverage": "1567 newline-split lines in uploaded bytes; tool rendering initially advertised1568",
+      "limits": "Referenced standalone reports/tool artefacts not included; use claims as reported"
+    },
+    {
+      "id": "S2",
+      "name": "7a27ee0c-ba75-4b35-b083-f67ec925023b.jsonl",
+      "kind": "Claude-jsonl",
+      "coverage": "1759 JSONL records parsed, visible text + relevant tool results reviewed",
+      "locators": {
+        "source_review": "raw line145",
+        "historical_auto_rejection": "search visible text Auto policy"
+      }
+    },
+    {
+      "id": "S3",
+      "name": "a48105eb-7567-426e-bd4e-54f4565f186d.jsonl",
+      "kind": "Claude-jsonl",
+      "coverage": "728 JSONL records parsed; replay/compaction duplicates not separately counted",
+      "locators": {
+        "deployed_3010": "raw line146",
+        "astra_readonly": "raw line381",
+        "prepared_3012": "raw line701",
+        "MCP_health": "raw line710"
+      }
+    },
+    {
+      "id": "S4",
+      "name": "PHILIP-AI-WORKFLOW-3.2.0.zip",
+      "kind": "attached-reference-code",
+      "coverage": "ZIP CRC/checksums; key source reading;8 focused disposable probes",
+      "limits": "Not local3.0.12; not fullsuite or hostmodel tests"
+    }
+  ],
+  "reference_zip_check": {
+    "crc_bad_member": null,
+    "listed_checksums": 133,
+    "all_checksums_match": true,
+    "member_count": 134,
+    "registry_count": 94,
+    "registry_sha256": "06d5f6e73dadfcf396877eddcc14b16b0360d57f95d680ccdd26b5fc76fbf92e"
+  },
+  "non_equivalence": "Reported host tests are not this reviewer repeated tests. Reference3.2 probes do not establish local3.0.12 defects.",
+  "raw_sensitive_transcripts_rebundled": false
+}

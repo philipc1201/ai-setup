@@ -1,0 +1,37 @@
+{
+  "kind": "reported-last-observed-state-not-current-host-readback",
+  "readback_required": true,
+  "host_source_hint": "C:\\Users\\phili\\OneDrive\\Documents\\GitHub\\ai-setup2",
+  "last_deployed_reported": "3.0.10",
+  "last_prepared_reported": "3.0.12",
+  "prepared_3012_independent_codex_review": "NOT_PRESENT_IN_UPLOADED_LOGS",
+  "prepared_3012_deployment": "NOT_PRESENT_IN_UPLOADED_LOGS",
+  "prepared_3012_hashes_reported": {
+    "SHA256SUMS": "dcdb4330aae341a58be2314a729cc924c3c89d619d87a08a9899df0d7b630c39",
+    "PACKAGE-MANIFEST.json": "55866ddb0c3a65a060d10b6c7efd71f3563ea8347e5a4846283dcbff1e249bf9"
+  },
+  "reported_full_tests_each_python": {
+    "run": 244,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passing_inferred": 243
+  },
+  "source_counts_reported": {
+    "REVIEWED": 60,
+    "PACKAGE_REVIEWED": 8,
+    "vercel_entries_unresolved": 2
+  },
+  "latest_user_preference": {
+    "cursor": "Auto-only-no-role-specific-model-or-effort",
+    "supersedes": "earlier Cursor fixed line1/line2/noAuto preferences"
+  },
+  "native_astra_reported": {
+    "surface": "Codex read-only consult",
+    "model": "gpt-6-astra",
+    "effort": "xhigh",
+    "auth": "ChatGPT subscription",
+    "other_efforts_or_write": "NOT_ESTABLISHED"
+  },
+  "no_auto_native_pass_inferred_from_fixed_model_probes": true
+}

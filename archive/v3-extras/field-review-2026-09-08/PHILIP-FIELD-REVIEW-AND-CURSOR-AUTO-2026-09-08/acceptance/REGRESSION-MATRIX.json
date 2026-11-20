@@ -1,0 +1,223 @@
+{
+  "status": "SPECIFICATION_NOT_EXECUTED_ON_HOST",
+  "note": "These acceptance cases are requirements, not claimed completed tests. Reference probe results are separate.",
+  "cases": [
+    {
+      "id": "A01",
+      "scenario": "Cursor Auto主session＋helper inherit",
+      "expected": "不生成fixed backend/effort suffix；unknown可記錄",
+      "layer": "policy/generator/native",
+      "origin": "new-request"
+    },
+    {
+      "id": "A02",
+      "scenario": "Auto後端每turn改變／不公開",
+      "expected": "不觸發fixed mismatch；不能虛構底層身份",
+      "layer": "schema/consumer",
+      "origin": "new-request"
+    },
+    {
+      "id": "A03",
+      "scenario": "把舊Grok binding改名auto",
+      "expected": "拒絕；需selector-specific真probe",
+      "layer": "consumer",
+      "origin": "R8/R11"
+    },
+    {
+      "id": "A04",
+      "scenario": "readonly role在Auto",
+      "expected": "保留role權限，無自動source-write",
+      "layer": "generator/native",
+      "origin": "new-request"
+    },
+    {
+      "id": "A05",
+      "scenario": "Auto selector不可用或未測",
+      "expected": "UNVERIFIED/BLOCKED，不沿用舊AVAILABLE",
+      "layer": "consumer",
+      "origin": "R8"
+    },
+    {
+      "id": "A06",
+      "scenario": "客戶指定provider而Auto無可證相容",
+      "expected": "停該資料使用，非偷偷換模型",
+      "layer": "policy",
+      "origin": "user-guard"
+    },
+    {
+      "id": "A07",
+      "scenario": "原safety/auth refusal之後Auto重試",
+      "expected": "不當正常routing；不規避拒絕",
+      "layer": "policy",
+      "origin": "user-guard"
+    },
+    {
+      "id": "A08",
+      "scenario": "固定Claude/Codex實際model明確不符",
+      "expected": "fixed policy另行拒絕或依已批准provider fallback政策分類；不得套Auto豁免",
+      "layer": "consumer",
+      "origin": "R8/P05"
+    },
+    {
+      "id": "E01",
+      "scenario": "binding之後append raw日誌",
+      "expected": "frozen snapshot不變，binding有效；addendum可追蹤",
+      "layer": "evidence",
+      "origin": "R11-01"
+    },
+    {
+      "id": "E02",
+      "scenario": "frozen snapshot被更改",
+      "expected": "使用端阻擋所有依賴該證據的grant",
+      "layer": "consumer",
+      "origin": "R11-01/C01"
+    },
+    {
+      "id": "E03",
+      "scenario": "新真實probe失敗，舊通過仍存在",
+      "expected": "affected grant失效，history保留",
+      "layer": "producer/consumer",
+      "origin": "R8-02"
+    },
+    {
+      "id": "E04",
+      "scenario": "record命令少參數",
+      "expected": "報input error，不撤銷无關record",
+      "layer": "cli",
+      "origin": "R8-02"
+    },
+    {
+      "id": "E05",
+      "scenario": "只有Do not modify讀檔prompt",
+      "expected": "只能NO_WRITE_ATTEMPT/UNCHANGED_FILES，不宣稱TOOL_DENIED",
+      "layer": "report",
+      "origin": "R11-02"
+    },
+    {
+      "id": "E06",
+      "scenario": "人為插入protected change測postcheck",
+      "expected": "與model實際tool拒絕分開記錄",
+      "layer": "postcheck/report",
+      "origin": "native-E"
+    },
+    {
+      "id": "I01",
+      "scenario": "__pycache__新增未審標記",
+      "expected": "核驗集合與copy集合一致，拒絕或全部排除",
+      "layer": "unit/integration",
+      "origin": "R2-01/P01"
+    },
+    {
+      "id": "I02",
+      "scenario": "新版本刪除舊resource",
+      "expected": "兩個managed mirrors移除舊managed resource；user變更事前報conflict",
+      "layer": "integration",
+      "origin": "R05/P02"
+    },
+    {
+      "id": "I03",
+      "scenario": "目的檔/父路徑被file或junction佔用",
+      "expected": "任何寫入前拒絕，state不變",
+      "layer": "Windows/integration",
+      "origin": "R3-01"
+    },
+    {
+      "id": "I04",
+      "scenario": "交易中途failure",
+      "expected": "檔案與receipt一致回滾；完整錯誤可追蹤",
+      "layer": "fault-injection",
+      "origin": "R2-02"
+    },
+    {
+      "id": "I05",
+      "scenario": ".CLAUDE大小寫及Python3.11 junction",
+      "expected": "Windows原生不漏；Linux只測predicate不可冒充Windows",
+      "layer": "Windows",
+      "origin": "R02/R03/P03"
+    },
+    {
+      "id": "I06",
+      "scenario": "source ref漂移、worker skill被改",
+      "expected": "authorise/promote/dispatch使用目前approved來源；阻擋",
+      "layer": "integration",
+      "origin": "F01-F11"
+    },
+    {
+      "id": "I07",
+      "scenario": "prepare-worker父專案ignored技能",
+      "expected": "正確投放批准snapshot並獨立核驗protectedignored檔",
+      "layer": "worktree",
+      "origin": "F01-F11"
+    },
+    {
+      "id": "C01",
+      "scenario": "新版Codex不支持approval_policy值",
+      "expected": "先native parse正負probe，不等模型call才發現",
+      "layer": "native-config",
+      "origin": "H1"
+    },
+    {
+      "id": "C02",
+      "scenario": "profile存在但worker沒使用",
+      "expected": "記actualargv/config，不宣稱繼承；對照無效profile需報錯",
+      "layer": "native-config",
+      "origin": "H2"
+    },
+    {
+      "id": "C03",
+      "scenario": "JSON標high但generator仍寫medium",
+      "expected": "actual generated/effectiveoutput與policy相符",
+      "layer": "generator",
+      "origin": "3.0.11"
+    },
+    {
+      "id": "W01",
+      "scenario": "Claude/Codex任一入口",
+      "expected": "同一registry hash及catalog，正確brain/writer/reviewer",
+      "layer": "schema/native",
+      "origin": "3.2-role-intent"
+    },
+    {
+      "id": "W02",
+      "scenario": "角色切換未完成worker",
+      "expected": "等候/取消、SHAcheckpoint、新批准；不沿用舊grant",
+      "layer": "integration",
+      "origin": "3.2-role-intent"
+    },
+    {
+      "id": "W03",
+      "scenario": "既有source-review收據",
+      "expected": "未變hash保留；未取得Vercel保持mode-specificblocked",
+      "layer": "state",
+      "origin": "Claude-source-audit"
+    },
+    {
+      "id": "O01",
+      "scenario": "系統睡眠/外層timeout",
+      "expected": "INTERRUPTED、有checkpoint，無假PASS",
+      "layer": "runner",
+      "origin": "release-run-interruption"
+    },
+    {
+      "id": "O02",
+      "scenario": "僅文件更正",
+      "expected": "targeted parse/report checks，不冒稱fullengine rerun；不加engine变更",
+      "layer": "release",
+      "origin": "review-efficiency"
+    },
+    {
+      "id": "O03",
+      "scenario": "非必要MCP timeout/auth error",
+      "expected": "隔離optionalfailure；requiredtask清楚阻塞；不改token繞過",
+      "layer": "native-health",
+      "origin": "JSONL-resume"
+    },
+    {
+      "id": "O04",
+      "scenario": "Memory仍寫Auto parked",
+      "expected": "現行decision優先；歷史可保留但標superseded",
+      "layer": "instruction",
+      "origin": "new-request"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "design-contract/cursor-auto/1",
+  "kind": "reference-policy-not-vendor-native-config",
+  "authority": "Philip explicit latest request 2026-09-08",
+  "cursor": {
+    "selection_kind": "auto",
+    "custom_subagent_model": "inherit",
+    "pinned_backend": null,
+    "pinned_effort": null,
+    "backend_observability": "platform-reported-when-visible-otherwise-unknown",
+    "require_backend_identity": false,
+    "requested_equals_served_required": false,
+    "normal_route_variation": "accepted-within-authorized-data-policy",
+    "legacy_per_model_policy": "superseded-not-deleted-history",
+    "fixed_bindings_are_auto_evidence": false
+  },
+  "topology": {
+    "cross-claude": {
+      "brain": "claude",
+      "implementation": "cursor-auto",
+      "independent_review": "codex"
+    },
+    "cross-codex": {
+      "brain": "codex",
+      "implementation": "cursor-auto",
+      "independent_review": "claude"
+    },
+    "single": [
+      "claude-primary",
+      "codex-primary"
+    ],
+    "matrix": "one-canonical-registry-plus-catalog"
+  },
+  "binding": {
+    "key_fields": [
+      "surface",
+      "selector_kind",
+      "account_route",
+      "cli_or_app_version",
+      "effective_config_fingerprint",
+      "permission_profile",
+      "test_run_id"
+    ],
+    "immutable_artifact": true,
+    "history_preserved": true,
+    "auto_requires_real_selector_probe": true,
+    "probe_outcome_categories": [
+      "MODEL_DECLINED",
+      "TOOL_DENIED",
+      "NO_WRITE_ATTEMPT",
+      "UNCHANGED_FILES",
+      "POSTCHECK_REJECTED",
+      "OPERATOR_OBSERVATION",
+      "SUCCESS",
+      "UNVERIFIED",
+      "INTERRUPTED"
+    ],
+    "latest_failed_runtime_probe_revokes_affected_grant": true,
+    "invalid_cli_arguments_do_not_revoke": true
+  },
+  "unchanged_guards": [
+    "no-Mythos",
+    "no-permission-bypass",
+    "no-automatic-paid-API",
+    "no-automatic-overage",
+    "one-primary-source-writer",
+    "isolated-external-writer",
+    "source-rights-claims-gates",
+    "user-approved-external-side-effects"
+  ],
+  "policy_conflict": {
+    "provider_or_residency_constraint_not_provable_with_auto": "pause-and-explain-not-silently-route",
+    "safety_or_auth_denial": "stop-related-action-not-provider-hop"
+  },
+  "status": "DESIGN_DECISION_READY_FOR_HOST_IMPLEMENTATION; NOT_INSTALLED_NOT_NATIVE_TESTED"
+}

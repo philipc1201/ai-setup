@@ -1,0 +1,79 @@
+{
+  "target": "attached PHILIP-AI-WORKFLOW-3.2.0 reference; NOT local ai-setup2 branch",
+  "environment": "linux",
+  "python": "3.13.5",
+  "run_at_utc": "2026-09-08T13:51:49.625787+00:00",
+  "total": 8,
+  "unmet_expectations": 5,
+  "controls_matching": 3,
+  "cases": [
+    {
+      "id": "P01",
+      "expected": "Unreviewed extra file rejected or excluded from BOTH hash and copies",
+      "observed": "Receipt hash unchanged; inert extra file copied to both active mirrors",
+      "matches_expected": false,
+      "hash_unchanged": true,
+      "copied_to_mirrors": [
+        true,
+        true
+      ],
+      "scope": "Direct staging/accept_source/promote public library functions with a disposable fixture"
+    },
+    {
+      "id": "P02",
+      "expected": "Deleted managed skill resource removed after reviewed version refresh",
+      "observed": "Old resource remains in both active mirrors",
+      "matches_expected": false,
+      "source_resource_exists": false,
+      "active_stale_files": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "P03",
+      "expected": "Windows case-insensitive protected scope recognizes .CLAUDE",
+      "observed": "False",
+      "matches_expected": false,
+      "scope": "Pure scope predicate on Linux; NOT a Windows native exploit test"
+    },
+    {
+      "id": "P04",
+      "expected": "Execution consumer requires an actual integrity-bound evidence artefact",
+      "observed": "Accepted free-text evidence without file/hash",
+      "matches_expected": false,
+      "scope": "authorize library function; no native model invocation"
+    },
+    {
+      "id": "P05",
+      "expected": "Fixed-route consumer rejects a known requested/served identity mismatch",
+      "observed": "Accepted mismatched served model",
+      "matches_expected": false
+    },
+    {
+      "id": "C01",
+      "expected": "Changed hash-bound evidence is rejected",
+      "observed": "Rejected",
+      "matches_expected": true
+    },
+    {
+      "id": "C02",
+      "expected": "Changing approved scope invalidates receipt",
+      "observed": "Rejected",
+      "matches_expected": true
+    },
+    {
+      "id": "C03",
+      "expected": "Approved Cursor Auto may leave backend identity undisclosed",
+      "observed": "Accepted",
+      "matches_expected": true,
+      "scope": "Synthetic schema/authorization fixture, NOT live Auto or permissions test"
+    }
+  ],
+  "limitations": [
+    "No Windows filesystem test",
+    "No live model/CLI/payment test",
+    "No host files or source tree were modified",
+    "These are focused probes, not a full-system failure rate"
+  ]
+}
