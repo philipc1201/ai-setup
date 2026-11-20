@@ -1,0 +1,75 @@
+discovery:
+  unclear_project:
+  - project-bootstrap
+  - grill-me
+  decision:
+  - decide
+  - solution-architect
+research:
+  current_or_disputed:
+  - researcher
+  - deep-research
+  - evidence-first-research
+writing:
+  traditional_chinese:
+  - writing-editor
+  - zh-hant-register
+  - claim-boundary-editor
+  voice_specific:
+  - voice-profile-builder
+marketing:
+  strategy:
+  - marketing-strategist
+design:
+  references_or_structure:
+  - hallmark-study
+  design_review:
+  # Read-only diagnosis. Always before refinement. Never Impeccable critique/audit.
+  - hallmark-audit
+  - creative-director
+  production_refinement:
+  # Only after approved findings. This list is the whole recommended route.
+  - impeccable-layout
+  - impeccable-typeset
+  - impeccable-adapt
+  - impeccable-polish
+  - impeccable-harden
+  - impeccable-optimize
+  production_refinement_project_optional:
+  - impeccable-colorize
+  - impeccable-animate
+  multiple_directions:
+  - style-lanes
+engineering:
+  architecture:
+  - solution-architect
+  reproducible_bug:
+  - debugger
+  prototype_question:
+  - prototype-spike
+installation:
+  external_skill:
+  - skill-curator
+  - skill-supply-chain-review
+  pack_change:
+  - skill-pack-manager
+review:
+  independent_code:
+  - codex-delegate
+  release:
+  - codex-delegate
+  - release-audit
+website:
+  new_company_marketing_portfolio:
+    suggest:
+    - project-bootstrap
+    - website-production-flow
+    - style-lanes
+  prominent_media_or_cinematic:
+    suggest:
+    - web-media-contract
+  post_build_review:
+    suggest:
+    - hallmark-audit
+    - creative-director
+    - codex-delegate

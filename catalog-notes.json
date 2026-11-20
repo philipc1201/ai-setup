@@ -1,0 +1,1458 @@
+{
+ "ab-testing": {
+  "purpose": "experiment-design-method",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "accessibility": {
+  "purpose": "WCAG-2.2-audit-and-remediation",
+  "source": "https://github.com/addyosmani/web-quality-skills"
+ },
+ "acid-depth-poster": {
+  "purpose": "酸性實驗海報; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "ad-creative": {
+  "purpose": "paid-creative-strategy-and-production",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "ads": {
+  "purpose": "paid-media-campaign-method",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "agentic-qe-fleet": {
+  "purpose": "not-installed",
+  "source": "https://github.com/proffesor-for-testing/agentic-qe"
+ },
+ "ai-seo": {
+  "purpose": "AI-search-visibility-strategy",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "analytics": {
+  "purpose": "marketing-measurement-method",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "analyze-skill": {
+  "purpose": "Explicit Noto Sans SC Chinese body, financial-editorial visual style for skill explanation; not general corporate website engine.",
+  "source": "https://github.com/A-Min-Z/analyze-skill"
+ },
+ "animate": {
+  "purpose": "single-motion-implementation-leaf",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "animate-expo": {
+  "purpose": "[指定平台候選] React Native／Expo動作、手勢、haptics及轉場",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "animation-vocabulary": {
+  "purpose": "motion-language-reference",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "api-contract-profile": {
+  "purpose": "API-schema-compatibility-lane",
+  "source": ""
+ },
+ "apple-design": {
+  "purpose": "physical-interaction-and-fluid-motion-lens",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "ask-sonner": {
+  "purpose": "[按需候選] 已選用Sonner時的React通知設定、樣式與排錯",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "asset-rights-register": {
+  "purpose": "structured-media-rights-register",
+  "source": ""
+ },
+ "bauhaus-visual": {
+  "purpose": "包豪斯視覺; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "best-practices": {
+  "purpose": "browser-security-and-quality-hygiene",
+  "source": "https://github.com/addyosmani/web-quality-skills"
+ },
+ "brainstorming": {
+  "purpose": "design-before-build",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "brand-icon-banner": {
+  "purpose": "立體品牌圖標橫幅; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "brandkit": {
+  "purpose": "brand-world-concept-board-generator",
+  "source": "https://github.com/Leonxlnx/taste-skill"
+ },
+ "canvas-design": {
+  "purpose": "not-installed",
+  "source": "https://github.com/anthropics/skills"
+ },
+ "capability-router": {
+  "purpose": "single-capability-bundle-router",
+  "source": ""
+ },
+ "chengfeng-videocut": {
+  "purpose": "中文口播剪輯、字幕修正、畫面及匯出 plugin 集合；需外置 Runtime／雲端 ASR 審查及 Windows 小試",
+  "source": "https://github.com/Agentchengfeng/chengfeng-videocut-skills"
+ },
+ "cinematic-ui": {
+  "purpose": "Film/director-derived site composition, storyboards, cinematic typography and restrained motion libraries.",
+  "source": "https://github.com/akseolabs-seo/cinematic-ui"
+ },
+ "codebase-design": {
+  "purpose": "deep-module-and-interface-design",
+  "source": "https://github.com/mattpocock/skills"
+ },
+ "codex-comic": {
+  "purpose": "Chinese hand-drawn educational comic style",
+  "source": "https://github.com/SyMind/codex-comic"
+ },
+ "constraint-driven-development": {
+  "purpose": "explicit project quality criteria",
+  "source": "https://github.com/addyosmani/agent-skills"
+ },
+ "content-strategy": {
+  "purpose": "content-portfolio-strategy",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "context-compression": {
+  "purpose": "durable summaries and resumption evaluation",
+  "source": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
+ },
+ "copy-editing": {
+  "purpose": "existing-copy-editor",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "copywriting": {
+  "purpose": "new-marketing-copy-writer",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "core-web-vitals": {
+  "purpose": "LCP-INP-CLS-specialist",
+  "source": "https://github.com/addyosmani/web-quality-skills"
+ },
+ "craft-diorama-still-life": {
+  "purpose": "手作擬物靜物; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "cro": {
+  "purpose": "conversion-diagnosis-and-experiment-method",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "cross-platform-handoff": {
+  "purpose": "sha-bound-platform-handoff",
+  "source": ""
+ },
+ "customer-research": {
+  "purpose": "customer-insight-method",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "cut-mistakes": {
+  "purpose": "retake-and-stutter-detector-needs-CJK-wrapper",
+  "source": "https://github.com/nateherkai/hyperframes-student-kit"
+ },
+ "cut-silences": {
+  "purpose": "word-timestamp-silence-cutter-EDL",
+  "source": "https://github.com/nateherkai/hyperframes-student-kit"
+ },
+ "cyber-terminal-schematic": {
+  "purpose": "賽博終端示意圖; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "database-migration-profile": {
+  "purpose": "expand-contract-migration-safety-lane",
+  "source": ""
+ },
+ "deep-research": {
+  "purpose": "formal-long-form-research-pipeline",
+  "source": "https://github.com/daymade/claude-code-skills"
+ },
+ "design-md": {
+  "purpose": "website-brand-style-index; 74 brands; CJK implementation unverified",
+  "source": "https://github.com/arumwu/design-md-skill"
+ },
+ "design-style": {
+  "purpose": "50-style-20-master-library-with-Chinese-font-and-layout-guidance",
+  "source": "https://github.com/xdx888999/xdx-lab-design-skill"
+ },
+ "design-taste": {
+  "purpose": "style-suite-discovery; Chinese-support-unverified; not-installed",
+  "source": "https://github.com/madebymustafa/design-taste"
+ },
+ "diagram-design": {
+  "purpose": "Ready for pinned source-only catalog preservation under the parent-approved hybrid audit, carrying these limitations. Third-party direct-fetch icons are not cleared for use. No automatic runtime execution, native discovery or end-to-end render approval. For the GED demo, use self-drawn geometry/local fonts without external icons, fonts or scripts as directed by the lead.",
+  "source": "https://github.com/cathrynlavery/diagram-design"
+ },
+ "diffusionstudio-lottie": {
+  "purpose": "用文字／程式製作 Lottie 動態圖像、字卡、lower-thirds 及網站動畫",
+  "source": "https://github.com/diffusionstudio/lottie"
+ },
+ "dispatching-parallel-agents": {
+  "purpose": "parallel-dispatch-method",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "domain-modeling": {
+  "purpose": "domain-language-and-ADR-discipline",
+  "source": "https://github.com/mattpocock/skills"
+ },
+ "duotone-press-collage": {
+  "purpose": "雙色套印拼貼; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "edit-video": {
+  "purpose": "reference-only-not-selectable",
+  "source": "https://github.com/nateherkai/hyperframes-student-kit"
+ },
+ "editorial-card-screenshot": {
+  "purpose": "Chinese SC fonts and editorial reference explicit; Hybrid/Bold/Refined.",
+  "source": "https://github.com/shaom/infocard-skills"
+ },
+ "embedded-captions": {
+  "purpose": "reference-only-not-selectable",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "emil-design-eng": {
+  "purpose": "broad-design-engineering-craft-lens",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "engineering-blueprint-sheet": {
+  "purpose": "工程圖紙; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "evidence-ledger": {
+  "purpose": "unified-claims-decisions-rights-traceability-governor",
+  "source": ""
+ },
+ "executing-plans": {
+  "purpose": "sequential-plan-executor",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "external-code-worker": {
+  "purpose": "isolated-writer-contract-controller",
+  "source": ""
+ },
+ "filesystem-context": {
+  "purpose": "on-demand file context and bounded handoffs",
+  "source": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
+ },
+ "find-animation-opportunities": {
+  "purpose": "motion-opportunity-discovery",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "finishing-a-development-branch": {
+  "purpose": "branch-finish-method",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "flat-field-cover-poster": {
+  "purpose": "平塗色場封面海報; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "frontend-design": {
+  "purpose": "general-frontend-design-engine",
+  "source": "https://github.com/anthropics/skills"
+ },
+ "generative-media-higgsfield": {
+  "purpose": "[已作有限實測] Higgsfield圖片／短片生成及鏡頭指導；MuAPI創意方法的獨立改寫版",
+  "source": "package"
+ },
+ "generative-media-skills": {
+  "purpose": "[原版參考] MuAPI來源保留；生成圖片／短片優先用已實測 generative-media-higgsfield 改寫版",
+  "source": "https://github.com/SamurAIGPT/Generative-Media-Skills"
+ },
+ "gpt-taste": {
+  "purpose": "opinionated-marketing-page-build-engine",
+  "source": "https://github.com/Leonxlnx/taste-skill"
+ },
+ "grainy-plane-style": {
+  "purpose": "顆粒棱面插畫; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "grill-me": {
+  "purpose": "manual-grilling-entrypoint",
+  "source": "https://github.com/mattpocock/skills"
+ },
+ "grill-with-docs": {
+  "purpose": "documented-grilling-entrypoint",
+  "source": "https://github.com/mattpocock/skills"
+ },
+ "grilling": {
+  "purpose": "decision-tree-interview-engine",
+  "source": "https://github.com/mattpocock/skills"
+ },
+ "gzh-design": {
+  "purpose": "Chinese WeChat article typography; six current editorial themes; AGPL-3.0-or-later; catalog-only, explicitly not generic website engine",
+  "source": "https://github.com/isjiamu/gzh-design-skill"
+ },
+ "halftone-ui-collage": {
+  "purpose": "網點 UI 拼貼; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "hallmark": {
+  "purpose": "verb-routed-design-suite",
+  "source": "https://github.com/Nutlope/hallmark"
+ },
+ "higgsfield": {
+  "purpose": "hosted-AI-B-roll-generation-with-rights-logging",
+  "source": ""
+ },
+ "high-end-visual-design": {
+  "purpose": "high-end-style-specific-design-engine",
+  "source": "https://github.com/Leonxlnx/taste-skill"
+ },
+ "hk-tw-marketing": {
+  "purpose": "香港／台灣市場 marketing 文案（只有紀錄，本機冇檔案）",
+  "source": ""
+ },
+ "humanizer-zh": {
+  "purpose": "中文文字去 AI 味改寫（只有紀錄，本機冇檔案）",
+  "source": ""
+ },
+ "hyperframes-cli": {
+  "purpose": "hyperframes-render-command-contract-0.8.34",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "hyperframes-core": {
+  "purpose": "HTML-timeline-media-contract-for-hyperframes-render",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "hyperframes-video-beats": {
+  "purpose": "reference-only-not-selectable",
+  "source": "https://github.com/nateherkai/hyperframes-student-kit"
+ },
+ "image": {
+  "purpose": "marketing-image-production-director",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "impeccable": {
+  "purpose": "command-routed-design-quality-suite",
+  "source": "https://github.com/pbakaus/impeccable"
+ },
+ "improve-animations": {
+  "purpose": "whole-codebase-motion-audit-leaf",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "industrial-brutalist-ui": {
+  "purpose": "brutalist-style-specific-design-engine",
+  "source": "https://github.com/Leonxlnx/taste-skill"
+ },
+ "ink-satire-figures": {
+  "purpose": "白描諷刺人物; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "jiji262-claude-design": {
+  "purpose": "Source preservation gate satisfied; ready for source-only catalog storage at this exact pin. Adoption gate passed, native discovery/runtime not tested. Chinese suitability still unverified; do not claim native Chinese layout support.",
+  "source": "https://github.com/jiji262/claude-design-skill"
+ },
+ "last30days": {
+  "purpose": "recent public discussion research with dated sources",
+  "source": "https://github.com/mvanhorn/last30days-skill"
+ },
+ "lconcept-case-study": {
+  "purpose": "L-Concept-specific-capability",
+  "source": ""
+ },
+ "lconcept-discovery": {
+  "purpose": "L-Concept-specific-capability",
+  "source": ""
+ },
+ "lconcept-release-review": {
+  "purpose": "L-Concept-specific-capability",
+  "source": ""
+ },
+ "lconcept-style-lab": {
+  "purpose": "L-Concept-specific-capability",
+  "source": ""
+ },
+ "local-commerce-ab-testing": {
+  "purpose": "設計有假設、樣本量及觀察期限的 A/B 實驗",
+  "source": "local-download"
+ },
+ "local-commerce-account-plan": {
+  "purpose": "[按需候選] 整理重點客戶關係、續約風險及增長機會",
+  "source": "local-download"
+ },
+ "local-commerce-ad-creative": {
+  "purpose": "按角度大量產出及迭代廣告文案",
+  "source": "local-download"
+ },
+ "local-commerce-ads": {
+  "purpose": "設計付費廣告架構、受眾、出價及優化",
+  "source": "local-download"
+ },
+ "local-commerce-ai-seo": {
+  "purpose": "檢查內容被 AI 搜尋擷取和引用的機會",
+  "source": "local-download"
+ },
+ "local-commerce-analytics": {
+  "purpose": "規劃 GA4／GTM 等事件追蹤與歸因",
+  "source": "local-download"
+ },
+ "local-commerce-aso": {
+  "purpose": "[按需候選] 審視 App Store／Google Play 上架頁",
+  "source": "local-download"
+ },
+ "local-commerce-campaign-analytics": {
+  "purpose": "[按需候選] 用本地 JSON 計算廣告歸因、漏斗及 ROI",
+  "source": "local-download"
+ },
+ "local-commerce-churn-prevention": {
+  "purpose": "[按需候選] 設計取消流程、挽留及付款失敗回收",
+  "source": "local-download"
+ },
+ "local-commerce-co-marketing": {
+  "purpose": "[按需候選] 選擇互補品牌及設計聯合推廣",
+  "source": "local-download"
+ },
+ "local-commerce-cold-email": {
+  "purpose": "[按需候選] 撰寫 B2B 潛客開發電郵與跟進序列",
+  "source": "local-download"
+ },
+ "local-commerce-competitive-analysis": {
+  "purpose": "[按需候選] 比較競爭者功能、定位與策略影響",
+  "source": "local-download"
+ },
+ "local-commerce-competitive-intelligence-monitor": {
+  "purpose": "[按需候選] 整理競品新動態及上次以來變化",
+  "source": "local-download"
+ },
+ "local-commerce-competitor-alternatives": {
+  "purpose": "製作競品替代及比較頁",
+  "source": "local-download"
+ },
+ "local-commerce-competitor-profiling": {
+  "purpose": "[按需候選] 從網址建立有來源的競品檔案",
+  "source": "local-download"
+ },
+ "local-commerce-competitors": {
+  "purpose": "[按需候選] 規劃 alternative／vs 類比較內容",
+  "source": "local-download"
+ },
+ "local-commerce-conversion-rate-optimization": {
+  "purpose": "[按需候選] 把頁面摩擦診斷轉成排序實驗",
+  "source": "local-download"
+ },
+ "local-commerce-copywriting": {
+  "purpose": "撰寫網站銷售文案、價值主張及 CTA",
+  "source": "local-download"
+ },
+ "local-commerce-cro": {
+  "purpose": "診斷行銷頁及表單的轉換摩擦",
+  "source": "local-download"
+ },
+ "local-commerce-customer-journey-map": {
+  "purpose": "[優先候選] 整理由認識到採用及推薦的客戶旅程",
+  "source": "local-download"
+ },
+ "local-commerce-customer-research": {
+  "purpose": "綜合訪談、回饋及公開社群需求",
+  "source": "local-download"
+ },
+ "local-commerce-directory-submissions": {
+  "purpose": "[按需候選] 規劃產品目錄站登錄與曝光次序",
+  "source": "local-download"
+ },
+ "local-commerce-email-campaign": {
+  "purpose": "[按需候選] 撰寫培育、上線或 onboarding 電郵序列",
+  "source": "local-download"
+ },
+ "local-commerce-free-tools": {
+  "purpose": "[按需候選] 評估用免費小工具吸客的可行性",
+  "source": "local-download"
+ },
+ "local-commerce-go-to-market": {
+  "purpose": "[按需候選] 整理產品定位及上市溝通材料",
+  "source": "local-download"
+ },
+ "local-commerce-growth-experiment-backlog": {
+  "purpose": "[按需候選] 建立並排序增長實驗假設",
+  "source": "local-download"
+ },
+ "local-commerce-launch": {
+  "purpose": "[按需候選] 規劃公開發布、beta／waitlist 與後續宣傳",
+  "source": "local-download"
+ },
+ "local-commerce-lead-magnets": {
+  "purpose": "[按需候選] 設計換取訂閱／查詢的實用資源",
+  "source": "local-download"
+ },
+ "local-commerce-lifecycle-crm-plan": {
+  "purpose": "[按需候選] 規劃按行為觸發的客戶 lifecycle 訊息",
+  "source": "local-download"
+ },
+ "local-commerce-marketing-council": {
+  "purpose": "[方法參考] 以公開理論模擬多種行銷觀點",
+  "source": "local-download"
+ },
+ "local-commerce-marketing-funnel-plan": {
+  "purpose": "[按需候選] 規劃全漏斗指標、渠道與改善重點",
+  "source": "local-download"
+ },
+ "local-commerce-marketing-loops": {
+  "purpose": "[按需候選] 定義可重複的 marketing 檢查循環",
+  "source": "local-download"
+ },
+ "local-commerce-marketing-psychology": {
+  "purpose": "[按需候選] 把行為科學模型用於行銷分析",
+  "source": "local-download"
+ },
+ "local-commerce-messaging-framework": {
+  "purpose": "[優先候選] 统一品牌價值主張、證據及用語",
+  "source": "local-download"
+ },
+ "local-commerce-offers": {
+  "purpose": "[按需候選] 設計產品方案、價值組合、保證及付款安排",
+  "source": "local-download"
+ },
+ "local-commerce-onboarding": {
+  "purpose": "[按需候選] 改善註冊後第一段體驗與啟動",
+  "source": "local-download"
+ },
+ "local-commerce-paid-acquisition-plan": {
+  "purpose": "規劃付費獲客預算、渠道及測試（有已知問題，用之前要修正）",
+  "source": "local-download"
+ },
+ "local-commerce-partnership-proposal": {
+  "purpose": "[按需候選] 撰寫 B2B 合作提案",
+  "source": "local-download"
+ },
+ "local-commerce-paywalls": {
+  "purpose": "[按需候選] 設計應用內升級畫面及功能限制提示",
+  "source": "local-download"
+ },
+ "local-commerce-popups": {
+  "purpose": "[按需候選] 規劃彈窗／banner 的內容及出現條件",
+  "source": "local-download"
+ },
+ "local-commerce-pricing": {
+  "purpose": "[按需候選] 研究付費意願、包裝與價格呈現",
+  "source": "local-download"
+ },
+ "local-commerce-pricing-strategy": {
+  "purpose": "[按需候選] 整理 SaaS 定價模型、分級與推出策略",
+  "source": "local-download"
+ },
+ "local-commerce-product-marketing": {
+  "purpose": "建立可重用的產品行銷背景",
+  "source": "local-download"
+ },
+ "local-commerce-programmatic-seo": {
+  "purpose": "[按需候選] 用模板及真實資料規劃大量 SEO 頁面",
+  "source": "local-download"
+ },
+ "local-commerce-proposal-writer": {
+  "purpose": "[優先候選] 把客戶問題寫成銷售提案／工作範圍",
+  "source": "local-download"
+ },
+ "local-commerce-prospecting": {
+  "purpose": "[按需候選] 尋找並篩選符合 ICP 的潛在客戶",
+  "source": "local-download"
+ },
+ "local-commerce-referral-program-design": {
+  "purpose": "[按需候選] 設計轉介紹機制、獎勵及反濫用",
+  "source": "local-download"
+ },
+ "local-commerce-referrals": {
+  "purpose": "[按需候選] 規劃 referral／affiliate 運作及優化",
+  "source": "local-download"
+ },
+ "local-commerce-retention-loop-design": {
+  "purpose": "[按需候選] 把啟動行為連到持續使用習慣",
+  "source": "local-download"
+ },
+ "local-commerce-revops": {
+  "purpose": "[按需候選] 規劃 lead 評分、分配及行銷銷售交接",
+  "source": "local-download"
+ },
+ "local-commerce-sales-battlecard": {
+  "purpose": "[按需候選] 製作特定競品的一頁銷售對照卡",
+  "source": "local-download"
+ },
+ "local-commerce-sales-enablement": {
+  "purpose": "[按需候選] 製作 pitch、one-pager、demo 及銷售材料",
+  "source": "local-download"
+ },
+ "local-commerce-sales-forecasting-model": {
+  "purpose": "[按需候選] 整理 pipeline 營收預測與情境",
+  "source": "local-download"
+ },
+ "local-commerce-schema": {
+  "purpose": "[按需候選] 產生並驗證網站 JSON-LD 結構化資料",
+  "source": "local-download"
+ },
+ "local-commerce-seo-audit": {
+  "purpose": "檢查技術、索引、頁內及內容 SEO",
+  "source": "local-download"
+ },
+ "local-commerce-seo-content-brief": {
+  "purpose": "[按需候選] 把 keyword 與搜尋意圖轉成文章 brief",
+  "source": "local-download"
+ },
+ "local-commerce-signup": {
+  "purpose": "[按需候選] 改善註冊／試用流程的摩擦",
+  "source": "local-download"
+ },
+ "local-commerce-site-architecture": {
+  "purpose": "規劃網站層級、導航、URL 及內鏈",
+  "source": "local-download"
+ },
+ "local-commerce-sms": {
+  "purpose": "[按需候選] 規劃 SMS／MMS 訊息流程與文案",
+  "source": "local-download"
+ },
+ "local-commerce-social-ad-campaign": {
+  "purpose": "[按需候選] 規劃社媒付費 campaign 及素材文案",
+  "source": "local-download"
+ },
+ "local-commerce-user-research-synthesis": {
+  "purpose": "[按需候選] 把用戶訪談及問卷綜合成主題",
+  "source": "local-download"
+ },
+ "local-content-algorithmic-art": {
+  "purpose": "[按需候選] 用 p5.js 參數與 seeded randomness 創作",
+  "source": "local-download"
+ },
+ "local-content-canvas-design": {
+  "purpose": "創作靜態海報及平面圖像",
+  "source": "local-download"
+ },
+ "local-content-community-marketing": {
+  "purpose": "[按需候選] 規劃社群定位、頻道及互動",
+  "source": "local-download"
+ },
+ "local-content-content-humanizer": {
+  "purpose": "檢查制式英文表達及套用品牌語調",
+  "source": "local-download"
+ },
+ "local-content-content-repurposer": {
+  "purpose": "[優先候選] 把一份內容改寫成多平台格式",
+  "source": "local-download"
+ },
+ "local-content-content-strategy": {
+  "purpose": "規劃內容支柱、主題群及優先次序",
+  "source": "local-download"
+ },
+ "local-content-copy-editing": {
+  "purpose": "按清晰度、說服力及新鮮度編修文案",
+  "source": "local-download"
+ },
+ "local-content-creator-brand-kit": {
+  "purpose": "[優先候選] 整理創作者定位、受眾與語調",
+  "source": "local-download"
+ },
+ "local-content-creator-media-kit": {
+  "purpose": "[按需候選] 整理創作者贊助提案及合作資料",
+  "source": "local-download"
+ },
+ "local-content-emails": {
+  "purpose": "[按需候選] 設計 lifecycle 電郵自動流程的內容",
+  "source": "local-download"
+ },
+ "local-content-go-to-market-planner": {
+  "purpose": "[按需候選] 規劃分級上市及跨團隊活動",
+  "source": "local-download"
+ },
+ "local-content-hook-writer": {
+  "purpose": "[優先候選] 為文章／短片／電郵寫多角度開場",
+  "source": "local-download"
+ },
+ "local-content-image": {
+  "purpose": "規劃 marketing 圖像及生成提示",
+  "source": "local-download"
+ },
+ "local-content-launch-readiness": {
+  "purpose": "[按需候選] 整理發布前各部門準備程度",
+  "source": "local-download"
+ },
+ "local-content-marketing-ideas": {
+  "purpose": "[按需候選] 按資源及目標提出推廣點子",
+  "source": "local-download"
+ },
+ "local-content-marketing-plan": {
+  "purpose": "[按需候選] 以 AARRR 組織完整多章行銷計劃",
+  "source": "local-download"
+ },
+ "local-content-newsletter-writer": {
+  "purpose": "[按需候選] 按創作者語調寫一期 newsletter",
+  "source": "local-download"
+ },
+ "local-content-press-release": {
+  "purpose": "[按需候選] 整理一項真實公告成新聞稿",
+  "source": "local-download"
+ },
+ "local-content-public-relations": {
+  "purpose": "[按需候選] 規劃媒體曝光、採訪 pitch 及 press kit",
+  "source": "local-download"
+ },
+ "local-content-short-form-script": {
+  "purpose": "[優先候選] 為 15–60 秒直式短片安排節奏",
+  "source": "local-download"
+ },
+ "local-content-social": {
+  "purpose": "規劃社交內容、日曆及 listening",
+  "source": "local-download"
+ },
+ "local-content-speech": {
+  "purpose": "以 OpenAI Audio API 合成旁白",
+  "source": "local-download"
+ },
+ "local-content-transcribe": {
+  "purpose": "以 OpenAI API 轉錄及標註說話者",
+  "source": "local-download"
+ },
+ "local-content-video": {
+  "purpose": "按需求比較程式影片、生成片及 avatar 路線",
+  "source": "local-download"
+ },
+ "local-content-youtube-full": {
+  "purpose": "[按需候選] 用 TranscriptAPI 搜尋 YouTube 及讀字幕",
+  "source": "local-download"
+ },
+ "local-data-ab-test-readout": {
+  "purpose": "[按需候選] 解讀已完成 A/B 實驗",
+  "source": "local-download"
+ },
+ "local-data-chart-data-extractor": {
+  "purpose": "[按需候選] 從圖表圖片讀取近似數值",
+  "source": "local-download"
+ },
+ "local-data-cohort-analysis": {
+  "purpose": "[按需候選] 定義 cohort 並比較留存、LTV 及行為",
+  "source": "local-download"
+ },
+ "local-data-dashboard-brief": {
+  "purpose": "[優先候選] 把商業問題整理成 dashboard 規格",
+  "source": "local-download"
+ },
+ "local-data-dask": {
+  "purpose": "[按需候選] 參考 Dask 分散式及超記憶體資料處理",
+  "source": "local-download"
+ },
+ "local-data-data-analysis-standard": {
+  "purpose": "[按需候選] 用問題、假設及信心整理產品數據分析",
+  "source": "local-download"
+ },
+ "local-data-data-pipeline-spec": {
+  "purpose": "[按需候選] 設計 ETL／ELT 資料管道規格",
+  "source": "local-download"
+ },
+ "local-data-data-quality-audit": {
+  "purpose": "[優先候選] 找缺值、重複、範圍及新鮮度問題",
+  "source": "local-download"
+ },
+ "local-data-jupyter-notebook": {
+  "purpose": "[按需候選] 建立或編輯可重現 notebook",
+  "source": "local-download"
+ },
+ "local-data-metric-tree-builder": {
+  "purpose": "[優先候選] 把北極星指標拆成可行動 driver tree",
+  "source": "local-download"
+ },
+ "local-data-metrics-framework": {
+  "purpose": "[按需候選] 建立 KPI／North Star／AARRR／HEART 架構",
+  "source": "local-download"
+ },
+ "local-data-pdf": {
+  "purpose": "[按需候選] PDF 讀取、建立與版面檢查參考",
+  "source": "local-download"
+ },
+ "local-data-polars": {
+  "purpose": "[按需候選] 參考 Polars 表達式、lazy query 及 ETL",
+  "source": "local-download"
+ },
+ "local-data-product-health-analysis": {
+  "purpose": "[按需候選] 對照目標解讀產品健康度",
+  "source": "local-download"
+ },
+ "local-data-retention-analysis": {
+  "purpose": "[按需候選] 分析留存、流失及活躍行為",
+  "source": "local-download"
+ },
+ "local-data-scikit-learn": {
+  "purpose": "[按需候選] 機器學習前處理、訓練及評估參考",
+  "source": "local-download"
+ },
+ "local-data-sql-query-explainer": {
+  "purpose": "[按需候選] 解釋、撰寫及檢視 SQL",
+  "source": "local-download"
+ },
+ "local-design-agentic": {
+  "purpose": "[風格參考] 對話式 AI 介面、少量控制及任務結果層級",
+  "source": "local-download"
+ },
+ "local-design-ant": {
+  "purpose": "[風格參考] 企業資料密集介面、規整網格與狀態規範",
+  "source": "local-download"
+ },
+ "local-design-application": {
+  "purpose": "[風格參考] 紫色頂部導航、卡片式開發工具 dashboard",
+  "source": "local-download"
+ },
+ "local-design-artistic": {
+  "purpose": "[風格參考] 高對比、表現型字體與藝術化構圖",
+  "source": "local-download"
+ },
+ "local-design-bento": {
+  "purpose": "[風格參考] 不同尺寸卡片組成模組化網格",
+  "source": "local-download"
+ },
+ "local-design-bold": {
+  "purpose": "粗重字體、高對比及強視覺層級（有已知問題，用之前要修正）",
+  "source": "local-download"
+ },
+ "local-design-brutalism": {
+  "purpose": "[風格參考] 裸露結構、反常規構圖與粗獷視覺",
+  "source": "local-download"
+ },
+ "local-design-cafe": {
+  "purpose": "[風格參考] 暖棕色、柔和字體及輕鬆閱讀節奏",
+  "source": "local-download"
+ },
+ "local-design-claude": {
+  "purpose": "[風格參考] 暖紙色、近黑墨色與研究刊物式排版",
+  "source": "local-download"
+ },
+ "local-design-claymorphism": {
+  "purpose": "[風格參考] 圓潤、膨脹黏土感及柔軟立體表面",
+  "source": "local-download"
+ },
+ "local-design-clean": {
+  "purpose": "[風格參考] 留白、可讀字體與有限色彩",
+  "source": "local-download"
+ },
+ "local-design-codex": {
+  "purpose": "[風格參考] 大面積黑白、低裝飾及膠囊互動形狀",
+  "source": "local-download"
+ },
+ "local-design-colorful": {
+  "purpose": "[風格參考] 鮮明多色、漸層與高視覺刺激",
+  "source": "local-download"
+ },
+ "local-design-contemporary": {
+  "purpose": "[風格參考] 當代極簡、bento 與深色模式方向",
+  "source": "local-download"
+ },
+ "local-design-corporate": {
+  "purpose": "[風格參考] 品牌一致、規整網格與正式企業感",
+  "source": "local-download"
+ },
+ "local-design-cosmic": {
+  "purpose": "[風格參考] 科幻、霓虹與空間感視覺概念",
+  "source": "local-download"
+ },
+ "local-design-creative": {
+  "purpose": "[風格參考] 有表情的展示字體與玩味圖形",
+  "source": "local-download"
+ },
+ "local-design-dashboard": {
+  "purpose": "[風格參考] 深色雲平台感、模組網格與資料層級",
+  "source": "local-download"
+ },
+ "local-design-dithered": {
+  "purpose": "[風格參考] 有限色彩及點陣抖色質感",
+  "source": "local-download"
+ },
+ "local-design-doodle": {
+  "purpose": "[風格參考] 手寫字與不規則塗鴉線條",
+  "source": "local-download"
+ },
+ "local-design-dramatic": {
+  "purpose": "[風格參考] 戲劇性高對比與非常規大構圖",
+  "source": "local-download"
+ },
+ "local-design-editorial": {
+  "purpose": "[風格參考] 雜誌網格、襯線字與閱讀節奏",
+  "source": "local-download"
+ },
+ "local-design-elegant": {
+  "purpose": "[風格參考] 精細字體、少量色彩與優雅留白",
+  "source": "local-download"
+ },
+ "local-design-energetic": {
+  "purpose": "[風格參考] 粗邊、幾何形、高對比與動感字體",
+  "source": "local-download"
+ },
+ "local-design-enterprise": {
+  "purpose": "[風格參考] 資料工作流、清楚層級及拖放介面方向",
+  "source": "local-download"
+ },
+ "local-design-expressive": {
+  "purpose": "[風格參考] 大膽配色、玩味圖形與強個性版式",
+  "source": "local-download"
+ },
+ "local-design-fantasy": {
+  "purpose": "[風格參考] 遊戲式幻想主題、濃色與沉浸視覺",
+  "source": "local-download"
+ },
+ "local-design-fiction": {
+  "purpose": "[風格參考] 童書卡通、奶油底、粗黑線與飽和色塊",
+  "source": "local-download"
+ },
+ "local-design-flat": {
+  "purpose": "[風格參考] 平面幾何與清楚色塊，減少立體裝飾",
+  "source": "local-download"
+ },
+ "local-design-friendly": {
+  "purpose": "[風格參考] 柔和粉彩、圓角與親切留白",
+  "source": "local-download"
+ },
+ "local-design-futuristic": {
+  "purpose": "[風格參考] 科技字體及前瞻感構圖",
+  "source": "local-download"
+ },
+ "local-design-glassmorphism": {
+  "purpose": "[風格參考] 半透明、背景模糊與發光邊緣",
+  "source": "local-download"
+ },
+ "local-design-gradient": {
+  "purpose": "[風格參考] 漸層表面與色彩深度",
+  "source": "local-download"
+ },
+ "local-design-immersive": {
+  "purpose": "[風格參考] 連續深綠画布、展覽式互動及遊戲化敘事",
+  "source": "local-download"
+ },
+ "local-design-impeccable": {
+  "purpose": "[風格參考] 奶油與焦橙交替、琥珀色海報式設計",
+  "source": "local-download"
+ },
+ "local-design-levels": {
+  "purpose": "[風格參考] 減少摩擦、強調清晰與信任的轉換介面",
+  "source": "local-download"
+ },
+ "local-design-lingo": {
+  "purpose": "[風格參考] Duolingo 式鮮色、圓角與有觸感邊框",
+  "source": "local-download"
+ },
+ "local-design-luxury": {
+  "purpose": "[風格參考] 深色、克制配色及醒目標題",
+  "source": "local-download"
+ },
+ "local-design-material": {
+  "purpose": "[風格參考] 分層表面、動態主題及 Material 設計概念",
+  "source": "local-download"
+ },
+ "local-design-matrix": {
+  "purpose": "深色 Matrix 科幻、等寬字與數位介面（有已知問題，用之前要修正）",
+  "source": "local-download"
+ },
+ "local-design-minimal": {
+  "purpose": "[風格參考] 大量留白、清楚字體及克制配色",
+  "source": "local-download"
+ },
+ "local-design-modern": {
+  "purpose": "[風格參考] 現代編輯感、襯線字及低噪音版式",
+  "source": "local-download"
+ },
+ "local-design-mono": {
+  "purpose": "[風格參考] 等寬字、緊湊密度與 hacker 視覺",
+  "source": "local-download"
+ },
+ "local-design-neobrutalism": {
+  "purpose": "[風格參考] 粗邊、鮮明重點色與暖底高對比",
+  "source": "local-download"
+ },
+ "local-design-neon": {
+  "purpose": "[風格參考] 電光霓虹與強烈色彩對比",
+  "source": "local-download"
+ },
+ "local-design-neumorphism": {
+  "purpose": "[風格參考] 內外陰影形成壓入及浮起的柔軟表面",
+  "source": "local-download"
+ },
+ "local-design-pacman": {
+  "purpose": "[風格參考] 像素字、點線邊框與街機色彩",
+  "source": "local-download"
+ },
+ "local-design-paper": {
+  "purpose": "[風格參考] 印刷紙感、少量顏色與平面排版",
+  "source": "local-download"
+ },
+ "local-design-perspective": {
+  "purpose": "[風格參考] 等角、消失點及分層構圖製造空間深度",
+  "source": "local-download"
+ },
+ "local-design-premium": {
+  "purpose": "[風格參考] Apple 式精準間距與低噪音產品視覺",
+  "source": "local-download"
+ },
+ "local-design-professional": {
+  "purpose": "[風格參考] 現代商業排版、黃黑電子商店配色",
+  "source": "local-download"
+ },
+ "local-design-publication": {
+  "purpose": "[風格參考] 書籍、雜誌及報告的編輯網格",
+  "source": "local-download"
+ },
+ "local-design-refined": {
+  "purpose": "[風格參考] 精選襯線字、極簡留白與低調配色",
+  "source": "local-download"
+ },
+ "local-design-retro": {
+  "purpose": "[風格參考] 懷舊字體與復古高對比配色",
+  "source": "local-download"
+ },
+ "local-design-riso": {
+  "purpose": "[風格參考] 暖紙底、粉紅與藍色雙色孔版印刷感",
+  "source": "local-download"
+ },
+ "local-design-sega": {
+  "purpose": "[風格參考] 像素字、硬角、彩色陰影與街機按鈕感",
+  "source": "local-download"
+ },
+ "local-design-shadcn": {
+  "purpose": "[風格參考] 黑白、精簡元件與 shadcn 風格規範",
+  "source": "local-download"
+ },
+ "local-design-simple": {
+  "purpose": "[風格參考] 低裝飾、清楚字體與直觀版式",
+  "source": "local-download"
+ },
+ "local-design-sketch": {
+  "purpose": "[風格參考] 暖奶油底、青綠重點色及鉛筆手繪邊線",
+  "source": "local-download"
+ },
+ "local-design-skeumorphism": {
+  "purpose": "[風格參考] 模仿真實材質與實物的擬物介面",
+  "source": "local-download"
+ },
+ "local-design-sleek": {
+  "purpose": "[風格參考] 簡潔線條、有限配色與輕微互動",
+  "source": "local-download"
+ },
+ "local-design-spacious": {
+  "purpose": "[風格參考] 充裕留白、穩定網格與呼吸感",
+  "source": "local-download"
+ },
+ "local-design-storytelling": {
+  "purpose": "[風格參考] 用圖像、文案與互動編排敘事節奏",
+  "source": "local-download"
+ },
+ "local-design-terracotta": {
+  "purpose": "[風格參考] 奶油底、棕色襯線標題與陶土重點色",
+  "source": "local-download"
+ },
+ "local-design-tetris": {
+  "purpose": "[風格參考] 積木遊戲色彩、展示字及緊湊節奏",
+  "source": "local-download"
+ },
+ "local-design-vibrant": {
+  "purpose": "[風格參考] 鮮明暖色與活潑展示字體",
+  "source": "local-download"
+ },
+ "local-design-vintage": {
+  "purpose": "[風格參考] 懷舊像素字、舊系統色彩與復古質感",
+  "source": "local-download"
+ },
+ "local-plugin-codex-autoresearch": {
+  "purpose": "以 benchmark、實驗記錄及 dashboard 管理反覆優化的 plugin 參考",
+  "source": "local-download"
+ },
+ "manus-ui-style": {
+  "purpose": "Six Manus style archetypes with CJK font intent; missing LICENSE; metadata only, brand-specific and not installable",
+  "source": "https://github.com/cicia-night/manus-ui-style"
+ },
+ "media-use": {
+  "purpose": "reference-only-not-selectable",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "minimalist-ui": {
+  "purpose": "minimal-style-specific-design-engine",
+  "source": "https://github.com/Leonxlnx/taste-skill"
+ },
+ "ml4t-backtest-overfitting": {
+  "purpose": "multiple-testing and backtest overfitting checks",
+  "source": "https://github.com/ml4t/skills"
+ },
+ "ml4t-data-leakage": {
+  "purpose": "time-series data leakage checks",
+  "source": "https://github.com/ml4t/skills"
+ },
+ "ml4t-lookahead-bias": {
+  "purpose": "point-in-time feature and evaluation checks",
+  "source": "https://github.com/ml4t/skills"
+ },
+ "mobile-native": {
+  "purpose": "[優先候選] 手機網頁觸控、鍵盤、viewport及safe-area細節",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "mono-color": {
+  "purpose": "[風格參考／程式待修] 單／雙色編輯海報、活動與社交視覺",
+  "source": "https://github.com/yanliudesign/mono-color-skill"
+ },
+ "mono-editorial-banner": {
+  "purpose": "黑白編輯橫幅; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "muji-style-skill": {
+  "purpose": "[風格參考] 生活品牌、家品、空間與產品的克制自然視覺",
+  "source": "https://github.com/yanliudesign/muji-style-skill"
+ },
+ "naksha-full-plugin": {
+  "purpose": "not-installed",
+  "source": "https://github.com/Adityaraj0421/naksha-studio"
+ },
+ "neo-brutalist-poster": {
+  "purpose": "新粗野主義海報; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "next-cache-components-adoption": {
+  "purpose": "Next.js Cache Components adoption",
+  "source": "https://github.com/vercel/next.js"
+ },
+ "next-cache-components-optimizer": {
+  "purpose": "Next.js instant-navigation checks",
+  "source": "https://github.com/vercel/next.js"
+ },
+ "nuyoah-xiezhen-prompt": {
+  "purpose": "Chinese-first portrait/editorial photography prompt engine; MIT; nine style-entry suggestions, adjacent photography capability rather than website layout engine",
+  "source": "https://github.com/nuyoah-ai-works/nuyoah-xiezhen-prompt"
+ },
+ "observability-release-profile": {
+  "purpose": "logging-metrics-tracing-rollback-lane",
+  "source": ""
+ },
+ "open-design-style-library": {
+  "purpose": "design-workbench-and-style-template-library; discovery umbrella not 537 qualified skills",
+  "source": "https://github.com/nexu-io/open-design"
+ },
+ "openai-docs": {
+  "purpose": "authoritative-OpenAI-docs-model-selection-and-migration",
+  "source": "https://github.com/openai/skills"
+ },
+ "outline-figure-explainer": {
+  "purpose": "簡筆人物說明插圖; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "paper-workflow-hero": {
+  "purpose": "暖紙流程主視覺; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "performance": {
+  "purpose": "field-and-lab-performance-diagnostician",
+  "source": "https://github.com/addyosmani/web-quality-skills"
+ },
+ "pick-ui-library": {
+  "purpose": "UI-library-selector",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "plakatstil-object-poster": {
+  "purpose": "實物廣告海報; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "playwright-cli": {
+  "purpose": "real browser flow and regression checks",
+  "source": "https://github.com/microsoft/playwright"
+ },
+ "ppt-design-dna": {
+  "purpose": "CJK-aware HTML presentation Design DNA; Apache-2.0; fixed-stage deck styling and heuristic layout guard, not native responsive website engine",
+  "source": "https://github.com/dakjdakd/PPT-Design-DNA"
+ },
+ "printable-docs": {
+  "purpose": "Traditional-Chinese-print-editorial-layout; 39 A4 templates",
+  "source": "https://github.com/sam33339999/printable-docs-skill"
+ },
+ "product-marketing": {
+  "purpose": "derived-marketing-context-builder",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "project-kickoff": {
+  "purpose": "project-preflight-and-profile-builder",
+  "source": ""
+ },
+ "prototype": {
+  "purpose": "multi-variant-interactive-prototyper",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "qiaomu-design": {
+  "purpose": "Chinese-first-design-craft-and-58-reference-library",
+  "source": "https://github.com/joeseesun/qiaomu-design"
+ },
+ "qiaomu-epub-book-generator": {
+  "purpose": "EPUB book typography: minimal/classic/modern; six thematic palettes",
+  "source": "https://github.com/joeseesun/qiaomu-epub-book-generator"
+ },
+ "qiaomu-ppt": {
+  "purpose": "Chinese-first presentation style and template routes",
+  "source": "https://github.com/joeseesun/qiaomu-ppt"
+ },
+ "quiet-paper-specimen": {
+  "purpose": "安靜紙面標本; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "receiving-code-review": {
+  "purpose": "review-response-method",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "redesign-existing-projects": {
+  "purpose": "重新設計現有項目嘅介面（只有紀錄，本機冇檔案）",
+  "source": "https://github.com/Leonxlnx/taste-skill"
+ },
+ "reels-cut": {
+  "purpose": "Cantonese-9x16-Reel-cut-subtitle-and-mechanical-acceptance",
+  "source": "C:/Users/phili/OneDrive/Documents/GitHub/ignite-marketing"
+ },
+ "release-gate": {
+  "purpose": "single-release-readiness-controller",
+  "source": ""
+ },
+ "remotion-best-practices": {
+  "purpose": "Remotion composition/render/caption method router",
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ "requesting-code-review": {
+  "purpose": "review-request-method",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "requirements-traceability-register": {
+  "purpose": "requirement-decision-task-test-trace",
+  "source": ""
+ },
+ "research": {
+  "purpose": "focused-primary-source-research",
+  "source": "https://github.com/mattpocock/skills"
+ },
+ "resolving-merge-conflicts": {
+  "purpose": "not-installed",
+  "source": "https://github.com/mattpocock/skills"
+ },
+ "review-animations": {
+  "purpose": "motion-diff-review-leaf",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "saas-illustration": {
+  "purpose": "[風格參考] 真產品UI卡片配線稿場景的SaaS功能插畫",
+  "source": "https://github.com/yanliudesign/saas-illustration"
+ },
+ "security-review": {
+  "purpose": "diff-aware-semantic-security-review",
+  "source": "https://github.com/anthropics/claude-code-security-review"
+ },
+ "security-scanner-profile": {
+  "purpose": "deterministic-secret-SAST-dependency-lane",
+  "source": ""
+ },
+ "seedance2-prompt": {
+  "purpose": "Seedance 鏡頭／分時段／素材 @ 引用 prompt 指南，中英版本；純文字可按需使用，唔會自動生成影片",
+  "source": "https://github.com/dexhunter/seedance2-skill"
+ },
+ "seo": {
+  "purpose": "technical-rendered-SEO-release-check",
+  "source": "https://github.com/addyosmani/web-quality-skills"
+ },
+ "seo-audit": {
+  "purpose": "strategic-content-SEO-diagnosis",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "short-form-edit": {
+  "purpose": "hook-gate-open-loop-editorial-method-with-local-validators",
+  "source": "https://github.com/nateherkai/hyperframes-student-kit"
+ },
+ "simonzhangm-web-design-engineer": {
+  "purpose": "25 named website design recipes, grouped by school, plus design critique and frontend prototype guidance.",
+  "source": "https://github.com/SimonZhangM/web-design-skill"
+ },
+ "site-architecture": {
+  "purpose": "marketing-information-architecture",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "social": {
+  "purpose": "organic-social-content-strategy",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "social-visual-production": {
+  "purpose": "brand-controlled-social-layout-render-export-QA",
+  "source": ""
+ },
+ "source-driven-development": {
+  "purpose": "version-matched implementation references",
+  "source": "https://github.com/addyosmani/agent-skills"
+ },
+ "stem-illustration": {
+  "purpose": "Chinese-bilingual-scientific-illustration-style; 24 templates",
+  "source": "https://github.com/liangdabiao/stem-illustration-skill"
+ },
+ "subagent-driven-development": {
+  "purpose": "delegated-plan-executor",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "supabase-postgres-best-practices": {
+  "purpose": "Postgres queries, schemas and RLS",
+  "source": "https://github.com/supabase/agent-skills"
+ },
+ "swiss-typographic-poster": {
+  "purpose": "瑞士字體海報; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "systematic-debugging": {
+  "purpose": "root-cause-debugging-method",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "talking-head-recut": {
+  "purpose": "overlay-only-9x16-recut-with-Traditional-Chinese-font",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "test-driven-development": {
+  "purpose": "red-green-refactor-discipline",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "threat-modeling": {
+  "purpose": "full-system-STRIDE-risk-assessment-suite",
+  "source": "https://github.com/fr33d3m0n/threat-modeling"
+ },
+ "travel-collage-postcard": {
+  "purpose": "旅行拼貼明信片; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "typesafe-ai": {
+  "purpose": "structured classification and scoring after data collection",
+  "source": "https://github.com/typesafe-ai/skills"
+ },
+ "ui-ux-pro-max": {
+  "purpose": "multi-style-web-UI-library-with-explicit-SC-and-TC-typography",
+  "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+ },
+ "using-git-worktrees": {
+  "purpose": "worktree-isolation-method",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "using-superpowers": {
+  "purpose": "denylisted",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "vercel-composition-patterns": {
+  "purpose": "React-composition-reference",
+  "source": "https://github.com/vercel-labs/agent-skills"
+ },
+ "vercel-react-best-practices": {
+  "purpose": "React-Next-performance-reference",
+  "source": "https://github.com/vercel-labs/agent-skills"
+ },
+ "verification-before-completion": {
+  "purpose": "task-completion-evidence-gate",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "video": {
+  "purpose": "marketing-video-production-director",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "video-render-profile": {
+  "purpose": "reel-render-and-mechanical-acceptance-lane",
+  "source": ""
+ },
+ "video-use": {
+  "purpose": "以逐字稿揀 take、剪輯／字幕／波形預覽，附 Manim；源碼已審但需改雲端轉錄、Windows／繁中適配後小試",
+  "source": "https://github.com/browser-use/video-use"
+ },
+ "visual-diff": {
+  "purpose": "not-installed",
+  "source": "https://github.com/DiffyWebsite/diffy-cli"
+ },
+ "visual-identity-expander": {
+  "purpose": "視覺身份延展; raster prompt, not website engine",
+  "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "visual-regression-profile": {
+  "purpose": "Playwright-snapshot-and-viewport-profile",
+  "source": ""
+ },
+ "web-design": {
+  "purpose": "Chinese-capable-web-design-with-10-seeds-and-58-brand-references",
+  "source": "https://github.com/xiaopu-ai/web-design"
+ },
+ "web-design-guidelines": {
+  "purpose": "not-installed",
+  "source": "https://github.com/vercel-labs/agent-skills"
+ },
+ "web-quality-audit": {
+  "purpose": "evidence-led-web-quality-router",
+  "source": "https://github.com/addyosmani/web-quality-skills"
+ },
+ "webapp-testing": {
+  "purpose": "Playwright-local-webapp-execution-primitive",
+  "source": "https://github.com/anthropics/skills"
+ },
+ "webref-bento-cards-simplelist": {
+  "purpose": "[低優先參考] SimpleList 的 App 與 Landing Page bento 卡片 UI",
+  "source": "https://git.owtale.com/signai/bento-cards-simplelist"
+ },
+ "webref-makerkit": {
+  "purpose": "[指定架構才比較] Makerkit 多個 Next.js／Remix／TanStack 與 Supabase／Firebase 套件集合",
+  "source": "https://git.owtale.com/signai/makerkit"
+ },
+ "webref-minimal-dashboard": {
+  "purpose": "[用途優先候選] Minimal Dashboard 管理介面模板集合",
+  "source": "https://git.owtale.com/signai/minimal-dashboard"
+ },
+ "webref-mkdirs-boilerplatehunt": {
+  "purpose": "[家族參考] Mkdirs 的 boilerplate 比較／收錄目錄變體",
+  "source": "https://git.owtale.com/signai/mkdirs-boilerplatehunt"
+ },
+ "webref-mkdirs-docs": {
+  "purpose": "[家族參考] Mkdirs 雙語產品文件及文件站工程",
+  "source": "https://git.owtale.com/signai/mkdirs-docs"
+ },
+ "webref-mkdirs-indiehub": {
+  "purpose": "[家族參考] Mkdirs 的 IndieHub 獨立產品／資源站變體",
+  "source": "https://git.owtale.com/signai/mkdirs-indiehub"
+ },
+ "webref-mkdirs-template": {
+  "purpose": "[用途優先候選] Mkdirs 的產品／工具目錄網站底座",
+  "source": "https://git.owtale.com/signai/mkdirs-template"
+ },
+ "webref-mksaas": {
+  "purpose": "[用途優先候選] MkSaaS 的付費產品、行銷及 AI 功能起步工程",
+  "source": "https://git.owtale.com/signai/mksaas"
+ },
+ "webref-nexty-dev": {
+  "purpose": "[用途優先候選] Nexty 的 Next.js 多語、訂閱、AI 及管理後台底座",
+  "source": "https://git.owtale.com/signai/nexty-dev"
+ },
+ "webref-reactbits-templates": {
+  "purpose": "[用途優先候選] 10 套 React Bits 風格的視覺及互動網站模板",
+  "source": "https://git.owtale.com/signai/reactbits-templates"
+ },
+ "webref-sb-templates": {
+  "purpose": "[用途優先候選] Shadcnblocks 的 Next.js／Astro 網站模板及 admin 集合",
+  "source": "https://git.owtale.com/signai/sb-templates"
+ },
+ "webref-shipany-one": {
+  "purpose": "[低優先參考] 較早一代 ShipAny Next.js AI SaaS 範本",
+  "source": "https://git.owtale.com/signai/shipany-one"
+ },
+ "webref-shipany-tanstack": {
+  "purpose": "[指定架構才比較] ShipAny 的 TanStack SaaS 引擎變體",
+  "source": "https://git.owtale.com/signai/shipany-tanstack"
+ },
+ "webref-shipany-two": {
+  "purpose": "[指定架構才比較] ShipAny 較新版 Next.js AI／SaaS 起步工程",
+  "source": "https://git.owtale.com/signai/shipany-two"
+ },
+ "webref-shipfast": {
+  "purpose": "[低優先參考] ShipFast JavaScript SaaS 快速起步範本",
+  "source": "https://git.owtale.com/signai/shipfast"
+ },
+ "webref-supastarter": {
+  "purpose": "[指定架構才比較] Supastarter for Next.js 的模組化 SaaS monorepo",
+  "source": "https://git.owtale.com/signai/supastarter"
+ },
+ "write-swift": {
+  "purpose": "[指定平台候選] Swift語言、並行處理、效能與測試",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "writing-plans": {
+  "purpose": "implementation-plan-author",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "writing-skills": {
+  "purpose": "skill-authoring-method",
+  "source": "https://github.com/obra/superpowers"
+ },
+ "yyh211-frontend-design": {
+  "purpose": "Chinese-language general frontend guidance: typography, palettes, composition, motion and anti-template review.",
+  "source": "https://github.com/YYH211/Claude-meta-skill"
+ },
+ "zh-hk-copy-craft": {
+  "purpose": "Hong-Kong-Traditional-Chinese-and-Cantonese-copy-craft",
+  "source": ""
+ }
+}

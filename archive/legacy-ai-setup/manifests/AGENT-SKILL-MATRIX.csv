@@ -1,0 +1,16 @@
+﻿platform,agent,model_class,effort,permission,preloaded_skills,trigger
+claude,researcher,sonnet,medium,read-only,evidence-first-research|deep-research,current/niche/disputed research
+claude,marketing-strategist,sonnet,high,read-only,product-marketing|customer-research|content-strategy|cro|site-architecture,positioning/audience/CRO
+claude,writing-editor,sonnet,high,read-only,copywriting|copy-editing|zh-hant-register|claim-boundary-editor,approved copy and register
+claude,solution-architect,opus,high,read-only,,architecture/migration
+claude,creative-director,opus,high,read-only,,visual critique
+claude,debugger,sonnet,high,write-scoped,systematic-debugging|test-driven-development|verification-before-completion,reproducible failures
+claude,skill-curator,sonnet,high,read-only,skill-supply-chain-review,external skill audit
+codex,explorer,balanced,medium,read-only,,execution-path mapping
+codex,architect,strongest-general,high,read-only,,architecture review
+codex,test_analyst,balanced,high,read-only,,test analysis
+codex,reviewer,strongest-general,high,read-only,independent-code-review,independent review
+codex,release_auditor,strongest-general,xhigh,read-only,release-audit,go/no-go
+codex,skill_auditor,balanced,high,read-only,codex-skill-supply-chain-review,skill audit
+cursor,visual-verifier,inherit,high-if-supported,read-only,,visual QA
+cursor,browser-qa,inherit,medium/high,read-only,,browser QA

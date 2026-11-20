@@ -3,3 +3,4 @@ __pycache__/
 .local-backups/
 _test-artifacts/
 .ai/local/
+.claude/

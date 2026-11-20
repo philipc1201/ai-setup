@@ -1,0 +1,3 @@
+Adapted on 2026-11-20 from the "grilling" skill in https://github.com/mattpocock/skills
+(commit 6654f6b60cd9d5be8b54c6fafe44346dabeb3b76, skills/productivity/grilling), MIT License.
+This version is Philip's own. The unmodified upstream text stays in the catalog under grilling/.

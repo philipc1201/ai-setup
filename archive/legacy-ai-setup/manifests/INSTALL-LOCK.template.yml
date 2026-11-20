@@ -1,0 +1,14 @@
+version: 1
+installed: []
+# Example:
+# - name: hallmark
+#   platform: claude
+#   scope: global
+#   repository: Nutlope/hallmark
+#   commit: <sha>
+#   source_path: skills/hallmark
+#   destination: ~/.claude/skills/hallmark
+#   verdict: PASS
+#   local_patches:
+#     - disable-model-invocation: true
+#   verified_at: <date>

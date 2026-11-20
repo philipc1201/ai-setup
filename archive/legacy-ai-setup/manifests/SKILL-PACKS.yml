@@ -1,0 +1,142 @@
+version: '3.1'
+packs:
+  global-core:
+    scope: global
+    default: true
+    skills:
+    - capability-router
+    - project-bootstrap
+    - skill-supply-chain-review
+    - skill-pack-manager
+    - evidence-first-research
+    - claim-boundary-editor
+    - zh-hant-register
+    - voice-profile-builder
+    - prototype-spike
+    - codex-delegate
+    - handoff
+    - grill-me
+    - grilling
+    - deep-research
+    - decide
+    - systematic-debugging
+    - test-driven-development
+    - verification-before-completion
+  design-studio:
+    scope: global-manual-plus-project
+    skills:
+    - hallmark
+    - impeccable
+    - frontend-design
+    - style-lanes
+    - style-editorial-minimal
+    - style-industrial-brutalist
+    - style-premium-luxury
+    - style-playful-tactile
+    - style-atmospheric-cinematic
+    - style-technical-utilitarian
+    optional_project:
+    - web-design-guidelines
+    - baseline-ui
+    - fixing-accessibility
+    - fixing-metadata
+    - fixing-motion-performance
+  marketing-core:
+    scope: global-agent-preload
+    skills:
+    - product-marketing
+    - customer-research
+    - content-strategy
+    - copywriting
+    - copy-editing
+    - cro
+    - site-architecture
+  marketing-growth:
+    scope: project
+    default: false
+    skills:
+    - public-relations
+    - events
+    - marketing-ideas
+    - marketing-psychology
+    - ads
+    - ad-creative
+    - analytics
+    - attribution
+    - sales-enablement
+    - launch
+    - pricing
+  seo-release:
+    scope: project
+    default: false
+    skills:
+    - seo-audit
+    - ai-seo
+    - schema
+    - programmatic-seo
+  next-react:
+    scope: project
+    source: vercel-labs/agent-skills
+    skills:
+    - react-best-practices
+    - composition-patterns
+    - react-view-transitions
+    optional:
+    - shadcn
+    - tailwind-design-system
+  motion-gsap:
+    scope: project
+    source: greensock/gsap-skills
+    skills:
+    - gsap-core
+    - gsap-timeline
+    - gsap-scrolltrigger
+    - gsap-performance
+  video-hyperframes:
+    scope: project
+    source: heygen-com/hyperframes
+    skills:
+    - hyperframes
+    - hyperframes-core
+    - hyperframes-animation
+    - hyperframes-cli
+    - hyperframes-creative
+    - hyperframes-audio
+    - hyperframes-keyframes
+    - hyperframes-registry
+  wordpress:
+    scope: project
+    source: WordPress/agent-skills
+    skills: discover_after_audit
+  threejs:
+    scope: project
+    default: false
+    status: deferred_until_source_review
+  quant-research:
+    scope: project
+    default: false
+    status: deferred_until_source_and_safety_review
+  browser-automation:
+    scope: project
+    default: false
+    status: explicit_approval_only
+  website-production:
+    scope: global-manual-plus-project-templates
+    install_by_default: false
+    skills:
+    - website-production-flow
+    - web-media-contract
+    templates:
+    - REFERENCE-BOARD.md
+    - VISUAL-BRIEF.md
+    - PAGE-CONTRACTS.md
+    - SECTION-STATUS.yml
+    - ASSET-MAP.csv
+    - WEBSITE-QA.md
+    recommended_for:
+    - company website
+    - marketing site
+    - agency site
+    - portfolio
+    - campaign page
+    - landing page

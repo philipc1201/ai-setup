@@ -1,0 +1,98 @@
+﻿legacy_skill,action,replacement_or_target,pack,target_scope,invocation,source,rationale
+anti-slop-check,replace,hallmark audit + impeccable critique,design-studio,global-manual,router-suggested,Nutlope/hallmark + pbakaus/impeccable,Consolidate overlapping audits.
+brand-guidelines,replace,project BRAND.md / project-local context,project-core,project,project-bootstrap,Philip-owned project files,Never mix multiple client brands globally.
+design-dna,replace,hallmark study + DESIGN.md,design-studio,project,manual,Nutlope/hallmark,Reference DNA plus locked project system.
+frontend-design,reinstall,frontend-design,design-studio,global-manual,manual/router,anthropics/skills,Neutral official baseline.
+gpt-taste,archive,,excluded,none,never,,Conflicting broad taste authority.
+hallmark,reinstall,hallmark,design-studio,global-manual,manual/router,Nutlope/hallmark,Structural variety/study/read-only audit.
+high-end-visual-design,replace,style-premium-luxury,design-studio,global-manual,lane-only,Philip-owned v3,Principles-only preset.
+hk-tw-marketing,exclude,,excluded,none,never,,User explicitly retired it; not source material.
+impeccable,reinstall,impeccable,design-studio,global-manual,manual/router,pbakaus/impeccable,Production UI OS with full dependencies.
+industrial-brutalist-ui,replace,style-industrial-brutalist,design-studio,global-manual,lane-only,Philip-owned v3,Principles-only preset.
+minimalist-ui,replace,style-editorial-minimal,design-studio,global-manual,lane-only,Philip-owned v3,Avoid default beige/card minimalism.
+prototype,replace,prototype-spike,global-core,global-manual,manual/router,Philip-owned v3,Time-boxed decision probe.
+redesign-existing-projects,exclude,,excluded,none,never,,Unsafe fabricated names/numbers/dates.
+web-design-guidelines,reinstall,web-design-guidelines,design-studio,project,pack,vercel-labs/agent-skills,Targeted project QA.
+animate,replace,impeccable animate or motion-gsap,motion-gsap,project,after-layout-approval,pbakaus/impeccable / greensock/gsap-skills,Avoid overlapping global motion OS.
+apple-design,defer,project interaction philosophy after audit,motion-optional,project,manual,source-to-verify,Only explicit Apple-like interaction work.
+baseline-ui,reinstall,baseline-ui,design-studio,project,pack,ibelick/ui-skills,Fast project cleanup.
+beautiful-shadows,defer,narrow effect recipe,effects-optional,project,manual,source-to-verify,Effect not global authority.
+brandkit,defer,project brand-kit workflow,brand-optional,project,manual,source-to-verify,Only explicit brand-kit deliverables.
+css-alpha-masking,defer,narrow CSS effect,effects-optional,project,manual,source-to-verify,Install on demand.
+css-border-gradient,defer,narrow CSS effect,effects-optional,project,manual,source-to-verify,Avoid default premium effect.
+emil-design-eng,defer,interaction-craft pack,motion-optional,project,manual,source-to-verify,Potentially useful after source audit.
+find-animation-opportunities,defer,read-only motion opportunity audit,motion-optional,project,manual,source-to-verify,After static direction approval.
+fixing-accessibility,reinstall,fixing-accessibility,design-studio,project,pack/review,ibelick/ui-skills,Targeted accessibility work.
+fixing-metadata,reinstall,fixing-metadata,seo-release,project,pack/review,ibelick/ui-skills,Targeted metadata work.
+fixing-motion-performance,reinstall,fixing-motion-performance,motion-gsap,project,pack/review,ibelick/ui-skills,Only motion projects.
+gsap-core,reinstall,gsap-core,motion-gsap,project,pack,greensock/gsap-skills,Official GSAP project pack.
+gsap-performance,reinstall,gsap-performance,motion-gsap,project,pack,greensock/gsap-skills,Official GSAP project pack.
+gsap-scrolltrigger,reinstall,gsap-scrolltrigger,motion-gsap,project,pack,greensock/gsap-skills,Official GSAP project pack.
+gsap-timeline,reinstall,gsap-timeline,motion-gsap,project,pack,greensock/gsap-skills,Official GSAP project pack.
+image-to-code,archive,,excluded,none,never,,Forced image-first workflow can displace real content.
+improve-animations,defer,motion review,motion-optional,project,manual,source-to-verify,Restore only for a real project after audit.
+masked-reveal,defer,narrow effect,effects-optional,project,manual,source-to-verify,Restore only for a real project after audit.
+motion-design,defer,motion principles,motion-optional,project,manual,source-to-verify,Restore only for a real project after audit.
+pick-ui-library,defer,library decision,effects-optional,project,manual,source-to-verify,Restore only for a real project after audit.
+progressive-blur,defer,narrow effect,effects-optional,project,manual,source-to-verify,Restore only for a real project after audit.
+review-animations,defer,motion review,motion-optional,project,manual,source-to-verify,Restore only for a real project after audit.
+shadcn,project-only,shadcn tooling/skill,next-react,project,project-bootstrap,official tooling or audited skill,Only selected projects.
+staggered-word-reveal,defer,narrow effect,effects-optional,project,manual,source-to-verify,Restore only for a real project after audit.
+tailwind-design-system,project-only,audited Tailwind system skill,next-react,project,project-bootstrap,source-to-verify,Only Tailwind projects.
+threejs-animation,defer,Three.js pack,threejs,project,pack,source-to-verify,No baseline install.
+threejs-fundamentals,defer,Three.js pack,threejs,project,pack,source-to-verify,No baseline install.
+threejs-geometry,defer,Three.js pack,threejs,project,pack,source-to-verify,No baseline install.
+threejs-interaction,defer,Three.js pack,threejs,project,pack,source-to-verify,No baseline install.
+threejs-shaders,defer,Three.js pack,threejs,project,pack,source-to-verify,No baseline install.
+vercel-composition-patterns,reinstall,composition-patterns,next-react,project,pack,vercel-labs/agent-skills,Current official Vercel skill.
+vercel-react-best-practices,reinstall,react-best-practices,next-react,project,pack,vercel-labs/agent-skills,Current official Vercel skill.
+vercel-react-view-transitions,reinstall,react-view-transitions,next-react,project,pack,vercel-labs/agent-skills,Only if needed.
+competitive-ads-extractor,defer,audited browser research workflow,browser-automation,project,explicit,source-to-verify,Browser-heavy/platform-fragile.
+content-strategy,reinstall,content-strategy,marketing-core,global-agent-preload,agent,coreyhaines31/marketingskills,Strategist pack.
+copywriting,reinstall,copywriting,marketing-core,global-agent-preload,agent,coreyhaines31/marketingskills,Writing pack.
+hk-tw-video-script,exclude,future project-local script workflow with zh-hant-register,video-hyperframes,none-now,never-old-skill,new build if needed,Retired private custom; do not restore.
+humanizer-zh,exclude,,excluded,none,never,,User explicitly retired it; not source material.
+ffmpeg,project-only,FFmpeg/media tooling pack,video-hyperframes,project,pack,heygen-com/hyperframes or audited source,Video only.
+hyperframes,reinstall,hyperframes,video-hyperframes,project,pack,heygen-com/hyperframes,Official video pack.
+hyperframes-animation,reinstall,hyperframes-animation,video-hyperframes,project,pack,heygen-com/hyperframes,Official video pack.
+hyperframes-cli,reinstall,hyperframes-cli,video-hyperframes,project,pack,heygen-com/hyperframes,Official video pack.
+hyperframes-creative,reinstall,hyperframes-creative,video-hyperframes,project,pack,heygen-com/hyperframes,Official video pack.
+media-use,replace,current upstream media skill(s),video-hyperframes,project,pack,heygen-com/hyperframes,Use pinned current upstream naming.
+ai-seo,reinstall,ai-seo,seo-release,project,pack,coreyhaines31/marketingskills,SEO project pack.
+schema,reinstall,schema,seo-release,project,pack,coreyhaines31/marketingskills,SEO project pack.
+seo-audit,reinstall,seo-audit,seo-release,project,pack,coreyhaines31/marketingskills,SEO project pack.
+backtesting-frameworks,defer,quant-research pack after source/safety review,quant-research,project,explicit,source-to-verify,Domain-specific/high-risk.
+technical-analysis,defer,quant-research pack after source/safety review,quant-research,project,explicit,source-to-verify,Domain-specific/high-risk.
+deep-research,reinstall,deep-research,global-core,global-agent-preload,researcher,coreyhaines31/makerskills,Current cross-agent research workflow.
+blueprint,replace,WordPress official pack,wordpress,project,pack,WordPress/agent-skills,Use current official knowledge.
+claude-handoff,archive,handoff,global-core,none,never-old-skill,Philip-owned v3,Remove duplicate.
+claude-real-video,defer,video analysis pack,video-optional,project,explicit,source-to-verify,Not baseline.
+computer-use,defer,audited computer-use integration,browser-automation,project,explicit,source-to-verify,High side effects/privacy risk.
+context7-mcp,replace,Context7 connector/tool,tooling,connector,native-tool,Context7,"Use actual connector, not prose skill."
+council,replace,maker-council or explicit multi-model review,operator-optional,project/global-manual,explicit,coreyhaines31/makerskills,Only genuine plural judgment.
+cro,reinstall,cro,marketing-core,global-agent-preload,marketing-strategist,coreyhaines31/marketingskills,Retain.
+find-skills,replace,skill-pack-manager + supply-chain review,global-core,global,router/explicit,Philip-owned v3,Discovery plus safety/scope.
+full-output-enforcement,archive,,excluded,none,never,,Broad override fights harness limits.
+general-video,replace,hyperframes entry point,video-hyperframes,project,pack,heygen-com/hyperframes,Consolidate routing.
+graphify,defer,native explorer/architecture mapping,operator-optional,project,explicit,source-to-verify,Only when graph adds value.
+grill-me,reinstall,grill-me,global-core,global-manual,manual/router,mattpocock/skills,One-question discovery.
+grilling,reinstall,grilling,global-core,dependency,dependency,mattpocock/skills,Required primitive.
+handoff,rebuild,handoff,global-core,global-manual,manual,Philip-owned v3,Single handoff workflow.
+hyperframes-audio,reinstall,hyperframes-audio,video-hyperframes,project,pack,heygen-com/hyperframes,Official video pack.
+hyperframes-core,reinstall,hyperframes-core,video-hyperframes,project,pack,heygen-com/hyperframes,Official video pack.
+hyperframes-keyframes,reinstall,hyperframes-keyframes,video-hyperframes,project,pack,heygen-com/hyperframes,Official video pack.
+hyperframes-registry,reinstall,hyperframes-registry,video-hyperframes,project,pack,heygen-com/hyperframes,Official video pack.
+imagegen-frontend-mobile,defer,project visual-concept workflow,design-image-optional,project,explicit,source-to-verify,Real content/specs first.
+imagegen-frontend-web,defer,project visual-concept workflow,design-image-optional,project,explicit,source-to-verify,Real content/specs first.
+marketing-ideas,reinstall,marketing-ideas,marketing-growth,project,pack,coreyhaines31/marketingskills,Optional growth pack.
+marketing-psychology,reinstall,marketing-psychology,marketing-growth,project,pack,coreyhaines31/marketingskills,Optional growth pack.
+motion-graphics,defer,HyperFrames project workflow,video-hyperframes,project,explicit,heygen-com/hyperframes,Build after real use.
+orca-cli,defer,audited orchestration/tool integration,orchestration-optional,project,explicit,source-to-verify,Not baseline.
+orchestration,defer,native agents/worktrees or audited orchestration,orchestration-optional,project,explicit,source-to-verify,Avoid nested orchestration.
+philip-voice,replace,voice-profile-builder,global-core,global-manual-then-project,manual,Philip-owned v3,Rebuild from approved samples.
+programmatic-seo,reinstall,programmatic-seo,seo-release,project,pack,coreyhaines31/marketingskills,Optional SEO pack.
+second-opinion,replace,codex-delegate,global-core,global-manual,manual/router,Philip-owned v3,Bounded external review with ownership rules.
+talking-head-recut,defer,project-local HyperFrames workflow,video-hyperframes,project,explicit,heygen-com/hyperframes,Only real recut project.
+watch,defer,video analysis pack,video-optional,project,explicit,source-to-verify,Not baseline.
+wordpress-elementor,replace,WordPress official pack + audited browser automation,wordpress,project,explicit,WordPress/agent-skills,No global browser write access.
+wordpress-pro,replace,WordPress official pack,wordpress,project,pack,WordPress/agent-skills,Use official current knowledge.

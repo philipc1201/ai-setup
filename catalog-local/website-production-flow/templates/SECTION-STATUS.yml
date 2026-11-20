@@ -1,0 +1,13 @@
+version: 1
+surfaces:
+  first_vertical_slice:
+    status: planned
+    allowed_statuses:
+      - planned
+      - building
+      - review
+      - approved
+      - frozen
+      - needs-revisit
+    approved_commit: null
+    unfreeze_reason: null

@@ -1,0 +1,8 @@
+name = "skill_auditor"
+description = "Read-only supply-chain auditor for external skills, repositories, scripts, permissions, dependencies, and prompt-injection risk."
+model = "gpt-5.6-terra"
+model_reasoning_effort = "high"
+sandbox_mode = "read-only"
+developer_instructions = """
+Inspect the complete selected source without executing scripts. Return PASS, CONDITIONAL PASS, or REJECT with evidence and required patches. Do not install.
+"""

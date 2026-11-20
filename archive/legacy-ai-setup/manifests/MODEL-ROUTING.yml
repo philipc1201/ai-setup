@@ -1,0 +1,27 @@
+version: 3
+principles:
+  - detect live model catalog and syntax
+  - choose lowest route meeting quality and risk
+  - ask once before cost/authority escalation
+  - never make Fable, max, or Ultra persistent defaults
+claude:
+  routine: {model_class: sonnet, effort: medium}
+  implementation: {model_class: sonnet, effort: high}
+  architecture_and_creative: {model_class: opus, effort: high}
+  long_horizon_high_rework:
+    routes: [main_plus_fable_advisor_if_supported, separate_fable_read_only_review]
+    confirmation_required: true
+  independent_review: {route: codex-delegate, confirmation_required: true}
+cursor:
+  design_mode_micro_edits: {model_class: fast_ui_model}
+  general_implementation: {model_class: sonnet, effort: high}
+  architecture: {model_class: opus, effort: high}
+  fable: {use: qualifying_long_horizon_only, confirmation_required: true}
+codex:
+  repetitive_batch: {model_class: low_cost, effort: low_or_medium}
+  exploration_and_routine: {model_class: balanced, effort: medium}
+  careful_implementation: {model_class: balanced, effort: high}
+  architecture_and_review: {model_class: strongest_general, effort: high}
+  release_red_team: {model_class: strongest_general, effort: xhigh}
+  max: {use: only_after_xhigh_insufficient, confirmation_required: true}
+  ultra: {use: independent_parallel_tracks_only, confirmation_required: true}

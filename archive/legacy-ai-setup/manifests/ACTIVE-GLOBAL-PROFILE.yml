@@ -1,0 +1,56 @@
+version: '3.1'
+claude:
+  canonical_skill_root: ~/.claude/skills
+  active_narrow:
+  - capability-router
+  - evidence-first-research
+  - claim-boundary-editor
+  - zh-hant-register
+  - skill-supply-chain-review
+  manual:
+  - project-bootstrap
+  - skill-pack-manager
+  - voice-profile-builder
+  - style-lanes
+  - style-editorial-minimal
+  - style-industrial-brutalist
+  - style-premium-luxury
+  - style-playful-tactile
+  - style-atmospheric-cinematic
+  - style-technical-utilitarian
+  - prototype-spike
+  - codex-delegate
+  - handoff
+  - grill-me
+  - hallmark
+  - impeccable
+  - frontend-design
+  - decide
+  - website-production-flow
+  - web-media-contract
+  agent_preload:
+  - deep-research
+  - product-marketing
+  - customer-research
+  - content-strategy
+  - copywriting
+  - copy-editing
+  - cro
+  - site-architecture
+  - systematic-debugging
+  - test-driven-development
+  - verification-before-completion
+codex:
+  global_skill_root: ~/.agents/skills
+  installed:
+  - codex-task-router
+  - codex-project-bootstrap
+  - independent-code-review
+  - release-audit
+  - codex-skill-supply-chain-review
+cursor:
+  global_skill_install: none
+  reads_canonical_claude_skills: true
+  native_agents:
+  - visual-verifier
+  - browser-qa
