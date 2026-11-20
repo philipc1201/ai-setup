@@ -27,7 +27,20 @@ def read(path: Path) -> bytes:
 
 
 def tree(source: Path, target: Path) -> dict[Path, bytes]:
-    return {target / f.relative_to(source): read(f) for f in sorted(source.rglob('*')) if f.is_file()}
+    return {target / f.relative_to(source): read(f) for f in sorted(source.rglob('*'))
+            if f.is_file() and f.suffix.lower() != '.zip'}
+
+
+def load_sources() -> list[dict]:
+    """Skill folders kept outside this repo: [{"path": folder, "skills": [names]}]."""
+    listing = ROOT / 'catalog-sources.json'
+    return json.loads(read(listing)) if listing.exists() else []
+
+
+def missing_sources(sources: list[dict]) -> list[str]:
+    """Listed skills that are not on this machine; they are skipped, not treated as an error."""
+    return [str(Path(entry['path']) / name) for entry in sources for name in entry['skills']
+            if not (Path(entry['path']) / name / 'SKILL.md').is_file()]
 
 
 def description(skill_md: bytes) -> str:
@@ -87,7 +100,7 @@ def build_index(state: Path, planned: dict[Path, bytes]) -> bytes:
     return ('\n'.join(lines) + '\n').encode('utf-8')
 
 
-def plan(home: Path) -> dict[Path, bytes]:
+def plan(home: Path, sources: list[dict] | None = None) -> dict[Path, bytes]:
     state = home / '.ai-dev-workflow'
     agreement = read(ROOT / 'agreement/AGENTS.md').decode('utf-8').replace('{{STATE}}', state.as_posix()).encode('utf-8')
     out: dict[Path, bytes] = {
@@ -101,15 +114,20 @@ def plan(home: Path) -> dict[Path, bytes]:
     for skills_root in (home / '.claude/skills', home / '.agents/skills'):
         out.update(tree(ROOT / 'skills/grilling', skills_root / 'grilling'))
     out.update(tree(ROOT / 'catalog-local', state / 'catalog'))
+    for entry in sources or []:
+        for name in entry['skills']:
+            folder = Path(entry['path']) / name
+            if (folder / 'SKILL.md').is_file():
+                out.update(tree(folder, state / 'catalog' / name))
     out[state / 'CATALOG-INDEX.md'] = build_index(state, out)
     return out
 
 
-def run(home: Path, apply: bool) -> list[tuple[str, Path]]:
+def run(home: Path, apply: bool, sources: list[dict] | None = None) -> list[tuple[str, Path]]:
     """Return the (action, path) changes; write them only when apply is True."""
     home = Path(home)
     changes, backup_root = [], None
-    for path, data in plan(home).items():
+    for path, data in plan(home, sources).items():
         if path.is_file() and path.read_bytes() == data:
             continue
         action = 'replace' if path.exists() else 'create'
@@ -134,9 +152,12 @@ def main() -> int:
     parser.add_argument('--apply', action='store_true', help='write the changes (default: only list them)')
     parser.add_argument('--home', type=Path, default=Path.home(), help=argparse.SUPPRESS)
     args = parser.parse_args()
-    changes = run(args.home, args.apply)
+    sources = load_sources()
+    changes = run(args.home, args.apply, sources)
     for action, path in changes:
         print(f'{action:8} {path}')
+    for path in missing_sources(sources):
+        print(f'skipped  {path} (not found on this machine)')
     if not changes:
         print('Everything is already in sync.')
     elif args.apply:

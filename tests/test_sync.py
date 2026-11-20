@@ -69,6 +69,35 @@ class SyncTests(unittest.TestCase):
         # sync never touches catalog skills it does not own
         self.assertEqual((self.state / 'catalog/upstream-thing/SKILL.md').read_text(encoding='utf-8').count('body'), 1)
 
+    def test_extra_sources_add_named_skills_and_skip_archives(self):
+        workshop = self.home / 'workshop/skills'
+        for name in ('wanted-skill', 'unlisted-skill'):
+            (workshop / name / 'references').mkdir(parents=True)
+            (workshop / name / 'SKILL.md').write_text(f'---\nname: {name}\ndescription: From the workshop.\n---\n', encoding='utf-8')
+            (workshop / name / 'references/notes.md').write_text('notes', encoding='utf-8')
+        (workshop / 'wanted-skill.zip').write_bytes(b'PK')
+        (workshop / 'wanted-skill/old.zip').write_bytes(b'PK')
+        sources = [{'path': str(workshop), 'skills': ['wanted-skill', 'missing-skill']},
+                   {'path': str(self.home / 'not-on-this-machine'), 'skills': ['ghost']}]
+        sync.run(self.home, apply=True, sources=sources)
+        catalog = self.state / 'catalog'
+        self.assertTrue((catalog / 'wanted-skill/SKILL.md').is_file())
+        self.assertTrue((catalog / 'wanted-skill/references/notes.md').is_file())
+        self.assertFalse((catalog / 'wanted-skill/old.zip').exists())
+        self.assertFalse((catalog / 'unlisted-skill').exists())
+        self.assertFalse((catalog / 'ghost').exists())
+        index = (self.state / 'CATALOG-INDEX.md').read_text(encoding='utf-8')
+        self.assertIn('[wanted-skill]', index)
+        self.assertIn('From the workshop.', index)
+        self.assertEqual(sync.run(self.home, apply=True, sources=sources), [])
+        self.assertEqual(sorted(sync.missing_sources(sources)),
+                         sorted([str(workshop / 'missing-skill'), str(self.home / 'not-on-this-machine' / 'ghost')]))
+
+    def test_packaged_sources_file_is_well_formed(self):
+        for entry in sync.load_sources():
+            self.assertTrue(Path(entry['path']).is_absolute())
+            self.assertTrue(entry['skills'])
+
     def test_roles_match_the_three_tier_division(self):
         def claude(name):
             text = (ROOT / 'agents/claude' / (name + '.md')).read_text(encoding='utf-8')
