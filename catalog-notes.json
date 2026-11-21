@@ -683,274 +683,6 @@
   "purpose": "解釋、撰寫及檢視 SQL",
   "source": "local-download"
  },
- "local-design-agentic": {
-  "purpose": "對話式 AI 介面、少量控制及任務結果層級",
-  "source": "local-download"
- },
- "local-design-ant": {
-  "purpose": "企業資料密集介面、規整網格與狀態規範",
-  "source": "local-download"
- },
- "local-design-application": {
-  "purpose": "紫色頂部導航、卡片式開發工具 dashboard",
-  "source": "local-download"
- },
- "local-design-artistic": {
-  "purpose": "高對比、表現型字體與藝術化構圖",
-  "source": "local-download"
- },
- "local-design-bento": {
-  "purpose": "不同尺寸卡片組成模組化網格",
-  "source": "local-download"
- },
- "local-design-bold": {
-  "purpose": "粗重字體、高對比及強視覺層級（有已知問題，用之前要修正）",
-  "source": "local-download"
- },
- "local-design-brutalism": {
-  "purpose": "裸露結構、反常規構圖與粗獷視覺",
-  "source": "local-download"
- },
- "local-design-cafe": {
-  "purpose": "暖棕色、柔和字體及輕鬆閱讀節奏",
-  "source": "local-download"
- },
- "local-design-claude": {
-  "purpose": "暖紙色、近黑墨色與研究刊物式排版",
-  "source": "local-download"
- },
- "local-design-claymorphism": {
-  "purpose": "圓潤、膨脹黏土感及柔軟立體表面",
-  "source": "local-download"
- },
- "local-design-clean": {
-  "purpose": "留白、可讀字體與有限色彩",
-  "source": "local-download"
- },
- "local-design-codex": {
-  "purpose": "大面積黑白、低裝飾及膠囊互動形狀",
-  "source": "local-download"
- },
- "local-design-colorful": {
-  "purpose": "鮮明多色、漸層與高視覺刺激",
-  "source": "local-download"
- },
- "local-design-contemporary": {
-  "purpose": "當代極簡、bento 與深色模式方向",
-  "source": "local-download"
- },
- "local-design-corporate": {
-  "purpose": "品牌一致、規整網格與正式企業感",
-  "source": "local-download"
- },
- "local-design-cosmic": {
-  "purpose": "科幻、霓虹與空間感視覺概念",
-  "source": "local-download"
- },
- "local-design-creative": {
-  "purpose": "有表情的展示字體與玩味圖形",
-  "source": "local-download"
- },
- "local-design-dashboard": {
-  "purpose": "深色雲平台感、模組網格與資料層級",
-  "source": "local-download"
- },
- "local-design-dithered": {
-  "purpose": "有限色彩及點陣抖色質感",
-  "source": "local-download"
- },
- "local-design-doodle": {
-  "purpose": "手寫字與不規則塗鴉線條",
-  "source": "local-download"
- },
- "local-design-dramatic": {
-  "purpose": "戲劇性高對比與非常規大構圖",
-  "source": "local-download"
- },
- "local-design-editorial": {
-  "purpose": "雜誌網格、襯線字與閱讀節奏",
-  "source": "local-download"
- },
- "local-design-elegant": {
-  "purpose": "精細字體、少量色彩與優雅留白",
-  "source": "local-download"
- },
- "local-design-energetic": {
-  "purpose": "粗邊、幾何形、高對比與動感字體",
-  "source": "local-download"
- },
- "local-design-enterprise": {
-  "purpose": "資料工作流、清楚層級及拖放介面方向",
-  "source": "local-download"
- },
- "local-design-expressive": {
-  "purpose": "大膽配色、玩味圖形與強個性版式",
-  "source": "local-download"
- },
- "local-design-fantasy": {
-  "purpose": "遊戲式幻想主題、濃色與沉浸視覺",
-  "source": "local-download"
- },
- "local-design-fiction": {
-  "purpose": "童書卡通、奶油底、粗黑線與飽和色塊",
-  "source": "local-download"
- },
- "local-design-flat": {
-  "purpose": "平面幾何與清楚色塊，減少立體裝飾",
-  "source": "local-download"
- },
- "local-design-friendly": {
-  "purpose": "柔和粉彩、圓角與親切留白",
-  "source": "local-download"
- },
- "local-design-futuristic": {
-  "purpose": "科技字體及前瞻感構圖",
-  "source": "local-download"
- },
- "local-design-glassmorphism": {
-  "purpose": "半透明、背景模糊與發光邊緣",
-  "source": "local-download"
- },
- "local-design-gradient": {
-  "purpose": "漸層表面與色彩深度",
-  "source": "local-download"
- },
- "local-design-immersive": {
-  "purpose": "連續深綠画布、展覽式互動及遊戲化敘事",
-  "source": "local-download"
- },
- "local-design-impeccable": {
-  "purpose": "奶油與焦橙交替、琥珀色海報式設計",
-  "source": "local-download"
- },
- "local-design-levels": {
-  "purpose": "減少摩擦、強調清晰與信任的轉換介面",
-  "source": "local-download"
- },
- "local-design-lingo": {
-  "purpose": "Duolingo 式鮮色、圓角與有觸感邊框",
-  "source": "local-download"
- },
- "local-design-luxury": {
-  "purpose": "深色、克制配色及醒目標題",
-  "source": "local-download"
- },
- "local-design-material": {
-  "purpose": "分層表面、動態主題及 Material 設計概念",
-  "source": "local-download"
- },
- "local-design-matrix": {
-  "purpose": "深色 Matrix 科幻、等寬字與數位介面（有已知問題，用之前要修正）",
-  "source": "local-download"
- },
- "local-design-minimal": {
-  "purpose": "大量留白、清楚字體及克制配色",
-  "source": "local-download"
- },
- "local-design-modern": {
-  "purpose": "現代編輯感、襯線字及低噪音版式",
-  "source": "local-download"
- },
- "local-design-mono": {
-  "purpose": "等寬字、緊湊密度與 hacker 視覺",
-  "source": "local-download"
- },
- "local-design-neobrutalism": {
-  "purpose": "粗邊、鮮明重點色與暖底高對比",
-  "source": "local-download"
- },
- "local-design-neon": {
-  "purpose": "電光霓虹與強烈色彩對比",
-  "source": "local-download"
- },
- "local-design-neumorphism": {
-  "purpose": "內外陰影形成壓入及浮起的柔軟表面",
-  "source": "local-download"
- },
- "local-design-pacman": {
-  "purpose": "像素字、點線邊框與街機色彩",
-  "source": "local-download"
- },
- "local-design-paper": {
-  "purpose": "印刷紙感、少量顏色與平面排版",
-  "source": "local-download"
- },
- "local-design-perspective": {
-  "purpose": "等角、消失點及分層構圖製造空間深度",
-  "source": "local-download"
- },
- "local-design-premium": {
-  "purpose": "Apple 式精準間距與低噪音產品視覺",
-  "source": "local-download"
- },
- "local-design-professional": {
-  "purpose": "現代商業排版、黃黑電子商店配色",
-  "source": "local-download"
- },
- "local-design-publication": {
-  "purpose": "書籍、雜誌及報告的編輯網格",
-  "source": "local-download"
- },
- "local-design-refined": {
-  "purpose": "精選襯線字、極簡留白與低調配色",
-  "source": "local-download"
- },
- "local-design-retro": {
-  "purpose": "懷舊字體與復古高對比配色",
-  "source": "local-download"
- },
- "local-design-riso": {
-  "purpose": "暖紙底、粉紅與藍色雙色孔版印刷感",
-  "source": "local-download"
- },
- "local-design-sega": {
-  "purpose": "像素字、硬角、彩色陰影與街機按鈕感",
-  "source": "local-download"
- },
- "local-design-shadcn": {
-  "purpose": "黑白、精簡元件與 shadcn 風格規範",
-  "source": "local-download"
- },
- "local-design-simple": {
-  "purpose": "低裝飾、清楚字體與直觀版式",
-  "source": "local-download"
- },
- "local-design-sketch": {
-  "purpose": "暖奶油底、青綠重點色及鉛筆手繪邊線",
-  "source": "local-download"
- },
- "local-design-skeumorphism": {
-  "purpose": "模仿真實材質與實物的擬物介面",
-  "source": "local-download"
- },
- "local-design-sleek": {
-  "purpose": "簡潔線條、有限配色與輕微互動",
-  "source": "local-download"
- },
- "local-design-spacious": {
-  "purpose": "充裕留白、穩定網格與呼吸感",
-  "source": "local-download"
- },
- "local-design-storytelling": {
-  "purpose": "用圖像、文案與互動編排敘事節奏",
-  "source": "local-download"
- },
- "local-design-terracotta": {
-  "purpose": "奶油底、棕色襯線標題與陶土重點色",
-  "source": "local-download"
- },
- "local-design-tetris": {
-  "purpose": "積木遊戲色彩、展示字及緊湊節奏",
-  "source": "local-download"
- },
- "local-design-vibrant": {
-  "purpose": "鮮明暖色與活潑展示字體",
-  "source": "local-download"
- },
- "local-design-vintage": {
-  "purpose": "懷舊像素字、舊系統色彩與復古質感",
-  "source": "local-download"
- },
  "local-plugin-codex-autoresearch": {
   "purpose": "以 benchmark、實驗記錄及 dashboard 管理反覆優化的 plugin 參考",
   "source": "local-download"
@@ -987,16 +719,8 @@
   "purpose": "minimal-style-specific-design-engine",
   "source": "https://github.com/Leonxlnx/taste-skill"
  },
- "ml4t-backtest-overfitting": {
-  "purpose": "multiple-testing and backtest overfitting checks",
-  "source": "https://github.com/ml4t/skills"
- },
- "ml4t-data-leakage": {
-  "purpose": "time-series data leakage checks",
-  "source": "https://github.com/ml4t/skills"
- },
- "ml4t-lookahead-bias": {
-  "purpose": "point-in-time feature and evaluation checks",
+ "ml4t-trading-research": {
+  "purpose": "量化／algo trading 研究方法集合：資料、特徵、回測、驗證、組合風險、上線，重點係防止 lookahead、資料洩漏同回測過度擬合",
   "source": "https://github.com/ml4t/skills"
  },
  "mobile-native": {
@@ -1023,12 +747,28 @@
   "purpose": "新粗野主義海報; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
  },
+ "next-bundle-optimizer": {
+  "purpose": "",
+  "source": "https://github.com/vercel/next.js"
+ },
  "next-cache-components-adoption": {
   "purpose": "Next.js Cache Components adoption",
   "source": "https://github.com/vercel/next.js"
  },
  "next-cache-components-optimizer": {
   "purpose": "Next.js instant-navigation checks",
+  "source": "https://github.com/vercel/next.js"
+ },
+ "next-dev-loop": {
+  "purpose": "",
+  "source": "https://github.com/vercel/next.js"
+ },
+ "next-partial-prefetching-adoption": {
+  "purpose": "",
+  "source": "https://github.com/vercel/next.js"
+ },
+ "next-partial-prefetching-optimizer": {
+  "purpose": "",
   "source": "https://github.com/vercel/next.js"
  },
  "nuyoah-xiezhen-prompt": {
@@ -1139,6 +879,10 @@
   "purpose": "安靜紙面標本; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
  },
+ "react-view-transitions": {
+  "purpose": "",
+  "source": "https://github.com/vercel-labs/agent-skills"
+ },
  "receiving-code-review": {
   "purpose": "review-response-method",
   "source": "https://github.com/obra/superpowers"
@@ -1155,8 +899,8 @@
   "purpose": "規劃 referral／affiliate 運作及優化",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
- "remotion-best-practices": {
-  "purpose": "Remotion composition/render/caption method router",
+ "remotion-skills": {
+  "purpose": "Remotion 官方 skill 集合：用 React 程式製作影片、字幕、渲染、互動同升級",
   "source": "https://github.com/remotion-dev/skills"
  },
  "remotion-to-hyperframes": {
@@ -1263,9 +1007,17 @@
   "purpose": "Chinese-bilingual-scientific-illustration-style; 24 templates",
   "source": "https://github.com/liangdabiao/stem-illustration-skill"
  },
+ "style-presets": {
+  "purpose": "67 個現成視覺風格 preset（字體、色彩、間距），用嚟快速定方向或者比較；一個入口，入面逐個分開",
+  "source": "local-download (typeui.sh presets)"
+ },
  "subagent-driven-development": {
   "purpose": "delegated-plan-executor",
   "source": "https://github.com/obra/superpowers"
+ },
+ "supabase": {
+  "purpose": "",
+  "source": "https://github.com/supabase/agent-skills"
  },
  "supabase-postgres-best-practices": {
   "purpose": "Postgres queries, schemas and RLS",
@@ -1282,6 +1034,10 @@
  "talking-head-recut": {
   "purpose": "overlay-only-9x16-recut-with-Traditional-Chinese-font",
   "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "taste-skill": {
+  "purpose": "",
+  "source": "https://github.com/Leonxlnx/taste-skill"
  },
  "test-driven-development": {
   "purpose": "red-green-refactor-discipline",

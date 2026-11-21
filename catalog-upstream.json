@@ -443,6 +443,12 @@
   "commit": "35a20e5ada2c",
   "date": ""
  },
+ "last30days": {
+  "repo": "mvanhorn/last30days-skill",
+  "path": "skills/last30days",
+  "commit": "bb2f1ed2b9f6",
+  "date": "2026-11-19"
+ },
  "launch": {
   "repo": "coreyhaines31/marketingskills",
   "path": "skills/launch",
@@ -509,6 +515,12 @@
   "commit": "ccbc15639c97",
   "date": ""
  },
+ "ml4t-trading-research": {
+  "repo": "ml4t/skills",
+  "path": ".",
+  "commit": "691857537a0c",
+  "date": "2026-10-27"
+ },
  "mobile-native": {
   "repo": "emilkowalski/skills",
   "path": "skills/mobile-native",
@@ -526,6 +538,42 @@
   "path": ".",
   "commit": "f3d636c402e2",
   "date": ""
+ },
+ "next-bundle-optimizer": {
+  "repo": "vercel/next.js",
+  "path": "skills/next-bundle-optimizer",
+  "commit": "794836c3cbb7",
+  "date": "2026-11-20"
+ },
+ "next-cache-components-adoption": {
+  "repo": "vercel/next.js",
+  "path": "skills/next-cache-components-adoption",
+  "commit": "794836c3cbb7",
+  "date": "2026-11-20"
+ },
+ "next-cache-components-optimizer": {
+  "repo": "vercel/next.js",
+  "path": "skills/next-cache-components-optimizer",
+  "commit": "794836c3cbb7",
+  "date": "2026-11-20"
+ },
+ "next-dev-loop": {
+  "repo": "vercel/next.js",
+  "path": "skills/next-dev-loop",
+  "commit": "794836c3cbb7",
+  "date": "2026-11-20"
+ },
+ "next-partial-prefetching-adoption": {
+  "repo": "vercel/next.js",
+  "path": "skills/next-partial-prefetching-adoption",
+  "commit": "794836c3cbb7",
+  "date": "2026-11-20"
+ },
+ "next-partial-prefetching-optimizer": {
+  "repo": "vercel/next.js",
+  "path": "skills/next-partial-prefetching-optimizer",
+  "commit": "794836c3cbb7",
+  "date": "2026-11-20"
  },
  "nuyoah-xiezhen-prompt": {
   "repo": "nuyoah-ai-works/nuyoah-xiezhen-prompt",
@@ -623,6 +671,12 @@
   "commit": "ccd9cecb5b1f",
   "date": "2026-10-13"
  },
+ "react-view-transitions": {
+  "repo": "vercel-labs/agent-skills",
+  "path": "skills/react-view-transitions",
+  "commit": "5a37a6329fba",
+  "date": "2026-11-20"
+ },
  "receiving-code-review": {
   "repo": "obra/superpowers",
   "path": "skills/receiving-code-review",
@@ -634,6 +688,12 @@
   "path": "skills/referrals",
   "commit": "5b2b400eec1e",
   "date": "2026-11-19"
+ },
+ "remotion-skills": {
+  "repo": "remotion-dev/skills",
+  "path": "skills",
+  "commit": "6f55706d1069",
+  "date": "2026-11-18"
  },
  "remotion-to-hyperframes": {
   "repo": "heygen-com/hyperframes",
@@ -749,6 +809,18 @@
   "commit": "22f0b463e7a5",
   "date": "2026-11-03"
  },
+ "supabase": {
+  "repo": "supabase/agent-skills",
+  "path": "skills/supabase",
+  "commit": "c9be0e931b79",
+  "date": "2026-10-02"
+ },
+ "supabase-postgres-best-practices": {
+  "repo": "supabase/agent-skills",
+  "path": "skills/supabase-postgres-best-practices",
+  "commit": "c9be0e931b79",
+  "date": "2026-10-02"
+ },
  "systematic-debugging": {
   "repo": "obra/superpowers",
   "path": "skills/systematic-debugging",
@@ -760,6 +832,12 @@
   "path": "skills/talking-head-recut",
   "commit": "ea7e1dbd0bd2",
   "date": ""
+ },
+ "taste-skill": {
+  "repo": "Leonxlnx/taste-skill",
+  "path": "skills/taste-skill",
+  "commit": "f6b76575f949",
+  "date": "2026-11-07"
  },
  "test-driven-development": {
   "repo": "obra/superpowers",
@@ -778,6 +856,18 @@
   "path": "skills/using-git-worktrees",
   "commit": "22f0b463e7a5",
   "date": "2026-11-03"
+ },
+ "vercel-composition-patterns": {
+  "repo": "vercel-labs/agent-skills",
+  "path": "skills/composition-patterns",
+  "commit": "5a37a6329fba",
+  "date": "2026-11-20"
+ },
+ "vercel-react-best-practices": {
+  "repo": "vercel-labs/agent-skills",
+  "path": "skills/react-best-practices",
+  "commit": "5a37a6329fba",
+  "date": "2026-11-20"
  },
  "verification-before-completion": {
   "repo": "obra/superpowers",
@@ -802,6 +892,12 @@
   "path": ".",
   "commit": "22a4f482cc4c",
   "date": ""
+ },
+ "web-design-guidelines": {
+  "repo": "vercel-labs/agent-skills",
+  "path": "skills/web-design-guidelines",
+  "commit": "5a37a6329fba",
+  "date": "2026-11-20"
  },
  "web-quality-audit": {
   "repo": "addyosmani/web-quality-skills",
