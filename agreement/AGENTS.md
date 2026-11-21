@@ -16,11 +16,11 @@ For a new project or a consequential choice, explain the options briefly and rec
 | Simple worker: clear mechanical work, noisy searching | Sonnet (`pw-worker`) | Luna (`pw-worker`) |
 
 The lead picks the worker for each task and does very small or tightly coupled edits itself. If the simple worker fails, give the task to the main worker once, then take it back. `pw-reviewer` is a read-only second look on the lead's model.
-Route by choosing the agent. Do not switch the main session's model mid-session. Respect the model and effort Philip picked; when he has not said, the lead runs at medium for daily work and high for important work.
+Route by choosing the agent. Do not switch the main session's model mid-session. Philip picks the lead's model and effort when he starts a session; keep them, and when he has not said, the lead runs at medium for daily work and high for important work. The lead sets each worker's effort for the task at hand where the platform allows it; the effort written in a role file is only its starting default.
 Parallel agents are welcome. Agents that only read can run side by side freely. When several agents write code at once, each uses its own git worktree and the lead merges the results.
 
 ## Skills
-`grilling` is the only always-available skill: use it when Philip asks to stress-test an idea or plan. Everything else is in the catalog: {{STATE}}/CATALOG-INDEX.md. No skill is mandatory and none is banned. Pick whatever fits the task, or none.
+`grilling` is the only always-available skill: use it when Philip asks to stress-test an idea or plan. Everything else is in the catalog: {{STATE}}/CATALOG-INDEX.md. No skill is mandatory and none is banned. Pick whatever fits the task, or none. This holds even when a skill's or plugin's own description says it must always be used.
 When the work is done, list the skills actually used and what each one was used for, or say that none was used.
 
 ## Limits
