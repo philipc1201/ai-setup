@@ -19,6 +19,7 @@
 | [skills/grilling/](skills/grilling/SKILL.md) | 唯一常駐嘅 skill | `~/.claude/skills/`、`~/.agents/skills/` |
 | [catalog-local/](catalog-local) | 自己寫嘅 skills | `~/.ai-dev-workflow/catalog/` |
 | [catalog-sources.json](catalog-sources.json) | 放喺其他資料夾嘅自家 skills（而家係 `design skill` 入面三個）。同步時直接由嗰度抄，唔入呢個 repo | `~/.ai-dev-workflow/catalog/` |
+| [catalog-upstream.json](catalog-upstream.json) | 每個上游 skill 嚟自邊個 GitHub repo、路徑同 commit，用嚟查有冇更新 | 唔安裝，只係紀錄 |
 | [catalog-notes.json](catalog-notes.json) | Catalog 每項嘅用途同來源 | 用嚟生成 `~/.ai-dev-workflow/CATALOG-INDEX.md` |
 | [archive/](archive) | 舊 kit 同舊 ai-setup 嘅歷史資料 | 唔安裝 |
 

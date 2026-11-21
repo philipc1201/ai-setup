@@ -43,6 +43,10 @@
   "purpose": "React Native／Expo動作、手勢、haptics及轉場",
   "source": "https://github.com/emilkowalski/skills"
  },
+ "animation-performance": {
+  "purpose": "",
+  "source": "https://github.com/emilkowalski/skills"
+ },
  "animation-vocabulary": {
   "purpose": "motion-language-reference",
   "source": "https://github.com/emilkowalski/skills"
@@ -55,13 +59,25 @@
   "purpose": "physical-interaction-and-fluid-motion-lens",
   "source": "https://github.com/emilkowalski/skills"
  },
+ "ask-emil": {
+  "purpose": "",
+  "source": "https://github.com/emilkowalski/skills"
+ },
  "ask-sonner": {
   "purpose": "已選用Sonner時的React通知設定、樣式與排錯",
   "source": "https://github.com/emilkowalski/skills"
  },
+ "aso": {
+  "purpose": "審視 App Store／Google Play 上架頁",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "asset-rights-register": {
   "purpose": "structured-media-rights-register",
   "source": ""
+ },
+ "attribution": {
+  "purpose": "",
+  "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "bauhaus-visual": {
   "purpose": "包豪斯視覺; raster prompt, not website engine",
@@ -83,6 +99,10 @@
   "purpose": "brand-world-concept-board-generator",
   "source": "https://github.com/Leonxlnx/taste-skill"
  },
+ "break-ui": {
+  "purpose": "",
+  "source": "https://github.com/emilkowalski/skills"
+ },
  "canvas-design": {
   "purpose": "not-installed",
   "source": "https://github.com/anthropics/skills"
@@ -91,9 +111,21 @@
   "purpose": "中文口播剪輯、字幕修正、畫面及匯出 plugin 集合；需外置 Runtime／雲端 ASR 審查及 Windows 小試",
   "source": "https://github.com/Agentchengfeng/chengfeng-videocut-skills"
  },
+ "choreograph": {
+  "purpose": "",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "churn-prevention": {
+  "purpose": "設計取消流程、挽留及付款失敗回收",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "cinematic-ui": {
   "purpose": "Film/director-derived site composition, storyboards, cinematic typography and restrained motion libraries.",
   "source": "https://github.com/akseolabs-seo/cinematic-ui"
+ },
+ "co-marketing": {
+  "purpose": "選擇互補品牌及設計聯合推廣",
+  "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "codebase-design": {
   "purpose": "deep-module-and-interface-design",
@@ -102,6 +134,22 @@
  "codex-comic": {
   "purpose": "Chinese hand-drawn educational comic style",
   "source": "https://github.com/SyMind/codex-comic"
+ },
+ "cold-email": {
+  "purpose": "撰寫 B2B 潛客開發電郵與跟進序列",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "community-marketing": {
+  "purpose": "規劃社群定位、頻道及互動",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "competitor-profiling": {
+  "purpose": "從網址建立有來源的競品檔案",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "competitors": {
+  "purpose": "規劃 alternative／vs 類比較內容",
+  "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "constraint-driven-development": {
   "purpose": "explicit project quality criteria",
@@ -114,6 +162,10 @@
  "context-compression": {
   "purpose": "durable summaries and resumption evaluation",
   "source": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
+ },
+ "conversion-tracking": {
+  "purpose": "",
+  "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "copy-editing": {
   "purpose": "existing-copy-editor",
@@ -179,6 +231,10 @@
   "purpose": "用文字／程式製作 Lottie 動態圖像、字卡、lower-thirds 及網站動畫",
   "source": "https://github.com/diffusionstudio/lottie"
  },
+ "directory-submissions": {
+  "purpose": "規劃產品目錄站登錄與曝光次序",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "dispatching-parallel-agents": {
   "purpose": "parallel-dispatch-method",
   "source": "https://github.com/obra/superpowers"
@@ -199,6 +255,10 @@
   "purpose": "Chinese SC fonts and editorial reference explicit; Hybrid/Bold/Refined.",
   "source": "https://github.com/shaom/infocard-skills"
  },
+ "emails": {
+  "purpose": "設計 lifecycle 電郵自動流程的內容",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "embedded-captions": {
   "purpose": "reference-only-not-selectable",
   "source": "https://github.com/heygen-com/hyperframes"
@@ -210,6 +270,10 @@
  "engineering-blueprint-sheet": {
   "purpose": "工程圖紙; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "events": {
+  "purpose": "",
+  "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "executing-plans": {
   "purpose": "sequential-plan-executor",
@@ -231,6 +295,10 @@
   "purpose": "平塗色場封面海報; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
  },
+ "free-tools": {
+  "purpose": "評估用免費小工具吸客的可行性",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "frontend-design": {
   "purpose": "general-frontend-design-engine",
   "source": "https://github.com/anthropics/skills"
@@ -242,6 +310,10 @@
  "generative-media-skills": {
   "purpose": "MuAPI來源保留；生成圖片／短片優先用已實測 generative-media-higgsfield 改寫版",
   "source": "https://github.com/SamurAIGPT/Generative-Media-Skills"
+ },
+ "gestures": {
+  "purpose": "",
+  "source": "https://github.com/emilkowalski/skills"
  },
  "gpt-taste": {
   "purpose": "opinionated-marketing-page-build-engine",
@@ -291,12 +363,32 @@
   "purpose": "中文文字去 AI 味改寫（只有紀錄，本機冇檔案）",
   "source": ""
  },
+ "hyperframes": {
+  "purpose": "",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
  "hyperframes-cli": {
   "purpose": "hyperframes-render-command-contract-0.8.34",
   "source": "https://github.com/heygen-com/hyperframes"
  },
  "hyperframes-core": {
   "purpose": "HTML-timeline-media-contract-for-hyperframes-render",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "hyperframes-figma": {
+  "purpose": "",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "hyperframes-registry": {
+  "purpose": "",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "hyperframes-slideshow": {
+  "purpose": "",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "hyperframes-style-sampling": {
+  "purpose": "",
   "source": "https://github.com/heygen-com/hyperframes"
  },
  "hyperframes-video-beats": {
@@ -319,6 +411,10 @@
   "purpose": "brutalist-style-specific-design-engine",
   "source": "https://github.com/Leonxlnx/taste-skill"
  },
+ "influencer-marketing": {
+  "purpose": "",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "ink-satire-figures": {
   "purpose": "白描諷刺人物; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
@@ -330,6 +426,10 @@
  "last30days": {
   "purpose": "recent public discussion research with dated sources",
   "source": "https://github.com/mvanhorn/last30days-skill"
+ },
+ "launch": {
+  "purpose": "規劃公開發布、beta／waitlist 與後續宣傳",
+  "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "lconcept-case-study": {
   "purpose": "L-Concept-specific-capability",
@@ -347,28 +447,24 @@
   "purpose": "L-Concept-specific-capability",
   "source": ""
  },
+ "lead-magnets": {
+  "purpose": "設計換取訂閱／查詢的實用資源",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "learn-taste": {
+  "purpose": "",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "link-building": {
+  "purpose": "",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "local-commerce-account-plan": {
   "purpose": "整理重點客戶關係、續約風險及增長機會",
   "source": "local-download"
  },
- "local-commerce-aso": {
-  "purpose": "審視 App Store／Google Play 上架頁",
-  "source": "local-download"
- },
  "local-commerce-campaign-analytics": {
   "purpose": "用本地 JSON 計算廣告歸因、漏斗及 ROI",
-  "source": "local-download"
- },
- "local-commerce-churn-prevention": {
-  "purpose": "設計取消流程、挽留及付款失敗回收",
-  "source": "local-download"
- },
- "local-commerce-co-marketing": {
-  "purpose": "選擇互補品牌及設計聯合推廣",
-  "source": "local-download"
- },
- "local-commerce-cold-email": {
-  "purpose": "撰寫 B2B 潛客開發電郵與跟進序列",
   "source": "local-download"
  },
  "local-commerce-competitive-analysis": {
@@ -383,14 +479,6 @@
   "purpose": "製作競品替代及比較頁",
   "source": "local-download"
  },
- "local-commerce-competitor-profiling": {
-  "purpose": "從網址建立有來源的競品檔案",
-  "source": "local-download"
- },
- "local-commerce-competitors": {
-  "purpose": "規劃 alternative／vs 類比較內容",
-  "source": "local-download"
- },
  "local-commerce-conversion-rate-optimization": {
   "purpose": "把頁面摩擦診斷轉成排序實驗",
   "source": "local-download"
@@ -399,16 +487,8 @@
   "purpose": "整理由認識到採用及推薦的客戶旅程",
   "source": "local-download"
  },
- "local-commerce-directory-submissions": {
-  "purpose": "規劃產品目錄站登錄與曝光次序",
-  "source": "local-download"
- },
  "local-commerce-email-campaign": {
   "purpose": "撰寫培育、上線或 onboarding 電郵序列",
-  "source": "local-download"
- },
- "local-commerce-free-tools": {
-  "purpose": "評估用免費小工具吸客的可行性",
   "source": "local-download"
  },
  "local-commerce-go-to-market": {
@@ -419,44 +499,16 @@
   "purpose": "建立並排序增長實驗假設",
   "source": "local-download"
  },
- "local-commerce-launch": {
-  "purpose": "規劃公開發布、beta／waitlist 與後續宣傳",
-  "source": "local-download"
- },
- "local-commerce-lead-magnets": {
-  "purpose": "設計換取訂閱／查詢的實用資源",
-  "source": "local-download"
- },
  "local-commerce-lifecycle-crm-plan": {
   "purpose": "規劃按行為觸發的客戶 lifecycle 訊息",
-  "source": "local-download"
- },
- "local-commerce-marketing-council": {
-  "purpose": "以公開理論模擬多種行銷觀點",
   "source": "local-download"
  },
  "local-commerce-marketing-funnel-plan": {
   "purpose": "規劃全漏斗指標、渠道與改善重點",
   "source": "local-download"
  },
- "local-commerce-marketing-loops": {
-  "purpose": "定義可重複的 marketing 檢查循環",
-  "source": "local-download"
- },
- "local-commerce-marketing-psychology": {
-  "purpose": "把行為科學模型用於行銷分析",
-  "source": "local-download"
- },
  "local-commerce-messaging-framework": {
   "purpose": "统一品牌價值主張、證據及用語",
-  "source": "local-download"
- },
- "local-commerce-offers": {
-  "purpose": "設計產品方案、價值組合、保證及付款安排",
-  "source": "local-download"
- },
- "local-commerce-onboarding": {
-  "purpose": "改善註冊後第一段體驗與啟動",
   "source": "local-download"
  },
  "local-commerce-paid-acquisition-plan": {
@@ -467,76 +519,32 @@
   "purpose": "撰寫 B2B 合作提案",
   "source": "local-download"
  },
- "local-commerce-paywalls": {
-  "purpose": "設計應用內升級畫面及功能限制提示",
-  "source": "local-download"
- },
- "local-commerce-popups": {
-  "purpose": "規劃彈窗／banner 的內容及出現條件",
-  "source": "local-download"
- },
- "local-commerce-pricing": {
-  "purpose": "研究付費意願、包裝與價格呈現",
-  "source": "local-download"
- },
  "local-commerce-pricing-strategy": {
   "purpose": "整理 SaaS 定價模型、分級與推出策略",
-  "source": "local-download"
- },
- "local-commerce-programmatic-seo": {
-  "purpose": "用模板及真實資料規劃大量 SEO 頁面",
   "source": "local-download"
  },
  "local-commerce-proposal-writer": {
   "purpose": "把客戶問題寫成銷售提案／工作範圍",
   "source": "local-download"
  },
- "local-commerce-prospecting": {
-  "purpose": "尋找並篩選符合 ICP 的潛在客戶",
-  "source": "local-download"
- },
  "local-commerce-referral-program-design": {
   "purpose": "設計轉介紹機制、獎勵及反濫用",
-  "source": "local-download"
- },
- "local-commerce-referrals": {
-  "purpose": "規劃 referral／affiliate 運作及優化",
   "source": "local-download"
  },
  "local-commerce-retention-loop-design": {
   "purpose": "把啟動行為連到持續使用習慣",
   "source": "local-download"
  },
- "local-commerce-revops": {
-  "purpose": "規劃 lead 評分、分配及行銷銷售交接",
-  "source": "local-download"
- },
  "local-commerce-sales-battlecard": {
   "purpose": "製作特定競品的一頁銷售對照卡",
-  "source": "local-download"
- },
- "local-commerce-sales-enablement": {
-  "purpose": "製作 pitch、one-pager、demo 及銷售材料",
   "source": "local-download"
  },
  "local-commerce-sales-forecasting-model": {
   "purpose": "整理 pipeline 營收預測與情境",
   "source": "local-download"
  },
- "local-commerce-schema": {
-  "purpose": "產生並驗證網站 JSON-LD 結構化資料",
-  "source": "local-download"
- },
  "local-commerce-seo-content-brief": {
   "purpose": "把 keyword 與搜尋意圖轉成文章 brief",
-  "source": "local-download"
- },
- "local-commerce-signup": {
-  "purpose": "改善註冊／試用流程的摩擦",
-  "source": "local-download"
- },
- "local-commerce-sms": {
-  "purpose": "規劃 SMS／MMS 訊息流程與文案",
   "source": "local-download"
  },
  "local-commerce-social-ad-campaign": {
@@ -555,10 +563,6 @@
   "purpose": "創作靜態海報及平面圖像",
   "source": "local-download"
  },
- "local-content-community-marketing": {
-  "purpose": "規劃社群定位、頻道及互動",
-  "source": "local-download"
- },
  "local-content-content-humanizer": {
   "purpose": "檢查制式英文表達及套用品牌語調",
   "source": "local-download"
@@ -575,10 +579,6 @@
   "purpose": "整理創作者贊助提案及合作資料",
   "source": "local-download"
  },
- "local-content-emails": {
-  "purpose": "設計 lifecycle 電郵自動流程的內容",
-  "source": "local-download"
- },
  "local-content-go-to-market-planner": {
   "purpose": "規劃分級上市及跨團隊活動",
   "source": "local-download"
@@ -591,24 +591,12 @@
   "purpose": "整理發布前各部門準備程度",
   "source": "local-download"
  },
- "local-content-marketing-ideas": {
-  "purpose": "按資源及目標提出推廣點子",
-  "source": "local-download"
- },
- "local-content-marketing-plan": {
-  "purpose": "以 AARRR 組織完整多章行銷計劃",
-  "source": "local-download"
- },
  "local-content-newsletter-writer": {
   "purpose": "按創作者語調寫一期 newsletter",
   "source": "local-download"
  },
  "local-content-press-release": {
   "purpose": "整理一項真實公告成新聞稿",
-  "source": "local-download"
- },
- "local-content-public-relations": {
-  "purpose": "規劃媒體曝光、採訪 pitch 及 press kit",
   "source": "local-download"
  },
  "local-content-short-form-script": {
@@ -971,6 +959,26 @@
   "purpose": "Six Manus style archetypes with CJK font intent; missing LICENSE; metadata only, brand-specific and not installable",
   "source": "https://github.com/cicia-night/manus-ui-style"
  },
+ "marketing-council": {
+  "purpose": "以公開理論模擬多種行銷觀點",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "marketing-ideas": {
+  "purpose": "按資源及目標提出推廣點子",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "marketing-loops": {
+  "purpose": "定義可重複的 marketing 檢查循環",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "marketing-plan": {
+  "purpose": "以 AARRR 組織完整多章行銷計劃",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "marketing-psychology": {
+  "purpose": "把行為科學模型用於行銷分析",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "media-use": {
   "purpose": "reference-only-not-selectable",
   "source": "https://github.com/heygen-com/hyperframes"
@@ -1031,6 +1039,14 @@
   "purpose": "logging-metrics-tracing-rollback-lane",
   "source": ""
  },
+ "offers": {
+  "purpose": "設計產品方案、價值組合、保證及付款安排",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "onboarding": {
+  "purpose": "改善註冊後第一段體驗與啟動",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "open-design-style-library": {
   "purpose": "design-workbench-and-style-template-library; discovery umbrella not 537 qualified skills",
   "source": "https://github.com/nexu-io/open-design"
@@ -1046,6 +1062,10 @@
  "paper-workflow-hero": {
   "purpose": "暖紙流程主視覺; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "paywalls": {
+  "purpose": "設計應用內升級畫面及功能限制提示",
+  "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "performance": {
   "purpose": "field-and-lab-performance-diagnostician",
@@ -1067,9 +1087,17 @@
   "purpose": "寫 code 時用最少而完整嘅改動：先睇現有 code、標準庫、已裝 dependency，再寫新嘢；驗證、錯誤處理、安全、accessibility 唔削。只收 prompt，冇裝 plugin 同 hooks",
   "source": "https://github.com/DietrichGebert/ponytail"
  },
+ "popups": {
+  "purpose": "規劃彈窗／banner 的內容及出現條件",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "ppt-design-dna": {
   "purpose": "CJK-aware HTML presentation Design DNA; Apache-2.0; fixed-stage deck styling and heuristic layout guard, not native responsive website engine",
   "source": "https://github.com/dakjdakd/PPT-Design-DNA"
+ },
+ "pricing": {
+  "purpose": "研究付費意願、包裝與價格呈現",
+  "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "printable-docs": {
   "purpose": "Traditional-Chinese-print-editorial-layout; 39 A4 templates",
@@ -1079,9 +1107,21 @@
   "purpose": "derived-marketing-context-builder",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
+ "programmatic-seo": {
+  "purpose": "用模板及真實資料規劃大量 SEO 頁面",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "prospecting": {
+  "purpose": "尋找並篩選符合 ICP 的潛在客戶",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "prototype": {
   "purpose": "multi-variant-interactive-prototyper",
   "source": "https://github.com/emilkowalski/skills"
+ },
+ "public-relations": {
+  "purpose": "規劃媒體曝光、採訪 pitch 及 press kit",
+  "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "qiaomu-design": {
   "purpose": "Chinese-first-design-craft-and-58-reference-library",
@@ -1111,9 +1151,21 @@
   "purpose": "Cantonese-9x16-Reel-cut-subtitle-and-mechanical-acceptance",
   "source": "C:/Users/phili/OneDrive/Documents/GitHub/ignite-marketing"
  },
+ "referrals": {
+  "purpose": "規劃 referral／affiliate 運作及優化",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "remotion-best-practices": {
   "purpose": "Remotion composition/render/caption method router",
   "source": "https://github.com/remotion-dev/skills"
+ },
+ "remotion-to-hyperframes": {
+  "purpose": "",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "remove-animations": {
+  "purpose": "",
+  "source": "https://github.com/emilkowalski/skills"
  },
  "requesting-code-review": {
   "purpose": "review-request-method",
@@ -1131,13 +1183,33 @@
   "purpose": "not-installed",
   "source": "https://github.com/mattpocock/skills"
  },
+ "reverse-any-video": {
+  "purpose": "",
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "reverse-engineer-marketing": {
+  "purpose": "",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "review-animations": {
   "purpose": "motion-diff-review-leaf",
   "source": "https://github.com/emilkowalski/skills"
  },
+ "revops": {
+  "purpose": "規劃 lead 評分、分配及行銷銷售交接",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "saas-illustration": {
   "purpose": "真產品UI卡片配線稿場景的SaaS功能插畫",
   "source": "https://github.com/yanliudesign/saas-illustration"
+ },
+ "sales-enablement": {
+  "purpose": "製作 pitch、one-pager、demo 及銷售材料",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "schema": {
+  "purpose": "產生並驗證網站 JSON-LD 結構化資料",
+  "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "security-review": {
   "purpose": "diff-aware-semantic-security-review",
@@ -1163,12 +1235,20 @@
   "purpose": "hook-gate-open-loop-editorial-method-with-local-validators",
   "source": "https://github.com/nateherkai/hyperframes-student-kit"
  },
+ "signup": {
+  "purpose": "改善註冊／試用流程的摩擦",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
  "simonzhangm-web-design-engineer": {
   "purpose": "25 named website design recipes, grouped by school, plus design critique and frontend prototype guidance.",
   "source": "https://github.com/SimonZhangM/web-design-skill"
  },
  "site-architecture": {
   "purpose": "marketing-information-architecture",
+  "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "sms": {
+  "purpose": "規劃 SMS／MMS 訊息流程與文案",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "social": {
