@@ -79,6 +79,10 @@
   "purpose": "",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
+ "baoyu-skills": {
+  "purpose": "23 個中文內容製作 skill：小紅書圖、封面圖、資訊圖、文章配圖、簡報、翻譯同發佈",
+  "source": "https://github.com/JimLiu/baoyu-skills"
+ },
  "bauhaus-visual": {
   "purpose": "包豪斯視覺; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
@@ -90,6 +94,10 @@
  "brainstorming": {
   "purpose": "design-before-build",
   "source": "https://github.com/obra/superpowers"
+ },
+ "brand-design-md": {
+  "purpose": "84 個真實品牌設計系統嘅 DESIGN.md（色彩、字體、間距、元件），用嚟參考或者做設計起點；同 style-presets 互補",
+  "source": "https://github.com/VoltAgent/awesome-design-md"
  },
  "brand-icon-banner": {
   "purpose": "立體品牌圖標橫幅; raster prompt, not website engine",
@@ -271,6 +279,10 @@
   "purpose": "工程圖紙; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
  },
+ "erduo-broll": {
+  "purpose": "由字幕驅動嘅 B-roll skill 集合，可以用 HyperFrames 或者 Remotion 渲染，整合 shotcraft 鏡頭卡（細型項目，未驗證）",
+  "source": "https://github.com/erduo1998-cell/erduo-broll-loop-engineering"
+ },
  "events": {
   "purpose": "",
   "source": "https://github.com/coreyhaines31/marketingskills"
@@ -335,6 +347,10 @@
   "purpose": "decision-tree-interview-engine",
   "source": "https://github.com/mattpocock/skills"
  },
+ "gsap-skills": {
+  "purpose": "GSAP 官方 skill 集合：core、timeline、ScrollTrigger、plugins、React、效能",
+  "source": "https://github.com/greensock/gsap-skills"
+ },
  "gzh-design": {
   "purpose": "Chinese WeChat article typography; six current editorial themes; AGPL-3.0-or-later; catalog-only, explicitly not generic website engine",
   "source": "https://github.com/isjiamu/gzh-design-skill"
@@ -359,6 +375,14 @@
   "purpose": "香港／台灣市場 marketing 文案（只有紀錄，本機冇檔案）",
   "source": ""
  },
+ "huashu-design": {
+  "purpose": "中文設計 skill：網頁、App 原型、App Store 宣傳圖、小紅書圖文、可編輯 PPTX、動畫、資訊圖（偏簡體中文用法）",
+  "source": "https://github.com/alchaincyf/huashu-design"
+ },
+ "humanizer": {
+  "purpose": "去除英文文字入面嘅 AI 寫作痕跡",
+  "source": "https://github.com/blader/humanizer"
+ },
  "humanizer-zh": {
   "purpose": "中文文字去 AI 味改寫（只有紀錄，本機冇檔案）",
   "source": ""
@@ -371,6 +395,10 @@
   "purpose": "hyperframes-render-command-contract-0.8.34",
   "source": "https://github.com/heygen-com/hyperframes"
  },
+ "hyperframes-community-skills": {
+  "purpose": "HyperFrames 社群 skill 集合：3D 字幕、解說片、vlog、p5 動畫等特定做法",
+  "source": "https://github.com/heygen-com/hyperframes-community-skills"
+ },
  "hyperframes-core": {
   "purpose": "HTML-timeline-media-contract-for-hyperframes-render",
   "source": "https://github.com/heygen-com/hyperframes"
@@ -378,6 +406,10 @@
  "hyperframes-figma": {
   "purpose": "",
   "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "hyperframes-launches": {
+  "purpose": "HeyGen 產品發佈片嘅 HyperFrames 原始 composition，做參考實例用",
+  "source": "https://github.com/heygen-com/hyperframes-launches"
  },
  "hyperframes-registry": {
   "purpose": "",
@@ -419,6 +451,10 @@
   "purpose": "白描諷刺人物; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
  },
+ "interface-skills-jakub": {
+  "purpose": "16 個介面設計 skill：用色、排字、排版、動效、accessibility、介面審視同變體比較",
+  "source": "https://github.com/jakubkrehel/skills"
+ },
  "jiji262-claude-design": {
   "purpose": "Source preservation gate satisfied; ready for source-only catalog storage at this exact pin. Adoption gate passed, native discovery/runtime not tested. Chinese suitability still unverified; do not claim native Chinese layout support.",
   "source": "https://github.com/jiji262/claude-design-skill"
@@ -426,6 +462,10 @@
  "last30days": {
   "purpose": "recent public discussion research with dated sources",
   "source": "https://github.com/mvanhorn/last30days-skill"
+ },
+ "last30days-cn": {
+  "purpose": "中文互聯網研究：搜八個中文平台最近 30 日嘅討論同熱點（授權條款唔清楚，商業使用前要查）",
+  "source": "https://github.com/Jesseovo/last30days-skill-cn"
  },
  "launch": {
   "purpose": "規劃公開發布、beta／waitlist 與後續宣傳",
@@ -779,6 +819,10 @@
   "purpose": "logging-metrics-tracing-rollback-lane",
   "source": ""
  },
+ "obsidian-skills": {
+  "purpose": "Obsidian 官方 skill 集合：筆記格式、Bases、JSON Canvas 同 CLI 操作",
+  "source": "https://github.com/obsidianmd/obsidian-skills"
+ },
  "offers": {
   "purpose": "設計產品方案、價值組合、保證及付款安排",
   "source": "https://github.com/coreyhaines31/marketingskills"
@@ -955,6 +999,10 @@
   "purpose": "產生並驗證網站 JSON-LD 結構化資料",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
+ "security-audit": {
+  "purpose": "Cloudflare 出嘅分階段安全審計：逐項獨立驗證，輸出機器可讀嘅發現",
+  "source": "https://github.com/cloudflare/security-audit-skill"
+ },
  "security-review": {
   "purpose": "diff-aware-semantic-security-review",
   "source": "https://github.com/anthropics/claude-code-security-review"
@@ -1047,6 +1095,10 @@
   "purpose": "full-system-STRIDE-risk-assessment-suite",
   "source": "https://github.com/fr33d3m0n/threat-modeling"
  },
+ "trading-skills": {
+  "purpose": "74 個實戰交易 skill：選股、技術同市場分析、財報、倉位管理、回測審視",
+  "source": "https://github.com/tradermonty/claude-trading-skills"
+ },
  "travel-collage-postcard": {
   "purpose": "旅行拼貼明信片; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
@@ -1058,6 +1110,10 @@
  "ui-ux-pro-max": {
   "purpose": "multi-style-web-UI-library-with-explicit-SC-and-TC-typography",
   "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+ },
+ "unslop": {
+  "purpose": "將 AI 味重嘅介面改到似設計過（授權 CC-BY-4.0，用咗要署名）",
+  "source": "https://github.com/heydamir/unslop"
  },
  "using-git-worktrees": {
   "purpose": "worktree-isolation-method",
@@ -1087,6 +1143,10 @@
   "purpose": "reel-render-and-mechanical-acceptance-lane",
   "source": ""
  },
+ "video-shotcraft": {
+  "purpose": "用 Remotion 做產品宣傳片：150 個鏡頭配方、分鏡、卡點、音效（Remotion 專用）",
+  "source": "https://github.com/Vincentwei1021/video-shotcraft"
+ },
  "video-use": {
   "purpose": "以逐字稿揀 take、剪輯／字幕／波形預覽，附 Manim；源碼已審但需改雲端轉錄、Windows／繁中適配後小試",
   "source": "https://github.com/browser-use/video-use"
@@ -1094,6 +1154,10 @@
  "visual-diff": {
   "purpose": "not-installed",
   "source": "https://github.com/DiffyWebsite/diffy-cli"
+ },
+ "visual-explainer": {
+  "purpose": "將計劃、diff、架構同數據變成 HTML 圖解頁或者簡報",
+  "source": "https://github.com/nicobailon/visual-explainer"
  },
  "visual-identity-expander": {
   "purpose": "視覺身份延展; raster prompt, not website engine",

@@ -95,6 +95,12 @@
   "commit": "5b2b400eec1e",
   "date": "2026-11-19"
  },
+ "baoyu-skills": {
+  "repo": "JimLiu/baoyu-skills",
+  "path": "skills",
+  "commit": "bf1ff076e25f",
+  "date": "2026-11-19"
+ },
  "best-practices": {
   "repo": "addyosmani/web-quality-skills",
   "path": "skills/best-practices",
@@ -106,6 +112,12 @@
   "path": "skills/brainstorming",
   "commit": "22f0b463e7a5",
   "date": "2026-11-03"
+ },
+ "brand-design-md": {
+  "repo": "VoltAgent/awesome-design-md",
+  "path": "design-md",
+  "commit": "fcc702849322",
+  "date": "2026-10-28"
  },
  "brandkit": {
   "repo": "Leonxlnx/taste-skill",
@@ -275,6 +287,12 @@
   "commit": "64eb3deb9a5f",
   "date": "2026-11-15"
  },
+ "erduo-broll": {
+  "repo": "erduo1998-cell/erduo-broll-loop-engineering",
+  "path": ".",
+  "commit": "0f5aff9b89e1",
+  "date": "2026-11-10"
+ },
  "events": {
   "repo": "coreyhaines31/marketingskills",
   "path": "skills/events",
@@ -347,6 +365,12 @@
   "commit": "abeeaf95660b",
   "date": "2026-11-19"
  },
+ "gsap-skills": {
+  "repo": "greensock/gsap-skills",
+  "path": "skills",
+  "commit": "aed9cfd32777",
+  "date": "2026-04-21"
+ },
  "gzh-design": {
   "repo": "isjiamu/gzh-design-skill",
   "path": ".",
@@ -365,6 +389,18 @@
   "commit": "ccbc15639c97",
   "date": ""
  },
+ "huashu-design": {
+  "repo": "alchaincyf/huashu-design",
+  "path": ".",
+  "commit": "e1d3a598068e",
+  "date": "2026-11-20"
+ },
+ "humanizer": {
+  "repo": "blader/humanizer",
+  "path": ".",
+  "commit": "a32f24407364",
+  "date": "2026-11-19"
+ },
  "hyperframes": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/hyperframes",
@@ -377,6 +413,12 @@
   "commit": "370f09d74ca6",
   "date": "2026-11-21"
  },
+ "hyperframes-community-skills": {
+  "repo": "heygen-com/hyperframes-community-skills",
+  "path": "skills",
+  "commit": "ba7a0bb6d356",
+  "date": "2026-09-24"
+ },
  "hyperframes-core": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/hyperframes-core",
@@ -388,6 +430,12 @@
   "path": "skills/figma",
   "commit": "370f09d74ca6",
   "date": "2026-11-21"
+ },
+ "hyperframes-launches": {
+  "repo": "heygen-com/hyperframes-launches",
+  "path": ".",
+  "commit": "d7ac35069d74",
+  "date": "2026-09-26"
  },
  "hyperframes-registry": {
   "repo": "heygen-com/hyperframes",
@@ -437,6 +485,12 @@
   "commit": "5b2b400eec1e",
   "date": "2026-11-19"
  },
+ "interface-skills-jakub": {
+  "repo": "jakubkrehel/skills",
+  "path": "skills",
+  "commit": "672ae44ace6a",
+  "date": "2026-11-18"
+ },
  "jiji262-claude-design": {
   "repo": "jiji262/claude-design-skill",
   "path": ".",
@@ -448,6 +502,12 @@
   "path": "skills/last30days",
   "commit": "bb2f1ed2b9f6",
   "date": "2026-11-19"
+ },
+ "last30days-cn": {
+  "repo": "Jesseovo/last30days-skill-cn",
+  "path": ".",
+  "commit": "f560345767af",
+  "date": "2026-11-17"
  },
  "launch": {
   "repo": "coreyhaines31/marketingskills",
@@ -580,6 +640,12 @@
   "path": ".",
   "commit": "7482a14074bc",
   "date": ""
+ },
+ "obsidian-skills": {
+  "repo": "obsidianmd/obsidian-skills",
+  "path": "plugins/obsidian/skills",
+  "commit": "b110b2f8e9eb",
+  "date": "2026-11-20"
  },
  "offers": {
   "repo": "coreyhaines31/marketingskills",
@@ -761,6 +827,12 @@
   "commit": "5b2b400eec1e",
   "date": "2026-11-19"
  },
+ "security-audit": {
+  "repo": "cloudflare/security-audit-skill",
+  "path": "skills/security-audit",
+  "commit": "c1c8a8c14710",
+  "date": "2026-09-14"
+ },
  "seedance2-prompt": {
   "repo": "dexhunter/seedance2-skill",
   "path": ".",
@@ -845,11 +917,23 @@
   "commit": "22f0b463e7a5",
   "date": "2026-11-03"
  },
+ "trading-skills": {
+  "repo": "tradermonty/claude-trading-skills",
+  "path": "skills",
+  "commit": "901985468f4d",
+  "date": "2026-11-20"
+ },
  "ui-ux-pro-max": {
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
   "path": ".claude/skills/ui-ux-pro-max",
   "commit": "2de1134dc4d1",
   "date": "2026-11-19"
+ },
+ "unslop": {
+  "repo": "heydamir/unslop",
+  "path": "skills/unslop",
+  "commit": "620163eedb35",
+  "date": "2026-11-15"
  },
  "using-git-worktrees": {
   "repo": "obra/superpowers",
@@ -881,11 +965,23 @@
   "commit": "5b2b400eec1e",
   "date": "2026-11-19"
  },
+ "video-shotcraft": {
+  "repo": "Vincentwei1021/video-shotcraft",
+  "path": ".",
+  "commit": "075b548c2405",
+  "date": "2026-11-19"
+ },
  "video-use": {
   "repo": "browser-use/video-use",
   "path": ".",
   "commit": "43cfc5668335",
   "date": "2026-10-08"
+ },
+ "visual-explainer": {
+  "repo": "nicobailon/visual-explainer",
+  "path": "plugins/visual-explainer",
+  "commit": "9d5f880b7e8e",
+  "date": "2026-11-04"
  },
  "web-design": {
   "repo": "xiaopu-ai/web-design",
