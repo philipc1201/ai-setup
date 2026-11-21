@@ -1,6 +1,6 @@
 name = "pw-worker-sol"
 description = "Main worker (Sol). Real implementation: behavior-changing, multi-file or ambiguous work. Design decisions stay with the lead."
-model = "gpt-6.1-sol"
+model = "gpt-6.2-sol"
 model_reasoning_effort = "medium"
 sandbox_mode = "workspace-write"
 developer_instructions = """

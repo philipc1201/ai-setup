@@ -109,8 +109,8 @@ class SyncTests(unittest.TestCase):
         def codex(name):
             return tomllib.loads((ROOT / 'agents/codex' / (name + '.toml')).read_text(encoding='utf-8'))
         self.assertEqual(codex('pw-worker')['model'], 'gpt-6-luna')
-        self.assertEqual(codex('pw-worker-sol')['model'], 'gpt-6.1-sol')
-        self.assertEqual(codex('pw-reviewer')['model'], 'gpt-6-astra')
+        self.assertEqual(codex('pw-worker-sol')['model'], 'gpt-6.2-sol')
+        self.assertEqual(codex('pw-reviewer')['model'], 'gpt-6.2-astra')
         self.assertEqual(codex('pw-reviewer')['sandbox_mode'], 'read-only')
 
     def test_agreement_and_grilling_follow_the_no_dash_rule(self):
