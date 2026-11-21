@@ -1,0 +1,4 @@
+Unmodified copy of skills/ponytail/SKILL.md from https://github.com/DietrichGebert/ponytail
+(commit 96608e078b2d, 2026-10-29), MIT License, copyright Dietrich Gebert.
+Only the prompt is kept here. The plugin, its hooks, the band and the ledger are not installed,
+so the /ponytail level and band commands mentioned in the text do not exist on this machine.

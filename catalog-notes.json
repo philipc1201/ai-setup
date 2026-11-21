@@ -1143,6 +1143,10 @@
   "purpose": "real browser flow and regression checks",
   "source": "https://github.com/microsoft/playwright"
  },
+ "ponytail": {
+  "purpose": "寫 code 時用最少而完整嘅改動：先睇現有 code、標準庫、已裝 dependency，再寫新嘢；驗證、錯誤處理、安全、accessibility 唔削。只收 prompt，冇裝 plugin 同 hooks",
+  "source": "https://github.com/DietrichGebert/ponytail"
+ },
  "ppt-design-dna": {
   "purpose": "CJK-aware HTML presentation Design DNA; Apache-2.0; fixed-stage deck styling and heuristic layout guard, not native responsive website engine",
   "source": "https://github.com/dakjdakd/PPT-Design-DNA"
