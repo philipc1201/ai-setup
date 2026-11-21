@@ -36,6 +36,10 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(agreement, (self.home / '.codex/AGENTS.md').read_text(encoding='utf-8'))
         self.assertNotIn('{{STATE}}', agreement)
         self.assertIn(self.state.as_posix() + '/CATALOG-INDEX.md', agreement)
+        for skill in ('zh-hk-copy', 'release-audit'):
+            entry = self.state / 'catalog' / skill / 'SKILL.md'
+            self.assertIn(entry.as_posix(), agreement)
+            self.assertEqual(entry.read_bytes(), sync.read(ROOT / 'catalog-local' / skill / 'SKILL.md'))
         self.assertEqual((self.home / '.claude/CLAUDE.md').read_text(encoding='utf-8'),
                          '@' + (self.state / 'global/AGENTS.md').as_posix() + '\n')
         for name in ('pw-worker', 'pw-worker-opus', 'pw-reviewer'):
@@ -47,6 +51,19 @@ class SyncTests(unittest.TestCase):
         self.assertFalse((self.state / 'catalog/grilling').exists())
         self.assertTrue((self.state / 'catalog/website-production-flow/SKILL.md').is_file())
         self.assertEqual(sync.run(self.home, apply=True), [])
+
+    def test_grilling_routes_to_the_installed_copy_on_each_platform(self):
+        upstream = self.state / 'catalog/grilling/SKILL.md'
+        upstream.parent.mkdir()
+        upstream.write_text('Upstream reference copy\n', encoding='utf-8')
+        sync.run(self.home, apply=True)
+        agreement = (self.state / 'global/AGENTS.md').read_text(encoding='utf-8')
+        custom = sync.read(ROOT / 'skills/grilling/SKILL.md')
+        for directory in ('.agents/skills', '.claude/skills'):
+            relative = f'{directory}/grilling/SKILL.md'
+            self.assertIn(f'~/{relative}', agreement)
+            self.assertEqual((self.home / relative).read_bytes(), custom)
+        self.assertEqual(upstream.read_text(encoding='utf-8'), 'Upstream reference copy\n')
 
     def test_changed_file_is_backed_up_before_replacement(self):
         target = self.home / '.codex/AGENTS.md'

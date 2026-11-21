@@ -1,20 +1,15 @@
 ---
 name: codex-task-router
-description: Use when a Codex request needs routing by ownership mode, model or effort, skill, specialist, or approval checkpoint.
+description: Choose who handles a Codex task, when to ask Philip for a decision, and how to route independent code or release reviews.
 ---
 
 # Codex task router
 
-Classify the request by ownership mode, task shape, risk, and missing decisions.
+For a new project or a consequential choice, explain the options briefly and recommend one. Ask only for decisions that would change the outcome. Once Philip agrees, continue within that scope.
 
-- Clear low-risk work proceeds directly.
-- For material work, recommend exactly one tier labelled Fast, Recommended, or Deep, with mode, model/effort, useful skill or read-only specialist, and reason. Do not present a three-tier menu.
-- A new Codex-primary project routes to `codex-project-bootstrap` and stops before implementation.
-- Delegated review routes to the read-only reviewer and `independent-code-review` unless Philip transfers ownership.
-- Directly assigned standalone implementation keeps the main thread as writer and requires fresh verification.
-- A release candidate routes to the read-only `release_auditor` and `release-audit` at strongest-general/xhigh.
-- A skill install routes through read-only `codex-skill-supply-chain-review` before separate install approval.
+- Keep small or tightly coupled edits with the lead. Use `pw-worker` for clearly specified mechanical work and `pw-worker-sol` for implementation. The lead chooses worker effort and keeps the model Philip selected for the session.
+- Split independent reads when useful. Give concurrent writers separate worktrees and a clear scope. Follow the working agreement for consent before merging.
+- For an independent code review, use `pw-reviewer` with `independent-code-review`. For a release decision, use `pw-reviewer` with `release-audit`. Report the evidence and anything the review could not verify.
+- If a requested skill installation needs source inspection, use `codex-skill-supply-chain-review`. Proceed within the installation scope Philip authorized.
 
-If a vague request lacks the decision needed to choose a route, reply with exactly one sentence containing one interrogative clause. Ask only for the single missing decision with the greatest routing impact, then stop. Example: `What core problem should the platform solve?`
-
-Ask before max/Ultra, fan-out, installs, worktrees, ownership changes, external actions, deploy/publish/push, or destructive Git.
+Follow the working agreement for external actions and Git operations. Reuse consent already given for the specific action.

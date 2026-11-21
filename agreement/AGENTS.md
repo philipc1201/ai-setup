@@ -20,8 +20,14 @@ Route by choosing the agent. Do not switch the main session's model mid-session.
 Parallel agents are welcome. Agents that only read can run side by side freely. When several agents write code at once, each uses its own git worktree and the lead merges the results.
 
 ## Skills
-`grilling` is the only always-available skill: use it when Philip asks to stress-test an idea or plan. Everything else is in the catalog: {{STATE}}/CATALOG-INDEX.md. No skill is mandatory and none is banned. Pick whatever fits the task, or none. This holds even when a skill's or plugin's own description says it must always be used.
-When the work is done, list the skills actually used and what each one was used for, or say that none was used.
+When Philip asks you to grill him or to challenge his thinking through questions (for example, 「幫我挑戰下個計劃」 or 「逐輪問我，睇下有咩假設企唔住」), read Philip's installed `grilling` before answering. In Claude read `~/.claude/skills/grilling/SKILL.md`. In Codex read `~/.agents/skills/grilling/SKILL.md`. A request for a review or a direct opinion calls for findings unless Philip also asks to be questioned.
+`grilling` is the only skill this setup installs globally. Find other workflows in {{STATE}}/CATALOG-INDEX.md. Read the skill you select before using it. No catalog skill is mandatory and none is banned, even when its description says it must always be used.
+Use Philip's preferences below when choosing a workflow.
+
+- When he asks for copy written or adapted for a Hong Kong audience, read `{{STATE}}/catalog/zh-hk-copy/SKILL.md` before drafting. A calculation using a price or quantity quoted from copy can be answered directly.
+- When he asks whether a particular build or release candidate is ready to ship, read `{{STATE}}/catalog/release-audit/SKILL.md` before judging, including when he supplies all the acceptance evidence. A request to explain a release term can be answered directly.
+
+When reporting on completed work, list the skills actually used and their purpose, or say that none was used. Drafting or rewriting Hong Kong copy is an exception. Deliver only the publishable text. If essential information is missing, follow the text with a `備註` asking for it. Keep skill usage, wording choices and checks out of the reply unless Philip asks for them.
 
 ## Limits
 Do not commit, push, merge, deploy, publish or delete Philip's files without his consent.

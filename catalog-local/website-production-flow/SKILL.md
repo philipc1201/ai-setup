@@ -28,7 +28,7 @@ docs/WEBSITE-QA.md
 
 When factual claims or client assets exist, also read the project's evidence/rights register.
 
-## Phase 0 — Readiness
+## Phase 0. Readiness
 
 Do not write application code until the project has approved:
 
@@ -40,9 +40,9 @@ Do not write application code until the project has approved:
 - asset availability and publication rights;
 - primary harness and write owner.
 
-If these are materially unresolved, recommend `project-bootstrap` or `grill-me`.
+Look up missing project facts first. Ask Philip about decisions that change the site. If he asks to challenge the plan through questions, use his installed `grilling` as directed in the working agreement.
 
-## Phase 1 — Build a role-based reference board
+## Phase 1. Build a role-based reference board
 
 Do not give one reference image authority over the whole website.
 
@@ -66,7 +66,7 @@ Use separate reference roles:
    - contrast;
    - typographic mood.
 
-4. **Motion / interaction** — optional
+4. **Motion / interaction** (optional)
    - pacing;
    - reveal logic;
    - hover and scroll behavior;
@@ -84,7 +84,7 @@ A reference is evidence for one role, not permission to clone a brand, compositi
 
 Hallmark `study` may help extract design DNA, but its diagnosis must be assigned to these roles before implementation.
 
-## Phase 2 — Write the executable visual brief
+## Phase 2. Write the executable visual brief
 
 Translate adjectives into testable decisions.
 
@@ -109,7 +109,7 @@ The brief must specify:
 
 “Premium”, “cinematic”, “modern”, and “clean” are not acceptance criteria.
 
-## Phase 3 — Explore bounded directions
+## Phase 3. Explore bounded directions
 
 When multiple directions are needed, invoke `style-lanes`.
 
@@ -126,7 +126,7 @@ Vary only the approved design axes.
 
 First-pass directions are static. Motion and heavy media come later.
 
-## Phase 4 — Build the first proof-bearing vertical slice
+## Phase 4. Build the first proof-bearing vertical slice
 
 Do not generate the full website in the first implementation pass.
 
@@ -163,7 +163,7 @@ Keep separate:
 
 Do not burn headings, buttons, logos, or navigation into images or video.
 
-## Phase 5 — Review, approve, and freeze
+## Phase 5. Review, approve, and freeze
 
 Review the first slice in this order:
 
@@ -185,7 +185,7 @@ Frozen means:
 
 This prevents later prompts from repeatedly “improving” an already approved Hero.
 
-## Phase 6 — Expand one contract at a time
+## Phase 6. Expand one contract at a time
 
 Every page or section needs a contract in `docs/PAGE-CONTRACTS.md`:
 
@@ -216,11 +216,12 @@ After each contract:
 1. preview;
 2. inspect at target widths;
 3. run focused verification;
-4. obtain approval or log findings;
-5. freeze when approved;
-6. commit.
+4. record the results and any open findings;
+5. mark the section frozen when its design has been approved.
 
-## Phase 7 — Add media and motion as a separate pass
+Continue within the approved scope. Commit only when Philip has authorized a commit covering these changes.
+
+## Phase 7. Add media and motion as a separate pass
 
 Invoke `web-media-contract` when the design uses prominent images, video, animated backgrounds, or cinematic assets.
 
@@ -230,7 +231,7 @@ Use no more than the approved motion primitives. Prefer a few distinct, purposef
 
 Do not use Canvas frame buffering, scroll hijacking, smooth-scroll libraries, blend modes, or large background video as defaults.
 
-## Phase 8 — Evidence-led critique
+## Phase 8. Evidence-led critique
 
 Do not ask the agent to “make it more premium” or “more cinematic”.
 
@@ -251,11 +252,11 @@ Each finding must include:
 - severity;
 - smallest correction.
 
-Wait for approval before applying non-obvious changes.
+Apply corrections within the approved scope. Ask Philip before changing an approved direction.
 
-Use Hallmark audit for structural/template risk, Impeccable critique/audit for production UI quality, and Codex for independent implementation/release review.
+Hallmark can help review structural repetition and Impeccable can help review UI quality. Ask for an independent implementation or release review when a second opinion would affect the decision.
 
-## Phase 9 — Release
+## Phase 9. Release
 
 At minimum verify the project’s agreed viewport matrix, keyboard/focus, reduced motion, media fallbacks, forms, links, metadata, production build, and private-source/unsupported-claim leakage.
 

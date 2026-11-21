@@ -1,6 +1,6 @@
 ---
 name: grilling
-description: Stress-test a plan, decision or idea by questioning Philip round by round until nothing important is left assumed. Use when he asks to be grilled, to stress-test his thinking, or uses any "grill" trigger phrase.
+description: Stress-test Philip's plan, decision or idea in rounds of Hong Kong Cantonese questions. Use for requests like 「幫我挑戰下個計劃」, 「同我逐輪拆下啲假設」 or “grill me”. For a direct review or opinion, answer the requested review.
 ---
 
 Question Philip until the two of you share one clear understanding of the plan. Ask in natural Cantonese / Hong Kong Traditional Chinese.
