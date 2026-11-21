@@ -65,6 +65,22 @@ class SyncTests(unittest.TestCase):
             self.assertEqual((self.home / relative).read_bytes(), custom)
         self.assertEqual(upstream.read_text(encoding='utf-8'), 'Upstream reference copy\n')
 
+    def test_pw_profile_is_read_only_and_preserves_the_global_config(self):
+        global_config = self.home / '.codex/config.toml'
+        global_config.parent.mkdir()
+        original = b'sandbox_mode = "workspace-write"\n'
+        global_config.write_bytes(original)
+        profile = global_config.with_name('pw.config.toml')
+        self.assertIn(('create', profile), sync.run(self.home, apply=False))
+        self.assertFalse(profile.exists())
+        sync.run(self.home, apply=True)
+        self.assertEqual(profile.read_bytes(), sync.read(ROOT / 'profiles/pw.config.toml'))
+        self.assertEqual(tomllib.loads(profile.read_text(encoding='utf-8')), {
+            'model': 'gpt-6.2-astra', 'model_reasoning_effort': 'high',
+            'approval_policy': 'on-request', 'sandbox_mode': 'read-only',
+        })
+        self.assertEqual(global_config.read_bytes(), original)
+
     def test_changed_file_is_backed_up_before_replacement(self):
         target = self.home / '.codex/AGENTS.md'
         target.parent.mkdir(parents=True)

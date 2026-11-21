@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copy this repo's agreement, agents, grilling skill and own catalog skills to
+"""Copy this repo's agreement, Codex profile, agents, grilling skill and own catalog skills to
 where Claude and Codex read them, and rebuild the catalog index.
 
     python -X utf8 sync.py            show what would change (writes nothing)
@@ -106,6 +106,7 @@ def plan(home: Path, sources: list[dict] | None = None) -> dict[Path, bytes]:
     out: dict[Path, bytes] = {
         state / 'global/AGENTS.md': agreement,
         home / '.codex/AGENTS.md': agreement,
+        home / '.codex/pw.config.toml': read(ROOT / 'profiles/pw.config.toml'),
         home / '.claude/CLAUDE.md': ('@' + (state / 'global/AGENTS.md').as_posix() + '\n').encode('utf-8'),
     }
     out.update(tree(ROOT / 'agents/claude', home / '.claude/agents'))
