@@ -59,6 +59,8 @@ python -X utf8 -m unittest discover -s tests
    Expand-Archive -LiteralPath $archivePath -DestinationPath $stateDir
    ```
 
+   同一個資料夾仲有 `ai-setup-image-skills-2026-11-21.zip`，包含四個圖片同影片 prompt 來源：`ecommerce-visual-copywriting`、`gpt-image-skills`、`gpt-image-2-style-library`、`image-video-prompts`。要用就一齊帶過去，用同一個方法解壓（將 `$archivePath` 換成呢份 ZIP）。入面路徑一樣係 `catalog/<名>/`。解壓前先確認新機嘅 `catalog/` 入面冇呢四個同名資料夾：`Expand-Archive` 唔加 `-Force` 唔會覆蓋已有檔案，但會逐個報錯，結果新舊檔案會混埋一齊。
+
 3. 解壓後，下載 skills 喺 `catalog/`，設計來源喺 `design-source/skills/`，兩者都喺 `$stateDir` 入面。喺新機嗰份 [catalog-sources.json](catalog-sources.json)，將設計來源嘅 `path` 改成 `design-source/skills` 嘅實際絕對路徑，例如 `C:/Users/Philip/.ai-dev-workflow/design-source/skills`。
 4. 跑同步預覽。如果見到設計 skill 顯示 `skipped`，先核對上一步嘅路徑。安裝後，檢查 index 嘅 skill 數目同唯讀 profile。
 
@@ -69,7 +71,7 @@ python -X utf8 -m unittest discover -s tests
    Get-Content -LiteralPath (Join-Path $HOME '.codex/pw.config.toml')
    ```
 
-   今次備份配合呢版 repo，空白目錄應該有 **86 個 catalog skills**，包括 repo 內 26 個、下載 57 個、設計 3 個。兩邊自訂 `grilling` 另計。開 `codex -p pw` 就用 Astra、`high` 同 `read-only`。
+   第一份備份配合呢版 repo，空白目錄應該有 **87 個 catalog skills**，包括 repo 內 27 個、下載 57 個、設計 3 個。連第二份 ZIP 一齊解壓就係 **91 個**。兩邊自訂 `grilling` 另計。開 `codex -p pw` 就用 Astra、`high` 同 `read-only`。
 
 **要另外處理嘅項目**
 
