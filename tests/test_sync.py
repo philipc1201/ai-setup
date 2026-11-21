@@ -111,7 +111,12 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(codex('pw-worker')['model'], 'gpt-6-luna')
         self.assertEqual(codex('pw-worker-sol')['model'], 'gpt-6.2-sol')
         self.assertEqual(codex('pw-reviewer')['model'], 'gpt-6.2-astra')
-        self.assertEqual(codex('pw-reviewer')['sandbox_mode'], 'read-only')
+        # Codex sub-agents inherit the lead's sandbox, and an effort in the role file would override the
+        # effort the lead passes, so the role files must carry neither.
+        for name in ('pw-worker', 'pw-worker-sol', 'pw-reviewer'):
+            self.assertNotIn('sandbox_mode', codex(name))
+            self.assertNotIn('model_reasoning_effort', codex(name))
+        self.assertIn('read-only by instruction', codex('pw-reviewer')['developer_instructions'])
 
     def test_agreement_and_grilling_follow_the_no_dash_rule(self):
         for path in (ROOT / 'agreement/AGENTS.md', ROOT / 'skills/grilling/SKILL.md'):

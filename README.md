@@ -46,3 +46,9 @@ python -X utf8 -m unittest discover -s tests
 ```
 
 改完角色或者協議要開新 session 先生效。
+
+## Codex 角色嘅兩個限制
+
+- **Effort**：Codex 角色檔唔寫 effort，由 lead 開 agent 時指定；冇指定就用 `config.toml` 嘅 `default_subagent_reasoning_effort`。角色檔一寫咗 effort 就會蓋過 lead 嘅指定。
+- **唯讀**：Codex 嘅 subagent 繼承主 session 嘅權限，`pw-reviewer` 嘅唯讀只靠指示。要系統強制唯讀嘅 review，用唯讀 profile 開 Codex：`codex -p pw`（`~/.codex/pw.config.toml`，Astra／high／read-only）。
+
