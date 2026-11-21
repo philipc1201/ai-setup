@@ -31,4 +31,3 @@ When reporting on completed work, list the skills actually used and their purpos
 
 ## Limits
 Do not commit, push, merge, deploy, publish or delete Philip's files without his consent.
-Use the existing subscriptions only: no model API keys, purchased credits or paid fallback.
