@@ -269,6 +269,12 @@
   "commit": "abeeaf95660b",
   "date": "2026-11-19"
  },
+ "ecommerce-visual-copywriting": {
+  "repo": "feichanggege/ecommerce-visual-copywriting-skill",
+  "path": ".",
+  "commit": "7fd4abaa5a28",
+  "date": "2026-10-30"
+ },
  "editorial-card-screenshot": {
   "repo": "shaom/infocard-skills",
   "path": "skills/editorial-card-screenshot",
@@ -340,6 +346,18 @@
   "path": "skills/gestures",
   "commit": "64eb3deb9a5f",
   "date": "2026-11-15"
+ },
+ "gpt-image-2-style-library": {
+  "repo": "freestylefly/awesome-gpt-image-2",
+  "path": "agents/skills/gpt-image-2-style-library",
+  "commit": "af24cae98d95",
+  "date": "2026-11-18"
+ },
+ "gpt-image-skills": {
+  "repo": "wuyoscar/GPT-Image2-Skill",
+  "path": "skills",
+  "commit": "8a1e114104a5",
+  "date": "2026-11-09"
  },
  "gpt-taste": {
   "repo": "Leonxlnx/taste-skill",
@@ -460,6 +478,12 @@
   "path": "skills/image",
   "commit": "5b2b400eec1e",
   "date": "2026-11-19"
+ },
+ "image-video-prompts": {
+  "repo": "ai-boost/awesome-image-video-prompts",
+  "path": ".",
+  "commit": "345f6dceab82",
+  "date": "2026-11-17"
  },
  "impeccable": {
   "repo": "pbakaus/impeccable",

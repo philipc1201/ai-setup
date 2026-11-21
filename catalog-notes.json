@@ -255,6 +255,10 @@
   "purpose": "雙色套印拼貼; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
  },
+ "ecommerce-visual-copywriting": {
+  "purpose": "電商主圖／詳情頁／Amazon A+ 視覺策劃：證據賬本、風格鎖定、逐圖畫面同圖內文案、出圖 prompt、合規自審。簡體中文，合規部分係內地廣告法，冇香港內容",
+  "source": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill"
+ },
  "edit-video": {
   "purpose": "reference-only-not-selectable",
   "source": "https://github.com/nateherkai/hyperframes-student-kit"
@@ -326,6 +330,14 @@
  "gestures": {
   "purpose": "",
   "source": "https://github.com/emilkowalski/skills"
+ },
+ "gpt-image-2-style-library": {
+  "purpose": "GPT Image 出圖 prompt 模板庫：27 套模板嘅用途、要點同避坑索引，連完整模板內文（UI、資訊圖、海報、電商、品牌、建築、攝影、插畫、角色、文檔）。簡體中文為主",
+  "source": "https://github.com/freestylefly/awesome-gpt-image-2"
+ },
+ "gpt-image-skills": {
+  "purpose": "GPT Image 2／2.5／2.6 出圖同改圖嘅 prompt 寫法同約 190 個分類圖庫例子，另加由參考圖反推 prompt（中英雙語）。冇收 CLI，出圖用 Higgsfield CLI 或者 Codex",
+  "source": "https://github.com/wuyoscar/GPT-Image2-Skill"
  },
  "gpt-taste": {
   "purpose": "opinionated-marketing-page-build-engine",
@@ -430,6 +442,10 @@
  "image": {
   "purpose": "marketing-image-production-director",
   "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "image-video-prompts": {
+  "purpose": "1453 個圖片同 1177 個影片 prompt 資料庫（Seedance、GPT Image、Nano Banana、MiniMax、Kling 等），每個有來源同點解有效嘅解說；另加 5 個 ffmpeg 剪片 recipe（雙語字幕、拆鏡頭、預告剪接等）",
+  "source": "https://github.com/ai-boost/awesome-image-video-prompts"
  },
  "impeccable": {
   "purpose": "command-routed-design-quality-suite",
