@@ -17,6 +17,9 @@
     4:5 canvas,  16:9 source  { x: 690,  y: 28, w: 360, h: 203, r: 14 }
     4:5 canvas,  9:16 source  { x: 830,  y: 28, w: 222, h: 395, r: 14 }
   Bottom-right instead: y = canvasH - h - 28.
+  A window whose aspect differs from the canvas shows the whole picture only when
+  #bg-video is the cover box of the source (SKILL.md step 9, the video box); tested
+  2026-12-01 with a 1920x1080 source in the 9:16 window above.
 
   Paint order: the card is opaque and full-canvas, so raise the video above it for
   the pip stretch and drop it back afterwards, in the root timeline:
@@ -31,7 +34,10 @@
 
   Notes
   - Keep the card's own text out of the window's rectangle.
-  - Portrait pip with polaroid gets cramped; prefer clean or hairline.
+  - Polaroid around the window: shrink the window to leave the polaroid's border and
+    label inside the corner (frames/polaroid.html). Tested on 4:5 with a 4:5 source:
+    window { x: 728, y: 42, w: 310, h: 388, r: 0 }, polaroid at left 714, top 28,
+    338x466. A narrow 9:16 window gets cramped; prefer clean there.
 
   The HTML below is a static diagram for orientation, not a card.
 -->

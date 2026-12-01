@@ -4,7 +4,8 @@
   When to use
     - Casual, personal, warm: interviews, memoirs, vlogs.
     - Layouts: split, stack, pip. Styles: academic, whiteboard, editorial, xhs.
-    - Skip on overlay; portrait pip gets cramped (prefer hairline).
+    - Skip on overlay; a narrow 9:16 pip window gets cramped (prefer clean there).
+      Tested 2026-12-01 on 4:5 around a 4:5 pip window (layouts/pip.html).
     - Keep it upright: the upstream design removed the tilt on purpose.
 
   How to apply in index.html
@@ -24,6 +25,17 @@
     .frame-deco--polaroid { position: absolute; z-index: 0; background: #fefefe;
       box-shadow: 0 28px 60px -18px rgba(0,0,0,.55), 0 4px 12px rgba(0,0,0,.12); }
     #video-wrap { z-index: 1; }   (above the polaroid)
+    The photo window is the layout's video area shrunk by the polaroid's border and
+    label, so the polaroid stays inside that area and no card paints over its label.
+
+    Over a pip stretch the card is opaque and covers the canvas, so z-index 0 would
+    hide the polaroid. Use z-index 3 there (above the card hosts at 2, below
+    #video-wrap raised to 4), give the window r: 0 and leave #pip-ring out:
+      .frame-deco--polaroid { z-index: 3; }
+      tl.set("#video-wrap", { zIndex: 4 }, T);  reframe(PIP, T, 0.6);
+      tl.fromTo("#polaroid-pip", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, T + 0.4);
+    The washi tape can straddle the top edge (top: -14px); it is a child of the
+    polaroid div, so it fades with it.
     The caption font is Caveat (assets/fonts, @font-face in index.html). Chinese
     caption text needs the Traditional Chinese face from SKILL.md (Fonts).
 

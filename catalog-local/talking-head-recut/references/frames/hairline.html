@@ -35,6 +35,11 @@
     tl.fromTo("#frame-split", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, T_ENTER);
     tl.to("#frame-split", { opacity: 0, duration: 0.2, ease: "power2.in" }, T_LEAVE);
 
+    Tested 2026-12-01 on 16:9 at the split rectangle above and the stack rectangle
+    { 14, 14, 1892x548 }. Where the rectangle touches the canvas edge (split), the
+    ticks sit 3 px outside it and are cut in half; the stroke still reads. The frame
+    paints over the card's edge (z-index 3 above the cards at 2).
+
   The HTML below is a static diagram for orientation.
 -->
 <!doctype html>

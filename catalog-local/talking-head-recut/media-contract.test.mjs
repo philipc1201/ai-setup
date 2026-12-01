@@ -53,7 +53,9 @@ test("frameVars covers the rectangle by uniform scale and crops to it", () => {
     if (js[end] === "{") depth++;
     if (js[end] === "}" && --depth === 0) break;
   }
-  const frameVars = new Function("W", "H", `${js.slice(start, end + 1)}; return frameVars;`)(1080, 1920);
+  const make = (W, H, VW, VH) =>
+    new Function("W", "H", "VW", "VH", `${js.slice(start, end + 1)}; return frameVars;`)(W, H, VW, VH);
+  const frameVars = make(1080, 1920, 1080, 1920);
   const stack = frameVars({ x: 0, y: 0, w: 1080, h: 844, r: 0 });
   assert.deepEqual(stack.move, { x: 0, y: -538, scale: 1 });
   assert.equal(stack.clip, "inset(0px 0px 1076px 0px round 0px)");
@@ -62,6 +64,25 @@ test("frameVars covers the rectangle by uniform scale and crops to it", () => {
   assert.equal(pip.clip, "inset(28px 30px 1337px 738px round 16px)");
   const full = frameVars({ x: 0, y: 0, w: 1080, h: 1920, r: 0 });
   assert.deepEqual(full.move, { x: 0, y: 0, scale: 1 });
+
+  // A 1920x1080 source on 1080x1920: #bg-video is the 3414x1920 cover box, so a
+  // 16:9 pip window shows the whole picture and stack keeps the full source height.
+  const wide = make(1080, 1920, 3414, 1920);
+  const pip169 = wide({ x: 690, y: 28, w: 360, h: 203, r: 14 });
+  assert.ok(Math.abs(pip169.move.scale - 203 / 1920) < 1e-9);
+  assert.ok(3414 * pip169.move.scale <= 361 + 1e-9, "whole frame, at most 1 px cropped");
+  assert.ok(Math.abs(wide({ x: 0, y: 0, w: 1080, h: 844, r: 0 }).move.scale - 844 / 1920) < 1e-9);
+  assert.deepEqual(wide({ x: 0, y: 0, w: 1080, h: 1920, r: 0 }).move, { x: 0, y: 0, scale: 1 });
+});
+
+test("the script's video box matches #bg-video's CSS size", () => {
+  const css = root.match(/#bg-video\s*{([^}]*)}/);
+  assert.ok(css, "#bg-video rule");
+  const px = (p) => Number(css[1].match(new RegExp(`(?:^|[;\\s])${p}:\\s*(-?[\\d.]+)px`))[1]);
+  const m = scripts(root).match(/const VW = (\d+), VH = (\d+);/);
+  assert.ok(m, "const VW, VH");
+  assert.equal(Number(m[1]), px("width"));
+  assert.equal(Number(m[2]), px("height"));
 });
 
 test("each card host mounts a scene whose ids and timeline key match", () => {

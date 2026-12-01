@@ -3,7 +3,8 @@
   Talking Head Recut root composition. Copy to the project root as index.html.
   Replace every value marked EDIT. The root holds only the video, decorative
   frames and one host per card; each card is its own file in compositions/.
-  Tested shape: 1080x1920, 12 s, four cards, rendered with HyperFrames CLI 0.10.4 on 2026-12-01.
+  Tested with HyperFrames CLI 0.10.4 on 2026-12-01: 9:16 (four cards), 16:9 (split and stack
+  with hairline frames), 4:5 (pip with a polaroid) and a 16:9 source on 9:16.
 -->
 <html lang="zh-Hant-HK">
   <head>
@@ -39,12 +40,15 @@
         clip-path: inset(0px 0px 0px 0px round 0px);
       }
       #video-move { position: absolute; inset: 0; }
+      /* EDIT: the source scaled to cover the canvas, centred. Same aspect as the
+         canvas: left 0, top 0, canvas size. Other aspects: SKILL.md step 9 (a 1920x1080
+         source on 1080x1920 is left -1167px, top 0, 3414x1920). */
       #bg-video {
         position: absolute;
         left: 0;
         top: 0;
-        width: 1080px;   /* EDIT: canvas width */
-        height: 1920px;  /* EDIT: canvas height */
+        width: 1080px;
+        height: 1920px;
         object-fit: cover;
       }
       /* Pip window chrome; delete when no card uses pip. EDIT: the pip rectangle. */
@@ -106,7 +110,8 @@
     </div>
     <script>
       (function () {
-        const W = 1080, H = 1920; // EDIT: canvas size
+        const W = 1080, H = 1920;   // EDIT: canvas size
+        const VW = 1080, VH = 1920; // EDIT: #bg-video's CSS width and height
         const tl = gsap.timeline({ paused: true });
 
         // Video rectangles for this canvas, from references/layouts/*.html. EDIT.
@@ -114,10 +119,10 @@
         const STACK = { x: 0, y: 0, w: 1080, h: 844, r: 0 };
         const PIP = { x: 738, y: 28, w: 312, h: 555, r: 16 };
 
-        // Cover the rectangle with the canvas-sized video: uniform scale about the
+        // Cover the rectangle with the video box: uniform scale about the canvas
         // centre, then crop the wrapper to the rectangle. No left/top/width/height.
         function frameVars(r) {
-          const s = Math.max(r.w / W, r.h / H);
+          const s = Math.max(r.w / VW, r.h / VH);
           return {
             move: { x: r.x + r.w / 2 - W / 2, y: r.y + r.h / 2 - H / 2, scale: s },
             clip: "inset(" + r.y + "px " + (W - r.x - r.w) + "px " + (H - r.y - r.h) + "px " + r.x + "px round " + r.r + "px)",

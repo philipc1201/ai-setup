@@ -19,6 +19,10 @@
 
   Notes
   - Gives the speaker a wide stage; the card holds one big sentence or number.
+  - The crop is centred. On 16:9 the band keeps only the middle half of the source's
+    height, so check in a snapshot that the face is inside it; if the face sits high,
+    add an offset to move.y in that reframe call (positive moves the picture down, at
+    most (VH * scale - h) / 2 before the band shows an edge).
   - 9:16 for social: platform UI covers the bottom of the card band, so keep key
     text between y 858 and 1248 and x 120 to 780 (tested 2026-12-01).
   - A deep page colour (#0a0c12) makes the 14 px gap read as a separator.

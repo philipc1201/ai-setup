@@ -17,6 +17,7 @@ Renamed to `talking-head-recut`; transcription moved to local Whisper via `hyper
 - Removed `LXGWWenKaiTC-400-latin.woff2` (a Latin-only subset under a Chinese font's name) and the unreferenced `Virgil.woff2`; added guidance to load a Traditional Chinese face (Noto Sans HK or TC) from a file the user supplies or from the system.
 - Explicit 4:5 rectangles in every layout file and in the zone table; 9:16 social safe area from HyperFrames `check`.
 - A tested template (`assets/template/`) for the root and a card; storyboard schema 4 adds a per-card `layout`.
+- The style files' Simplified Chinese sample copy converted to Hong Kong Traditional Chinese (characters and wording), their Simplified Chinese font fallbacks (`Songti SC`, `PingFang SC`, `Hiragino Sans GB`) switched to `Noto Serif HK` and `Noto Sans HK`, and `lang` set to `zh-Hant-HK`; structure and CSS otherwise unchanged.
 - Kept: the step-by-step workflow, the storyboard schema and card-count rules (including long-video tiers and the outro guidance), the design library and `DESIGN_INDEX.md`, the `data-anim` kinds and the four questions asked before building.
 
 ## Licences
@@ -47,4 +48,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-Bundled fonts: Inter and Caveat are under the SIL Open Font License 1.1. GSAP (`assets/vendor/gsap.min.js`, 3.15.0) is under GreenSock's standard licence, https://gsap.com/standard-license.
+Bundled fonts: Inter (Copyright 2020 The Inter Project Authors) and Caveat (Copyright 2014 The Caveat Project Authors) are under the SIL Open Font License 1.1; the full licence texts are in `assets/fonts/OFL-Inter.txt` and `assets/fonts/OFL-Caveat.txt`, fetched from https://github.com/google/fonts (`ofl/inter/OFL.txt`, `ofl/caveat/OFL.txt`) on 2026-12-01. GSAP (`assets/vendor/gsap.min.js`, 3.15.0) is under GreenSock's standard licence, https://gsap.com/standard-license.

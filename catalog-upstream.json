@@ -1202,8 +1202,8 @@
  "trading-skills": {
   "repo": "tradermonty/claude-trading-skills",
   "path": "skills",
-  "commit": "7dbb808417af",
-  "date": "2026-11-30"
+  "commit": "4493995c5245",
+  "date": "2026-12-01"
  },
  "transcribe": {
   "repo": "openai/skills",
@@ -1214,8 +1214,8 @@
  "ui-ux-pro-max": {
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
   "path": ".claude/skills/ui-ux-pro-max",
-  "commit": "8dcc92c1970f",
-  "date": "2026-11-30"
+  "commit": "b9f48bb1bfda",
+  "date": "2026-12-01"
  },
  "unslop": {
   "repo": "heydamir/unslop",

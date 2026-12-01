@@ -7,7 +7,7 @@ Style  x  Layout  x  VideoFrame
  (10)      (4)         (3)
 ```
 
-Read a file when you decide to use that choice. Each file opens with a comment that holds the numbers and instructions; the HTML under it is a preview (a styled card for styles, a diagram for layouts and frames). The style files came from upstream with Simplified Chinese sample copy and Simplified Chinese font fallbacks: take the look, write the card in Traditional Chinese (Hong Kong) and use the fonts in SKILL.md (Fonts).
+Read a file when you decide to use that choice. Each file opens with a comment that holds the numbers and instructions; the HTML under it is a preview (a styled card for styles, a diagram for layouts and frames). The style files came from upstream; their sample copy and font fallbacks were converted to Traditional Chinese (Hong Kong) on 2026-12-01. Take the look, write the card in Traditional Chinese (Hong Kong) and load the fonts in SKILL.md (Fonts): the fallbacks in the style files name `Noto Serif HK` and `Noto Sans HK` but do not load them.
 
 ## Layouts: how video and card share the canvas
 
@@ -43,7 +43,7 @@ Choose by tone, not by content type: `academic` suits finance when the tone is r
 | ---------- | -------------------------------------------- | -------------------------------------------------- | ----------------------------------------------- |
 | `clean`    | [frames/clean.html](frames/clean.html)       | no decoration; raw video                           | default; safest                                 |
 | `hairline` | [frames/hairline.html](frames/hairline.html) | double stroke and four corner viewfinder ticks     | over `overlay` (clashes with full-bleed)        |
-| `polaroid` | [frames/polaroid.html](frames/polaroid.html) | white photo frame, Caveat label, washi tape, no tilt | over `overlay`; portrait pip gets cramped     |
+| `polaroid` | [frames/polaroid.html](frames/polaroid.html) | white photo frame, Caveat label, washi tape, no tilt | over `overlay`; a narrow 9:16 pip window      |
 
 A frame is an untimed decorative div beside `#video-wrap` at the video's rectangle. Fade its opacity in the root timeline for its layout stretch; when the layout changes, fade in another frame div placed at the new rectangle. Never tween its `left`/`top`/`width`/`height`.
 
@@ -97,7 +97,8 @@ For a card that must work at two sizes, use a container query on the card root: 
 Every layout file lists 4:5 rectangles. For a rectangle no file lists, 4:5 values come from 9:16 by keeping x and w and multiplying y and h by 1350/1920 (0.703).
 
 - Source and canvas with the same aspect: the most natural; any layout.
-- Landscape source on a 9:16 or 4:5 canvas: the full-canvas video is a centre crop; `stack` and `overlay` work best, and a pip window sized to 16:9 shows the whole frame only if you also give `#bg-video` `object-fit: contain`.
+- Any source whose aspect differs from the canvas: size `#bg-video` to the cover box and set `VW, VH` to match (SKILL.md step 9). Without that, stack and pip show a zoomed slice of the centre crop.
+- Landscape source on a 9:16 or 4:5 canvas: the full-canvas video is a centre crop of about a third of the width; `stack` shows the whole source height, and a pip window sized to 16:9 shows the whole frame (tested 2026-12-01 on 9:16). `stack`, `pip` and `overlay` with the speaker centred work best.
 - Portrait source on a 16:9 canvas: use `split` or `pip` with a 9:16 window (`pip` lists 248x440).
 
 ## Rules when copying from these files
