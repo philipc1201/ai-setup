@@ -15,7 +15,7 @@
   "repo": "addyosmani/web-quality-skills",
   "path": "skills/accessibility",
   "commit": "afa8da942115",
-  "date": ""
+  "date": "2026-08-24"
  },
  "account-plan": {
   "repo": "mohitagw15856/pm-claude-skills",
@@ -57,7 +57,7 @@
   "repo": "A-Min-Z/analyze-skill",
   "path": ".",
   "commit": "703f7eed21eb",
-  "date": ""
+  "date": "2026-03-21"
  },
  "animate": {
   "repo": "emilkowalski/skills",
@@ -104,8 +104,8 @@
  "aso": {
   "repo": "coreyhaines31/marketingskills",
   "path": "skills/aso",
-  "commit": "5b2b400eec1e",
-  "date": "2026-11-19"
+  "commit": "2bf95edb4ebd",
+  "date": "2026-11-26"
  },
  "attribution": {
   "repo": "coreyhaines31/marketingskills",
@@ -123,7 +123,7 @@
   "repo": "addyosmani/web-quality-skills",
   "path": "skills/best-practices",
   "commit": "afa8da942115",
-  "date": ""
+  "date": "2026-08-24"
  },
  "brainstorming": {
   "repo": "obra/superpowers",
@@ -170,8 +170,8 @@
  "chengfeng-videocut": {
   "repo": "Agentchengfeng/chengfeng-videocut-skills",
   "path": ".",
-  "commit": "b10e85e1694a",
-  "date": ""
+  "commit": "a33b43e08c34",
+  "date": "2026-09-20"
  },
  "choreograph": {
   "repo": "emilkowalski/skills",
@@ -220,6 +220,12 @@
   "path": "skills/community-marketing",
   "commit": "5b2b400eec1e",
   "date": "2026-11-19"
+ },
+ "competitive-analysis": {
+  "repo": "mohitagw15856/pm-claude-skills",
+  "path": "skills/competitive-analysis",
+  "commit": "1023c6d63562",
+  "date": "2026-11-30"
  },
  "competitive-intelligence-monitor": {
   "repo": "mohitagw15856/pm-claude-skills",
@@ -273,7 +279,7 @@
   "repo": "addyosmani/web-quality-skills",
   "path": "skills/core-web-vitals",
   "commit": "afa8da942115",
-  "date": ""
+  "date": "2026-08-24"
  },
  "creator-brand-kit": {
   "repo": "mohitagw15856/pm-claude-skills",
@@ -302,8 +308,8 @@
  "customer-research": {
   "repo": "coreyhaines31/marketingskills",
   "path": "skills/customer-research",
-  "commit": "5b2b400eec1e",
-  "date": "2026-11-19"
+  "commit": "2bf95edb4ebd",
+  "date": "2026-11-26"
  },
  "dashboard-brief": {
   "repo": "mohitagw15856/pm-claude-skills",
@@ -345,19 +351,19 @@
   "repo": "xdx888999/xdx-lab-design-skill",
   "path": ".",
   "commit": "b849c1f77dc7",
-  "date": ""
+  "date": "2026-07-04"
  },
  "diagram-design": {
   "repo": "cathrynlavery/diagram-design",
   "path": "skills/diagram-design",
-  "commit": "d74d8c2d0c78",
-  "date": "2026-11-19"
+  "commit": "c2ca51da4add",
+  "date": "2026-12-01"
  },
  "diffusionstudio-lottie": {
   "repo": "diffusionstudio/lottie",
   "path": ".",
   "commit": "3c72912fad54",
-  "date": ""
+  "date": "2026-07-25"
  },
  "directory-submissions": {
   "repo": "coreyhaines31/marketingskills",
@@ -374,8 +380,8 @@
  "domain-modeling": {
   "repo": "mattpocock/skills",
   "path": "skills/engineering/domain-modeling",
-  "commit": "abeeaf95660b",
-  "date": "2026-11-19"
+  "commit": "fe3b143d813e",
+  "date": "2026-11-30"
  },
  "ecommerce-visual-copywriting": {
   "repo": "feichanggege/ecommerce-visual-copywriting-skill",
@@ -387,7 +393,7 @@
   "repo": "shaom/infocard-skills",
   "path": "skills/editorial-card-screenshot",
   "commit": "e1121078dc30",
-  "date": ""
+  "date": "2026-06-13"
  },
  "emails": {
   "repo": "coreyhaines31/marketingskills",
@@ -452,12 +458,18 @@
  "gestures": {
   "repo": "emilkowalski/skills",
   "path": "skills/gestures",
-  "commit": "64eb3deb9a5f",
-  "date": "2026-11-15"
+  "commit": "cdc447ac47ad",
+  "date": "2026-11-29"
  },
  "go-to-market": {
   "repo": "mohitagw15856/pm-claude-skills",
   "path": "skills/go-to-market",
+  "commit": "1023c6d63562",
+  "date": "2026-11-30"
+ },
+ "go-to-market-planner": {
+  "repo": "mohitagw15856/pm-claude-skills",
+  "path": "skills/go-to-market-planner",
   "commit": "1023c6d63562",
   "date": "2026-11-30"
  },
@@ -472,6 +484,12 @@
   "path": "skills",
   "commit": "8a1e114104a5",
   "date": "2026-11-09"
+ },
+ "gpt-taste": {
+  "repo": "Leonxlnx/taste-skill-classics",
+  "path": "skills/gpt-tasteskill",
+  "commit": "5e08c9383dc4",
+  "date": "2026-10-19"
  },
  "grill-with-docs": {
   "repo": "mattpocock/skills",
@@ -530,8 +548,8 @@
  "huashu-design": {
   "repo": "alchaincyf/huashu-design",
   "path": ".",
-  "commit": "e1d3a598068e",
-  "date": "2026-11-20"
+  "commit": "59065698ad63",
+  "date": "2026-11-23"
  },
  "humanizer": {
   "repo": "blader/humanizer",
@@ -542,14 +560,14 @@
  "hyperframes": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/hyperframes",
-  "commit": "370f09d74ca6",
-  "date": "2026-11-21"
+  "commit": "571d5c164bc8",
+  "date": "2026-12-01"
  },
  "hyperframes-cli": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/hyperframes-cli",
-  "commit": "370f09d74ca6",
-  "date": "2026-11-21"
+  "commit": "571d5c164bc8",
+  "date": "2026-12-01"
  },
  "hyperframes-community-skills": {
   "repo": "heygen-com/hyperframes-community-skills",
@@ -560,8 +578,8 @@
  "hyperframes-figma": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/figma",
-  "commit": "370f09d74ca6",
-  "date": "2026-11-21"
+  "commit": "571d5c164bc8",
+  "date": "2026-12-01"
  },
  "hyperframes-launches": {
   "repo": "heygen-com/hyperframes-launches",
@@ -572,20 +590,20 @@
  "hyperframes-registry": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/hyperframes-registry",
-  "commit": "370f09d74ca6",
-  "date": "2026-11-21"
+  "commit": "571d5c164bc8",
+  "date": "2026-12-01"
  },
  "hyperframes-slideshow": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/slideshow",
-  "commit": "370f09d74ca6",
-  "date": "2026-11-21"
+  "commit": "571d5c164bc8",
+  "date": "2026-12-01"
  },
  "hyperframes-style-sampling": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/style-sampling",
-  "commit": "370f09d74ca6",
-  "date": "2026-11-21"
+  "commit": "571d5c164bc8",
+  "date": "2026-12-01"
  },
  "image": {
   "repo": "coreyhaines31/marketingskills",
@@ -596,14 +614,14 @@
  "image-video-prompts": {
   "repo": "ai-boost/awesome-image-video-prompts",
   "path": ".",
-  "commit": "345f6dceab82",
-  "date": "2026-11-17"
+  "commit": "c0275f0bf345",
+  "date": "2026-11-29"
  },
  "impeccable": {
   "repo": "pbakaus/impeccable",
   "path": ".agents/skills/impeccable",
-  "commit": "b49177d32788",
-  "date": "2026-11-18"
+  "commit": "d0a9235405a0",
+  "date": "2026-12-01"
  },
  "improve-animations": {
   "repo": "emilkowalski/skills",
@@ -638,8 +656,8 @@
  "last30days": {
   "repo": "mvanhorn/last30days-skill",
   "path": "skills/last30days",
-  "commit": "bb2f1ed2b9f6",
-  "date": "2026-11-19"
+  "commit": "28fc8d4f40f8",
+  "date": "2026-11-30"
  },
  "last30days-cn": {
   "repo": "Jesseovo/last30days-skill-cn",
@@ -689,6 +707,12 @@
   "commit": "5b2b400eec1e",
   "date": "2026-11-19"
  },
+ "marketing-funnel-plan": {
+  "repo": "mohitagw15856/pm-claude-skills",
+  "path": "skills/marketing-funnel-plan",
+  "commit": "1023c6d63562",
+  "date": "2026-11-30"
+ },
  "marketing-ideas": {
   "repo": "coreyhaines31/marketingskills",
   "path": "skills/marketing-ideas",
@@ -698,8 +722,8 @@
  "marketing-loops": {
   "repo": "coreyhaines31/marketingskills",
   "path": "skills/marketing-loops",
-  "commit": "5b2b400eec1e",
-  "date": "2026-11-19"
+  "commit": "2bf95edb4ebd",
+  "date": "2026-11-26"
  },
  "marketing-plan": {
   "repo": "coreyhaines31/marketingskills",
@@ -716,8 +740,8 @@
  "media-use": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/media-use",
-  "commit": "370f09d74ca6",
-  "date": "2026-11-21"
+  "commit": "571d5c164bc8",
+  "date": "2026-12-01"
  },
  "mengto-web-effects": {
   "repo": "MengTo/Skills",
@@ -759,13 +783,13 @@
   "repo": "yanliudesign/mono-color-skill",
   "path": ".",
   "commit": "c8ff70597dde",
-  "date": ""
+  "date": "2026-09-02"
  },
  "muji-style-skill": {
   "repo": "yanliudesign/muji-style-skill",
   "path": ".",
   "commit": "f3d636c402e2",
-  "date": ""
+  "date": "2026-08-30"
  },
  "newsletter-writer": {
   "repo": "mohitagw15856/pm-claude-skills",
@@ -782,20 +806,20 @@
  "next-cache-components-adoption": {
   "repo": "vercel/next.js",
   "path": "skills/next-cache-components-adoption",
-  "commit": "794836c3cbb7",
-  "date": "2026-11-20"
+  "commit": "b21ccf2babd9",
+  "date": "2026-12-01"
  },
  "next-cache-components-optimizer": {
   "repo": "vercel/next.js",
   "path": "skills/next-cache-components-optimizer",
-  "commit": "794836c3cbb7",
-  "date": "2026-11-20"
+  "commit": "b21ccf2babd9",
+  "date": "2026-12-01"
  },
  "next-dev-loop": {
   "repo": "vercel/next.js",
   "path": "skills/next-dev-loop",
-  "commit": "794836c3cbb7",
-  "date": "2026-11-20"
+  "commit": "b21ccf2babd9",
+  "date": "2026-12-01"
  },
  "next-partial-prefetching-adoption": {
   "repo": "vercel/next.js",
@@ -806,20 +830,20 @@
  "next-partial-prefetching-optimizer": {
   "repo": "vercel/next.js",
   "path": "skills/next-partial-prefetching-optimizer",
-  "commit": "794836c3cbb7",
-  "date": "2026-11-20"
+  "commit": "b21ccf2babd9",
+  "date": "2026-12-01"
  },
  "nuyoah-xiezhen-prompt": {
   "repo": "nuyoah-ai-works/nuyoah-xiezhen-prompt",
   "path": ".",
   "commit": "7482a14074bc",
-  "date": ""
+  "date": "2026-08-26"
  },
  "obsidian-skills": {
   "repo": "obsidianmd/obsidian-skills",
   "path": "plugins/obsidian/skills",
-  "commit": "b110b2f8e9eb",
-  "date": "2026-11-20"
+  "commit": "9c9560a870fd",
+  "date": "2026-11-26"
  },
  "offers": {
   "repo": "coreyhaines31/marketingskills",
@@ -855,13 +879,13 @@
   "repo": "addyosmani/web-quality-skills",
   "path": "skills/performance",
   "commit": "afa8da942115",
-  "date": ""
+  "date": "2026-08-24"
  },
  "pick-ui-library": {
   "repo": "emilkowalski/skills",
   "path": "skills/pick-ui-library",
-  "commit": "64eb3deb9a5f",
-  "date": "2026-11-15"
+  "commit": "cdc447ac47ad",
+  "date": "2026-11-29"
  },
  "polars": {
   "repo": "K-Dense-AI/claude-scientific-skills",
@@ -917,11 +941,17 @@
   "commit": "5b2b400eec1e",
   "date": "2026-11-19"
  },
+ "proposal-writer": {
+  "repo": "mohitagw15856/pm-claude-skills",
+  "path": "skills/proposal-writer",
+  "commit": "1023c6d63562",
+  "date": "2026-11-30"
+ },
  "prospecting": {
   "repo": "coreyhaines31/marketingskills",
   "path": "skills/prospecting",
-  "commit": "5b2b400eec1e",
-  "date": "2026-11-19"
+  "commit": "2bf95edb4ebd",
+  "date": "2026-11-26"
  },
  "prototype": {
   "repo": "emilkowalski/skills",
@@ -962,14 +992,14 @@
  "remotion-skills": {
   "repo": "remotion-dev/skills",
   "path": "skills",
-  "commit": "6f55706d1069",
-  "date": "2026-11-18"
+  "commit": "10b5cd071dbd",
+  "date": "2026-11-30"
  },
  "remotion-to-hyperframes": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/remotion-to-hyperframes",
-  "commit": "370f09d74ca6",
-  "date": "2026-11-21"
+  "commit": "571d5c164bc8",
+  "date": "2026-12-01"
  },
  "remove-animations": {
   "repo": "emilkowalski/skills",
@@ -1004,8 +1034,8 @@
  "reverse-any-video": {
   "repo": "heygen-com/hyperframes",
   "path": "skills/reverse-any-video",
-  "commit": "370f09d74ca6",
-  "date": "2026-11-21"
+  "commit": "571d5c164bc8",
+  "date": "2026-12-01"
  },
  "reverse-engineer-marketing": {
   "repo": "coreyhaines31/marketingskills",
@@ -1029,7 +1059,7 @@
   "repo": "yanliudesign/saas-illustration",
   "path": ".",
   "commit": "d1655ac4e172",
-  "date": ""
+  "date": "2026-07-21"
  },
  "sales-enablement": {
   "repo": "coreyhaines31/marketingskills",
@@ -1065,19 +1095,19 @@
   "repo": "dexhunter/seedance2-skill",
   "path": ".",
   "commit": "516284d5bab5",
-  "date": ""
+  "date": "2026-09-19"
  },
  "seo": {
   "repo": "addyosmani/web-quality-skills",
   "path": "skills/seo",
   "commit": "afa8da942115",
-  "date": ""
+  "date": "2026-08-24"
  },
  "seo-audit": {
   "repo": "coreyhaines31/marketingskills",
   "path": "skills/seo-audit",
-  "commit": "5b2b400eec1e",
-  "date": "2026-11-19"
+  "commit": "2bf95edb4ebd",
+  "date": "2026-11-26"
  },
  "seo-content-brief": {
   "repo": "mohitagw15856/pm-claude-skills",
@@ -1112,8 +1142,8 @@
  "social": {
   "repo": "coreyhaines31/marketingskills",
   "path": "skills/social",
-  "commit": "5b2b400eec1e",
-  "date": "2026-11-19"
+  "commit": "2bf95edb4ebd",
+  "date": "2026-11-26"
  },
  "social-ad-campaign": {
   "repo": "mohitagw15856/pm-claude-skills",
@@ -1172,8 +1202,8 @@
  "trading-skills": {
   "repo": "tradermonty/claude-trading-skills",
   "path": "skills",
-  "commit": "901985468f4d",
-  "date": "2026-11-20"
+  "commit": "7dbb808417af",
+  "date": "2026-11-30"
  },
  "transcribe": {
   "repo": "openai/skills",
@@ -1184,14 +1214,20 @@
  "ui-ux-pro-max": {
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
   "path": ".claude/skills/ui-ux-pro-max",
-  "commit": "2de1134dc4d1",
-  "date": "2026-11-19"
+  "commit": "8dcc92c1970f",
+  "date": "2026-11-30"
  },
  "unslop": {
   "repo": "heydamir/unslop",
   "path": "skills/unslop",
   "commit": "620163eedb35",
   "date": "2026-11-15"
+ },
+ "user-research-synthesis": {
+  "repo": "mohitagw15856/pm-claude-skills",
+  "path": "skills/user-research-synthesis",
+  "commit": "1023c6d63562",
+  "date": "2026-11-30"
  },
  "using-git-worktrees": {
   "repo": "obra/superpowers",
@@ -1226,8 +1262,8 @@
  "video-shotcraft": {
   "repo": "Vincentwei1021/video-shotcraft",
   "path": ".",
-  "commit": "075b548c2405",
-  "date": "2026-11-19"
+  "commit": "28c4648da7ad",
+  "date": "2026-11-29"
  },
  "video-use": {
   "repo": "browser-use/video-use",
@@ -1238,14 +1274,14 @@
  "visual-explainer": {
   "repo": "nicobailon/visual-explainer",
   "path": "plugins/visual-explainer",
-  "commit": "9d5f880b7e8e",
-  "date": "2026-11-04"
+  "commit": "916b21212eac",
+  "date": "2026-11-25"
  },
  "web-design": {
   "repo": "xiaopu-ai/web-design",
   "path": ".",
   "commit": "22a4f482cc4c",
-  "date": ""
+  "date": "2026-06-24"
  },
  "web-design-guidelines": {
   "repo": "vercel-labs/agent-skills",
@@ -1257,7 +1293,7 @@
   "repo": "addyosmani/web-quality-skills",
   "path": "skills/web-quality-audit",
   "commit": "afa8da942115",
-  "date": ""
+  "date": "2026-08-24"
  },
  "webapp-testing": {
   "repo": "anthropics/skills",

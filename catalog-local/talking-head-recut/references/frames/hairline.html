@@ -1,0 +1,163 @@
+<!--
+  Frame: hairline, double stroke plus four-corner viewfinder ticks
+
+  When to use
+    - A professional, cinematographic feel without a full polaroid.
+    - Layouts: split, stack, pip. Styles: academic, audit, swiss, terminal.
+    - Skip on overlay (chrome clashes with full-bleed video).
+
+  How to apply in index.html
+    One decorative div per layout stretch, a sibling of #video-wrap (never a child,
+    since #video-wrap is clipped), placed at the same rectangle as the video and
+    painted above it. It is not timed: fade its opacity in the root timeline when
+    the stretch starts and out when it ends. Never tween left/top/width/height; when
+    the layout changes, fade this frame out and the next layout's frame in.
+
+    <div id="frame-split" class="frame-deco frame-deco--hairline" data-layout-ignore
+         style="left:960px; top:0px; width:960px; height:1080px; opacity:0; --frame-accent:#2557a7;">
+      <span class="tick tl"></span><span class="tick tr"></span>
+      <span class="tick bl"></span><span class="tick br"></span>
+    </div>
+
+    .frame-deco { position: absolute; pointer-events: none; z-index: 3; }
+    .frame-deco--hairline {
+      box-shadow:
+        inset 0 0 0 2px var(--frame-accent),
+        inset 0 0 0 6px color-mix(in srgb, var(--frame-accent) 13%, transparent),
+        0 0 0 1px rgba(0,0,0,.1);
+    }
+    .frame-deco .tick { position: absolute; width: 24px; height: 24px; }
+    .frame-deco .tick.tl { top: -3px; left: -3px;     border-top: 4px solid var(--frame-accent); border-left: 4px solid var(--frame-accent); }
+    .frame-deco .tick.tr { top: -3px; right: -3px;    border-top: 4px solid var(--frame-accent); border-right: 4px solid var(--frame-accent); }
+    .frame-deco .tick.bl { bottom: -3px; left: -3px;  border-bottom: 4px solid var(--frame-accent); border-left: 4px solid var(--frame-accent); }
+    .frame-deco .tick.br { bottom: -3px; right: -3px; border-bottom: 4px solid var(--frame-accent); border-right: 4px solid var(--frame-accent); }
+
+    tl.fromTo("#frame-split", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, T_ENTER);
+    tl.to("#frame-split", { opacity: 0, duration: 0.2, ease: "power2.in" }, T_LEAVE);
+
+  The HTML below is a static diagram for orientation.
+-->
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>frame · hairline (double stroke + viewfinder ticks)</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #0a0c12;
+        color: #fff;
+        font-family: ui-sans-serif, system-ui, sans-serif;
+      }
+      .stage {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        transform-origin: top left;
+        transform: scale(0.5);
+        background: #0a0c12;
+        overflow: hidden;
+      }
+      .video-wrap {
+        position: absolute;
+        left: 240px;
+        top: 140px;
+        width: 1440px;
+        height: 810px;
+        background: #1a1f2e;
+        background-image: repeating-linear-gradient(
+          45deg,
+          transparent 0 12px,
+          rgba(255, 255, 255, 0.05) 12px 13px
+        );
+      }
+      .v-label {
+        position: absolute;
+        left: 24px;
+        top: 24px;
+        padding: 8px 14px;
+        border: 1px solid rgba(255, 255, 255, 0.45);
+        border-radius: 3px;
+        color: rgba(255, 255, 255, 0.7);
+        font:
+          600 16px/1 ui-monospace,
+          monospace;
+        letter-spacing: 0.14em;
+      }
+      .frame-deco {
+        position: absolute;
+        left: 240px;
+        top: 140px;
+        width: 1440px;
+        height: 810px;
+        pointer-events: none;
+        z-index: 3;
+        --frame-accent: #2557a7;
+        box-shadow:
+          inset 0 0 0 2px var(--frame-accent),
+          inset 0 0 0 6px rgba(37, 87, 167, 0.13),
+          0 0 0 1px rgba(0, 0, 0, 0.1);
+      }
+      .tick {
+        position: absolute;
+        width: 24px;
+        height: 24px;
+      }
+      .tick.tl {
+        top: -3px;
+        left: -3px;
+        border-top: 4px solid var(--frame-accent, #2557a7);
+        border-left: 4px solid var(--frame-accent, #2557a7);
+      }
+      .tick.tr {
+        top: -3px;
+        right: -3px;
+        border-top: 4px solid var(--frame-accent, #2557a7);
+        border-right: 4px solid var(--frame-accent, #2557a7);
+      }
+      .tick.bl {
+        bottom: -3px;
+        left: -3px;
+        border-bottom: 4px solid var(--frame-accent, #2557a7);
+        border-left: 4px solid var(--frame-accent, #2557a7);
+      }
+      .tick.br {
+        bottom: -3px;
+        right: -3px;
+        border-bottom: 4px solid var(--frame-accent, #2557a7);
+        border-right: 4px solid var(--frame-accent, #2557a7);
+      }
+      .note {
+        position: absolute;
+        left: 240px;
+        bottom: 60px;
+        right: 240px;
+        text-align: center;
+        color: rgba(255, 255, 255, 0.5);
+        font:
+          14px/1.4 ui-monospace,
+          monospace;
+        letter-spacing: 0.12em;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <div class="video-wrap">
+        <span class="v-label">VIDEO</span>
+      </div>
+      <div class="frame-deco">
+        <span class="tick tl"></span>
+        <span class="tick tr"></span>
+        <span class="tick bl"></span>
+        <span class="tick br"></span>
+      </div>
+      <div class="note">
+        HAIRLINE: double stroke (2px inner + soft 6px halo) + four-corner viewfinder ticks. Accent
+        color matches the card style.
+      </div>
+    </div>
+  </body>
+</html>

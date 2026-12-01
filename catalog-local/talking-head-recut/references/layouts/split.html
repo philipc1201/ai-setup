@@ -1,0 +1,107 @@
+<!--
+  Layout: split, 50/50 (side by side in landscape, top and bottom in portrait and 4:5)
+
+  storyboard.json card entry:
+    { "id": "card-XX", "intent": "speaker and data side by side",
+      "startSec": 8, "endSec": 14, "accentIndex": 0,
+      "layout": "split", "zone": "side-panel",
+      "contentHints": { "kicker": "...", "title": "...", "detail": "..." } }
+
+  Video rectangle { x, y, w, h } passed to reframe() in index.html
+  (assets/template/index.html; transforms and clip-path, never left/top/width/height):
+    16:9 (1920x1080)  { x: 960, y: 0,   w: 960,  h: 1080 }  video right, card left
+    9:16 (1080x1920)  { x: 0,   y: 960, w: 1080, h: 960 }   video bottom, card top
+    4:5  (1080x1350)  { x: 0,   y: 675, w: 1080, h: 675 }   video bottom, card top
+
+  Card rectangle (set on .card inside the card's sub-composition):
+    16:9  left 0, top 0, 960x1080
+    9:16  left 0, top 0, 1080x960
+    4:5   left 0, top 0, 1080x675
+
+  Notes
+  - The card only paints its half, so an opaque card background is fine.
+  - Flip sides by swapping the two rectangles.
+  - A 14 to 18 px gap reads as a clean separator on a deep page colour (#0a0c12).
+  - 9:16 for social: key text stays inside the safe area in SKILL.md (Design rules).
+
+  The HTML below is a static diagram for orientation, not a card.
+-->
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>layout · split (50/50)</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #0a0c12;
+        color: #fff;
+        font-family: ui-sans-serif, system-ui, sans-serif;
+      }
+      .stage {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        transform-origin: top left;
+        transform: scale(0.5);
+        background: #0a0c12;
+        overflow: hidden;
+      }
+      .region {
+        position: absolute;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font:
+          600 24px/1.3 ui-monospace,
+          monospace;
+        letter-spacing: 0.12em;
+      }
+      .card-region {
+        left: 18px;
+        top: 18px;
+        width: 942px;
+        height: 1044px;
+        background: #f1ead8;
+        color: #1a1d2b;
+      }
+      .video-region {
+        left: 978px;
+        top: 18px;
+        width: 924px;
+        height: 1044px;
+        background: #1a1f2e;
+        background-image: repeating-linear-gradient(
+          45deg,
+          transparent 0 12px,
+          rgba(255, 255, 255, 0.05) 12px 13px
+        );
+      }
+      .label {
+        padding: 12px 18px;
+        border: 1.5px solid currentColor;
+        border-radius: 4px;
+      }
+      .meta {
+        position: absolute;
+        left: 18px;
+        top: -36px;
+        font:
+          12px/1 ui-monospace,
+          monospace;
+        letter-spacing: 0.18em;
+        color: #888;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <div class="meta">SPLIT · 1920×1080 · card 960 | video 960</div>
+      <div class="region card-region"><span class="label">CARD · 960×1080</span></div>
+      <div class="region video-region"><span class="label">VIDEO · 960×1080</span></div>
+    </div>
+  </body>
+</html>

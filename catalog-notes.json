@@ -28,7 +28,7 @@
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "agentic-qe-fleet": {
-  "purpose": "not-installed",
+  "purpose": "開源 AI 測試平台：一組 agents 同 skills 支援產品各階段嘅 QA",
   "source": "https://github.com/proffesor-for-testing/agentic-qe"
  },
  "ai-seo": {
@@ -136,7 +136,7 @@
   "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "chengfeng-videocut": {
-  "purpose": "中文口播剪輯、字幕修正、畫面及匯出 plugin 集合；需外置 Runtime／雲端 ASR 審查及 Windows 小試",
+  "purpose": "中文口播剪輯、字幕修正、畫面同匯出嘅 plugin 集合；要另外裝 Runtime 同雲端語音轉文字",
   "source": "https://github.com/Agentchengfeng/chengfeng-videocut-skills"
  },
  "choreograph": {
@@ -178,6 +178,10 @@
  "community-marketing": {
   "purpose": "規劃社群定位、頻道及互動",
   "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "competitive-analysis": {
+  "purpose": "策略層面嘅競爭格局文件：按成交影響加權嘅功能對比、價格同定位圖、按客群嘅輸贏分析、0 至 12 個月建議",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "competitive-intelligence-monitor": {
   "purpose": "整理競品新動態及上次以來變化",
@@ -296,7 +300,7 @@
   "source": "https://github.com/xdx888999/xdx-lab-design-skill"
  },
  "design-taste": {
-  "purpose": "style-suite-discovery; Chinese-support-unverified; not-installed",
+  "purpose": "24 個設計 skill：十種風格定位，每種有同一份 brief 嘅前後對比示範",
   "source": "https://github.com/madebymustafa/design-taste"
  },
  "diagram-design": {
@@ -328,7 +332,7 @@
   "source": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill"
  },
  "edit-video": {
-  "purpose": "reference-only-not-selectable",
+  "purpose": "Herk Edit Kit 嘅剪片 skill：按逐字稿剪片，做 reels 同 Shorts",
   "source": "https://github.com/nateherkai/hyperframes-student-kit"
  },
  "editorial-card-screenshot": {
@@ -340,7 +344,7 @@
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "embedded-captions": {
-  "purpose": "reference-only-not-selectable",
+  "purpose": "HyperFrames 舊字幕 workflow skill，上游 2026-10-21 已退役；字幕做法而家喺 hyperframes 嘅 references/captions.md",
   "source": "https://github.com/heygen-com/hyperframes"
  },
  "emil-design-eng": {
@@ -352,7 +356,7 @@
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
  },
  "erduo-broll": {
-  "purpose": "由字幕驅動嘅 B-roll skill 集合，可以用 HyperFrames 或者 Remotion 渲染，整合 shotcraft 鏡頭卡（細型項目，未驗證）",
+  "purpose": "由字幕驅動嘅 B-roll skill 集合，用 HyperFrames 或 Remotion 渲染，整合 shotcraft 鏡頭卡（細型項目）",
   "source": "https://github.com/erduo1998-cell/erduo-broll-loop-engineering"
  },
  "events": {
@@ -392,7 +396,7 @@
   "source": "package"
  },
  "generative-media-skills": {
-  "purpose": "MuAPI來源保留；生成圖片／短片優先用已實測 generative-media-higgsfield 改寫版",
+  "purpose": "MuAPI 生成圖片同短片嘅 skill 集合（上游原檔喺 upstream/）；用 Higgsfield 就用自家改寫嘅 generative-media-higgsfield",
   "source": "https://github.com/SamurAIGPT/Generative-Media-Skills"
  },
  "gestures": {
@@ -403,6 +407,10 @@
   "purpose": "整理產品定位及上市溝通材料",
   "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
+ "go-to-market-planner": {
+  "purpose": "跨部門上市計劃：分級同準備期、各部門負責人同限期、成功指標、風險表、上市當日清單同回滾步驟",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "gpt-image-2-style-library": {
   "purpose": "GPT Image 出圖 prompt 模板庫：27 套模板嘅用途、要點同避坑索引，連完整模板內文（UI、資訊圖、海報、電商、品牌、建築、攝影、插畫、角色、文檔）。簡體中文為主",
   "source": "https://github.com/freestylefly/awesome-gpt-image-2"
@@ -410,6 +418,10 @@
  "gpt-image-skills": {
   "purpose": "GPT Image 2／2.5／2.6 出圖同改圖嘅 prompt 寫法同約 190 個分類圖庫例子，另加由參考圖反推 prompt（中英雙語）。冇收 CLI，出圖用 Higgsfield CLI 或者 Codex",
   "source": "https://github.com/wuyoscar/GPT-Image2-Skill"
+ },
+ "gpt-taste": {
+  "purpose": "AIDA 結構加滿版 GSAP 捲動動效嘅 marketing 頁（React／Tailwind）；淨係叫名先用，上游已改做舊版保留",
+  "source": "https://github.com/Leonxlnx/taste-skill-classics"
  },
  "grainy-plane-style": {
   "purpose": "顆粒棱面插畫; raster prompt, not website engine",
@@ -432,7 +444,7 @@
   "source": "https://github.com/greensock/gsap-skills"
  },
  "gzh-design": {
-  "purpose": "Chinese WeChat article typography; six current editorial themes; AGPL-3.0-or-later; catalog-only, explicitly not generic website engine",
+  "purpose": "微信公眾號文章排版，六個編輯風格主題（AGPL-3.0-or-later）；唔係通用網站設計",
   "source": "https://github.com/isjiamu/gzh-design-skill"
  },
  "halftone-ui-collage": {
@@ -512,7 +524,7 @@
   "source": "https://github.com/heygen-com/hyperframes"
  },
  "hyperframes-video-beats": {
-  "purpose": "reference-only-not-selectable",
+  "purpose": "Herk Edit Kit 嘅影片節奏 skill，配合 HyperFrames 動態卡片同模板",
   "source": "https://github.com/nateherkai/hyperframes-student-kit"
  },
  "image": {
@@ -607,6 +619,10 @@
   "purpose": "以公開理論模擬多種行銷觀點",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
+ "marketing-funnel-plan": {
+  "purpose": "一頁紙全漏斗計劃：每階段指標同目標、最大漏位、集中做邊一兩個渠道、90 日重點",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "marketing-ideas": {
   "purpose": "按資源及目標提出推廣點子",
   "source": "https://github.com/coreyhaines31/marketingskills"
@@ -668,7 +684,7 @@
   "source": "https://github.com/yanliudesign/muji-style-skill"
  },
  "naksha-full-plugin": {
-  "purpose": "not-installed",
+  "purpose": "Claude Code 等工具用嘅虛擬設計團隊 plugin：30 個角色、70 個指令",
   "source": "https://github.com/Adityaraj0421/naksha-studio"
  },
  "neo-brutalist-poster": {
@@ -807,6 +823,10 @@
   "purpose": "用模板及真實資料規劃大量 SEO 頁面",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
+ "proposal-writer": {
+  "purpose": "寫銷售提案或者工作範圍（SOW）：客戶處境、分階段方案、包同唔包、報價有效期、里程碑同下一步",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "prospecting": {
   "purpose": "尋找並篩選符合 ICP 的潛在客戶",
   "source": "https://github.com/coreyhaines31/marketingskills"
@@ -880,8 +900,8 @@
   "source": "https://github.com/mattpocock/skills"
  },
  "resolving-merge-conflicts": {
-  "purpose": "not-installed",
-  "source": "https://github.com/mattpocock/skills"
+  "purpose": "解 git merge conflict 嘅做法（上游已經改做文件，唔再係 skill）",
+  "source": "https://github.com/mattpocock/skills/blob/main/docs/engineering/resolving-merge-conflicts.md"
  },
  "retention-analysis": {
   "purpose": "分析留存、流失及活躍行為",
@@ -1031,6 +1051,10 @@
   "purpose": "root-cause-debugging-method",
   "source": "https://github.com/obra/superpowers"
  },
+ "talking-head-recut": {
+  "purpose": "將現有講者片加上同逐字稿同步嘅設計卡（標題、lower third、數據、引言、畫中畫），9:16／16:9／4:5，原片唔郁；用 HyperFrames 渲染，繁中用 Noto Sans HK／TC",
+  "source": "自家維護（改編自 heygen-com/hyperframes 已退役版本同 notedit/vtake-skills）"
+ },
  "taste-skill": {
   "purpose": "",
   "source": "https://github.com/Leonxlnx/taste-skill"
@@ -1071,6 +1095,10 @@
   "purpose": "將 AI 味重嘅介面改到似設計過（授權 CC-BY-4.0，用咗要署名）",
   "source": "https://github.com/heydamir/unslop"
  },
+ "user-research-synthesis": {
+  "purpose": "將訪談同問卷歸納成主題（附出現次數同原話）、痛點表、功能需求排先後、工作流程比較同 roadmap 建議",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "using-git-worktrees": {
   "purpose": "worktree-isolation-method",
   "source": "https://github.com/obra/superpowers"
@@ -1104,7 +1132,7 @@
   "source": "https://github.com/Vincentwei1021/video-shotcraft"
  },
  "video-use": {
-  "purpose": "以逐字稿揀 take、剪輯／字幕／波形預覽，附 Manim；源碼已審但需改雲端轉錄、Windows／繁中適配後小試",
+  "purpose": "按逐字稿揀 take、剪輯、字幕同波形預覽，附 Manim；轉錄要用雲端服務，Windows 同繁中要自己調",
   "source": "https://github.com/browser-use/video-use"
  },
  "viral-video-remake-skill": {
@@ -1112,7 +1140,7 @@
   "source": "https://github.com/beatra-ai/viral-video-remake-skill"
  },
  "visual-diff": {
-  "purpose": "not-installed",
+  "purpose": "Diffy 視覺回歸測試 CLI：比較網頁改版前後嘅截圖差異",
   "source": "https://github.com/DiffyWebsite/diffy-cli"
  },
  "visual-explainer": {

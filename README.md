@@ -42,6 +42,7 @@ Catalog 分兩層：`~/.ai-dev-workflow/catalog/` 放精選，`~/.ai-dev-workflo
 
 - 重複：用途相同就只留一個。留邊個嘅次序：自己寫嘅，然後有上游維護嘅，然後內容最完整嘅；冇上游嘅打和就輸。用途只係部分重疊唔算重複。
 - 過時：上游已經刪除、退役或者被取代；或者內文依賴已經退役嘅工具、指令、model 或者 API。上游耐冇更新唔算過時。
+- 判斷重複或者替代之前，要讀晒兩邊嘅 SKILL.md 同 references，寫低各自實際交出乜嘢（輸出結構、步驟、範本）。唔可以淨係睇描述、名、檔案大小，或者上游一句「舊版」之類嘅講法。
 - 上游退役或者冇咗上游嘅 skill，要搵一個有人維護、做到同一件事嘅替代品，因為 catalog 要可以持續更新。搵到就換，舊嘅封存；暫時搵唔到就喺每月報告講明，下個月再搵。
 
 冇 git 來源嘅 skill 每月人手睇一次：而家只有 `style-presets`，佢嘅 preset 喺 typeui.sh 網站發佈。冇 skill 檔案、只記用途同來源嘅項目放喺 `catalog-notes.json`，索引會列做參考項目。
@@ -74,19 +75,21 @@ python -X utf8 -m unittest discover -s tests
 
 ## 換機還原
 
+Catalog 嘅檔案唔喺呢個 repo。還原靠一份 catalog 快照 ZIP；冇 ZIP 都可以按紀錄由上游重新攞，但客戶檔案只喺 ZIP。
+
 1. 喺新機裝 Git、Python 3.11 或以上、Claude 同 Codex，用原有帳戶登入。Clone 呢個 repo，喺 repo 根目錄開 PowerShell。
-2. 用私人儲存裝置將舊機 `~/.ai-dev-workflow/.local-backups/` 入面嘅 `ai-setup-migration-2026-11-21.zip` 帶去新機，放入新機嘅 `Downloads`。呢份 ZIP 包含 57 個下載 skills 同三個設計 skills 嘅自家檔。首次還原時，用 PowerShell 解壓到新機嘅工作目錄。
+2. 用私人儲存裝置將舊機 `~/.ai-dev-workflow/.local-backups/` 入面最新嘅 `catalog-<日期>.zip` 帶去新機嘅 `Downloads`，解壓到工作目錄。ZIP 入面係 `catalog/<名>/`，包括上游 skills、自家 skills 嘅已安裝副本，同 `zh-hk-ad-poster` 嘅客戶品牌檔同示例（呢啲唔入 repo）。
 
    ```powershell
    $stateDir = Join-Path $HOME '.ai-dev-workflow'
-   $archivePath = Join-Path $HOME 'Downloads/ai-setup-migration-2026-11-21.zip'
+   $archivePath = Join-Path $HOME 'Downloads/catalog-2026-12-01.zip'
    Expand-Archive -LiteralPath $archivePath -DestinationPath $stateDir
    ```
 
-   同一個資料夾仲有 `ai-setup-image-skills-2026-11-21.zip`，包含四個圖片同影片 prompt 來源：`ecommerce-visual-copywriting`、`gpt-image-skills`、`gpt-image-2-style-library`、`image-video-prompts`。要用就一齊帶過去，用同一個方法解壓（將 `$archivePath` 換成呢份 ZIP）。入面路徑一樣係 `catalog/<名>/`。解壓前先確認新機嘅 `catalog/` 入面冇呢四個同名資料夾：`Expand-Archive` 唔加 `-Force` 唔會覆蓋已有檔案，但會逐個報錯，結果新舊檔案會混埋一齊。
+   解壓前先確認新機嘅 `catalog/` 係空嘅：`Expand-Archive` 唔加 `-Force` 唔會覆蓋已有檔案，但會逐個報錯，新舊檔案會混埋一齊。
 
-3. 解壓後，下載 skills 喺 `catalog/`，設計來源喺 `design-source/skills/`，兩者都喺 `$stateDir` 入面。喺新機嗰份 [catalog-sources.json](catalog-sources.json)，將設計來源嘅 `path` 改成 `design-source/skills` 嘅實際絕對路徑，例如 `C:/Users/Philip/.ai-dev-workflow/design-source/skills`。
-4. 跑同步預覽。如果見到設計 skill 顯示 `skipped`，先核對上一步嘅路徑。安裝後，檢查 index 嘅 skill 數目同唯讀 profile。
+3. [catalog-sources.json](catalog-sources.json) 指去 OneDrive 入面嘅 `design skill` 資料夾。新機 OneDrive 路徑唔同就改返；暫時冇嗰個資料夾，同步會顯示 `skipped`，ZIP 入面嘅已安裝副本照用得。
+4. 跑同步，再檢查 index 嘅 skill 數目同唯讀 profile。
 
    ```powershell
    python -X utf8 sync.py
@@ -95,13 +98,19 @@ python -X utf8 -m unittest discover -s tests
    Get-Content -LiteralPath (Join-Path $HOME '.codex/pw.config.toml')
    ```
 
-   第一份備份配合呢版 repo，空白目錄應該有 **87 個 catalog skills**，包括 repo 內 27 個、下載 57 個、設計 3 個。連第二份 ZIP 一齊解壓就係 **91 個**。兩邊自訂 `grilling` 另計。開 `codex -p pw` 就用 Astra、`high` 同 `read-only`。
+   2026-12-01 嘅快照應該有 **251 個 catalog skills** 同 89 個參考項目。自訂 `grilling` 另計。開 `codex -p pw` 就用 Astra、`high` 同 `read-only`。
+
+**冇 ZIP 點算**
+
+- 自家 skills：`catalog-local/` 由同步直接裝；`design skill` 嘅三個由 OneDrive 抄。
+- 上游 skills：按 [catalog-upstream.json](catalog-upstream.json) 記錄嘅 repo、路徑同 commit 取回，放入 `~/.ai-dev-workflow/catalog/<名>/`，再跑同步。有 `local patches` 嘅 skill（睇佢哋嘅 `SOURCE.txt`）要重做嗰啲改動。
+- `zh-hk-ad-poster` 嘅客戶檔案冇其他備份。
 
 **要另外處理嘅項目**
 
-- MotionSites 會員文字同官方元件按設計工作坊規定留喺舊機。ZIP 包含自家設計規則、例子同素材索引。新機要用到索引指向嘅會員原件，就要經原有授權渠道重新取得。
+- MotionSites 會員文字同官方元件按設計工作坊規定留喺舊機。新機要用到索引指向嘅會員原件，就要經原有授權渠道重新取得。
 - 日常模型同 effort、Claude 嘅 `skillOverrides.grilling`、外掛、MCP 連線同 hooks 要按需要重設。Claude 嘅 ORCA hooks 亦需要裝返 `orca-agent-hook.exe`。登入資料留畀各平台重新授權。
-- 如果要補返其餘 catalog，按 [catalog-upstream.json](catalog-upstream.json) 記錄嘅來源同 commit 取回需要嘅版本，其他參考卡可查 [catalog-notes.json](catalog-notes.json)。放返入 `~/.ai-dev-workflow/catalog/` 後再跑同步，index 就會更新。
+- 每月檢查任務嘅 prompt 唔喺呢個 repo。快照 ZIP 入面有一份（`scheduled-tasks/monthly-skills-catalog-review/SKILL.md`），新機用佢重建排程任務。
 
 ## Codex 角色嘅兩個限制
 

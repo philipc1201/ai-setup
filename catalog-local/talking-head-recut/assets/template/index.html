@@ -1,0 +1,154 @@
+<!doctype html>
+<!--
+  Talking Head Recut root composition. Copy to the project root as index.html.
+  Replace every value marked EDIT. The root holds only the video, decorative
+  frames and one host per card; each card is its own file in compositions/.
+  Tested shape: 1080x1920, 12 s, four cards, rendered with HyperFrames CLI 0.10.4 on 2026-12-01.
+-->
+<html lang="zh-Hant-HK">
+  <head>
+    <meta charset="utf-8" />
+    <!-- EDIT: canvas size -->
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        /* EDIT: themeId palette from SKILL.md (noir shown) */
+        --bg: #1a1a1a;
+        --text: #f1f1f1;
+        --accent-0: #4cc9f0;
+        --accent-1: #f72585;
+        --accent-2: #4ade80;
+        --accent-3: #fb923c;
+        --accent-4: #a78bfa;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1080px;   /* EDIT: canvas width */
+        height: 1920px;  /* EDIT: canvas height */
+        overflow: hidden;
+        background: #000;
+      }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      /* Untimed wrappers. #video-wrap crops with clip-path; #video-move reframes with
+         x, y and scale. Neither gets a CSS transform (GSAP owns it). */
+      #video-wrap {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        clip-path: inset(0px 0px 0px 0px round 0px);
+      }
+      #video-move { position: absolute; inset: 0; }
+      #bg-video {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;   /* EDIT: canvas width */
+        height: 1920px;  /* EDIT: canvas height */
+        object-fit: cover;
+      }
+      /* Pip window chrome; delete when no card uses pip. EDIT: the pip rectangle. */
+      #pip-ring {
+        position: absolute;
+        left: 738px;
+        top: 28px;
+        width: 312px;
+        height: 555px;
+        border-radius: 16px;
+        box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.85), 0 24px 60px -20px rgba(0, 0, 0, 0.6);
+        opacity: 0;
+        z-index: 3;
+      }
+      /* Card hosts paint above the video. */
+      #card-01 { z-index: 2; }
+    </style>
+  </head>
+  <body>
+    <!-- EDIT: data-duration = ffprobe duration of the input (or the outro end), width, height -->
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="12"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="video-wrap">
+        <div id="video-move">
+          <!-- The user's video, untouched, with its own sound. EDIT: data-duration. -->
+          <video
+            id="bg-video"
+            class="clip"
+            src="assets/input-video.mp4"
+            playsinline
+            data-has-audio="true"
+            data-start="0"
+            data-duration="12"
+            data-track-index="0"
+          ></video>
+        </div>
+      </div>
+      <div id="pip-ring" data-layout-ignore></div>
+
+      <!-- One host per card: id, data-composition-id and the scene's timeline key match.
+           Cards never overlap in time, so they share lane 1. EDIT: start, duration, size. -->
+      <div
+        id="card-01"
+        data-composition-id="card-01"
+        data-composition-src="compositions/card-01.html"
+        data-start="0.3"
+        data-duration="3"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+    </div>
+    <script>
+      (function () {
+        const W = 1080, H = 1920; // EDIT: canvas size
+        const tl = gsap.timeline({ paused: true });
+
+        // Video rectangles for this canvas, from references/layouts/*.html. EDIT.
+        const FULL = { x: 0, y: 0, w: W, h: H, r: 0 };
+        const STACK = { x: 0, y: 0, w: 1080, h: 844, r: 0 };
+        const PIP = { x: 738, y: 28, w: 312, h: 555, r: 16 };
+
+        // Cover the rectangle with the canvas-sized video: uniform scale about the
+        // centre, then crop the wrapper to the rectangle. No left/top/width/height.
+        function frameVars(r) {
+          const s = Math.max(r.w / W, r.h / H);
+          return {
+            move: { x: r.x + r.w / 2 - W / 2, y: r.y + r.h / 2 - H / 2, scale: s },
+            clip: "inset(" + r.y + "px " + (W - r.x - r.w) + "px " + (H - r.y - r.h) + "px " + r.x + "px round " + r.r + "px)",
+          };
+        }
+        function setFrame(r, t) {
+          const f = frameVars(r);
+          tl.set("#video-move", f.move, t);
+          tl.set("#video-wrap", { clipPath: f.clip }, t);
+        }
+        // Re-frame only in a gap between cards, 0.5 to 0.7 s.
+        function reframe(r, t, d) {
+          const f = frameVars(r);
+          tl.to("#video-move", Object.assign({ duration: d, ease: "power2.inOut" }, f.move), t);
+          tl.to("#video-wrap", { clipPath: f.clip, duration: d, ease: "power2.inOut" }, t);
+        }
+
+        // EDIT: one line per layout change, at the gap before the card that needs it.
+        setFrame(FULL, 0);
+        // reframe(STACK, 3.3, 0.6);
+        // Pip: raise the video above the opaque card, show the ring, then undo both.
+        // tl.set("#video-wrap", { zIndex: 4 }, 6.6);
+        // reframe(PIP, 6.6, 0.6);
+        // tl.fromTo("#pip-ring", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 7.0);
+        // tl.to("#pip-ring", { opacity: 0, duration: 0.15, ease: "power2.in" }, 9.1);
+        // reframe(FULL, 9.1, 0.5);
+        // tl.set("#video-wrap", { zIndex: 1 }, 9.6);
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["main"] = tl;
+      })();
+    </script>
+  </body>
+</html>

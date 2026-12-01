@@ -1,0 +1,103 @@
+<!--
+  Frame: polaroid, white photo frame with a Caveat label and blue washi tape, upright
+
+  When to use
+    - Casual, personal, warm: interviews, memoirs, vlogs.
+    - Layouts: split, stack, pip. Styles: academic, whiteboard, editorial, xhs.
+    - Skip on overlay; portrait pip gets cramped (prefer hairline).
+    - Keep it upright: the upstream design removed the tilt on purpose.
+
+  How to apply in index.html
+    The polaroid is a sibling drawn BEHIND #video-wrap (lower z-index). The video
+    rectangle passed to reframe() is the photo window; the polaroid card sits around
+    it with 14 px padding on three sides and 64 px at the bottom for the label. It is
+    not timed: fade its opacity in the root timeline for its layout stretch. Never
+    tween left/top/width/height; a new layout gets its own polaroid div.
+
+    Example for a video rectangle { x: 254, y: 154, w: 1412, h: 794 }:
+    <div id="polaroid-stack" class="frame-deco frame-deco--polaroid" data-layout-ignore
+         style="left:240px; top:140px; width:1440px; height:872px; opacity:0;">
+      <div class="polaroid-caption">speaker, 2026</div>
+      <div class="washi"></div>
+    </div>
+
+    .frame-deco--polaroid { position: absolute; z-index: 0; background: #fefefe;
+      box-shadow: 0 28px 60px -18px rgba(0,0,0,.55), 0 4px 12px rgba(0,0,0,.12); }
+    #video-wrap { z-index: 1; }   (above the polaroid)
+    The caption font is Caveat (assets/fonts, @font-face in index.html). Chinese
+    caption text needs the Traditional Chinese face from SKILL.md (Fonts).
+
+  The CSS and diagram below come from the upstream design; take the label, tape and
+  shadow treatment from them, but do not nest #video-wrap inside the polaroid.
+-->
+<!--
+  Label and tape CSS from the upstream design (use with the header above):
+    .polaroid-caption { position: absolute; bottom: 18px; left: 0; right: 0; text-align: center;
+      font: 700 32px/1 "Caveat", ui-serif, cursive; color: #1d1c1a; }
+    .washi { position: absolute; top: 12px; left: 20%; width: 120px; height: 28px;
+      background: rgba(180,210,235,.85);
+      background-image: repeating-linear-gradient(90deg, transparent 0 6px, rgba(255,255,255,.3) 6px 7px);
+      box-shadow: 0 3px 8px rgba(0,0,0,.15); }
+-->
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>frame · polaroid (white photo frame + caveat label, no tilt)</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a0c12; color: #fff;
+               font-family: ui-sans-serif, system-ui, sans-serif; }
+  .stage { position: relative; width: 1920px; height: 1080px;
+           transform-origin: top left; transform: scale(0.5);
+           background: #0a0c12; overflow: hidden; }
+  .frame-deco { position: absolute; left: 240px; top: 70px; width: 1440px; height: 940px; }
+  .polaroid-card {
+    position: absolute; inset: 24px;
+    background: #fefefe; padding: 14px 14px 64px;
+    box-shadow: 0 28px 60px -18px rgba(0,0,0,.55), 0 4px 12px rgba(0,0,0,.12);
+    box-sizing: border-box;
+  }
+  .polaroid-photo {
+    position: relative; width: 100%; height: calc(100% - 50px);
+    overflow: hidden; background: #1a1f2e;
+    background-image: repeating-linear-gradient(45deg,
+      transparent 0 12px, rgba(255,255,255,.05) 12px 13px);
+  }
+  .v-label { position: absolute; left: 24px; top: 24px;
+             padding: 8px 14px; border: 1px solid rgba(255,255,255,.45);
+             border-radius: 3px; color: rgba(255,255,255,.7);
+             font: 600 16px/1 ui-monospace, monospace; letter-spacing: .14em; }
+  .polaroid-caption {
+    position: absolute; bottom: 18px; left: 0; right: 0;
+    text-align: center;
+    font: 700 32px/1 "Caveat", ui-serif, cursive;
+    color: #1d1c1a;
+  }
+  .washi {
+    position: absolute; top: 12px; left: 20%;
+    width: 120px; height: 28px;
+    background: rgba(180,210,235,.85);
+    background-image: repeating-linear-gradient(90deg,
+      transparent 0 6px, rgba(255,255,255,.3) 6px 7px);
+    box-shadow: 0 3px 8px rgba(0,0,0,.15);
+  }
+  .note { position: absolute; left: 240px; bottom: 18px; right: 240px;
+          text-align: center; color: rgba(255,255,255,.5);
+          font: 14px/1.4 ui-monospace, monospace; letter-spacing: .12em; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="frame-deco">
+      <div class="polaroid-card">
+        <div class="polaroid-photo">
+          <span class="v-label">VIDEO</span>
+        </div>
+        <div class="polaroid-caption">speaker · 2026</div>
+      </div>
+      <div class="washi"></div>
+    </div>
+    <div class="note">POLAROID: white frame, Caveat handwritten caption, blue washi tape on top. Upright (no tilt).</div>
+  </div>
+</body>
+</html>
