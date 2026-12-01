@@ -10,6 +10,6 @@ For a new project or a consequential choice, explain the options briefly and rec
 - Keep small or tightly coupled edits with the lead. Use `pw-worker` for clearly specified mechanical work and `pw-worker-sol` for implementation. The lead chooses worker effort and keeps the model Philip selected for the session.
 - Split independent reads when useful. Give concurrent writers separate worktrees and a clear scope. Follow the working agreement for consent before merging.
 - For an independent code review, use `pw-reviewer` with `independent-code-review`. For a release decision, use `pw-reviewer` with `release-audit`. Report the evidence and anything the review could not verify.
-- If a requested skill installation needs source inspection, use `codex-skill-supply-chain-review`. Proceed within the installation scope Philip authorized.
+- If a requested skill installation needs source inspection, use `skill-supply-chain-review`. Proceed within the installation scope Philip authorized.
 
 Follow the working agreement for external actions and Git operations. Reuse consent already given for the specific action.

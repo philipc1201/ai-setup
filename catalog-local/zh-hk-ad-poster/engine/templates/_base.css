@@ -1,0 +1,69 @@
+/* Shared base for every poster template.
+   render.py replaces {{FONTS_URI}} with the file:/// URI of the Windows font folder. */
+
+/* ---- Fonts: local() first, then the font file itself so it works offline ---- */
+@font-face { font-family: "PE Serif HK"; font-style: normal; font-weight: 200 900; font-display: block;
+  src: local("Noto Serif HK"), url("{{FONTS_URI}}/NotoSerifHK-VF.ttf") format("truetype"); }
+@font-face { font-family: "PE Serif TC"; font-style: normal; font-weight: 200 900; font-display: block;
+  src: local("Noto Serif TC"), url("{{FONTS_URI}}/NotoSerifTC-VF.ttf") format("truetype"); }
+@font-face { font-family: "PE Sans HK"; font-style: normal; font-weight: 100 900; font-display: block;
+  src: local("Noto Sans HK"), url("{{FONTS_URI}}/NotoSansHK-VF.ttf") format("truetype"); }
+@font-face { font-family: "PE Sans TC"; font-style: normal; font-weight: 100 900; font-display: block;
+  src: local("Noto Sans TC"), url("{{FONTS_URI}}/NotoSansTC-VF.ttf") format("truetype"); }
+@font-face { font-family: "PE Kai"; font-style: normal; font-weight: 400; font-display: block;
+  src: local("DFKai-SB"), local("BiauKai"), url("{{FONTS_URI}}/kaiu.ttf") format("truetype"); }
+
+/* ---- Reset ---- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+
+html, body {
+  width: var(--w); height: var(--h);
+  overflow: hidden;
+  background: var(--paper);
+}
+
+/* ---- CJK typography rules (zh-Hant-HK) ---- */
+body {
+  position: relative;
+  font-family: var(--font-body);
+  font-weight: var(--body-weight, 500);
+  color: var(--ink);
+  line-height: 1.7;                 /* body copy */
+  letter-spacing: 0;                /* CJK: no tracking */
+  font-style: normal;
+  font-synthesis: none;             /* never fake bold or italic */
+  font-kerning: normal;
+  line-break: strict;               /* no line start with 。，、」 or small kana */
+  word-break: normal;
+  overflow-wrap: normal;
+  text-spacing-trim: space-all;     /* keep full-width punctuation at full width */
+  text-autospace: no-autospace;     /* render CJK/Latin spacing exactly as typed */
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+i, em, cite, address, var, dfn { font-style: normal; }
+* { font-style: normal !important; }
+
+.display {
+  font-family: var(--font-display);
+  line-height: 1.3;                 /* display type */
+}
+
+/* Title lines: one span per manual line, never auto-wrapped (render.py shrinks to fit). */
+.title .line { display: block; white-space: nowrap; }
+[data-fit] { white-space: nowrap; min-width: 0; }
+
+/* ---- Background and logo ---- */
+.bg {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: var(--bg-pos, center center);
+  transform: translate(var(--bg-offset-x, 0px), var(--bg-offset-y, 0px)) scale(var(--bg-scale, 1));
+  transform-origin: center center;
+  z-index: 0;
+}
+.logo { display: block; height: var(--logo-h); width: auto; z-index: 5; }
+
+#qa-report { display: none; }

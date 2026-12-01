@@ -1,6 +1,6 @@
 ---
 name: project-bootstrap
-description: Create a minimal project AI profile before implementation by interviewing the user one question at a time, choosing a primary harness/write owner, selecting only relevant skill packs, and generating project instruction files after approval. For website projects, also selects the staged website-production flow and first vertical slice.
+description: Create a minimal project AI profile before implementation by interviewing the user one question at a time, choosing a primary harness and write owner, pointing to the catalog skills that fit, and generating project instruction files after approval. For website projects, also selects the staged website-production flow and first vertical slice.
 disable-model-invocation: true
 argument-hint: "[project or repository]"
 ---
@@ -25,7 +25,7 @@ Determine:
 4. primary harness;
 5. normal write owner;
 6. project type and stack;
-7. required packs;
+7. catalog skills that fit (read `CATALOG-INDEX.md`; list them in the project instructions, do not copy them into the project);
 8. design exploration need;
 9. verification/release standard.
 
@@ -44,7 +44,7 @@ campaign page
 landing page
 ```
 
-recommend the `website-production` pack.
+recommend the catalog skill `website-production-flow`.
 
 Also determine:
 
@@ -67,9 +67,7 @@ Do not default to a complete homepage or full site in the first build.
 Present:
 
 - project profile;
-- chosen skill root;
-- active packs;
-- excluded packs;
+- catalog skills to use;
 - agent roles;
 - model route;
 - first milestone;
@@ -79,13 +77,12 @@ Wait for approval.
 
 ## Generate
 
-After approval, create from templates:
+After approval, create:
 
 ```text
 AGENTS.md
 CLAUDE.md
 PROJECT.md
-SKILL-PROFILE.yml
 .cursor/rules/project.mdc
 docs/DECISIONS.md
 docs/CURRENT-HANDOFF.md
@@ -101,7 +98,5 @@ docs/SECTION-STATUS.yml
 docs/ASSET-MAP.csv
 docs/WEBSITE-QA.md
 ```
-
-Install only approved project packs into the primary harness root.
 
 Stop before implementation.

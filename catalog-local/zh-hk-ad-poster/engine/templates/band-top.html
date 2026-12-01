@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<title>band-top</title>
+<style>
+{{BASE_CSS}}
+{{ROOT_VARS}}
+/* band-top: headline band over the top third, image below, info rows at the bottom.
+   Tunable vars: --band-h --band-alpha --title-size --title-weight --subtitle-size
+   --info-size --info-cols --cta-size --logo-h --foot-scrim-h --foot-scrim-alpha */
+:root {
+  --band-h: 36%;
+  --band-alpha: 94%;
+  --title-size: 150px;
+  --title-weight: 800;
+  --subtitle-size: 48px;
+  --info-size: 36px;
+  --info-cols: 2;
+  --cta-size: 40px;
+  --logo-h: 120px;
+  --foot-scrim-h: 28%;
+  --foot-scrim-alpha: 90%;
+}
+body.safe-story { --band-h: 42%; --foot-scrim-h: 40%; --info-cols: 1; --info-size: 40px; }
+
+.band {
+  position: absolute; left: 0; right: 0; top: 0; height: var(--band-h); z-index: 1;
+  background: linear-gradient(to bottom,
+    color-mix(in srgb, var(--paper) var(--band-alpha), transparent) 0,
+    color-mix(in srgb, var(--paper) var(--band-alpha), transparent) calc(100% - 96px),
+    transparent 100%);
+}
+.head {
+  position: absolute; z-index: 2;
+  left: var(--pad); right: var(--pad); top: var(--safe-top);
+  height: calc(var(--band-h) - var(--safe-top) - 48px);
+  display: flex; align-items: center; gap: 40px;
+}
+.titles { flex: 1; min-width: 0; }
+.title {
+  font-size: var(--title-size); font-weight: var(--title-weight); color: var(--ink);
+}
+.rule { width: 96px; height: 4px; background: var(--accent-large); margin: 14px 0 22px; }
+.subtitle {
+  font-size: var(--subtitle-size); font-weight: 600; color: var(--accent);
+}
+.head .logo { align-self: flex-start; flex: none; }
+
+.foot-scrim {
+  position: absolute; left: 0; right: 0; bottom: 0; height: var(--foot-scrim-h); z-index: 1;
+  background: linear-gradient(to bottom, transparent 0,
+    color-mix(in srgb, var(--paper) var(--foot-scrim-alpha), transparent) 45%,
+    color-mix(in srgb, var(--paper) var(--foot-scrim-alpha), transparent) 100%);
+}
+.foot {
+  position: absolute; z-index: 2;
+  left: var(--pad); right: var(--pad); bottom: var(--safe-bottom);
+  border-top: 2px solid var(--accent-large);
+  padding-top: 22px;
+}
+.info {
+  display: grid; grid-template-columns: repeat(var(--info-cols), minmax(0, 1fr));
+  column-gap: 40px; row-gap: 2px;
+}
+.row { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.row .num { display: none; }
+.row::before {
+  content: ""; flex: none; width: 10px; height: 10px; background: var(--accent-large);
+  transform: rotate(45deg);
+}
+.row .txt {
+  display: block; flex: 1; font-size: var(--info-size); font-weight: 600; color: var(--ink);
+}
+body.no-info.no-cta .foot { display: none; }
+body.no-info .foot .info { display: none; }
+.cta {
+  margin-top: 14px; font-size: var(--cta-size); font-weight: 700; color: var(--accent);
+}
+{{EXTRA_CSS}}
+</style>
+</head>
+<body {{BODY_ATTRS}}>
+{{BG}}
+<div class="band"></div>
+<header class="head">
+  <div class="titles">
+    <div class="title display" data-fit data-qa="title">{{TITLE}}</div>
+    <div class="rule"></div>
+    <!--if:subtitle--><div class="subtitle display" data-fit data-qa="subtitle">{{SUBTITLE}}</div><!--end:subtitle-->
+  </div>
+  <!--if:logo-->{{LOGO}}<!--end:logo-->
+</header>
+<div class="foot-scrim"></div>
+<footer class="foot">
+  <ul class="info">{{INFO}}</ul>
+  <!--if:cta--><div class="cta" data-fit data-qa="cta">{{CTA}}</div><!--end:cta-->
+</footer>
+<script>
+{{QA_SCRIPT}}
+</script>
+</body>
+</html>

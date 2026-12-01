@@ -1,4 +1,8 @@
 {
+ "ab-test-readout": {
+  "purpose": "解讀已完成 A/B 實驗",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "ab-testing": {
   "purpose": "experiment-design-method",
   "source": "https://github.com/coreyhaines31/marketingskills"
@@ -6,6 +10,10 @@
  "accessibility": {
   "purpose": "WCAG-2.2-audit-and-remediation",
   "source": "https://github.com/addyosmani/web-quality-skills"
+ },
+ "account-plan": {
+  "purpose": "整理重點客戶關係、續約風險及增長機會",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "acid-depth-poster": {
   "purpose": "酸性實驗海報; raster prompt, not website engine",
@@ -26,6 +34,10 @@
  "ai-seo": {
   "purpose": "AI-search-visibility-strategy",
   "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "algorithmic-art": {
+  "purpose": "用 p5.js 參數與 seeded randomness 創作",
+  "source": "https://github.com/anthropics/skills"
  },
  "analytics": {
   "purpose": "marketing-measurement-method",
@@ -105,15 +117,23 @@
  },
  "brandkit": {
   "purpose": "brand-world-concept-board-generator",
-  "source": "https://github.com/Leonxlnx/taste-skill"
+  "source": "https://github.com/Leonxlnx/imagegen-skills"
  },
  "break-ui": {
   "purpose": "",
   "source": "https://github.com/emilkowalski/skills"
  },
+ "campaign-analytics": {
+  "purpose": "用本地 JSON 計算廣告歸因、漏斗及 ROI",
+  "source": "https://github.com/alirezarezvani/claude-skills"
+ },
  "canvas-design": {
-  "purpose": "not-installed",
+  "purpose": "創作靜態海報及平面圖像",
   "source": "https://github.com/anthropics/skills"
+ },
+ "chart-data-extractor": {
+  "purpose": "從圖表圖片讀取近似數值",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "chengfeng-videocut": {
   "purpose": "中文口播剪輯、字幕修正、畫面及匯出 plugin 集合；需外置 Runtime／雲端 ASR 審查及 Windows 小試",
@@ -139,9 +159,17 @@
   "purpose": "deep-module-and-interface-design",
   "source": "https://github.com/mattpocock/skills"
  },
+ "codex-autoresearch": {
+  "purpose": "Codex plugin：用 benchmark、實驗紀錄同 dashboard 管理反覆量度嘅優化循環（要裝同 build 先用到）",
+  "source": "https://github.com/TheGreenCedar/codex-autoresearch"
+ },
  "codex-comic": {
   "purpose": "Chinese hand-drawn educational comic style",
   "source": "https://github.com/SyMind/codex-comic"
+ },
+ "cohort-analysis": {
+  "purpose": "定義 cohort 並比較留存、LTV 及行為",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "cold-email": {
   "purpose": "撰寫 B2B 潛客開發電郵與跟進序列",
@@ -150,6 +178,10 @@
  "community-marketing": {
   "purpose": "規劃社群定位、頻道及互動",
   "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "competitive-intelligence-monitor": {
+  "purpose": "整理競品新動態及上次以來變化",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "competitor-profiling": {
   "purpose": "從網址建立有來源的競品檔案",
@@ -162,6 +194,10 @@
  "constraint-driven-development": {
   "purpose": "explicit project quality criteria",
   "source": "https://github.com/addyosmani/agent-skills"
+ },
+ "content-repurposer": {
+  "purpose": "把一份內容改寫成多平台格式",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "content-strategy": {
   "purpose": "content-portfolio-strategy",
@@ -191,9 +227,21 @@
   "purpose": "手作擬物靜物; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
  },
+ "creator-brand-kit": {
+  "purpose": "整理創作者定位、受眾與語調",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
+ "creator-media-kit": {
+  "purpose": "整理創作者贊助提案及合作資料",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "cro": {
   "purpose": "conversion-diagnosis-and-experiment-method",
   "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "customer-journey-map": {
+  "purpose": "整理由認識到採用及推薦的客戶旅程",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "customer-research": {
   "purpose": "customer-insight-method",
@@ -210,6 +258,26 @@
  "cyber-terminal-schematic": {
   "purpose": "賽博終端示意圖; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "dashboard-brief": {
+  "purpose": "把商業問題整理成 dashboard 規格",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
+ "dask": {
+  "purpose": "參考 Dask 分散式及超記憶體資料處理",
+  "source": "https://github.com/K-Dense-AI/claude-scientific-skills"
+ },
+ "data-analysis-standard": {
+  "purpose": "用問題、假設及信心整理產品數據分析",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
+ "data-pipeline-spec": {
+  "purpose": "設計 ETL／ELT 資料管道規格",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
+ "data-quality-audit": {
+  "purpose": "找缺值、重複、範圍及新鮮度問題",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "database-migration-profile": {
   "purpose": "expand-contract-migration-safety-lane",
@@ -232,7 +300,7 @@
   "source": "https://github.com/madebymustafa/design-taste"
  },
  "diagram-design": {
-  "purpose": "Ready for pinned source-only catalog preservation under the parent-approved hybrid audit, carrying these limitations. Third-party direct-fetch icons are not cleared for use. No automatic runtime execution, native discovery or end-to-end render approval. For the GED demo, use self-drawn geometry/local fonts without external icons, fonts or scripts as directed by the lead.",
+  "purpose": "品牌化圖表：架構圖、流程圖、時序圖、ER、時間線、矩陣同各類數據圖（第三方 icon 直接引用前要確認授權）",
   "source": "https://github.com/cathrynlavery/diagram-design"
  },
  "diffusionstudio-lottie": {
@@ -331,6 +399,10 @@
   "purpose": "",
   "source": "https://github.com/emilkowalski/skills"
  },
+ "go-to-market": {
+  "purpose": "整理產品定位及上市溝通材料",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "gpt-image-2-style-library": {
   "purpose": "GPT Image 出圖 prompt 模板庫：27 套模板嘅用途、要點同避坑索引，連完整模板內文（UI、資訊圖、海報、電商、品牌、建築、攝影、插畫、角色、文檔）。簡體中文為主",
   "source": "https://github.com/freestylefly/awesome-gpt-image-2"
@@ -339,17 +411,9 @@
   "purpose": "GPT Image 2／2.5／2.6 出圖同改圖嘅 prompt 寫法同約 190 個分類圖庫例子，另加由參考圖反推 prompt（中英雙語）。冇收 CLI，出圖用 Higgsfield CLI 或者 Codex",
   "source": "https://github.com/wuyoscar/GPT-Image2-Skill"
  },
- "gpt-taste": {
-  "purpose": "opinionated-marketing-page-build-engine",
-  "source": "https://github.com/Leonxlnx/taste-skill"
- },
  "grainy-plane-style": {
   "purpose": "顆粒棱面插畫; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
- },
- "grill-me": {
-  "purpose": "manual-grilling-entrypoint",
-  "source": "https://github.com/mattpocock/skills"
  },
  "grill-with-docs": {
   "purpose": "documented-grilling-entrypoint",
@@ -358,6 +422,10 @@
  "grilling": {
   "purpose": "上游原版，供比較用。Philip 要求用廣東話挑戰計劃時，按全域工作協議讀該平台已安裝嘅自訂 grilling。",
   "source": "https://github.com/mattpocock/skills"
+ },
+ "growth-experiment-backlog": {
+  "purpose": "建立並排序增長實驗假設",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "gsap-skills": {
   "purpose": "GSAP 官方 skill 集合：core、timeline、ScrollTrigger、plugins、React、效能",
@@ -381,11 +449,23 @@
  },
  "high-end-visual-design": {
   "purpose": "high-end-style-specific-design-engine",
-  "source": "https://github.com/Leonxlnx/taste-skill"
+  "source": "https://github.com/Leonxlnx/taste-skill-classics"
  },
  "hk-tw-marketing": {
   "purpose": "香港／台灣市場 marketing 文案（只有紀錄，本機冇檔案）",
   "source": ""
+ },
+ "hook-writer": {
+  "purpose": "為文章／短片／電郵寫多角度開場",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
+ "hotclip": {
+  "purpose": "將講座、課程、訪談或直播長片轉成候選短片，包含轉寫、片段挑選、直屏構圖、字幕、封面與輸出檢查",
+  "source": "https://github.com/xixihhhh/hotclip"
+ },
+ "hreflang-i18n": {
+  "purpose": "檢查同生成 hreflang，對照多語版本內容係咪一致、本地化格式啱唔啱；適合中英雙語或者多地區網站（已加香港備註）",
+  "source": "https://github.com/AgriciDaniel/claude-seo"
  },
  "huashu-design": {
   "purpose": "中文設計 skill：網頁、App 原型、App Store 宣傳圖、小紅書圖文、可編輯 PPTX、動畫、資訊圖（偏簡體中文用法）",
@@ -410,10 +490,6 @@
  "hyperframes-community-skills": {
   "purpose": "HyperFrames 社群 skill 集合：3D 字幕、解說片、vlog、p5 動畫等特定做法",
   "source": "https://github.com/heygen-com/hyperframes-community-skills"
- },
- "hyperframes-core": {
-  "purpose": "HTML-timeline-media-contract-for-hyperframes-render",
-  "source": "https://github.com/heygen-com/hyperframes"
  },
  "hyperframes-figma": {
   "purpose": "",
@@ -457,7 +533,7 @@
  },
  "industrial-brutalist-ui": {
   "purpose": "brutalist-style-specific-design-engine",
-  "source": "https://github.com/Leonxlnx/taste-skill"
+  "source": "https://github.com/Leonxlnx/taste-skill-classics"
  },
  "influencer-marketing": {
   "purpose": "",
@@ -471,9 +547,9 @@
   "purpose": "16 個介面設計 skill：用色、排字、排版、動效、accessibility、介面審視同變體比較",
   "source": "https://github.com/jakubkrehel/skills"
  },
- "jiji262-claude-design": {
-  "purpose": "Source preservation gate satisfied; ready for source-only catalog storage at this exact pin. Adoption gate passed, native discovery/runtime not tested. Chinese suitability still unverified; do not claim native Chinese layout support.",
-  "source": "https://github.com/jiji262/claude-design-skill"
+ "jupyter-notebook": {
+  "purpose": "建立或編輯可重現 notebook",
+  "source": "https://github.com/openai/skills"
  },
  "last30days": {
   "purpose": "recent public discussion research with dated sources",
@@ -486,6 +562,10 @@
  "launch": {
   "purpose": "規劃公開發布、beta／waitlist 與後續宣傳",
   "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "launch-readiness": {
+  "purpose": "整理發布前各部門準備程度",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "lconcept-case-study": {
   "purpose": "L-Concept-specific-capability",
@@ -511,237 +591,13 @@
   "purpose": "",
   "source": "https://github.com/emilkowalski/skills"
  },
+ "lifecycle-crm-plan": {
+  "purpose": "規劃按行為觸發的客戶 lifecycle 訊息",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "link-building": {
   "purpose": "",
   "source": "https://github.com/coreyhaines31/marketingskills"
- },
- "local-commerce-account-plan": {
-  "purpose": "整理重點客戶關係、續約風險及增長機會",
-  "source": "local-download"
- },
- "local-commerce-campaign-analytics": {
-  "purpose": "用本地 JSON 計算廣告歸因、漏斗及 ROI",
-  "source": "local-download"
- },
- "local-commerce-competitive-analysis": {
-  "purpose": "比較競爭者功能、定位與策略影響",
-  "source": "local-download"
- },
- "local-commerce-competitive-intelligence-monitor": {
-  "purpose": "整理競品新動態及上次以來變化",
-  "source": "local-download"
- },
- "local-commerce-competitor-alternatives": {
-  "purpose": "製作競品替代及比較頁",
-  "source": "local-download"
- },
- "local-commerce-conversion-rate-optimization": {
-  "purpose": "把頁面摩擦診斷轉成排序實驗",
-  "source": "local-download"
- },
- "local-commerce-customer-journey-map": {
-  "purpose": "整理由認識到採用及推薦的客戶旅程",
-  "source": "local-download"
- },
- "local-commerce-email-campaign": {
-  "purpose": "撰寫培育、上線或 onboarding 電郵序列",
-  "source": "local-download"
- },
- "local-commerce-go-to-market": {
-  "purpose": "整理產品定位及上市溝通材料",
-  "source": "local-download"
- },
- "local-commerce-growth-experiment-backlog": {
-  "purpose": "建立並排序增長實驗假設",
-  "source": "local-download"
- },
- "local-commerce-lifecycle-crm-plan": {
-  "purpose": "規劃按行為觸發的客戶 lifecycle 訊息",
-  "source": "local-download"
- },
- "local-commerce-marketing-funnel-plan": {
-  "purpose": "規劃全漏斗指標、渠道與改善重點",
-  "source": "local-download"
- },
- "local-commerce-messaging-framework": {
-  "purpose": "统一品牌價值主張、證據及用語",
-  "source": "local-download"
- },
- "local-commerce-paid-acquisition-plan": {
-  "purpose": "規劃付費獲客預算、渠道及測試（有已知問題，用之前要修正）",
-  "source": "local-download"
- },
- "local-commerce-partnership-proposal": {
-  "purpose": "撰寫 B2B 合作提案",
-  "source": "local-download"
- },
- "local-commerce-pricing-strategy": {
-  "purpose": "整理 SaaS 定價模型、分級與推出策略",
-  "source": "local-download"
- },
- "local-commerce-proposal-writer": {
-  "purpose": "把客戶問題寫成銷售提案／工作範圍",
-  "source": "local-download"
- },
- "local-commerce-referral-program-design": {
-  "purpose": "設計轉介紹機制、獎勵及反濫用",
-  "source": "local-download"
- },
- "local-commerce-retention-loop-design": {
-  "purpose": "把啟動行為連到持續使用習慣",
-  "source": "local-download"
- },
- "local-commerce-sales-battlecard": {
-  "purpose": "製作特定競品的一頁銷售對照卡",
-  "source": "local-download"
- },
- "local-commerce-sales-forecasting-model": {
-  "purpose": "整理 pipeline 營收預測與情境",
-  "source": "local-download"
- },
- "local-commerce-seo-content-brief": {
-  "purpose": "把 keyword 與搜尋意圖轉成文章 brief",
-  "source": "local-download"
- },
- "local-commerce-social-ad-campaign": {
-  "purpose": "規劃社媒付費 campaign 及素材文案",
-  "source": "local-download"
- },
- "local-commerce-user-research-synthesis": {
-  "purpose": "把用戶訪談及問卷綜合成主題",
-  "source": "local-download"
- },
- "local-content-algorithmic-art": {
-  "purpose": "用 p5.js 參數與 seeded randomness 創作",
-  "source": "local-download"
- },
- "local-content-canvas-design": {
-  "purpose": "創作靜態海報及平面圖像",
-  "source": "local-download"
- },
- "local-content-content-humanizer": {
-  "purpose": "檢查制式英文表達及套用品牌語調",
-  "source": "local-download"
- },
- "local-content-content-repurposer": {
-  "purpose": "把一份內容改寫成多平台格式",
-  "source": "local-download"
- },
- "local-content-creator-brand-kit": {
-  "purpose": "整理創作者定位、受眾與語調",
-  "source": "local-download"
- },
- "local-content-creator-media-kit": {
-  "purpose": "整理創作者贊助提案及合作資料",
-  "source": "local-download"
- },
- "local-content-go-to-market-planner": {
-  "purpose": "規劃分級上市及跨團隊活動",
-  "source": "local-download"
- },
- "local-content-hook-writer": {
-  "purpose": "為文章／短片／電郵寫多角度開場",
-  "source": "local-download"
- },
- "local-content-launch-readiness": {
-  "purpose": "整理發布前各部門準備程度",
-  "source": "local-download"
- },
- "local-content-newsletter-writer": {
-  "purpose": "按創作者語調寫一期 newsletter",
-  "source": "local-download"
- },
- "local-content-press-release": {
-  "purpose": "整理一項真實公告成新聞稿",
-  "source": "local-download"
- },
- "local-content-short-form-script": {
-  "purpose": "為 15–60 秒直式短片安排節奏",
-  "source": "local-download"
- },
- "local-content-speech": {
-  "purpose": "以 OpenAI Audio API 合成旁白",
-  "source": "local-download"
- },
- "local-content-transcribe": {
-  "purpose": "以 OpenAI API 轉錄及標註說話者",
-  "source": "local-download"
- },
- "local-content-youtube-full": {
-  "purpose": "用 TranscriptAPI 搜尋 YouTube 及讀字幕",
-  "source": "local-download"
- },
- "local-data-ab-test-readout": {
-  "purpose": "解讀已完成 A/B 實驗",
-  "source": "local-download"
- },
- "local-data-chart-data-extractor": {
-  "purpose": "從圖表圖片讀取近似數值",
-  "source": "local-download"
- },
- "local-data-cohort-analysis": {
-  "purpose": "定義 cohort 並比較留存、LTV 及行為",
-  "source": "local-download"
- },
- "local-data-dashboard-brief": {
-  "purpose": "把商業問題整理成 dashboard 規格",
-  "source": "local-download"
- },
- "local-data-dask": {
-  "purpose": "參考 Dask 分散式及超記憶體資料處理",
-  "source": "local-download"
- },
- "local-data-data-analysis-standard": {
-  "purpose": "用問題、假設及信心整理產品數據分析",
-  "source": "local-download"
- },
- "local-data-data-pipeline-spec": {
-  "purpose": "設計 ETL／ELT 資料管道規格",
-  "source": "local-download"
- },
- "local-data-data-quality-audit": {
-  "purpose": "找缺值、重複、範圍及新鮮度問題",
-  "source": "local-download"
- },
- "local-data-jupyter-notebook": {
-  "purpose": "建立或編輯可重現 notebook",
-  "source": "local-download"
- },
- "local-data-metric-tree-builder": {
-  "purpose": "把北極星指標拆成可行動 driver tree",
-  "source": "local-download"
- },
- "local-data-metrics-framework": {
-  "purpose": "建立 KPI／North Star／AARRR／HEART 架構",
-  "source": "local-download"
- },
- "local-data-pdf": {
-  "purpose": "PDF 讀取、建立與版面檢查參考",
-  "source": "local-download"
- },
- "local-data-polars": {
-  "purpose": "參考 Polars 表達式、lazy query 及 ETL",
-  "source": "local-download"
- },
- "local-data-product-health-analysis": {
-  "purpose": "對照目標解讀產品健康度",
-  "source": "local-download"
- },
- "local-data-retention-analysis": {
-  "purpose": "分析留存、流失及活躍行為",
-  "source": "local-download"
- },
- "local-data-scikit-learn": {
-  "purpose": "機器學習前處理、訓練及評估參考",
-  "source": "local-download"
- },
- "local-data-sql-query-explainer": {
-  "purpose": "解釋、撰寫及檢視 SQL",
-  "source": "local-download"
- },
- "local-plugin-codex-autoresearch": {
-  "purpose": "以 benchmark、實驗記錄及 dashboard 管理反覆優化的 plugin 參考",
-  "source": "local-download"
  },
  "manus-ui-style": {
   "purpose": "Six Manus style archetypes with CJK font intent; missing LICENSE; metadata only, brand-specific and not installable",
@@ -759,6 +615,10 @@
   "purpose": "定義可重複的 marketing 檢查循環",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
+ "marketing-os": {
+  "purpose": "營銷內容規劃與文案。短片工作優先讀 hooks.md、copy-frameworks.md；需要完整文案流程才讀 copy.md 及其相關文件",
+  "source": "https://github.com/Yuzzyuk/marketing-os"
+ },
  "marketing-plan": {
   "purpose": "以 AARRR 組織完整多章行銷計劃",
   "source": "https://github.com/coreyhaines31/marketingskills"
@@ -768,12 +628,24 @@
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
  "media-use": {
-  "purpose": "reference-only-not-selectable",
+  "purpose": "幫 HyperFrames 影片搵或者整素材：音樂、音效、圖片、配音、字幕稿、調色同混音，HeyGen 或免費本地工具",
   "source": "https://github.com/heygen-com/hyperframes"
+ },
+ "mengto-web-effects": {
+  "purpose": "28 個網頁動效同視覺效果配方：捲動文字揭示、漸進模糊、漸變邊框、游標光效、粒子背景，加 landing page 同 pricing page 結構清單",
+  "source": "https://github.com/MengTo/Skills"
+ },
+ "messaging-framework": {
+  "purpose": "统一品牌價值主張、證據及用語",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
+ "metrics-framework": {
+  "purpose": "建立 KPI／North Star／AARRR／HEART 架構",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "minimalist-ui": {
   "purpose": "minimal-style-specific-design-engine",
-  "source": "https://github.com/Leonxlnx/taste-skill"
+  "source": "https://github.com/Leonxlnx/taste-skill-classics"
  },
  "ml4t-trading-research": {
   "purpose": "量化／algo trading 研究方法集合：資料、特徵、回測、驗證、組合風險、上線，重點係防止 lookahead、資料洩漏同回測過度擬合",
@@ -802,6 +674,10 @@
  "neo-brutalist-poster": {
   "purpose": "新粗野主義海報; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
+ },
+ "newsletter-writer": {
+  "purpose": "按創作者語調寫一期 newsletter",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "next-bundle-optimizer": {
   "purpose": "",
@@ -863,9 +739,17 @@
   "purpose": "暖紙流程主視覺; raster prompt, not website engine",
   "source": "https://github.com/FANzR-arch/Phil-design-skills"
  },
+ "partnership-proposal": {
+  "purpose": "撰寫 B2B 合作提案",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "paywalls": {
   "purpose": "設計應用內升級畫面及功能限制提示",
   "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "pdf": {
+  "purpose": "PDF 讀取、建立與版面檢查參考",
+  "source": "https://github.com/openai/skills"
  },
  "performance": {
   "purpose": "field-and-lab-performance-diagnostician",
@@ -883,6 +767,10 @@
   "purpose": "real browser flow and regression checks",
   "source": "https://github.com/microsoft/playwright"
  },
+ "polars": {
+  "purpose": "參考 Polars 表達式、lazy query 及 ETL",
+  "source": "https://github.com/K-Dense-AI/claude-scientific-skills"
+ },
  "ponytail": {
   "purpose": "寫 code 時用最少而完整嘅改動：先睇現有 code、標準庫、已裝 dependency，再寫新嘢；驗證、錯誤處理、安全、accessibility 唔削。只收 prompt，冇裝 plugin 同 hooks",
   "source": "https://github.com/DietrichGebert/ponytail"
@@ -895,6 +783,10 @@
   "purpose": "CJK-aware HTML presentation Design DNA; Apache-2.0; fixed-stage deck styling and heuristic layout guard, not native responsive website engine",
   "source": "https://github.com/dakjdakd/PPT-Design-DNA"
  },
+ "press-release": {
+  "purpose": "整理一項真實公告成新聞稿",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "pricing": {
   "purpose": "研究付費意願、包裝與價格呈現",
   "source": "https://github.com/coreyhaines31/marketingskills"
@@ -902,6 +794,10 @@
  "printable-docs": {
   "purpose": "Traditional-Chinese-print-editorial-layout; 39 A4 templates",
   "source": "https://github.com/sam33339999/printable-docs-skill"
+ },
+ "product-health-analysis": {
+  "purpose": "對照目標解讀產品健康度",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "product-marketing": {
   "purpose": "derived-marketing-context-builder",
@@ -987,6 +883,14 @@
   "purpose": "not-installed",
   "source": "https://github.com/mattpocock/skills"
  },
+ "retention-analysis": {
+  "purpose": "分析留存、流失及活躍行為",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
+ "retention-loop-design": {
+  "purpose": "把啟動行為連到持續使用習慣",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "reverse-any-video": {
   "purpose": "",
   "source": "https://github.com/heygen-com/hyperframes"
@@ -1011,9 +915,17 @@
   "purpose": "製作 pitch、one-pager、demo 及銷售材料",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
+ "sales-forecasting-model": {
+  "purpose": "整理 pipeline 營收預測與情境",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "schema": {
   "purpose": "產生並驗證網站 JSON-LD 結構化資料",
   "source": "https://github.com/coreyhaines31/marketingskills"
+ },
+ "scikit-learn": {
+  "purpose": "機器學習前處理、訓練及評估參考",
+  "source": "https://github.com/K-Dense-AI/claude-scientific-skills"
  },
  "security-audit": {
   "purpose": "Cloudflare 出嘅分階段安全審計：逐項獨立驗證，輸出機器可讀嘅發現",
@@ -1039,9 +951,17 @@
   "purpose": "strategic-content-SEO-diagnosis",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
+ "seo-content-brief": {
+  "purpose": "把 keyword 與搜尋意圖轉成文章 brief",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "short-form-edit": {
   "purpose": "hook-gate-open-loop-editorial-method-with-local-validators",
   "source": "https://github.com/nateherkai/hyperframes-student-kit"
+ },
+ "short-form-script": {
+  "purpose": "為 15–60 秒直式短片安排節奏",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "signup": {
   "purpose": "改善註冊／試用流程的摩擦",
@@ -1063,9 +983,25 @@
   "purpose": "organic-social-content-strategy",
   "source": "https://github.com/coreyhaines31/marketingskills"
  },
+ "social-account-doctor": {
+  "purpose": "帳戶診斷、同類內容搜尋、熱門作品拆解，以及根據自己的素材改寫標題、開頭、封面文字和腳本",
+  "source": "https://github.com/JuneYaooo/social-account-doctor"
+ },
+ "social-ad-campaign": {
+  "purpose": "規劃社媒付費 campaign 及素材文案",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
+ },
  "source-driven-development": {
   "purpose": "version-matched implementation references",
   "source": "https://github.com/addyosmani/agent-skills"
+ },
+ "speech": {
+  "purpose": "以 OpenAI Audio API 合成旁白",
+  "source": "https://github.com/openai/skills"
+ },
+ "sql-query-explainer": {
+  "purpose": "解釋、撰寫及檢視 SQL",
+  "source": "https://github.com/mohitagw15856/pm-claude-skills"
  },
  "stem-illustration": {
   "purpose": "Chinese-bilingual-scientific-illustration-style; 24 templates",
@@ -1073,7 +1009,7 @@
  },
  "style-presets": {
   "purpose": "67 個現成視覺風格 preset（字體、色彩、間距），用嚟快速定方向或者比較；一個入口，入面逐個分開",
-  "source": "local-download (typeui.sh presets)"
+  "source": "https://www.typeui.sh/design-skills（bergside/typeui，網站發佈，唔喺 git，每月人手睇）"
  },
  "subagent-driven-development": {
   "purpose": "delegated-plan-executor",
@@ -1095,10 +1031,6 @@
   "purpose": "root-cause-debugging-method",
   "source": "https://github.com/obra/superpowers"
  },
- "talking-head-recut": {
-  "purpose": "overlay-only-9x16-recut-with-Traditional-Chinese-font",
-  "source": "https://github.com/heygen-com/hyperframes"
- },
  "taste-skill": {
   "purpose": "",
   "source": "https://github.com/Leonxlnx/taste-skill"
@@ -1111,9 +1043,17 @@
   "purpose": "full-system-STRIDE-risk-assessment-suite",
   "source": "https://github.com/fr33d3m0n/threat-modeling"
  },
+ "tiktok-viral-hooks": {
+  "purpose": "按 hook 類型與題材發現短片拆解、文稿片段及故事結構案例",
+  "source": "https://github.com/shixinzhang/tiktok-viral-hooks"
+ },
  "trading-skills": {
   "purpose": "74 個實戰交易 skill：選股、技術同市場分析、財報、倉位管理、回測審視",
   "source": "https://github.com/tradermonty/claude-trading-skills"
+ },
+ "transcribe": {
+  "purpose": "以 OpenAI API 轉錄及標註說話者",
+  "source": "https://github.com/openai/skills"
  },
  "travel-collage-postcard": {
   "purpose": "旅行拼貼明信片; raster prompt, not website engine",
@@ -1167,6 +1107,10 @@
   "purpose": "以逐字稿揀 take、剪輯／字幕／波形預覽，附 Manim；源碼已審但需改雲端轉錄、Windows／繁中適配後小試",
   "source": "https://github.com/browser-use/video-use"
  },
+ "viral-video-remake-skill": {
+  "purpose": "拆解參考短片的開頭、段落與行動提示，再圍繞自己的題材重寫分鏡",
+  "source": "https://github.com/beatra-ai/viral-video-remake-skill"
+ },
  "visual-diff": {
   "purpose": "not-installed",
   "source": "https://github.com/DiffyWebsite/diffy-cli"
@@ -1188,7 +1132,7 @@
   "source": "https://github.com/xiaopu-ai/web-design"
  },
  "web-design-guidelines": {
-  "purpose": "not-installed",
+  "purpose": "按 Vercel Web Interface Guidelines 審視 UI code：accessibility、UX 同最佳做法",
   "source": "https://github.com/vercel-labs/agent-skills"
  },
  "web-quality-audit": {
@@ -1275,8 +1219,8 @@
   "purpose": "skill-authoring-method",
   "source": "https://github.com/obra/superpowers"
  },
- "yyh211-frontend-design": {
-  "purpose": "Chinese-language general frontend guidance: typography, palettes, composition, motion and anti-template review.",
-  "source": "https://github.com/YYH211/Claude-meta-skill"
+ "youtube-full": {
+  "purpose": "用 yt-dlp、youtube-transcript-api 同 RSS 讀 YouTube 字幕、搜尋影片同追蹤頻道，唔使 API key",
+  "source": "https://github.com/alirezarezvani/claude-skills"
  }
 }

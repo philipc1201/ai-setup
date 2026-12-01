@@ -26,6 +26,30 @@
 
 Catalog 入面冇任何 skill 係一定要用或者唔准用。上游 skills 嘅檔案喺 `~/.ai-dev-workflow/catalog/`，唔喺呢個 repo。
 
+## Catalog 收錄同封存準則
+
+Catalog 分兩層：`~/.ai-dev-workflow/catalog/` 放精選，`~/.ai-dev-workflow/catalog-archive/<日期>/<原因>/` 放封存項目，封存唔會刪除，要用就搬返出嚟。精選即係去咗重複同過時之後剩低嘅全部，冇數量上限。
+
+**收新 skill**
+
+- 做嘢真係遇到缺口先收。每月檢查嘅網上搜尋只係出建議，唔會自動加。
+- 每次收都要 Philip 同意。收之前做來源審核（授權、script、網絡、付費 API、prompt injection、同現有 skill 撞名）。
+- 中文 skill：設計類繁簡都收，用嘅時候字體換 TC 或者 HK 版，標點跟港式。文案類（用語、語氣、廣告法）唔收新嘅；出中文文案一律經 `zh-hk-copy`。
+
+**封存**
+
+只睇兩樣，唔睇用量：
+
+- 重複：用途相同就只留一個。留邊個嘅次序：自己寫嘅，然後有上游維護嘅，然後內容最完整嘅；冇上游嘅打和就輸。用途只係部分重疊唔算重複。
+- 過時：上游已經刪除、退役或者被取代；或者內文依賴已經退役嘅工具、指令、model 或者 API。上游耐冇更新唔算過時。
+- 上游退役或者冇咗上游嘅 skill，要搵一個有人維護、做到同一件事嘅替代品，因為 catalog 要可以持續更新。搵到就換，舊嘅封存；暫時搵唔到就喺每月報告講明，下個月再搵。
+
+冇 git 來源嘅 skill 每月人手睇一次：而家只有 `style-presets`，佢嘅 preset 喺 typeui.sh 網站發佈。冇 skill 檔案、只記用途同來源嘅項目放喺 `catalog-notes.json`，索引會列做參考項目。
+
+客戶資料唔入呢個 repo。自家 skill 如果附咗客戶檔案（例如 `zh-hk-ad-poster` 嘅品牌檔同示例），repo 只放 skill 本身，客戶檔案只留喺本機 catalog；換機時要另外帶。
+
+每月檢查列出封存建議，Philip 批咗先搬。搬嘅時候喺封存資料夾寫 `README.md` 講原因，同時刪走 `catalog-notes.json` 同 `catalog-upstream.json` 嘅對應項目，再跑同步更新 index。
+
 ## 改完點安裝
 
 先睇會改乜（唔會寫任何嘢）：
