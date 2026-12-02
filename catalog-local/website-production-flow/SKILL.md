@@ -109,6 +109,8 @@ The brief must specify:
 
 “Premium”, “cinematic”, “modern”, and “clean” are not acceptance criteria.
 
+For a Hong Kong Traditional Chinese site, take the page set, nav labels, home-section order and CTA wording for the client's industry from `zh-hk-website-copy` as the starting point, then adjust to the client's evidence.
+
 ## Phase 3. Explore bounded directions
 
 When multiple directions are needed, invoke `style-lanes`.
