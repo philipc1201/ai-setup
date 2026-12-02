@@ -109,6 +109,7 @@ Catalog 嘅檔案唔喺呢個 repo。還原靠一份 catalog 快照 ZIP；冇 ZI
 **要另外處理嘅項目**
 
 - MotionSites 會員文字同官方元件按設計工作坊規定留喺舊機。新機要用到索引指向嘅會員原件，就要經原有授權渠道重新取得。
+- HyperFrames CLI 嘅使用統計喺新機要再關一次：`node <catalog>/hyperframes/scripts/plugin-cli.mjs telemetry disable`。
 - 日常模型同 effort、Claude 嘅 `skillOverrides.grilling`、外掛、MCP 連線同 hooks 要按需要重設。Claude 嘅 ORCA hooks 亦需要裝返 `orca-agent-hook.exe`。登入資料留畀各平台重新授權。
 - 每月檢查任務嘅 prompt 唔喺呢個 repo。快照 ZIP 入面有一份（`scheduled-tasks/monthly-skills-catalog-review/SKILL.md`），新機用佢重建排程任務。
 

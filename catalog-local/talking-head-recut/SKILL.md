@@ -20,7 +20,7 @@ Plain subtitles only: hyperframes `references/captions.md`. A video built from n
   ```
 
   Every `$HF <command>` below is what `hyperframes-cli` writes as `npx hyperframes <command>`.
-- Everything here runs locally and free: ffmpeg, local Whisper, local Chrome render. Do not log in, use `cloud`, `lambda`, `cloudrun`, `share` or `publish`, or upload anything unless the person asks. This skill sends no telemetry and does not run `skills update`.
+- Everything here runs locally and free: ffmpeg, local Whisper, local Chrome render. Do not log in, use `cloud`, `lambda`, `cloudrun`, `share` or `publish`, or upload anything unless the person asks. This skill sends no feedback reports or usage notes of its own and does not run `skills update`. The HyperFrames CLI itself counts command usage by default (anonymous unless signed in to HeyGen); check with `$HF telemetry status`. Philip turned it off on this machine on 2026-12-02 (`$HF telemetry disable`); it does not change what the CLI can do. On a new machine, run that once.
 
 ## Project layout
 

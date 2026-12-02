@@ -10,7 +10,7 @@ Renamed to `talking-head-recut`; transcription moved to local Whisper via `hyper
 
 ## Changes made locally (2026-12-01)
 
-- Invoked directly: removed the `/hyperframes` intent-layer routing, `BRIEF.md`, `npx hyperframes skills update talking-head-recut` and `--skill=talking-head-recut`; the CLI runs through the hyperframes skill's launcher; no telemetry.
+- Invoked directly: removed the `/hyperframes` intent-layer routing, `BRIEF.md`, `npx hyperframes skills update talking-head-recut` and `--skill=talking-head-recut`; the CLI runs through the hyperframes skill's launcher; the skill sends no feedback of its own (the CLI's own usage counters are covered in SKILL.md).
 - One sub-composition per card (`compositions/card-XX.html`) instead of every card in one `index.html`, following the current guidance against dense single-file timelines.
 - The video moves with transforms on an inner wrapper and is cropped with `clip-path` on its outer wrapper; no more `left`/`top`/`width`/`height` tweens on `#video-wrap`. Frames fade in and out per layout instead of moving.
 - The video keeps its own sound (`data-has-audio="true"`) instead of a muted video plus a separate `<audio>` of the same file. `media-contract.test.mjs` rewritten to pin this and the re-framing math.
