@@ -45,7 +45,7 @@ Catalog 分兩層：`~/.ai-dev-workflow/catalog/` 放精選，`~/.ai-dev-workflo
 - 判斷重複或者替代之前，要讀晒兩邊嘅 SKILL.md 同 references，寫低各自實際交出乜嘢（輸出結構、步驟、範本）。唔可以淨係睇描述、名、檔案大小，或者上游一句「舊版」之類嘅講法。
 - 上游退役或者冇咗上游嘅 skill，要搵一個有人維護、做到同一件事嘅替代品，因為 catalog 要可以持續更新。搵到就換，舊嘅封存；暫時搵唔到就喺每月報告講明，下個月再搵。
 
-冇 git 來源嘅 skill 每月人手睇一次：而家只有 `style-presets`，佢嘅 preset 喺 typeui.sh 網站發佈。冇 skill 檔案、只記用途同來源嘅項目放喺 `catalog-notes.json`，索引會列做參考項目。
+而家每個 skill 都有 git 上游或者係自家寫。`style-presets` 嘅上游係 `bergside/awesome-design-skills`；typeui.sh 網站上更新嘅 preset 要付費解鎖，唔收。冇 skill 檔案、只記用途同來源嘅項目放喺 `catalog-notes.json`，索引會列做參考項目。
 
 客戶資料唔入呢個 repo。自家 skill 如果附咗客戶檔案（例如 `zh-hk-ad-poster` 嘅品牌檔同示例），repo 只放 skill 本身，客戶檔案只留喺本機 catalog；換機時要另外帶。
 

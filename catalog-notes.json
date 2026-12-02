@@ -1029,7 +1029,7 @@
  },
  "style-presets": {
   "purpose": "67 個現成視覺風格 preset（字體、色彩、間距），用嚟快速定方向或者比較；一個入口，入面逐個分開",
-  "source": "https://www.typeui.sh/design-skills（bergside/typeui，網站發佈，唔喺 git，每月人手睇）"
+  "source": "https://github.com/bergside/awesome-design-skills"
  },
  "subagent-driven-development": {
   "purpose": "delegated-plan-executor",
