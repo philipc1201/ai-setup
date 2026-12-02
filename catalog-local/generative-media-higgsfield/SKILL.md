@@ -5,7 +5,7 @@ description: Create cinematic stills and short generated video shots through an 
 
 # Generative Media — Higgsfield adaptation
 
-A local adaptation of the useful shot-direction ideas in Generative Media Skills, using the official Higgsfield CLI instead of MuAPI wrappers. It is not a port of every MuAPI feature. Read [provider-map.md](references/provider-map.md) when translating an existing recipe or resolving a model mismatch.
+A local adaptation of the useful shot-direction ideas in Generative Media Skills, using the official Higgsfield CLI instead of MuAPI wrappers. It is not a port of every MuAPI feature. Read [provider-map.md](references/provider-map.md) when translating an existing recipe or resolving a model mismatch. For the exact CLI commands, current model IDs and cost checks, the catalog skill `image-gen-cli` (tested 2026-11-21) is the authority; where the two differ, follow image-gen-cli.
 
 ## Direct the shot
 

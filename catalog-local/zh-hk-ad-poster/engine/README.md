@@ -5,7 +5,7 @@ AI 出一張冇字嘅背景，引擎用電腦已裝嘅真字體排中文字同 l
 ## 用法
 
 ```bash
-python -I render.py spec.json out.png [--report] [--keep-html] [--strict] [--browser PATH]
+python -I render.py spec.json out.png [--report] [--keep-html] [--no-qa] [--strict] [--browser PATH] [--budget MS]
 ```
 
 - 每張大約 30 秒（Edge 啟動同等字體載入）。
@@ -27,7 +27,7 @@ python -I render.py spec.json out.png [--report] [--keep-html] [--strict] [--bro
 | `info` | 最多 5 行資料 |
 | `cta` | 最尾一行行動呼籲 |
 | `font` | `serif`、`sans`、`kai` |
-| `colors` | `ink`、`accent`（細字，要夠深）、`accent_large`、`paper` |
+| `colors` | `ink`、`accent`（細字，要夠深）、`accent_large`、`paper`。每個品牌都要由 `brands/<品牌>.md` 抄色板入嚟；唔填就用中性預設色（藍灰），唔係品牌色 |
 | `vars` | 直接覆寫模板嘅 CSS 變數，例如 `--bg-offset-y` |
 
 ## 模板同背景要配對
@@ -38,7 +38,7 @@ python -I render.py spec.json out.png [--report] [--keep-html] [--strict] [--bro
 | `panel-bottom` | 下面約 45% 低細節，主體喺上半 |
 | `centered-classic` | 中上同底部都要平靜；主體細，或者喺中間偏側 |
 
-背景同模板唔配，資料就會壓喺主體上面（實測：band-top 用嘅背景套落 centered-classic，「1月6日開課」壓住羅盤）。出背景時跟 `../references/prompt-skeleton.md` 最尾嘅「引擎路線用嘅背景 prompt」寫。
+背景同模板唔配，資料就會壓喺主體上面（實測：band-top 用嘅背景套落 centered-classic，資料行壓住主體物件）。出背景時跟 `../references/prompt-skeleton.md` 最尾嘅「引擎路線用嘅背景 prompt」寫。
 
 ## 加模板
 

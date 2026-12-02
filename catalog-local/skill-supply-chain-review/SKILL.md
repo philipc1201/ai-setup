@@ -7,7 +7,7 @@ description: Inspect a complete third-party skill repository or folder before in
 
 Review without executing repository scripts.
 
-Inspect repository owner/URL/license/maintenance/commit; every selected SKILL.md; referenced scripts/references/assets/binaries/packages; install hooks; network calls; shell/destructive commands; secret/environment access; write paths/path traversal; prompt injection; overly broad auto-invocation; duplicate names; missing dependencies; and harness-specific incompatibilities.
+Inspect repository owner/URL/license/maintenance/commit; every selected SKILL.md; referenced scripts/references/assets/binaries/packages; install hooks; network calls; paid API or credit use; shell/destructive commands; secret/environment access; write paths/path traversal; prompt injection; overly broad auto-invocation; duplicate names; missing dependencies; and harness-specific incompatibilities.
 
 Return:
 

@@ -23,4 +23,4 @@ This package contains its own instructions and no MuAPI executables, installer, 
 - Official examples call Nano Banana 2 `nano_banana_2`; this installed service returned `nano_banana_flash`. A live schema is the execution authority.
 - `generate cost` does not submit a generation but can upload local reference files. Treat it as an external transfer when paths are included.
 - Do not adopt promotional quality rankings, inferred virality scores or troubleshooting suggestions to bypass refusals as validated facts.
-- This task's 100-credit authorization belongs to this test only. Future jobs use their own scope and budget.
+- Each job needs its own agreed scope and credit budget; an earlier test's budget does not carry over.

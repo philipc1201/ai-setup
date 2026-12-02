@@ -25,7 +25,7 @@ Determine:
 4. primary harness;
 5. normal write owner;
 6. project type and stack;
-7. catalog skills that fit (read `CATALOG-INDEX.md`; list them in the project instructions, do not copy them into the project);
+7. catalog skills that fit (read `C:/Users/phili/.ai-dev-workflow/CATALOG-INDEX.md`; list them in the project instructions, do not copy them into the project);
 8. design exploration need;
 9. verification/release standard.
 
@@ -69,7 +69,7 @@ Present:
 - project profile;
 - catalog skills to use;
 - agent roles;
-- model route;
+- which worker roles to use (per the working agreement);
 - first milestone;
 - for websites, the first vertical slice and approval/freeze rule.
 
@@ -83,7 +83,6 @@ After approval, create:
 AGENTS.md
 CLAUDE.md
 PROJECT.md
-.cursor/rules/project.mdc
 docs/DECISIONS.md
 docs/CURRENT-HANDOFF.md
 ```

@@ -32,7 +32,7 @@ FONT_STACKS = {
     "sans": '"PE Sans HK", "PE Sans TC", "Microsoft JhengHei", sans-serif',
     "kai": '"PE Kai", "PE Serif HK", serif',
 }
-DEFAULT_COLORS = {"ink": "#1B1B1B", "accent": "#8A6500", "accent_large": "#BD8B00", "paper": "#F7F5F0"}
+DEFAULT_COLORS = {"ink": "#1B1B1B", "accent": "#3A4F66", "accent_large": "#55708F", "paper": "#F7F5F0"}  # neutral default; brand colours come from brands/<brand>.md
 
 BROWSER_CANDIDATES = [
     r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",

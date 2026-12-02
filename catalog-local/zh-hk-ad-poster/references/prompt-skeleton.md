@@ -4,7 +4,7 @@
 
 ## 次序
 
-1. **比例同安全區**：第一句講。`Vertical 4:5 poster, 1080x1350.` 9:16 加：`keep the top 10% and bottom 12% free of any text`。要留位畀 logo 就講明邊個角留空。
+1. **比例同安全區**：第一句講。`Vertical 4:5 poster, 1080x1350.` 9:16 加：`keep the top 14% and bottom 20% free of any text`。要留位畀 logo 就講明邊個角留空。
 2. **品牌風格錨**：一段固定文字，每張圖都原文照貼，嚟自 `brands/<品牌>.md`。系列感靠呢段。
 3. **主體同構圖**：一個主角物件；講明佢佔幾多畫面、放喺邊；講明留白比例（`large calm negative space, at least 40%`）。
 4. **逐行文字**：每段字用引號寫死，逐行講位置、字體類別、大小、顏色。
@@ -35,11 +35,11 @@ Numbers and Latin words must be rendered exactly.
 
 ## 物件上面嘅假字
 
-羅盤、書本、招牌、卷軸呢類物件，模型會自己畫一堆假中文字。要明寫唔准有字，改用圖案：例如羅盤寫 `rings engraved only with fine radial tick marks, thin concentric grooves and the eight I Ching trigram bar symbols (absolutely no characters, letters or glyphs on the compass)`。已出嘅圖用 `--image` 改圖：`Edit image 1. Keep unchanged: <構圖、標題、所有字>. Change only: <物件>, remove every engraved character ...`，實測可以保留晒原本嘅字。
+指南針、書本、招牌、卷軸呢類物件，模型會自己畫一堆假中文字。要明寫唔准有字，改用圖案：例如指南針寫 `dial engraved only with fine radial tick marks and thin concentric grooves (absolutely no characters, letters or glyphs on the dial)`。已出嘅圖用 `--image` 改圖：`Edit image 1. Keep unchanged: <構圖、標題、所有字>. Change only: <物件>, remove every engraved character ...`，實測可以保留晒原本嘅字。
 
 ## 模型揀法（物件上要有真字時）
 
-2026-11-28 同一個羅庚 prompt 比較五個模型：`gpt_image_2_6`（非 Flare）最準，排啱二十四山；`gpt_image_2_6_flare`、`nano_banana_2_1`、`nano_banana_pro`、`seedream_5_5` 都排錯。物件上嘅字要準，就用 `gpt_image_2_6`，同埋將物件上嘅字減到最少（只留一圈大字），其餘用刻度、點、符號代替。一般海報 Flare 已經夠，平啲（0.75 對 2 credits）。
+2026-11-28 用同一個「圓形物件上要排一圈中文字」嘅 prompt 比較五個模型：`gpt_image_2_6`（非 Flare）最準，字排得啱；`gpt_image_2_6_flare`、`nano_banana_2_1`、`nano_banana_pro`、`seedream_5_5` 都排錯。物件上嘅字要準，就用 `gpt_image_2_6`，同埋將物件上嘅字減到最少（只留一圈大字），其餘用刻度、點、符號代替。一般海報 Flare 已經夠，平啲（0.75 對 2 credits）。
 
 ## 系列
 

@@ -21,7 +21,7 @@ In one same-prompt comparison Codex's image had a richer look and Higgsfield's s
 
 ## Before spending
 
-Say what it will cost before a paid run that Philip has not already asked for. Images are about 1 credit each; video is 5 to 15 credits for five seconds.
+Before a paid run that Philip has not already asked for, say what it will cost and wait for his go-ahead. Images are about 1 credit each; video is 5 to 15 credits for five seconds.
 
 ```bash
 higgsfield account status                      # plan and credits
@@ -41,7 +41,7 @@ higgsfield generate create gpt_image_2_6_flare --prompt "..." \
   --aspect_ratio 4:5 --quality medium --wait --wait-timeout 5m --json > job.json
 ```
 
-Edit with a reference (a local path is uploaded automatically):
+Edit with a reference (a local path is uploaded automatically, also by `generate cost`; upload only files Philip has agreed to send):
 
 ```bash
 higgsfield generate create gpt_image_2_6_flare --prompt "Keep unchanged: ... Change only: ..." \
