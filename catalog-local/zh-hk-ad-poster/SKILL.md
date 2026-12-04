@@ -5,7 +5,7 @@ description: 為香港品牌做繁體中文社交廣告圖同海報（FB/IG 4:5�
 
 # 香港繁中廣告海報
 
-由一份已定嘅文案同品牌，出一組可以直接落 Meta 廣告嘅圖。文案未定就先用 `zh-hk-copy`；投放計劃用 `social-ad-campaign`；出圖指令細節以 `image-gen-cli` 為準。
+由一份已定嘅文案同品牌，出一組可以直接落 Meta 廣告嘅圖。文案未定就先用 `zh-hk-ad-copy` 同 `zh-hk-copy`；投放計劃用 `social-ad-campaign`；出圖指令細節以 `image-gen-cli` 為準。
 
 ## 開工前
 
