@@ -1,6 +1,6 @@
 ---
 name: zh-hk-ad-copy
-description: 為香港讀者寫或改 FB/IG 廣告文案（主文、【】標題、優惠、CTA）同 Google 搜尋廣告（標題、描述），分 12 個行業，根據 984 個香港 Meta 廣告、531 個 Google 搜尋廣告同 28 個得獎個案歸納。亦用於品牌 campaign 諗創意手法。語體、用詞同事實規則跟 zh-hk-copy；出圖跟 zh-hk-ad-poster。
+description: 為香港讀者寫或改 FB/IG 廣告文案（主文、【】標題、優惠、CTA）同 Google 搜尋廣告（標題、描述），分 12 個行業，根據 839 個香港 Meta 廣告、554 個 Google 搜尋廣告同 28 個得獎個案歸納。亦用於品牌 campaign 諗創意手法。語體、用詞同事實規則跟 zh-hk-copy；出圖跟 zh-hk-ad-poster。
 ---
 
 # 香港廣告文案
